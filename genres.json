@@ -2,7 +2,7 @@
   "_說明": "每一個 genres 項目就是地圖上的一個點。新增風格時複製一個項目、改內容即可。tags 可用：queer（酷兒場景）、women（女性音樂人）、resist（反抗/禁令/污名）、club（全球俱樂部影響）。year 只用來排序和時間軸，真正的年代描述寫在 era。countryEn 要用地圖檔的英文國名（例：Dominican Rep.）。 media：每種風格可放多個媒體，type 用 youtube／instagram／spotify／soundcloud／link，url 貼原始網址。talk：講座模式的順序，填風格 id；空的話照年代排。 intro：開頭的「命名」段落，會出現在首頁地圖上方，也是講座模式的第一頁。",
   "intro": {
     "id": "naming",
-    "title": "你知道的拉丁不是拉丁",
+    "title": "你的拉丁不是他們的拉丁",
     "lead": "每一個名字，都有它看不見的人。",
     "cards": [
       {
