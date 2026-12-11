@@ -6,7 +6,7 @@
 <title>酷兒拉丁搖地圖</title>
 <meta name="claude:search" content="nectar 風格的互動網站：可旋轉的地球標出拉丁美洲與黑色大西洋各種舞曲的發源地，例如 cumbia、reggaeton、baile funk、tango、kuduro、gqom、bouyon。點光點進入每種風格的獨立頁面，看歷史文化根源、全球俱樂部連結、酷兒與女性音樂人、反抗父權的故事，以及 YouTube、Instagram 等媒體小格。開頭有一段談「拉丁」「Hispanic」「Latinx」「Abya Yala」等命名的盲點。附講座模式，可全螢幕用方向鍵依序播放。夜晚海邊岩洞的風格：深藍夜空、黑色岩壁、透出粉紅光的門、蜂蜜色路燈與海面，地球上有蜂蜜光球與粉紅蜜滴。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,600..900,0..100,0..1&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:opsz,wght,SOFT,WONK@9..144,600..900,0..100,0..1&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion: a club-night talk, warm, tender and political, in nectar's world
    IDEA nectar's dusk cave: the globe is a glass bubble of lagoon water, genres are honey-lit orbs, the chosen one a falling nectar drop, routes are pearl strings
@@ -128,41 +128,73 @@ svg text{paint-order:stroke;stroke:#140c17;stroke-width:4px;stroke-linejoin:roun
 @keyframes run{to{stroke-dashoffset:-16}}
 @media(prefers-reduced-motion:reduce){.flow{animation:none}}
 
-/* ===== younger dryas night shore (v6) =====
-   IDEA ching's render: a quiet rock terrace outside a club at night: navy sky with one star, black cliff, a door glowing pink, a honey lamp, lilac clay sand, dark sea
-   COLOUR navy sky #3d4b6f→#1e2540, cliff ink #15141d, door pink #ff9fb0 / blush #fbe5e2, lamp honey #ffc46b, clay lilac #7c5c7d / mauve #7a5068 */
-:root{color-scheme:dark;--bg:#1b2036;--bg2:rgba(251,229,226,.06);--ink:#f7ecef;--mute:#b9b3c9;--line:rgba(251,229,226,.16);--q:#ff9fb0;--w:#ffc46b;--r:#ff8a6a;--c:#8fc6e8;--door:#ff9fb0}
-html,body{background:#1b2036}
-body{background:
-  radial-gradient(2px 2px at 78% 9%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 96% 15%,rgba(255,255,255,.8) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 60% 22%,rgba(255,255,255,.5) 50%,transparent 51%),
-  radial-gradient(900px 600px at 8% 100%,rgba(255,140,160,.22),transparent 60%),
-  linear-gradient(180deg,#3a4769 0%,#283252 40%,#1b2036 75%,#16182a 100%) fixed}
-a{color:#ffc4cf}
-.top{position:relative;border-bottom:1px solid var(--line);background:linear-gradient(90deg,#1e2540 0%,#1e2540 calc(100% - 640px),rgba(30,37,64,0) calc(100% - 380px)),url(hero.jpg) right 55%/auto 125% no-repeat,#1e2540}
-@media(max-width:700px){.top{background:linear-gradient(180deg,rgba(30,37,64,.55),#1e2540 80%),url(hero.jpg) 30% 45%/cover no-repeat}}
-.top h1{text-shadow:0 2px 18px rgba(0,0,0,.45)}
-.stats b,.row .y,.time output{color:var(--w);text-shadow:0 0 16px rgba(255,196,107,.55)}
-.chip,.btn,.links a{background:rgba(124,92,125,.22);border:1px solid var(--line);color:var(--ink);box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
-.chip:hover,.btn:hover,.links a:hover{border-color:var(--door)}
-.chip[aria-pressed=true]{background:#fbe5e2;color:#241c2a;border-color:#fbe5e2}
-.chip.talk{background:var(--door);color:#241c2a;border-color:var(--door);box-shadow:0 0 18px rgba(255,159,176,.45)}
-.btn{background:rgba(27,32,54,.75)}
-.fig{background:radial-gradient(circle at 50% 58%,rgba(255,159,176,.14),transparent 60%),linear-gradient(#2b3554,#161a2c);border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.35)}
-.tip{background:rgba(27,32,54,.94);border:1px solid var(--line)}
-.tip b{color:#ffc4cf}
-.row:hover{background:rgba(124,92,125,.18)}
-.pbar{background:rgba(27,32,54,.85);border-bottom:1px solid var(--line)}
-.hero h2,.ncards h3,.tile .plat{color:#fbe5e2;text-shadow:0 0 24px rgba(255,159,176,.55),0 0 2px rgba(255,159,176,.6)}
-.era{background:rgba(255,196,107,.09);border:1px solid rgba(255,196,107,.28)}
-.glass{background:linear-gradient(160deg,rgba(124,92,125,.30),rgba(40,46,74,.55));border:1px solid var(--line);border-left:2px solid rgba(255,159,176,.55);box-shadow:-10px 0 30px -18px rgba(255,159,176,.55),0 14px 34px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.06)}
-.glass h3{color:var(--door)}
-.tile{background:rgba(22,24,42,.6);border:1px solid var(--line)}
-.tile:hover{border-color:var(--door)}
-.tile .frame{background:radial-gradient(circle at 25% 80%,rgba(255,159,176,.35),transparent 55%),radial-gradient(circle at 80% 20%,rgba(255,196,107,.25),transparent 45%),linear-gradient(#34405f,#1b2036)}
-.t-queer{background:#ff9fb0}.t-women{background:#ffc46b}.t-resist{background:#ff8a6a}.t-club{background:#8fc6e8}
-.d-club{background:#8fc6e8;color:#8fc6e8}
-.tag{color:#241c2a}
-svg text{stroke:#1b2036;stroke-width:4px}
+/* ===== club flyer × Y2K (v7) =====
+   IDEA a xeroxed party flyer pasted on a wall: black ground, huge condensed type, one hot pink and one acid lime, halftone grain, hard offset shadows, sticker tags
+   COLOUR black #0c0c0d, paper white #f4f1ea, nectar hot pink #ff3d9a, acid lime #c8ff3d, grey #8d8a86 */
+:root{color-scheme:dark;--bg:#0c0c0d;--bg2:rgba(244,241,234,.05);--ink:#f4f1ea;--mute:#a19d97;--line:rgba(244,241,234,.22);--q:#ff3d9a;--w:#c8ff3d;--r:#ff6b3d;--c:#3dd6ff;--an:"Anton","Archivo Black","Noto Sans TC",sans-serif}
+html,body{background:#0c0c0d}
+body{background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .07 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"),radial-gradient(circle,rgba(255,255,255,.05) 1px,transparent 1.5px) 0 0/6px 6px,#0c0c0d}
+a{color:var(--w)}
+.top{border-bottom:3px solid var(--ink)}
+.logo img{filter:none}
+h1{font-family:"Noto Sans TC",sans-serif;font-weight:900;font-size:clamp(34px,5.4vw,68px);line-height:1;letter-spacing:-.02em}
+h1 span{color:var(--mute)}
+.stats b{font-family:var(--an);font-variation-settings:normal;color:var(--w);text-shadow:none;font-size:clamp(40px,4.6vw,64px)}
+.row .y,.time output{font-family:var(--an);font-variation-settings:normal;color:var(--w);text-shadow:none}
+.chip,.btn,.links a{background:transparent;border:2px solid var(--ink);border-radius:0;color:var(--ink);box-shadow:none;font-weight:700}
+.chip:hover,.btn:hover,.links a:hover{background:var(--ink);color:#0c0c0d;border-color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);color:#0c0c0d}
+.chip.talk{background:var(--q);border-color:var(--q);color:#0c0c0d;box-shadow:4px 4px 0 var(--w)}
+.btn{background:#0c0c0d;backdrop-filter:none}
+.fig{border-radius:0;border:3px solid var(--ink);background:radial-gradient(circle,rgba(255,61,154,.16) 1px,transparent 1.6px) 0 0/8px 8px,#111113;box-shadow:8px 8px 0 var(--q)}
+.tip{border-radius:0;background:#0c0c0d;border:2px solid var(--ink)}
+.tip b{font-family:var(--an);font-variation-settings:normal;color:var(--w);letter-spacing:.02em}
+.row{border-radius:0;border-bottom:1px solid var(--line)}
+.row:hover{background:var(--q);color:#0c0c0d}.row:hover .y,.row:hover .p{color:#0c0c0d}
+h2.sec{font-size:clamp(28px,3.6vw,44px);text-transform:uppercase}
+.pbar{background:#0c0c0d;border-bottom:3px solid var(--ink);backdrop-filter:none}
+.hero h2{font-family:var(--an);font-weight:400;font-variation-settings:normal;text-transform:uppercase;letter-spacing:0;color:var(--ink);text-shadow:5px 5px 0 var(--q);font-size:clamp(56px,10vw,140px);line-height:.92}
+body.talk .hero h2{font-size:clamp(72px,12vw,170px)}
+.ncards h3,.tile .plat{font-family:var(--an);font-weight:400;font-variation-settings:normal;text-transform:uppercase;color:var(--w);text-shadow:none;letter-spacing:.01em}
+.era{border-radius:0;background:var(--w);color:#0c0c0d;border:0;font-weight:700;transform:rotate(-.6deg);display:inline-block}
+.glass{border-radius:0;background:#0c0c0d;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--q);backdrop-filter:none}
+.glass h3{color:var(--q);text-transform:uppercase;letter-spacing:.06em;font-size:14px}
+.ncards .glass:nth-child(even){box-shadow:6px 6px 0 var(--w)}
+.tile{border-radius:0;border:2px solid var(--ink);background:#0c0c0d}
+.tile:hover{border-color:var(--w)}
+.tile .frame{background:radial-gradient(circle,rgba(200,255,61,.35) 1.2px,transparent 1.8px) 0 0/7px 7px,#141416}
+.tag{border-radius:0;color:#0c0c0d;transform:rotate(-1.5deg);text-transform:uppercase;letter-spacing:.04em}
+.tag:nth-child(even){transform:rotate(1.2deg)}
+.t-queer{background:#ff3d9a}.t-women{background:#c8ff3d}.t-resist{background:#ff6b3d}.t-club{background:#3dd6ff}
+.d-queer{background:#ff3d9a;color:#ff3d9a}.d-women{background:#c8ff3d;color:#c8ff3d}.d-resist{background:#ff6b3d;color:#ff6b3d}.d-club{background:#3dd6ff;color:#3dd6ff}
+.dot{box-shadow:none;border-radius:0}
+.mini svg{filter:drop-shadow(6px 6px 0 #ff3d9a)}
+input[type=range]{accent-color:var(--q)}
+svg text{stroke:#0c0c0d;stroke-width:4px;font-weight:700}
+.ncards .glass h3{font-size:clamp(24px,2.4vw,32px);color:var(--w);letter-spacing:.01em}
+body.talk .ncards .glass h3{font-size:40px}
+
+/* Y2K layer: chrome type, sparkles, OS window bars, ticker, orbit ring, holo pills */
+.chrome,.hero h2,.stats b{background:linear-gradient(180deg,#ffffff 0%,#dfe3ee 38%,#7d8296 50%,#f4f1ea 58%,#ffd1ea 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(4px 4px 0 #ff3d9a)}
+.stats b{filter:drop-shadow(3px 3px 0 #ff3d9a)}
+.top{position:relative;overflow:hidden}
+.top::after{content:"";position:absolute;inset:0;pointer-events:none;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><path d='M20 0C21 13 27 19 40 20C27 21 21 27 20 40C19 27 13 21 0 20C13 19 19 13 20 0Z' fill='%23f4f1ea'/></svg>") 92% 22%/46px no-repeat,url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><path d='M20 0C21 13 27 19 40 20C27 21 21 27 20 40C19 27 13 21 0 20C13 19 19 13 20 0Z' fill='%23ff3d9a'/></svg>") 84% 62%/26px no-repeat,url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><path d='M20 0C21 13 27 19 40 20C27 21 21 27 20 40C19 27 13 21 0 20C13 19 19 13 20 0Z' fill='%23c8ff3d'/></svg>") 97% 78%/18px no-repeat,url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><path d='M20 0C21 13 27 19 40 20C27 21 21 27 20 40C19 27 13 21 0 20C13 19 19 13 20 0Z' fill='%23f4f1ea'/></svg>") 74% 14%/14px no-repeat}
+@media(max-width:700px){.top::after{background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><path d='M20 0C21 13 27 19 40 20C27 21 21 27 20 40C19 27 13 21 0 20C13 19 19 13 20 0Z' fill='%23f4f1ea'/></svg>") 94% 10%/28px no-repeat,url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><path d='M20 0C21 13 27 19 40 20C27 21 21 27 20 40C19 27 13 21 0 20C13 19 19 13 20 0Z' fill='%23ff3d9a'/></svg>") 84% 20%/16px no-repeat}}
+.ticker{overflow:hidden;white-space:nowrap;background:#c8ff3d;color:#0c0c0d;border-bottom:3px solid var(--ink);font:400 20px/1 var(--an);text-transform:uppercase;letter-spacing:.04em;padding:9px 0}
+.tk{display:inline-block;animation:tick 60s linear infinite;padding-left:0}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.tk{animation:none}}
+.glass{position:relative;padding-top:46px}
+.glass::before{content:"";position:absolute;left:0;right:0;top:0;height:26px;background:linear-gradient(90deg,#ff3d9a,#a46bff 55%,#3dd6ff);border-bottom:2px solid var(--ink)}
+.glass::after{content:"_ □ ×";position:absolute;right:8px;top:4px;font:700 13px/18px ui-monospace,Menlo,monospace;color:#0c0c0d;letter-spacing:4px;pointer-events:none}
+.ncards .glass h3{margin-top:2px}
+.fig::before{content:"";position:absolute;left:50%;top:50%;width:min(118%,1500px);height:34%;border:2px dashed rgba(200,255,61,.55);border-radius:50%;transform:translate(-50%,-50%) rotate(-10deg);pointer-events:none}
+.fig::after{content:"";position:absolute;inset:0;pointer-events:none;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><path d='M20 0C21 13 27 19 40 20C27 21 21 27 20 40C19 27 13 21 0 20C13 19 19 13 20 0Z' fill='%23f4f1ea'/></svg>") 8% 14%/34px no-repeat,url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><path d='M20 0C21 13 27 19 40 20C27 21 21 27 20 40C19 27 13 21 0 20C13 19 19 13 20 0Z' fill='%23ff3d9a'/></svg>") 90% 86%/28px no-repeat,url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><path d='M20 0C21 13 27 19 40 20C27 21 21 27 20 40C19 27 13 21 0 20C13 19 19 13 20 0Z' fill='%23c8ff3d'/></svg>") 14% 82%/16px no-repeat}
+.chip.talk,.chip[aria-pressed=true]{background:linear-gradient(100deg,#ffd1ea 0%,#c9b6ff 30%,#b8f3ff 55%,#e9ffc2 80%,#ffd1ea 100%);background-size:200% 100%;color:#0c0c0d;border-color:var(--ink);animation:holo 6s linear infinite}
+@keyframes holo{to{background-position:200% 0}}
+@media(prefers-reduced-motion:reduce){.chip.talk,.chip[aria-pressed=true]{animation:none}}
+.pbar .mid::before,.pbar .mid::after{content:"✦";color:#c8ff3d;margin:0 10px}
+@media(max-width:600px){.pbar .mid::before,.pbar .mid::after{content:none}}
 </style>
 </head>
 <body>
@@ -172,6 +204,7 @@ svg text{stroke:#1b2036;stroke-width:4px}
   <h1>酷兒拉丁搖：拉丁美洲舞曲起源地圖<span>從殖民、遷徙與禁令，到全球俱樂部的低音；也沿著黑色大西洋，連到非洲與加勒比的姊妹節奏。點光點進入每一種節奏的頁面。</span></h1></div>
   <div class="stats" id="stats"></div>
 </div></header>
+<div class="ticker" aria-hidden="true"><div class="tk" id="tk"></div></div>
 <main>
 <section class="band" id="namingSec" hidden><div class="wrap" id="namingBox"></div></section>
 <section class="band"><div class="wrap">
@@ -242,22 +275,22 @@ let INTRO=null,SEQ=[],G=[],F=[],A=[],TALK=[],byId={},world,filt="all",maxY=2025,
 const proj=d3.geoOrthographic().clipAngle(90).precision(.6),path=d3.geoPath(proj),grat=d3.geoGraticule10();
 const pass=g=>g.year<=maxY&&(filt==="all"||g.tags.includes(filt));
 const pos=id=>{const o=byId[id];return o?[o.lon,o.lat]:null};
-const DEFS=`<defs><radialGradient id="sea" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#5a6c98"/><stop offset=".5" stop-color="#2e3b60"/><stop offset="1" stop-color="#161b30"/></radialGradient><radialGradient id="halo"><stop offset=".86" stop-color="#ff9fb0" stop-opacity=".25"/><stop offset="1" stop-color="#ff9fb0" stop-opacity="0"/></radialGradient><radialGradient id="orb" cx="35%" cy="35%"><stop offset="0" stop-color="#fff6d6"/><stop offset=".45" stop-color="#ffc65c"/><stop offset="1" stop-color="#e8a53a"/></radialGradient><radialGradient id="drop" cx="35%" cy="65%"><stop offset="0" stop-color="#ffe6f1"/><stop offset=".5" stop-color="#ff8fc4"/><stop offset="1" stop-color="#e0527f"/></radialGradient><radialGradient id="glow"><stop offset="0" stop-color="#ffc65c" stop-opacity=".55"/><stop offset="1" stop-color="#ffc65c" stop-opacity="0"/></radialGradient><radialGradient id="pglow"><stop offset="0" stop-color="#ff8fc4" stop-opacity=".6"/><stop offset="1" stop-color="#ff8fc4" stop-opacity="0"/></radialGradient></defs>`;
+const DEFS=`<defs><radialGradient id="sea" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#9fd6e6"/><stop offset=".5" stop-color="#7cc3db"/><stop offset="1" stop-color="#4f9fc4"/></radialGradient><radialGradient id="halo"><stop offset=".86" stop-color="#ff48b0" stop-opacity="0"/><stop offset="1" stop-color="#ff48b0" stop-opacity="0"/></radialGradient><radialGradient id="orb" cx="35%" cy="35%"><stop offset="0" stop-color="#ffd36b"/><stop offset=".45" stop-color="#e89b00"/><stop offset="1" stop-color="#c98500"/></radialGradient><radialGradient id="drop" cx="35%" cy="65%"><stop offset="0" stop-color="#ffe6f1"/><stop offset=".5" stop-color="#ff8fc4"/><stop offset="1" stop-color="#e0527f"/></radialGradient><radialGradient id="glow"><stop offset="0" stop-color="#e89b00" stop-opacity="0"/><stop offset="1" stop-color="#e89b00" stop-opacity="0"/></radialGradient><radialGradient id="pglow"><stop offset="0" stop-color="#ff8fc4" stop-opacity=".6"/><stop offset="1" stop-color="#ff8fc4" stop-opacity="0"/></radialGradient></defs>`;
 const drop=(x,y)=>`<circle cx="${x}" cy="${y}" r="30" fill="url(#pglow)"/><path d="M${x},${y-24}C${x+3},${y-15} ${x+10},${y-8} ${x+10},${y}A10,10 0 1 1 ${x-10},${y}C${x-10},${y-8} ${x-3},${y-15} ${x},${y-24}Z" fill="url(#drop)" stroke="#fff" stroke-opacity=".7"/><circle cx="${x-3.5}" cy="${y-2}" r="2.4" fill="#fff" opacity=".85"/>`;
-const orb=(x,y)=>`<circle cx="${x}" cy="${y}" r="17" fill="url(#glow)"/><circle cx="${x}" cy="${y}" r="7" fill="url(#orb)" stroke="#fff6d6" stroke-opacity=".6"/><circle cx="${x-2.2}" cy="${y-2.2}" r="1.6" fill="#fff"/>`;
+const orb=(x,y)=>`<circle cx="${x}" cy="${y}" r="17" fill="url(#glow)"/><circle cx="${x}" cy="${y}" r="7" fill="url(#orb)" stroke="#1d2b4f" stroke-width="1.3"/>`;
 
 function globeSVG(W,H,o){
   proj.translate([W/2,H/2]).scale(Math.min(W,H)/2*.92*o.zoom).rotate(o.rot);
   const R=proj.scale(),[cx,cy]=proj.translate(),center=proj.invert([W/2,H/2]),vis=p=>d3.geoDistance(p,center)<Math.PI/2-.02;
   const hot=new Set(G.filter(o.pass).map(g=>g.countryEn)),selC=o.sel&&byId[o.sel].countryEn;
-  let s=DEFS+`<circle cx="${cx}" cy="${cy}" r="${R*1.08}" fill="url(#halo)"/><path d="${path({type:"Sphere"})}" fill="url(#sea)" stroke="#fbe5e2" stroke-opacity=".35" stroke-width="1.2"/><path d="${path(grat)}" fill="none" stroke="#fff" stroke-opacity=".07"/>`;
-  s+=world.features.map(f=>{const n=f.properties.name;return `<path d="${path(f)||""}" fill="${n===selC?"#ff9fb0":hot.has(n)?"#a7768f":"#5b4660"}" stroke="#1b1a28" stroke-width=".6"/>`}).join("");
+  let s=DEFS+`<circle cx="${cx}" cy="${cy}" r="${R*1.08}" fill="url(#halo)"/><path d="${path({type:"Sphere"})}" fill="url(#sea)" stroke="#f4f1ea" stroke-opacity="1" stroke-width="2.5"/><path d="${path(grat)}" fill="none" stroke="#1d2b4f" stroke-opacity=".12"/>`;
+  s+=world.features.map(f=>{const n=f.properties.name;return `<path d="${path(f)||""}" fill="${n===selC?"#ff48b0":hot.has(n)?"#ffb8dc":"#f3eee3"}" stroke="#1d2b4f" stroke-width=".7"/>`}).join("");
   const fl=F.filter(f=>{const a=byId[f.from],b=byId[f.to];return(!a.year||o.pass(a))&&(!b.year||o.pass(b))&&(!o.only||f.from===o.sel||f.to===o.sel)});
-  s+=fl.map(f=>{const on=o.sel&&(f.from===o.sel||f.to===o.sel),d=path({type:"LineString",coordinates:[pos(f.from),pos(f.to)]});return d?`<path class="flow" d="${d}" stroke="${on?"#ffc4cf":"#fbe5e2"}" stroke-opacity="${on?1:.5}"/>`:""}).join("");
-  if(!o.only)s+=A.filter(a=>vis([a.lon,a.lat])).map(a=>{const[x,y]=proj([a.lon,a.lat]);return `<rect x="${x-4}" y="${y-4}" width="8" height="8" fill="none" stroke="#8fc6e8" stroke-width="1.5" transform="rotate(45 ${x} ${y})"/><text x="${x+9}" y="${y+4}" font-size="13" fill="#c9def0">${esc(a.zh)}</text>`}).join("");
+  s+=fl.map(f=>{const on=o.sel&&(f.from===o.sel||f.to===o.sel),d=path({type:"LineString",coordinates:[pos(f.from),pos(f.to)]});return d?`<path class="flow" d="${d}" stroke="${on?"#ff48b0":"#1d2b4f"}" stroke-opacity="${on?1:.6}"/>`:""}).join("");
+  if(!o.only)s+=A.filter(a=>vis([a.lon,a.lat])).map(a=>{const[x,y]=proj([a.lon,a.lat]);return `<rect x="${x-4}" y="${y-4}" width="8" height="8" fill="none" stroke="#f4f1ea" stroke-width="1.8" transform="rotate(45 ${x} ${y})"/><text x="${x+9}" y="${y+4}" font-size="13" fill="#f4f1ea">${esc(a.zh)}</text>`}).join("");
   const pins=G.filter(g=>g.year<=maxY&&vis([g.lon,g.lat])&&(!o.only||g.id===o.sel));
   s+=pins.map(g=>{const[x,y]=proj([g.lon,g.lat]),on=g.id===o.sel||g.id===o.hover;return `<g class="pin" data-id="${esc(g.id)}" style="cursor:pointer" opacity="${o.pass(g)?1:.25}">${on?drop(x,y):orb(x,y)}<circle cx="${x}" cy="${y}" r="22" fill="transparent"/></g>`}).join("");
-  s+=`<ellipse cx="${cx-R*.32}" cy="${cy-R*.52}" rx="${R*.34}" ry="${R*.12}" transform="rotate(-28 ${cx-R*.32} ${cy-R*.52})" fill="#fff" opacity=".06" pointer-events="none"/>`;
+  s+=`<ellipse cx="${cx-R*.32}" cy="${cy-R*.52}" rx="${R*.34}" ry="${R*.12}" transform="rotate(-28 ${cx-R*.32} ${cy-R*.52})" fill="#fff" opacity=".18" pointer-events="none"/>`;
   return s;
 }
 const svg=d3.select("#globe");
@@ -368,7 +401,7 @@ document.addEventListener("keydown",e=>{if($("vPage").hidden||e.target.matches("
   if(e.key==="Escape")location.hash="map"});
 
 Promise.all([fetch("genres.json").then(r=>r.json()),fetch("countries-110m.json").then(r=>r.json())]).then(([d,topo])=>{
-  G=d.genres||[];F=d.flows||[];A=d.anchors||[];
+  G=d.genres||[];F=d.flows||[];A=d.anchors||[];{const t=G.map(g=>g.name).join("  ✦  ")+"  ✦  ";const e=document.getElementById("tk");if(e)e.textContent=t+t;}
   G.forEach(g=>byId[g.id]=g);A.forEach(a=>byId[a.id]=a);F=F.filter(f=>byId[f.from]&&byId[f.to]);
   ORDER=G.slice().sort((a,b)=>a.year-b.year);
   INTRO=d.intro&&d.intro.cards?d.intro:null;
