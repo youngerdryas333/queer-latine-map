@@ -115,7 +115,11 @@ body.talk .pbar .mid{font-size:16px;color:var(--ink)}
 body.talk .hero h2{font-size:clamp(56px,8vw,110px)}
 body.talk .glass p,body.talk .voice{font-size:19px}
 body.talk .meta-only{display:none}
-.ncards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:18px}
+.ncards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));margin-top:18px}
+.ncards h3{font:900 clamp(22px,2.2vw,28px)/1.15 var(--fr);font-variation-settings:"SOFT" 100,"WONK" 1;color:#ffe3ef;margin-bottom:8px}
+.ncards p{font-size:clamp(16px,1.5vw,18px)}
+body.talk .ncards p{font-size:22px}
+body.talk .ncards h3{font-size:34px}
 .lead{font-size:clamp(16px,1.6vw,19px);max-width:46em;margin:0;color:var(--ink)}
 body.talk .lead{font-size:22px}
 svg text{paint-order:stroke;stroke:#140c17;stroke-width:4px;stroke-linejoin:round}
@@ -273,7 +277,7 @@ function tile(m){
 
 function introHTML(big){const n=INTRO;return `${big?`<p class="where">開場</p>`:""}<h2 class="${big?"":"sec"}" ${big?'style="font-family:Noto Sans TC,sans-serif;font-variation-settings:normal;font-size:clamp(32px,4.6vw,60px);line-height:1.15"':""}>${esc(n.title)}</h2><p class="lead">${esc(n.lead)}</p>
   <div class="ncards">${(n.cards||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p></div>`).join("")}</div>
-  <p class="note meta-only">資料來源：${(n.sources||[]).map(s=>`<a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join("、")}</p>`}
+  ${(n.sources||[]).length?`<p class="note meta-only">資料來源：${n.sources.map(s=>`<a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join("、")}</p>`:""}`}
 let talkIdx=-1;
 function page(id){
   const g=byId[id],seq=talkIdx>=0?TALK:SEQ,k=seq.indexOf(id),pv=seq[k-1],nx=seq[k+1];

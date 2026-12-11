@@ -2,48 +2,35 @@
   "_說明": "每一個 genres 項目就是地圖上的一個點。新增風格時複製一個項目、改內容即可。tags 可用：queer（酷兒場景）、women（女性音樂人）、resist（反抗/禁令/污名）、club（全球俱樂部影響）。year 只用來排序和時間軸，真正的年代描述寫在 era。countryEn 要用地圖檔的英文國名（例：Dominican Rep.）。 media：每種風格可放多個媒體，type 用 youtube／instagram／spotify／soundcloud／link，url 貼原始網址。talk：講座模式的順序，填風格 id；空的話照年代排。 intro：開頭的「命名」段落，會出現在首頁地圖上方，也是講座模式的第一頁。",
   "intro": {
     "id": "naming",
-    "title": "先談名字：我們怎麼稱呼這片土地？",
-    "lead": "「拉丁美洲」是最常聽到的說法，但這個名字有它的來歷，也有它看不見的人。在進入音樂之前，先花一分鐘看看幾個常用的詞各自漏掉了誰。",
+    "title": "先談名字",
+    "lead": "每一個名字，都有它看不見的人。",
     "cards": [
       {
-        "h": "「拉丁」從哪裡來",
-        "p": "「América latina」最早在 1856 年出現：智利的 Francisco Bilbao 在巴黎的演講，以及隔年哥倫比亞的 José María Torres Caicedo 的詩〈兩個美洲〉。他們本來是想團結南方各國，對抗美國的擴張。但到了 1860 年代，法國拿破崙三世的政府借用「拉丁民族」的說法，替法國出兵墨西哥找理由。"
+        "h": "Latin",
+        "p": "「拉丁」指的是殖民者的語言：西班牙語、葡萄牙語、法語。"
       },
       {
-        "h": "這個名字漏掉了誰",
-        "p": "「拉丁」指的是從拉丁文演變出來的語言：西班牙語、葡萄牙語、法語，也就是殖民者的語言。原住民和被奴役而來的非洲人與他們的後代，不在這個名字裡；但他們正是 cumbia、samba、candombe、reggaeton 的根。學者 Walter Mignolo 在《The Idea of Latin America》（2005）裡就把這個名字看成殖民歷史的產物。"
+        "h": "誰不在名字裡",
+        "p": "原住民與非裔族群，正是這些音樂的根。"
       },
       {
-        "h": "Hispanic 更窄",
-        "p": "Hispanic 的字根是 Hispania，也就是西班牙，只看西班牙語。這會漏掉說葡萄牙語的巴西（samba、baile funk）、海地與法語加勒比、牙買加等英語加勒比，以及說原住民語言的人。它也是美國政府的分類：1970 年人口普查擴大使用，1977 年由聯邦預算管理局正式訂為類別。"
+        "h": "Hispanic",
+        "p": "只算西班牙語，巴西、海地、牙買加都不在裡面。"
       },
       {
-        "h": "Latinx 與 Latine",
-        "p": "為了不用 Latino／Latina 的陰陽性，美國的酷兒與女性主義運動用了 Latinx。不過 2020 年 Pew 調查發現，只有約 3% 的人自己這樣稱呼。Latine 在西班牙語裡比較好唸，起源於說西班牙語的國家，現在越來越多人用。這兩個詞都提醒我們：語言本身也有性別。"
+        "h": "Latinx／Latine",
+        "p": "拿掉語言裡的性別，來自酷兒與女性主義。"
       },
       {
         "h": "Abya Yala",
-        "p": "這是巴拿馬與哥倫比亞的 Guna（庫納）族語言，意思大約是「成熟的土地」。許多原住民運動用它來稱呼整片美洲大陸，2004 年在基多舉行的原住民高峰會就明確採用了這個名字。"
+        "p": "原住民運動提出的名字，Guna 語「成熟的土地」。"
       },
       {
-        "h": "這場講座怎麼說",
-        "p": "這裡會說「中南美洲與加勒比海」（也包含墨西哥），因為 reggaeton、dembow、salsa、bouyon 都來自加勒比海。地圖也連到非洲和里斯本，所以用 Paul Gilroy 的「黑色大西洋」來看節奏怎麼在大西洋兩岸來回流動。沒有一個詞能裝下所有人，說清楚每個詞的盲點，比找一個完美的詞更重要。"
+        "h": "這場講座",
+        "p": "中南美洲與加勒比海，加上黑色大西洋。"
       }
     ],
-    "sources": [
-      {
-        "t": "Wikipedia：Latin America（詞源）",
-        "u": "https://en.wikipedia.org/wiki/Latin_America"
-      },
-      {
-        "t": "Wikipedia：Hispanic and Latino Americans",
-        "u": "https://en.wikipedia.org/wiki/Hispanic_and_Latino_Americans"
-      },
-      {
-        "t": "Wikipedia：Abya Yala",
-        "u": "https://en.wikipedia.org/wiki/Abya_Yala"
-      }
-    ]
+    "sources": []
   },
   "talk": [],
   "anchors": [
