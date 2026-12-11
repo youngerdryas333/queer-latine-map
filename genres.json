@@ -1,1220 +1,1220 @@
 {
-  "_說明": "每一個 genres 項目就是地圖上的一個點。新增風格時複製一個項目、改內容即可。tags 可用：queer（酷兒場景）、women（女性音樂人）、resist（反抗/禁令/污名）、club（全球俱樂部影響）。year 只用來排序和時間軸，真正的年代描述寫在 era。countryEn 要用地圖檔的英文國名（例：Dominican Rep.）。 media：每種風格可放多個媒體，type 用 youtube／instagram／spotify／soundcloud／link，url 貼原始網址。talk：講座模式的順序，填風格 id；空的話照年代排。 intro：開頭的「命名」段落，會出現在首頁地圖上方，也是講座模式的第一頁。",
-  "intro": {
-    "id": "naming",
-    "title": "你的拉丁不是他們的拉丁",
-    "lead": "每一個名字，都有它看不見的人。",
-    "cards": [
-      {
-        "h": "Latin",
-        "p": "「拉丁」指的是殖民者的語言：西班牙語、葡萄牙語、法語。"
-      },
-      {
-        "h": "誰不在名字裡",
-        "p": "原住民與非裔族群，正是這些音樂的根。"
-      },
-      {
-        "h": "Hispanic",
-        "p": "只算西班牙語，巴西、海地、牙買加都不在裡面。"
-      },
-      {
-        "h": "Latinx／Latine",
-        "p": "拿掉語言裡的性別，來自酷兒與女性主義。"
-      },
-      {
-        "h": "Abya Yala",
-        "p": "原住民運動提出的名字，Guna 語「成熟的土地」。"
-      },
-      {
-        "h": "這場講座",
-        "p": "中南美洲與加勒比海，加上黑色大西洋。"
-      }
-    ],
-    "sources": []
+ "_說明": "每一個 genres 項目就是地圖上的一個點。新增風格時複製一個項目、改內容即可。tags 可用：queer（酷兒場景）、women（女性音樂人）、resist（反抗/禁令/污名）、club（全球俱樂部影響）。year 只用來排序和時間軸，真正的年代描述寫在 era。countryEn 要用地圖檔的英文國名（例：Dominican Rep.）。 media：每種風格可放多個媒體，type 用 youtube／instagram／spotify／soundcloud／link，url 貼原始網址。talk：講座模式的順序，填風格 id；空的話照年代排。 intro：開頭的「命名」段落，會出現在首頁地圖上方，也是講座模式的第一頁。",
+ "intro": {
+  "id": "naming",
+  "title": "你的拉丁不是他們的拉丁",
+  "lead": "每一個名字，都有它看不見的人。",
+  "cards": [
+   {
+    "h": "Latin America",
+    "p": "「拉丁」指的是殖民者的語言：西班牙語、葡萄牙語、法語。「拉丁美洲」是站在歐洲看這片土地的名字，19 世紀法國用它替干涉墨西哥鋪路。"
+   },
+   {
+    "h": "誰不在名字裡",
+    "p": "原住民與非裔族群不在這個名字裡，卻是這些音樂的根。"
+   },
+   {
+    "h": "Hispanic",
+    "p": "用西班牙語劃界：巴西、海地、牙買加都被排除在外。"
+   },
+   {
+    "h": "Latinx／Latine",
+    "p": "讓語言不再預設男性，來自酷兒與女性主義運動。"
+   },
+   {
+    "h": "Abya Yala",
+    "p": "原住民運動提出的名字，取自 Guna 語「成熟的土地」。"
+   },
+   {
+    "h": "這場講座",
+    "p": "我們說「中南美洲與加勒比海」，並放進黑色大西洋。"
+   }
+  ],
+  "sources": []
+ },
+ "talk": [],
+ "anchors": [
+  {
+   "id": "jamaica",
+   "zh": "牙買加",
+   "lat": 18.0,
+   "lon": -76.8,
+   "note": "Dancehall／Shabba Ranks〈Dem Bow〉"
   },
-  "talk": [],
-  "anchors": [
+  {
+   "id": "miami",
+   "zh": "邁阿密",
+   "lat": 25.77,
+   "lon": -80.19,
+   "note": "Miami bass、freestyle 唱片"
+  },
+  {
+   "id": "kinshasa",
+   "zh": "剛果盆地",
+   "lat": -4.32,
+   "lon": 15.31,
+   "note": "Soukous、剛果倫巴"
+  },
+  {
+   "id": "paris",
+   "zh": "巴黎",
+   "lat": 48.86,
+   "lon": 2.35,
+   "note": "Gotan Project（1999）"
+  },
+  {
+   "id": "guadeloupe",
+   "zh": "瓜地洛普",
+   "lat": 16.25,
+   "lon": -61.58,
+   "note": "Gwada-bouyon、jump up"
+  }
+ ],
+ "flows": [
+  {
+   "from": "jamaica",
+   "to": "reggae-espanol",
+   "label": "Dancehall 傳入，改唱西班牙語"
+  },
+  {
+   "from": "reggae-espanol",
+   "to": "reggaeton",
+   "label": "Reggae en español → 波多黎各 underground"
+  },
+  {
+   "from": "reggaeton",
+   "to": "dembow",
+   "label": "Dembow 節奏加速"
+  },
+  {
+   "from": "reggaeton",
+   "to": "neoperreo",
+   "label": "網路世代重寫 perreo"
+  },
+  {
+   "from": "miami",
+   "to": "funk-carioca",
+   "label": "DJ 從邁阿密帶回 Miami bass 唱片"
+  },
+  {
+   "from": "funk-carioca",
+   "to": "brega-funk",
+   "label": "Funk 節奏 + 東北部 brega"
+  },
+  {
+   "from": "son",
+   "to": "salsa",
+   "label": "古巴 son 成為紐約 salsa 的地基"
+  },
+  {
+   "from": "son",
+   "to": "kinshasa",
+   "label": "電台把 son 帶到剛果，催生剛果倫巴"
+  },
+  {
+   "from": "kinshasa",
+   "to": "champeta",
+   "label": "水手帶來的非洲唱片點燃 champeta"
+  },
+  {
+   "from": "cumbia",
+   "to": "chicha",
+   "label": "Cumbia 南下，遇上亞馬遜與安地斯"
+  },
+  {
+   "from": "cumbia",
+   "to": "cumbia-rebajada",
+   "label": "哥倫比亞移民把 cumbia 帶到蒙特雷"
+  },
+  {
+   "from": "cumbia",
+   "to": "cumbia-villera",
+   "label": "Cumbia 在阿根廷變成 villera 與數位 cumbia"
+  },
+  {
+   "from": "tribal",
+   "to": "guaracha",
+   "label": "Tribal 傳入哥倫比亞，變成 guaracha"
+  },
+  {
+   "from": "candombe",
+   "to": "tango",
+   "label": "非裔鼓樂是 tango 的根之一"
+  },
+  {
+   "from": "tango",
+   "to": "paris",
+   "label": "電子探戈回流歐洲舞池"
+  },
+  {
+   "from": "kuduro",
+   "to": "batida",
+   "label": "安哥拉移民把 kuduro 帶進里斯本郊區"
+  },
+  {
+   "from": "bouyon",
+   "to": "guadeloupe",
+   "label": "與瓜地洛普合作出 hardcore 的 Gwada-bouyon"
+  }
+ ],
+ "genres": [
+  {
+   "id": "candombe",
+   "name": "Candombe",
+   "zh": "坎東貝",
+   "country": "烏拉圭",
+   "countryEn": "Uruguay",
+   "place": "蒙特維多（Barrio Sur、Palermo 等非裔街區）",
+   "lat": -34.91,
+   "lon": -56.19,
+   "year": 1800,
+   "era": "19 世紀起，源自殖民時期被奴役非洲人的聚會",
+   "tags": [
+    "women",
+    "resist"
+   ],
+   "roots": "由三種大小不同的鼓（chico、repique、piano）組成的街頭鼓隊（comparsa），在嘉年華期間穿越非裔街區。它是被奴役非洲人及其後代保存身分與社群的方式，2009 年列入 UNESCO 人類非物質文化遺產。",
+   "club": "Candombe 的鼓群律動被視為探戈與 milonga 的非裔根源之一；今天蒙特維多與布宜諾斯艾利斯的電子製作人仍常取樣 candombe 鼓。",
+   "voices": [
     {
-      "id": "jamaica",
-      "zh": "牙買加",
-      "lat": 18.0,
-      "lon": -76.8,
-      "note": "Dancehall／Shabba Ranks〈Dem Bow〉"
-    },
-    {
-      "id": "miami",
-      "zh": "邁阿密",
-      "lat": 25.77,
-      "lon": -80.19,
-      "note": "Miami bass、freestyle 唱片"
-    },
-    {
-      "id": "kinshasa",
-      "zh": "剛果盆地",
-      "lat": -4.32,
-      "lon": 15.31,
-      "note": "Soukous、剛果倫巴"
-    },
-    {
-      "id": "paris",
-      "zh": "巴黎",
-      "lat": 48.86,
-      "lon": 2.35,
-      "note": "Gotan Project（1999）"
-    },
-    {
-      "id": "guadeloupe",
-      "zh": "瓜地洛普",
-      "lat": 16.25,
-      "lon": -61.58,
-      "note": "Gwada-bouyon、jump up"
+     "name": "Rosa Luna（1937–1993）",
+     "tag": "women",
+     "note": "非裔烏拉圭舞者、嘉年華 vedette，創立自己的 candombe 團體，被稱為「烏拉圭舞蹈的活傳奇」；2017 年國會為她舉行紀念。"
     }
-  ],
-  "flows": [
+   ],
+   "resistance": "在白人化的國家敘事裡，candombe 長期是非裔社群在街頭可見地宣示存在的方式。",
+   "sources": [
     {
-      "from": "jamaica",
-      "to": "reggae-espanol",
-      "label": "Dancehall 傳入，改唱西班牙語"
+     "t": "UNESCO：Candombe 與其社會文化空間",
+     "u": "https://ich.unesco.org/en/RL/candombe-and-its-socio-cultural-space-a-community-practice-00182"
     },
     {
-      "from": "reggae-espanol",
-      "to": "reggaeton",
-      "label": "Reggae en español → 波多黎各 underground"
-    },
-    {
-      "from": "reggaeton",
-      "to": "dembow",
-      "label": "Dembow 節奏加速"
-    },
-    {
-      "from": "reggaeton",
-      "to": "neoperreo",
-      "label": "網路世代重寫 perreo"
-    },
-    {
-      "from": "miami",
-      "to": "funk-carioca",
-      "label": "DJ 從邁阿密帶回 Miami bass 唱片"
-    },
-    {
-      "from": "funk-carioca",
-      "to": "brega-funk",
-      "label": "Funk 節奏 + 東北部 brega"
-    },
-    {
-      "from": "son",
-      "to": "salsa",
-      "label": "古巴 son 成為紐約 salsa 的地基"
-    },
-    {
-      "from": "son",
-      "to": "kinshasa",
-      "label": "電台把 son 帶到剛果，催生剛果倫巴"
-    },
-    {
-      "from": "kinshasa",
-      "to": "champeta",
-      "label": "水手帶來的非洲唱片點燃 champeta"
-    },
-    {
-      "from": "cumbia",
-      "to": "chicha",
-      "label": "Cumbia 南下，遇上亞馬遜與安地斯"
-    },
-    {
-      "from": "cumbia",
-      "to": "cumbia-rebajada",
-      "label": "哥倫比亞移民把 cumbia 帶到蒙特雷"
-    },
-    {
-      "from": "cumbia",
-      "to": "cumbia-villera",
-      "label": "Cumbia 在阿根廷變成 villera 與數位 cumbia"
-    },
-    {
-      "from": "tribal",
-      "to": "guaracha",
-      "label": "Tribal 傳入哥倫比亞，變成 guaracha"
-    },
-    {
-      "from": "candombe",
-      "to": "tango",
-      "label": "非裔鼓樂是 tango 的根之一"
-    },
-    {
-      "from": "tango",
-      "to": "paris",
-      "label": "電子探戈回流歐洲舞池"
-    },
-    {
-      "from": "kuduro",
-      "to": "batida",
-      "label": "安哥拉移民把 kuduro 帶進里斯本郊區"
-    },
-    {
-      "from": "bouyon",
-      "to": "guadeloupe",
-      "label": "與瓜地洛普合作出 hardcore 的 Gwada-bouyon"
+     "t": "Wikipedia：Rosa Luna",
+     "u": "https://en.wikipedia.org/wiki/Rosa_Luna"
     }
-  ],
-  "genres": [
+   ]
+  },
+  {
+   "id": "merengue",
+   "name": "Merengue",
+   "zh": "梅倫格",
+   "country": "多明尼加",
+   "countryEn": "Dominican Rep.",
+   "place": "北部 Cibao 谷地（聖地牙哥一帶）",
+   "lat": 19.45,
+   "lon": -70.7,
+   "year": 1850,
+   "era": "19 世紀中葉成形；1930–61 年被獨裁者 Trujillo 立為國家象徵",
+   "tags": [
+    "women",
+    "resist"
+   ],
+   "roots": "最古老的形式 perico ripiao 由手風琴、güira（刮擦器，連結 Taíno 原住民傳統）和 tambora 雙面鼓組成。名稱可能來自聖地牙哥一間妓院。獨裁者 Trujillo 把這種鄉村音樂捧成國族象徵，並要人寫歌頌揚自己。",
+   "club": "Merengue 的快速律動被認為影響了多明尼加 dembow 比波多黎各 reggaeton 更快的速度。2016 年列入 UNESCO 非物質文化遺產。",
+   "voices": [
     {
-      "id": "candombe",
-      "name": "Candombe",
-      "zh": "坎東貝",
-      "country": "烏拉圭",
-      "countryEn": "Uruguay",
-      "place": "蒙特維多（Barrio Sur、Palermo 等非裔街區）",
-      "lat": -34.91,
-      "lon": -56.19,
-      "year": 1800,
-      "era": "19 世紀起，源自殖民時期被奴役非洲人的聚會",
-      "tags": [
-        "women",
-        "resist"
-      ],
-      "roots": "由三種大小不同的鼓（chico、repique、piano）組成的街頭鼓隊（comparsa），在嘉年華期間穿越非裔街區。它是被奴役非洲人及其後代保存身分與社群的方式，2009 年列入 UNESCO 人類非物質文化遺產。",
-      "club": "Candombe 的鼓群律動被視為探戈與 milonga 的非裔根源之一；今天蒙特維多與布宜諾斯艾利斯的電子製作人仍常取樣 candombe 鼓。",
-      "voices": [
-        {
-          "name": "Rosa Luna（1937–1993）",
-          "tag": "women",
-          "note": "非裔烏拉圭舞者、嘉年華 vedette，創立自己的 candombe 團體，被稱為「烏拉圭舞蹈的活傳奇」；2017 年國會為她舉行紀念。"
-        }
-      ],
-      "resistance": "在白人化的國家敘事裡，candombe 長期是非裔社群在街頭可見地宣示存在的方式。",
-      "sources": [
-        {
-          "t": "UNESCO：Candombe 與其社會文化空間",
-          "u": "https://ich.unesco.org/en/RL/candombe-and-its-socio-cultural-space-a-community-practice-00182"
-        },
-        {
-          "t": "Wikipedia：Rosa Luna",
-          "u": "https://en.wikipedia.org/wiki/Rosa_Luna"
-        }
-      ]
+     "name": "Fefita La Grande",
+     "tag": "women",
+     "note": "手風琴手，替女性打開 merengue típico 的大門。"
     },
     {
-      "id": "merengue",
-      "name": "Merengue",
-      "zh": "梅倫格",
-      "country": "多明尼加",
-      "countryEn": "Dominican Rep.",
-      "place": "北部 Cibao 谷地（聖地牙哥一帶）",
-      "lat": 19.45,
-      "lon": -70.7,
-      "year": 1850,
-      "era": "19 世紀中葉成形；1930–61 年被獨裁者 Trujillo 立為國家象徵",
-      "tags": [
-        "women",
-        "resist"
-      ],
-      "roots": "最古老的形式 perico ripiao 由手風琴、güira（刮擦器，連結 Taíno 原住民傳統）和 tambora 雙面鼓組成。名稱可能來自聖地牙哥一間妓院。獨裁者 Trujillo 把這種鄉村音樂捧成國族象徵，並要人寫歌頌揚自己。",
-      "club": "Merengue 的快速律動被認為影響了多明尼加 dembow 比波多黎各 reggaeton 更快的速度。2016 年列入 UNESCO 非物質文化遺產。",
-      "voices": [
-        {
-          "name": "Fefita La Grande",
-          "tag": "women",
-          "note": "手風琴手，替女性打開 merengue típico 的大門。"
-        },
-        {
-          "name": "Las Chicas del Can",
-          "tag": "women",
-          "note": "Belkis Concepción 帶領的全女子樂團，1980 年代初崛起，被稱為「Merengue 女王們」。"
-        },
-        {
-          "name": "Milly Quezada",
-          "tag": "women",
-          "note": "在紐約帶領 Los Vecinos，是移民社群的 merengue 代表人物。"
-        }
-      ],
-      "resistance": "同一種音樂既被獨裁政權收編為國族工具，又被女性樂手重新奪回舞台。",
-      "sources": [
-        {
-          "t": "Wikipedia：Merengue music",
-          "u": "https://en.wikipedia.org/wiki/Merengue_music"
-        }
-      ]
+     "name": "Las Chicas del Can",
+     "tag": "women",
+     "note": "Belkis Concepción 帶領的全女子樂團，1980 年代初崛起，被稱為「Merengue 女王們」。"
     },
     {
-      "id": "son",
-      "name": "Son cubano",
-      "zh": "古巴頌樂",
-      "country": "古巴",
-      "countryEn": "Cuba",
-      "place": "東部 Oriente 省、Sierra Maestra 山區",
-      "lat": 20.02,
-      "lon": -75.82,
-      "year": 1880,
-      "era": "19 世紀中後期於東部山區成形；1909 年左右傳入哈瓦那，1917 年首批錄音",
-      "tags": [
-        "women",
-        "club"
-      ],
-      "roots": "西班牙的吉他（演變成 tres）、詩歌格律，加上源自班圖（Bantu）傳統的 clave 節奏、一呼一應與邦哥鼓、沙鈴。早期形式包括 changüí、nengón。",
-      "club": "1930 年代引發歐美「rhumba」熱潮；電台把 son 傳到西非與剛果，促成剛果倫巴；1960 年代在紐約成為 salsa 的地基。拉丁 house 的打擊樂語彙大多可追溯到這裡。",
-      "voices": [
-        {
-          "name": "Orquesta Anacaona",
-          "tag": "women",
-          "note": "Castro 家姊妹 1932 年在哈瓦那首演的全女子樂團，挑戰「女人不能玩 son」的偏見；1938 年在巴黎與 Django Reinhardt 輪番演出，Celia Cruz、Omara Portuondo 都曾加入。"
-        }
-      ],
-      "resistance": "女性樂團在男性主導的樂種裡自組、巡演、錄音，本身就是對性別分工的反抗。",
-      "sources": [
-        {
-          "t": "Wikipedia：Son cubano",
-          "u": "https://en.wikipedia.org/wiki/Son_cubano"
-        },
-        {
-          "t": "Wikipedia：Anacaona (band)",
-          "u": "https://en.wikipedia.org/wiki/Anacaona_(band)"
-        }
-      ]
-    },
-    {
-      "id": "tango",
-      "name": "Tango",
-      "zh": "探戈",
-      "country": "阿根廷／烏拉圭",
-      "countryEn": "Argentina",
-      "place": "布宜諾斯艾利斯與蒙特維多（拉普拉塔河兩岸）",
-      "lat": -34.63,
-      "lon": -58.36,
-      "year": 1880,
-      "era": "1880 年代前後在港口移民區成形；1920–30 年代女歌手崛起；2000 年代電子探戈與酷兒探戈",
-      "tags": [
-        "queer",
-        "women",
-        "club"
-      ],
-      "roots": "融合非裔 candombe、古巴 habanera、鄉村 milonga 與歐洲移民的音樂。有一種說法是：早期移民男性遠多於女性，男人們在街角互相練舞。",
-      "club": "1999 年巴黎的 Gotan Project（阿根廷、法國、瑞士成員）把探戈與電子節拍結合，2001 年專輯《La Revancha del Tango》讓「electrotango」進入全球酒吧與舞池；Gustavo Santaolalla 的 Bajofondo 也延續這條路。",
-      "voices": [
-        {
-          "name": "Azucena Maizani",
-          "tag": "women",
-          "note": "1920–30 年代的 cancionista，開場常說「先生們，我就是探戈」，以男裝與男性角色登台，在 1933 年電影《Tango!》穿西裝演出。"
-        },
-        {
-          "name": "María Luisa Carnelli",
-          "tag": "women",
-          "note": "用男性筆名寫歌，以便作品在男性主導的產業裡被公平對待。"
-        },
-        {
-          "name": "La Marshall／Tango Queer",
-          "tag": "queer",
-          "note": "Augusto Balizano 2002 年在布宜諾斯艾利斯開了第一個酷兒 milonga「La Marshall」；Mariana Docampo 2005 年在 San Telmo 創辦每週的 Tango Queer。角色不再綁定性別：誰都可以帶、誰都可以跟。"
-        }
-      ],
-      "resistance": "酷兒探戈拆解了「男帶女跟」的舞蹈父權結構，把探戈可能本來就有的同性共舞歷史拿回來。",
-      "sources": [
-        {
-          "t": "JSTOR Daily：女歌手如何顛覆探戈的陽剛",
-          "u": "https://daily.jstor.org/how-women-singers-subverted-tangos-masculinity/"
-        },
-        {
-          "t": "Wikipedia：Queer Tango",
-          "u": "https://en.wikipedia.org/wiki/Queer_Tango"
-        },
-        {
-          "t": "Wikipedia：Gotan Project",
-          "u": "https://en.wikipedia.org/wiki/Gotan_Project"
-        }
-      ]
-    },
-    {
-      "id": "samba",
-      "name": "Samba",
-      "zh": "森巴",
-      "country": "巴西",
-      "countryEn": "Brazil",
-      "place": "里約熱內盧 Praça Onze 一帶的「小非洲」（Pequena África）",
-      "lat": -22.91,
-      "lon": -43.2,
-      "year": 1916,
-      "era": "1916 年第一首 samba 錄音〈Pelo Telefone〉",
-      "tags": [
-        "women",
-        "resist"
-      ],
-      "roots": "從巴伊亞遷來的非裔巴西人在里約聚居，宗教儀式（Candomblé）、鼓與舞的聚會孕育出 samba。",
-      "club": "Samba 的切分與打擊樂是後來 bossa nova、巴西 funk 與大量 Latin house 取樣的源頭。",
-      "voices": [
-        {
-          "name": "Tia Ciata（1854–1924）",
-          "tag": "women",
-          "note": "Candomblé 女祭司。她家後院是 samba 的搖籃，被視為第一首 samba 的〈Pelo Telefone〉就與她家的聚會相連。"
-        }
-      ],
-      "resistance": "警察取締黑人樂手與非裔宗教。Tia Ciata 的聚會把鼓藏在後屋、前廳演奏較「體面」的 choro，警察來時就說是 choro 派對：以女性主持的家屋作為文化庇護所。",
-      "sources": [
-        {
-          "t": "Wikipedia：Tia Ciata",
-          "u": "https://en.wikipedia.org/wiki/Tia_Ciata"
-        }
-      ]
-    },
-    {
-      "id": "cumbia",
-      "name": "Cumbia",
-      "zh": "昆比亞",
-      "country": "哥倫比亞",
-      "countryEn": "Colombia",
-      "place": "加勒比海岸，傳統說法以 Depresión Momposina（蒙波斯窪地）為中心",
-      "lat": 9.24,
-      "lon": -74.43,
-      "year": 1940,
-      "era": "19 世紀已有類似 cumbia 的聚會紀錄；1940 年代起商業化並席捲拉美",
-      "tags": [
-        "women",
-        "queer",
-        "club"
-      ],
-      "roots": "原住民的笛（gaita、caña de millo）、被奴役非洲人的鼓與節奏、西班牙的詩歌與服飾。傳統舞蹈中女性手持點燃的蠟燭，讓男伴保持距離，兩人不碰觸。",
-      "club": "Cumbia 可能是拉美傳播最廣的節奏：在祕魯變成 chicha、在墨西哥變成 sonidero 與 cumbia rebajada、在阿根廷變成 villera 與數位 cumbia，再透過這些在地變體進入全球 bass／global club 圈。",
-      "voices": [
-        {
-          "name": "Delia Zapata Olivella",
-          "tag": "women",
-          "note": "民俗學者與舞蹈家，研究並推廣哥倫比亞的傳統舞蹈。"
-        },
-        {
-          "name": "Lido Pimienta",
-          "tag": "queer",
-          "note": "1986 年生於巴蘭基亞，非裔哥倫比亞與 Wayuu 原住民血統、公開酷兒身分；把加勒比傳統與電子流行結合，2017 年以《La Papessa》獲加拿大 Polaris 音樂獎，《Miss Colombia》（2020）入圍拉丁葛萊美。"
-        }
-      ],
-      "resistance": "舞蹈本身就寫著性別協商：女性用燭火控制距離。",
-      "sources": [
-        {
-          "t": "Wikipedia：Cumbia (Colombia)",
-          "u": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)"
-        },
-        {
-          "t": "Wikipedia：Lido Pimienta",
-          "u": "https://en.wikipedia.org/wiki/Lido_Pimienta"
-        }
-      ]
-    },
-    {
-      "id": "salsa",
-      "name": "Salsa",
-      "zh": "薩爾薩",
-      "country": "美國紐約（拉美移民）",
-      "countryEn": "United States of America",
-      "place": "紐約，波多黎各與古巴移民社群",
-      "lat": 40.79,
-      "lon": -73.94,
-      "year": 1965,
-      "era": "1960–70 年代",
-      "tags": [
-        "women",
-        "club"
-      ],
-      "roots": "以古巴 son 為地基，主要由紐約的波多黎各人錄製，加入爵士、bomba、plena 等元素。",
-      "club": "Masters at Work（Louie Vega 與 Kenny \"Dope\" Gonzalez）1997 年的 Nuyorican Soul 計畫把 salsa、Latin jazz 與 house 縫在一起，Tito Puente、Eddie Palmieri 參與；Vega 的舅舅正是 salsa 歌手 Héctor Lavoe。這是 Latin house 的關鍵時刻。",
-      "voices": [
-        {
-          "name": "La India",
-          "tag": "women",
-          "note": "在 Nuyorican Soul 擔任主唱，橫跨 salsa 與 house，是舞池裡的 diva。"
-        }
-      ],
-      "resistance": "",
-      "sources": [
-        {
-          "t": "DJ Mag：Nuyorican Soul 如何讓 MAW 回到拉丁根源",
-          "u": "https://djmag.com/longreads/how-masters-works-nuyorican-soul-took-duo-back-their-latin-roots"
-        }
-      ]
-    },
-    {
-      "id": "bachata",
-      "name": "Bachata",
-      "zh": "巴恰塔",
-      "country": "多明尼加",
-      "countryEn": "Dominican Rep.",
-      "place": "聖多明哥的貧民區（來自鄉村的移民）",
-      "lat": 18.49,
-      "lon": -69.93,
-      "year": 1962,
-      "era": "1962 年首次錄音（Trujillo 遇刺一年後）；1990 年代去污名化",
-      "tags": [
-        "women",
-        "resist"
-      ],
-      "roots": "以吉他為主，吸收古巴 bolero、son 與墨西哥 ranchera，歌詞多寫心碎。",
-      "club": "1965 年美國移民法後大量多明尼加人移居紐約，Aventura 把 bachata 結合 hip-hop；西班牙發展出 bachata sensual，全球都有 bachata 舞會。2019 年列入 UNESCO 非物質文化遺產。",
-      "voices": [
-        {
-          "name": "Andre Veloz、Judy Santos、Leslie Grace",
-          "tag": "women",
-          "note": "在傳統上由男性主導的樂種裡建立事業的女性歌手。"
-        }
-      ],
-      "resistance": "長年被城市中產視為「妓院與貧窮黑人的音樂」；1980 年代樂手改稱 música de amargue（苦澀之歌）來爭取尊重。階級、種族、性的污名疊在一起。",
-      "sources": [
-        {
-          "t": "WLRN／AP：Bachata 如何從妓院與貧民區走向全球",
-          "u": "https://www.wlrn.org/arts-culture/2025-07-30/how-bachata-rose-from-dominican-republics-brothels-and-shantytowns-to-become-a-global-sensation"
-        },
-        {
-          "t": "UNESCO：Bachata",
-          "u": "https://ich.unesco.org/en/RL/dominican-bachata-01514"
-        }
-      ]
-    },
-    {
-      "id": "chicha",
-      "name": "Chicha（Cumbia peruana）",
-      "zh": "祕魯 chicha",
-      "country": "祕魯",
-      "countryEn": "Peru",
-      "place": "亞馬遜石油城鎮 → 利馬的安地斯與亞馬遜移民社區",
-      "lat": -12.05,
-      "lon": -77.04,
-      "year": 1966,
-      "era": "1960 年代；1966 年 Los Destellos 在利馬成軍；1980 年代中成為祕魯最普及的城市音樂",
-      "tags": [
-        "resist",
-        "club"
-      ],
-      "roots": "Cumbia 加上電吉他、Farfisa 風琴、迷幻搖滾與安地斯 huayno。Juaneco y Su Combo 帶入亞馬遜元素，Chacalón 的〈Soy provinciano〉（我是外省人）唱出移民心聲。",
-      "club": "2007 年布魯克林 Barbès 唱片發行合輯《The Roots of Chicha》，讓 chicha 的迷幻吉他進入歐美 DJ 與樂團的語彙。",
-      "voices": [],
-      "resistance": "以原住民為主的新移民的音樂，歌詞寫流離、剝削，和總被警察威脅的非正式經濟。",
-      "sources": [
-        {
-          "t": "Wikipedia：Peruvian cumbia",
-          "u": "https://en.wikipedia.org/wiki/Peruvian_cumbia"
-        }
-      ]
-    },
-    {
-      "id": "champeta",
-      "name": "Champeta",
-      "zh": "香佩塔",
-      "country": "哥倫比亞",
-      "countryEn": "Colombia",
-      "place": "卡塔赫納（Bazurto 市場）與 San Basilio de Palenque",
-      "lat": 10.39,
-      "lon": -75.51,
-      "year": 1975,
-      "era": "1970 年代「非洲音樂」熱；1980 年代 champeta criolla 成形",
-      "tags": [
-        "resist",
-        "club"
-      ],
-      "roots": "1950 年代起，手工打造的 picó 音響系統主宰加勒比海岸派對。可能經由西非水手帶來的 soukous、highlife、Fela Kuti 唱片點燃熱潮，在地樂手再創作，部分以 Palenquero 語演唱。Palenque 是逃脫奴隸建立的自由村落。",
-      "club": "Palenque Records（Lucas Silva）1998 年起把 champeta 帶向國際；picó 的 sound-system 文化和非洲—加勒比的循環，正是今天 Afro-Latin club 音樂的核心。",
-      "voices": [],
-      "resistance": "名稱可能來自市場工人用的刀 champeta，保守派把它和暴力連在一起；這種音樂曾遭遇帶有種族與階級偏見的禁播企圖。",
-      "sources": [
-        {
-          "t": "FACT：Champeta is liberation",
-          "u": "https://factmag.com/2016/08/21/champeta-colombia-sound-system-music-lucas-silva-palenque"
-        }
-      ]
-    },
-    {
-      "id": "punta-rock",
-      "name": "Punta rock",
-      "zh": "龐塔搖滾",
-      "country": "貝里斯／宏都拉斯",
-      "countryEn": "Belize",
-      "place": "貝里斯 Dangriga（境內第一個 Garifuna 聚落）",
-      "lat": 16.97,
-      "lon": -88.22,
-      "year": 1978,
-      "era": "1970 年代末起現代化；1990 年代在宏都拉斯爆紅（Banda Blanca〈Sopa de Caracol〉1991）",
-      "tags": [
-        "women"
-      ],
-      "roots": "Garifuna 族的傳統 punta 加上電吉他與鍵盤。Garifuna 是西非人與加勒比原住民在聖文森島通婚的後代，1790 年代被英國流放到中美洲。Pen Cayetano 被視為開創者。",
-      "club": "Garifuna 鼓與舞是中美洲加勒比岸 Afro-Indigenous 舞曲的代表，影響宏都拉斯的熱帶舞曲。",
-      "voices": [
-        {
-          "name": "Umalali：The Garifuna Women's Project",
-          "tag": "women",
-          "note": "製作人 Ivan Duran 1997 年起在海邊小屋錄下貝里斯、宏都拉斯、尼加拉瓜、瓜地馬拉的 Garifuna 女性，大多不是職業歌手，唱颶風、失去家人、分娩與日常。"
-        }
-      ],
-      "resistance": "被殖民者流放的民族，用語言與歌保存自己。",
-      "sources": [
-        {
-          "t": "Wikipedia：Punta rock",
-          "u": "https://en.wikipedia.org/wiki/Punta_rock"
-        },
-        {
-          "t": "Wikipedia：The Garifuna Women's Project",
-          "u": "https://en.wikipedia.org/wiki/The_Garifuna_Women%27s_Project"
-        }
-      ]
-    },
-    {
-      "id": "reggae-espanol",
-      "name": "Reggae en español",
-      "zh": "西語雷鬼",
-      "country": "巴拿馬",
-      "countryEn": "Panama",
-      "place": "巴拿馬地峽，西印度群島移民後裔社群",
-      "lat": 8.98,
-      "lon": -79.52,
-      "year": 1985,
-      "era": "1980 年代；Nando Boom 1985 年的單曲被視為最早的熱門作品之一",
-      "tags": [
-        "club"
-      ],
-      "roots": "興建巴拿馬運河時，大批西印度群島（加勒比英語區）非裔工人移入。他們的後代把牙買加 reggae 與 dancehall 翻成西班牙語。El General 是代表人物。",
-      "club": "這是 reggaeton 的直接前身：沒有巴拿馬的西語雷鬼，就沒有波多黎各的 reggaeton，也沒有今天全球化的 dembow 節奏。",
-      "voices": [],
-      "resistance": "",
-      "sources": [
-        {
-          "t": "Wikipedia：Panamanian reggaetón",
-          "u": "https://en.wikipedia.org/wiki/Panamanian_reggaet%C3%B3n"
-        }
-      ]
-    },
-    {
-      "id": "funk-carioca",
-      "name": "Funk carioca（Baile funk）",
-      "zh": "里約放克",
-      "country": "巴西",
-      "countryEn": "Brazil",
-      "place": "里約熱內盧的 favela（貧民窟社區）",
-      "lat": -22.87,
-      "lon": -43.33,
-      "year": 1985,
-      "era": "1980 年代中；2000 年代走向國際",
-      "tags": [
-        "queer",
-        "women",
-        "resist",
-        "club"
-      ],
-      "roots": "里約 DJ 經邁阿密轉機時買回 Miami bass、freestyle 唱片，在 baile 舞會中循環播放鼓機節奏。DJ Marlboro 說 Afrika Bambaataa 的〈Planet Rock〉是關鍵影響。",
-      "club": "2001 年合輯《Favela Chic》、2004 年 Diplo 的 mixtape、M.I.A. 2005 年〈Bucky Done Gun〉把 baile funk 推向全球；如今 funk 的鼓型是全球 club 音樂最常被借用的節奏之一。",
-      "voices": [
-        {
-          "name": "Tati Quebra Barraco、Deize Tigrona",
-          "tag": "women",
-          "note": "2000 年代初的女性 MC，用露骨歌詞翻轉 funk 中的性別權力。"
-        },
-        {
-          "name": "MC Carol",
-          "tag": "women",
-          "note": "1993 年生於尼泰羅伊，2016 年與 Karol Conká 合作〈100% Feminista〉；2018 年參選州議員，曾與遇刺的 Marielle Franco 討論參政。"
-        },
-        {
-          "name": "Linn da Quebrada",
-          "tag": "queer",
-          "note": "聖保羅的 travesti 藝術家，2016 年 funk 歌曲〈Enviadescer〉竄紅，2017 年專輯《Pajubá》自稱「afro-funk-vogue」，紀錄片《Bixa Travesty》（2018）。"
-        },
-        {
-          "name": "Tetine",
-          "tag": "queer",
-          "note": "製作實驗性、DIY 的酷兒 funk carioca。"
-        }
-      ],
-      "resistance": "Funk 長期被當作犯罪：部分 proibidão 歌曲被視為違法。2017 年有民眾向巴西參議院提案將 funk 入罪，最後被否決；2024 年總統 Lula 簽署法律，定 7 月 12 日為「全國 Funk 日」。",
-      "sources": [
-        {
-          "t": "Wikipedia：Funk carioca",
-          "u": "https://en.wikipedia.org/wiki/Funk_carioca"
-        },
-        {
-          "t": "Wikipedia：MC Carol",
-          "u": "https://en.wikipedia.org/wiki/MC_Carol"
-        },
-        {
-          "t": "Wikipedia：Linn da Quebrada",
-          "u": "https://en.wikipedia.org/wiki/Linn_da_Quebrada"
-        },
-        {
-          "t": "Politize：Funk 的入罪化",
-          "u": "https://www.politize.com.br/criminalizacao-funk/"
-        },
-        {
-          "t": "Agência Senado：7 月 12 日全國 Funk 日",
-          "u": "https://www12.senado.leg.br/noticias/materias/2024/07/31/lei-institui-12-de-julho-como-o-dia-nacional-do-funk"
-        }
-      ]
-    },
-    {
-      "id": "cumbia-rebajada",
-      "name": "Cumbia rebajada",
-      "zh": "慢速昆比亞",
-      "country": "墨西哥",
-      "countryEn": "Mexico",
-      "place": "蒙特雷 Colonia Independencia（哥倫比亞音樂迷的街區）",
-      "lat": 25.66,
-      "lon": -100.32,
-      "year": 1990,
-      "era": "1990 年代",
-      "tags": [
-        "club"
-      ],
-      "roots": "蒙特雷的勞工階級街區熱愛哥倫比亞 cumbia 與 vallenato（「Kolombia」現象）。sonidero Gabriel Dueñez 的音響過熱、轉速變慢，意外讓 cumbia 降到約 76 BPM：銅管更厚、人聲更低。",
-      "club": "Toy Selectah 稱它是「cumbia 的 dubstep」。這種降速美學和後來的 slowed、screwed 文化、以及 dub、dubstep 混搭彼此呼應。",
-      "voices": [],
-      "resistance": "",
-      "sources": [
-        {
-          "t": "Mexico News Daily：Cumbia rebajada",
-          "u": "https://mexiconewsdaily.com/culture/cumbia-rebajada-monterreys-accidental-music-genre"
-        },
-        {
-          "t": "Wikipedia：Cumbia rebajada",
-          "u": "https://en.wikipedia.org/wiki/Cumbia_rebajada"
-        }
-      ]
-    },
-    {
-      "id": "reggaeton",
-      "name": "Reggaeton",
-      "zh": "雷鬼動",
-      "country": "波多黎各",
-      "countryEn": "Puerto Rico",
-      "place": "聖胡安的 underground 場景",
-      "lat": 18.4,
-      "lon": -66.06,
-      "year": 1994,
-      "era": "1990 年代「underground」；DJ Playero 說 1994 年 Daddy Yankee 首次用了「reggaeton」這個字",
-      "tags": [
-        "queer",
-        "women",
-        "resist",
-        "club"
-      ],
-      "roots": "巴拿馬的西語雷鬼、牙買加 dancehall 的 Dem Bow 節奏，加上紐約 hip-hop。DJ 自錄卡帶與 CD，在俱樂部、街頭流通。",
-      "club": "從 underground 卡帶到 2020 年代的全球串流榜首，reggaeton 的 dembow 節奏可能是當代流行音樂最普及的律動。",
-      "voices": [
-        {
-          "name": "Ivy Queen",
-          "tag": "women",
-          "note": "「Reggaeton 女王」。2003 年〈Quiero Bailar〉唱出：答應跳舞不等於答應上床，被視為第一首女性主義 reggaeton 頌歌。"
-        },
-        {
-          "name": "Villano Antillano",
-          "tag": "queer",
-          "note": "2022 年 6 月與 Bizarrap 合作 Music Session Vol. 51，成為第一位進入 Spotify 全球 Top 50 的跨性別女性。"
-        },
-        {
-          "name": "Kata Té、Perra Mística",
-          "tag": "queer",
-          "note": "2019 年抗議中在聖胡安主教座堂台階上帶 perreo 的酷兒 DJ。"
-        }
-      ],
-      "resistance": "1995 年警察與國民兵以「猥褻」為由突襲聖胡安一帶 6 家唱片行，沒收數百卷 underground 卡帶與 CD。2019 年 7 月民眾逼退總督 Rosselló 時，perreo 變成抗議語言：酷兒群眾在主教座堂前跳 perreo、集體接吻。",
-      "sources": [
-        {
-          "t": "NPR：Hasta 'Bajo reggaeton 檔案庫",
-          "u": "https://www.npr.org/2023/03/14/1161312448/hasta-bajo-reggaeton-archive"
-        },
-        {
-          "t": "Wikipedia：Quiero Bailar",
-          "u": "https://en.wikipedia.org/wiki/Quiero_Bailar_(song)"
-        },
-        {
-          "t": "Rolling Stone：總督辭職夜的 perreo",
-          "u": "https://www.rollingstone.com/music/music-latin/puerto-rico-governor-rossello-resigns-protest-perreo-intenso-863473/"
-        },
-        {
-          "t": "Wikipedia：Bzrp Music Sessions Vol. 51",
-          "u": "https://en.wikipedia.org/wiki/Villano_Antillano:_Bzrp_Music_Sessions,_Vol._51"
-        }
-      ]
-    },
-    {
-      "id": "changa-tuki",
-      "name": "Changa tuki／Raptor house",
-      "zh": "Changa tuki",
-      "country": "委內瑞拉",
-      "countryEn": "Venezuela",
-      "place": "卡拉卡斯山坡上的 barrio（Propatria、Petare）",
-      "lat": 10.48,
-      "lon": -66.9,
-      "year": 1995,
-      "era": "1990 年代至 2000 年代初；DJ Baba 2001 年發行〈Lomas〉",
-      "tags": [
-        "queer",
-        "resist",
-        "club"
-      ],
-      "roots": "由 DJ 與舞者共同塑造、快到 150 BPM 的 house 變體，在流動音響 minitecas 的中午場（matinée）派對發展。DJ Baba 與 DJ Yirvin 組成 Raptor Crew 並命名為 raptor house。",
-      "club": "近年經 Boiler Room、Mixmag、DJ Mag 報導進入全球 club 圈。Arca 為 Lady Gaga 與 Ariana Grande〈Rain on Me〉做的 remix 取樣了 Yirvin 的〈Sácalo Mételo〉。",
-      "voices": [
-        {
-          "name": "Arca",
-          "tag": "queer",
-          "note": "1989 年生於卡拉卡斯，2018 年以非二元身分出櫃，之後表示認同為跨性別女性。《KiCk i》（2020）入圍葛萊美，《KiCk ii》大量使用 reggaeton；把加勒比舞曲帶進前衛 club 的關鍵人物。"
-        }
-      ],
-      "resistance": "主要由貧困家庭的黑人與膚色較深的青少年組成；暴力事件引發道德恐慌，政府立法管制 matinée，「tuki」變成針對 barrio 居民的階級歧視用語。",
-      "sources": [
-        {
-          "t": "Crack Magazine：Changa tuki 的歷史",
-          "u": "https://crackmagazine.net/article/profiles/history-of-changa-tuki-caracas-venezuela-dj-baba-yirvin/"
-        },
-        {
-          "t": "Wikipedia：Arca",
-          "u": "https://en.wikipedia.org/wiki/Arca_(musician)"
-        }
-      ]
-    },
-    {
-      "id": "cumbia-villera",
-      "name": "Cumbia villera → 數位 cumbia",
-      "zh": "貧民區昆比亞／數位昆比亞",
-      "country": "阿根廷",
-      "countryEn": "Argentina",
-      "place": "大布宜諾斯艾利斯的 villas（貧民區），再到市區的 Zizek 派對",
-      "lat": -34.45,
-      "lon": -58.56,
-      "year": 1999,
-      "era": "1999 年第一支樂團成軍；2007 Kumbia Queers；2008 ZZK Records",
-      "tags": [
-        "queer",
-        "women",
-        "resist",
-        "club"
-      ],
-      "roots": "1990 年代末經濟崩潰下，Pablo Lescano 的 Flor de Piedra、Damas Gratis 把 cumbia 唱成貧民區的日常：貧窮、毒品、足球、和警察的衝突。",
-      "club": "ZZK Records（2008）與 Zizek 派對把 cumbia 結合電子節拍，Chancha Vía Circuito、La Yegros 等人讓「digital cumbia」成為全球 global bass 的重要支流。",
-      "voices": [
-        {
-          "name": "Kumbia Queers",
-          "tag": "queer",
-          "note": "2007 年在布宜諾斯艾利斯成立，阿根廷與墨西哥的女性成員把 The Cure、Madonna、Ramones 改編成 cumbia，結合 punk 與 queercore，自稱 tropical punk。"
-        }
-      ],
-      "resistance": "Villera 歌詞常被批評充滿性別歧視；2003 年後廣電監理機關 COMFER 的審查讓它降溫。Kumbia Queers 則用同一種節奏改寫誰能在 cumbia 裡發聲。",
-      "sources": [
-        {
-          "t": "Wikipedia：Cumbia villera",
-          "u": "https://en.wikipedia.org/wiki/Cumbia_villera"
-        },
-        {
-          "t": "Wikipedia：Kumbia Queers",
-          "u": "https://en.wikipedia.org/wiki/Kumbia_Queers"
-        },
-        {
-          "t": "Bandcamp Daily：ZZK Records",
-          "u": "https://daily.bandcamp.com/label-profile/zzk-records-label-profile"
-        }
-      ]
-    },
-    {
-      "id": "nortec",
-      "name": "Nortec",
-      "zh": "Nortec",
-      "country": "墨西哥",
-      "countryEn": "Mexico",
-      "place": "提華納（美墨邊境）",
-      "lat": 32.51,
-      "lon": -117.04,
-      "year": 1999,
-      "era": "1999 年起；2008 年集體解散為個人計畫",
-      "tags": [
-        "club"
-      ],
-      "roots": "Norteño（北方音樂）加 techno：取樣 tambora 鼓與北方樂團的銅管、手風琴。",
-      "club": "Nortec Collective 的《Tijuana Sessions》系列入圍拉丁葛萊美，2000 年為世博墨西哥館配樂，證明邊境的地方音樂可以直接進入國際電子圈。",
-      "voices": [],
-      "resistance": "",
-      "sources": [
-        {
-          "t": "Wikipedia：Nortec Collective",
-          "u": "https://en.wikipedia.org/wiki/Nortec_Collective"
-        }
-      ]
-    },
-    {
-      "id": "tribal",
-      "name": "Tribal guarachero",
-      "zh": "部落 guarachero",
-      "country": "墨西哥",
-      "countryEn": "Mexico",
-      "place": "墨西哥城的中下階層街區 → 2007 年傳到蒙特雷",
-      "lat": 19.43,
-      "lon": -99.13,
-      "year": 2000,
-      "era": "約 2000–2001 年在墨西哥城出現；2010 年代初高峰",
-      "tags": [
-        "club"
-      ],
-      "roots": "Techno、electro house 加上 cumbia、technobanda、非裔古巴節奏，常用康加鼓、güira、笛聲。蒙特雷的 3Ball MTY 讓它成為主流，舞者穿著誇張的尖頭靴。",
-      "club": "從墨西哥擴散到美國墨裔社群，再到哥倫比亞，直接催生了 guaracha。",
-      "voices": [],
-      "resistance": "",
-      "sources": [
-        {
-          "t": "Wikipedia：Tribal guarachero",
-          "u": "https://en.wikipedia.org/wiki/Tribal_guarachero"
-        }
-      ]
-    },
-    {
-      "id": "tecnobrega",
-      "name": "Tecnobrega",
-      "zh": "科技布雷加",
-      "country": "巴西",
-      "countryEn": "Brazil",
-      "place": "亞馬遜河口的貝倫（Pará 州）",
-      "lat": -1.46,
-      "lon": -48.49,
-      "year": 1998,
-      "era": "1990 年代末萌芽；2000 年代成為 Pará 的主流派對音樂",
-      "tags": [
-        "queer",
-        "women",
-        "club"
-      ],
-      "roots": "被嘲為「俗氣」（brega）的浪漫流行歌，加上電子節拍，在巨型音響車隊 aparelhagem 的派對中發展。誰是創始者沒有共識，Tonny Brasil 在 2023 年獲州議會表揚為創造者。",
-      "club": "Aparelhagem 的燈光與音響奇觀是巴西最具代表性的 sound-system 文化之一，2025 年 COP30 在貝倫舉行時也成為全國話題。",
-      "voices": [
-        {
-          "name": "Gaby Amarantos",
-          "tag": "women",
-          "note": "生於貝倫的 Jurunas 區，2002 年起在 tecnobrega 場景成名，被稱為「亞馬遜的碧昂絲」；專輯《Treme》（2012）入圍拉丁葛萊美。"
-        },
-        {
-          "name": "Pabllo Vittar",
-          "tag": "queer",
-          "note": "在 Pará 長大、聽 tecnobrega 與 carimbó 的 drag 歌手，2022 年表示自己是性別流動，被稱為全球追蹤數與串流量最高的 drag queen。"
-        }
-      ],
-      "resistance": "「Brega」本身就是階級貶義詞；tecnobrega 把被嘲笑的品味變成驕傲。",
-      "sources": [
-        {
-          "t": "Correio da Manhã：誰是 tecnobrega 之父？",
-          "u": "https://www.correiodamanha.com.br/cultura/musica/2024/01/110322-afinal-quem-e-o-pai-do-tecnobrega.html"
-        },
-        {
-          "t": "Wikipedia：Gaby Amarantos",
-          "u": "https://en.wikipedia.org/wiki/Gaby_Amarantos"
-        },
-        {
-          "t": "Wikipedia：Pabllo Vittar",
-          "u": "https://en.wikipedia.org/wiki/Pabllo_Vittar"
-        }
-      ]
-    },
-    {
-      "id": "dembow",
-      "name": "Dembow dominicano",
-      "zh": "多明尼加 dembow",
-      "country": "多明尼加",
-      "countryEn": "Dominican Rep.",
-      "place": "聖多明哥",
-      "lat": 18.47,
-      "lon": -69.88,
-      "year": 2005,
-      "era": "1990 年代末至 2000 年代成形，2010 年代國際化",
-      "tags": [
-        "queer",
-        "women",
-        "resist",
-        "club"
-      ],
-      "roots": "名稱來自 Shabba Ranks 的〈Dem Bow〉。當波多黎各 reggaeton 在 2000 年代轉向旋律與浪漫，多明尼加保留更粗獷、更快的版本。",
-      "club": "擴散到西班牙、美國、智利、義大利；Bad Bunny〈Tití Me Preguntó〉、Rosalía 都借用 dembow。El Alfa 是代表人物。",
-      "voices": [
-        {
-          "name": "Tokischa",
-          "tag": "queer",
-          "note": "1996 年生，公開說自己喜歡女人也喜歡男人，並因此在國內受到攻擊；2021 年與 Rosalía 合作〈Linda〉。2020 年〈Desacato Escolar〉因歌詞爭議被 YouTube 下架；2021 年在聖母聖殿半裸拍照後，被檢方禁止一年內造訪該省聖殿。"
-        }
-      ],
-      "resistance": "女性說唱者直接用性與身體作為武器，挑戰天主教保守社會的道德審查。",
-      "sources": [
-        {
-          "t": "Wikipedia：Dominican dembow",
-          "u": "https://en.wikipedia.org/wiki/Dominican_dembow"
-        },
-        {
-          "t": "Wikipedia：Tokischa",
-          "u": "https://en.wikipedia.org/wiki/Tokischa"
-        }
-      ]
-    },
-    {
-      "id": "guaracha",
-      "name": "Guaracha（Aleteo／Zapateo）",
-      "zh": "哥倫比亞 guaracha",
-      "country": "哥倫比亞",
-      "countryEn": "Colombia",
-      "place": "麥德林",
-      "lat": 6.24,
-      "lon": -75.58,
-      "year": 2012,
-      "era": "2010 年代",
-      "tags": [
-        "club"
-      ],
-      "roots": "麥德林 DJ（Víctor Cárdenas、DJ Pereira 等）把加勒比 cumbia 的小號、tambora 鼓、手風琴放進電子舞曲，承接墨西哥 tribal。和古巴傳統的 guaracha 無關。",
-      "club": "2020 年代在拉美與西班牙的大型派對無所不在，Farruko〈Pepas〉讓 tribal／guaracha 的能量進入全球流行。",
-      "voices": [],
-      "resistance": "",
-      "sources": [
-        {
-          "t": "Wikipedia：Guaracha (Colombia)",
-          "u": "https://en.wikipedia.org/wiki/Guaracha_(Colombia)"
-        }
-      ]
-    },
-    {
-      "id": "andean-electronic",
-      "name": "Andean electronic（Andes Step）",
-      "zh": "安地斯電子",
-      "country": "厄瓜多",
-      "countryEn": "Ecuador",
-      "place": "基多與安地斯高地",
-      "lat": -0.18,
-      "lon": -78.47,
-      "year": 2015,
-      "era": "2015 年 Nicola Cruz《Prender el Alma》",
-      "tags": [
-        "club"
-      ],
-      "roots": "安地斯的排笛、鼓與儀式音樂，加上慢速 house 與 downtempo。",
-      "club": "Nicola Cruz 的作品把厄瓜多節奏帶進國際俱樂部，和阿根廷的 Chancha Vía Circuito 同屬「數位民俗」浪潮，讓安地斯音色成為全球 downtempo 與慢速 house 舞池常見的聲音。",
-      "voices": [],
-      "resistance": "",
-      "sources": [
-        {
-          "t": "Bandcamp Daily：ZZK Records（Nicola Cruz）",
-          "u": "https://daily.bandcamp.com/label-profile/zzk-records-label-profile"
-        }
-      ]
-    },
-    {
-      "id": "neoperreo",
-      "name": "Neoperreo",
-      "zh": "新 perreo",
-      "country": "智利",
-      "countryEn": "Chile",
-      "place": "Tomasa del Real 的家鄉伊基克；場景以網路連結智利、墨西哥城、洛杉磯",
-      "lat": -20.21,
-      "lon": -70.15,
-      "year": 2016,
-      "era": "2010 年代後期；Tomasa del Real 2016 年在 SoundCloud 走紅",
-      "tags": [
-        "queer",
-        "women",
-        "club"
-      ],
-      "roots": "Reggaeton 加上網路美學、低傳真電子與俱樂部實驗。名稱由 Tomasa del Real 與阿根廷的 Ms Nina 以 hashtag 推廣。",
-      "club": "Arca 的《KiCk》系列、Rosalía《Motomami》都和這個場景對話；製作人 Dinamarca、El Licenciado、Paul Marmota 串起拉美與西班牙的地下 club。",
-      "voices": [
-        {
-          "name": "Tomasa del Real",
-          "tag": "women",
-          "note": "智利伊基克出身，被 Rolling Stone 稱為 reggaeton 數位地下場景的女王；她拒絕被貼上「女性主義 reggaeton」標籤，但場景本身由女性與酷兒主導。"
-        },
-        {
-          "name": "Ms Nina、Bad Gyal、La Goony Chonga、Isabella Lovestory",
-          "tag": "women",
-          "note": "以女性視角重寫 perreo 的性與慾望。"
-        }
-      ],
-      "resistance": "把原本男性主導的 reggaeton 改造成女性與酷兒的安全空間；歌詞挪用、翻轉性別刻板印象，延續 Ivy Queen 的身體自主。",
-      "sources": [
-        {
-          "t": "Wikipedia：Neoperreo",
-          "u": "https://en.wikipedia.org/wiki/Neoperreo"
-        },
-        {
-          "t": "Crack Magazine：Tomasa del Real 的 neoperreo 遊樂場",
-          "u": "https://crackmagazine.net/article/long-reads/tomasa-del-real-neoperreo-playground/"
-        }
-      ]
-    },
-    {
-      "id": "brega-funk",
-      "name": "Brega funk",
-      "zh": "布雷加放克",
-      "country": "巴西",
-      "countryEn": "Brazil",
-      "place": "東北部伯南布哥州（累西腓一帶）",
-      "lat": -8.05,
-      "lon": -34.88,
-      "year": 2011,
-      "era": "2010 年代",
-      "tags": [
-        "women",
-        "club"
-      ],
-      "roots": "東北部的 brega 情歌加上 funk carioca 的鼓型，由當地 MC 與舞者推動。",
-      "club": "2018 年 MC Loma e as Gêmeas Lacração 的〈Envolvimento〉衝上 Spotify 全球 Viral 榜第一，成為當年嘉年華神曲。",
-      "voices": [
-        {
-          "name": "MC Loma e as Gêmeas Lacração",
-          "tag": "women",
-          "note": "伯南布哥的少女組合，自拍 MV 爆紅，Anitta 等巨星翻唱。"
-        }
-      ],
-      "resistance": "被視為「次等」的東北部與郊區文化，透過網路直接繞過南部主流產業。",
-      "sources": [
-        {
-          "t": "Wikipedia：Envolvimento",
-          "u": "https://en.wikipedia.org/wiki/Envolvimento"
-        }
-      ]
-    },
-    {
-      "id": "bouyon",
-      "name": "Bouyon",
-      "zh": "布雍",
-      "country": "多米尼克",
-      "countryEn": "Dominica",
-      "place": "多米尼克（加勒比海小安地列斯群島）",
-      "lat": 15.3,
-      "lon": -61.38,
-      "year": 1988,
-      "era": "1980 年代末；WCK 樂團開創，2020 年代再度席捲加勒比與法語歐洲",
-      "tags": [
-        "women",
-        "club"
-      ],
-      "roots": "名字來自克里奧語的一道燉湯（源自法文 bouillon），就像這道湯一樣把多米尼克的克里奧文化燉在一起：jing ping、cadence-lypso、bèlè、quadrille、mazurka、zouk。WCK（Windward Caribbean Kulture）的 Cornell \"Fingaz\" Philip 和團員少年時把傳統樂器換成鼓機、貝斯和鍵盤。",
-      "club": "Bouyon 歌手現在巡演加勒比、美國和法語歐洲；2025 年 Miimii KDS 的熱門曲〈Sé Miimii〉用的還是 WCK 1980 年代〈Balance Batty〉的節奏。在瓜地洛普發展成更硬的 Gwada-bouyon。",
-      "voices": [
-        {
-          "name": "Carlyn XP",
-          "tag": "women",
-          "note": "現任的「Bouyon 女王」，支持露骨歌詞，也呼籲給女性更多彼此連結、一起成長的機會。"
-        }
-      ],
-      "resistance": "",
-      "sources": [
-        {
-          "t": "Wikipedia：Bouyon music",
-          "u": "https://en.wikipedia.org/wiki/Bouyon_music"
-        },
-        {
-          "t": "The FADER：Bouyon 席捲世界",
-          "u": "https://thefader.com/2026/12/07/bouyon-infectious-dominica-genre-wck-band-asa-bantan"
-        }
-      ]
-    },
-    {
-      "id": "kuduro",
-      "name": "Kuduro",
-      "zh": "庫杜羅",
-      "country": "安哥拉",
-      "countryEn": "Angola",
-      "place": "盧安達的 musseques（非正式街區）",
-      "lat": -8.84,
-      "lon": 13.23,
-      "year": 1989,
-      "era": "1980 年代末，內戰期間",
-      "tags": [
-        "queer",
-        "resist",
-        "club"
-      ],
-      "roots": "製作人把非洲打擊樂取樣混進加勒比的 zouk béton、soca，以及歐洲的 house 和 techno，最早被叫做 batida。自稱創始人的 Tony Amado 說，舞步靈感來自 1989 年電影《Kickboxer》裡的尚克勞德范達美。",
-      "club": "葡萄牙與安哥拉組成的 Buraka Som Sistema（名字取自里斯本郊區 Buraca）用〈Yah!〉把 kuduro 帶到國際；Love Kuduro 音樂節在盧安達、巴黎、柏林、紐約舉辦。它的根本身就是加勒比節奏回流非洲，再經葡萄牙移民流向歐洲。",
-      "voices": [
-        {
-          "name": "Titica",
-          "tag": "queer",
-          "note": "1987 年生於盧安達的跨性別女性 kuduro 歌手與舞者，藝名意思是「沒用的東西」，把罵她的話收回來當名字；BBC 稱她是 kuduro 的「新面孔」，2013 年擔任 UNAIDS 親善大使。她說：「我因為做自己被打、被丟石頭。」"
-        }
-      ],
-      "resistance": "歌詞寫內戰與 musseques 的艱難生活，是許多人撐過去的方式。Titica 擁抱女性氣質與低音文化，被許多人視為對安哥拉壓抑同性戀與酷兒的法律的反抗。",
-      "sources": [
-        {
-          "t": "Wikipedia：Kuduro",
-          "u": "https://en.wikipedia.org/wiki/Kuduro"
-        },
-        {
-          "t": "Wikipedia：Titica",
-          "u": "https://en.wikipedia.org/wiki/Titica"
-        }
-      ]
-    },
-    {
-      "id": "batida",
-      "name": "Batida（Lisbon ghetto sound）",
-      "zh": "里斯本 batida",
-      "country": "葡萄牙",
-      "countryEn": "Portugal",
-      "place": "里斯本郊區的國宅社區（如北緣的 Quinta do Mocho）",
-      "lat": 38.79,
-      "lon": -9.11,
-      "year": 2011,
-      "era": "源自郊區街區派對；2011 年 Príncipe Discos 發行 DJ Marfox 首張個人作品《Eu Sei Quem Sou》",
-      "tags": [
-        "women",
-        "resist",
-        "club"
-      ],
-      "roots": "Batida 就是「節拍」，約 140 BPM，像是安哥拉 kuduro 的純器樂版，再混進 kizomba、funaná、tarraxinha 與 house、techno。製作人大多是來自安哥拉、維德角、聖多美普林西比的第一、二代移民。DJ Marfox 說 batida 是「車禍時你的心跳」。",
-      "club": "Príncipe Discos 每月在 Musicbox 辦 Noite Príncipe，讓原本只在街區派對放歌的 DJ 用上俱樂部音響；這批作品被全球前衛 club 圈視為最令人興奮的聲音之一。",
-      "voices": [
-        {
-          "name": "Nídia（Nidia Minaj）",
-          "tag": "women",
-          "note": "Príncipe Discos 的製作人，在幾乎全是男性的 batida 場景中發行自己的作品。"
-        }
-      ],
-      "resistance": "被稱為里斯本的「ghetto sound」：殖民帝國前首都邊緣的非洲移民後代，用自己的節奏回到城市中心的舞池。",
-      "sources": [
-        {
-          "t": "Bandcamp Daily：Príncipe 與里斯本新聲音",
-          "u": "https://daily.bandcamp.com/label-profile/principe-records-feature"
-        },
-        {
-          "t": "Wikipedia：DJ Marfox",
-          "u": "https://en.wikipedia.org/wiki/DJ_Marfox"
-        }
-      ]
-    },
-    {
-      "id": "gqom",
-      "name": "Gqom",
-      "zh": "Gqom",
-      "country": "南非",
-      "countryEn": "South Africa",
-      "place": "德班（夸祖魯—納塔爾省）的城鎮",
-      "lat": -29.86,
-      "lon": 31.03,
-      "year": 2012,
-      "era": "2010 年代初；2010 年代中走向倫敦與拉哥斯",
-      "tags": [
-        "queer",
-        "women",
-        "club"
-      ],
-      "roots": "德班的 kwaito、isicathamiya、mbube 合唱傳統，加上 house、techno 和 broken beat。先驅包括 Naked Boyz、Rudeboyz、Griffit Vigo、DJ Lag、Distruction Boyz。",
-      "club": "義大利人 Nane Kolè 的 Gqom Oh! 唱片把先驅們帶到歐洲；DJ Lag 參與碧昂絲《The Lion King: The Gift》，gqom 也出現在 Kendrick Lamar《Black Panther》原聲帶與 BTS〈Idol〉。2021 年南非音樂獎設立 gqom 獎項。",
-      "voices": [
-        {
-          "name": "Babes Wodumo、Busiswa、Moonchild Sanelly",
-          "tag": "women",
-          "note": "把 gqom 帶進主流的女歌手；Babes Wodumo 曾獲 BET 獎提名。"
-        },
-        {
-          "name": "FAKA",
-          "tag": "queer",
-          "note": "約翰尼斯堡的黑人酷兒表演雙人組 Fela Gucci 與 Desire Marea，把作品稱為「gqom 福音式的哀歌」，以黑人酷兒身體為核心。"
-        }
-      ],
-      "resistance": "",
-      "sources": [
-        {
-          "t": "Wikipedia：Gqom",
-          "u": "https://en.wikipedia.org/wiki/Gqom"
-        },
-        {
-          "t": "OkayAfrica：FAKA",
-          "u": "https://www.okayafrica.com/south-african-performance-artists-faka-on-their-gqom-gospel-lamentation-for-dick/142772"
-        }
-      ]
+     "name": "Milly Quezada",
+     "tag": "women",
+     "note": "在紐約帶領 Los Vecinos，是移民社群的 merengue 代表人物。"
     }
-  ]
+   ],
+   "resistance": "同一種音樂既被獨裁政權收編為國族工具，又被女性樂手重新奪回舞台。",
+   "sources": [
+    {
+     "t": "Wikipedia：Merengue music",
+     "u": "https://en.wikipedia.org/wiki/Merengue_music"
+    }
+   ]
+  },
+  {
+   "id": "son",
+   "name": "Son cubano",
+   "zh": "古巴頌樂",
+   "country": "古巴",
+   "countryEn": "Cuba",
+   "place": "東部 Oriente 省、Sierra Maestra 山區",
+   "lat": 20.02,
+   "lon": -75.82,
+   "year": 1880,
+   "era": "19 世紀中後期於東部山區成形；1909 年左右傳入哈瓦那，1917 年首批錄音",
+   "tags": [
+    "women",
+    "club"
+   ],
+   "roots": "西班牙的吉他（演變成 tres）、詩歌格律，加上源自班圖（Bantu）傳統的 clave 節奏、一呼一應與邦哥鼓、沙鈴。早期形式包括 changüí、nengón。",
+   "club": "1930 年代引發歐美「rhumba」熱潮；電台把 son 傳到西非與剛果，促成剛果倫巴；1960 年代在紐約成為 salsa 的地基。拉丁 house 的打擊樂語彙大多可追溯到這裡。",
+   "voices": [
+    {
+     "name": "Orquesta Anacaona",
+     "tag": "women",
+     "note": "Castro 家姊妹 1932 年在哈瓦那首演的全女子樂團，挑戰「女人不能玩 son」的偏見；1938 年在巴黎與 Django Reinhardt 輪番演出，Celia Cruz、Omara Portuondo 都曾加入。"
+    }
+   ],
+   "resistance": "女性樂團在男性主導的樂種裡自組、巡演、錄音，本身就是對性別分工的反抗。",
+   "sources": [
+    {
+     "t": "Wikipedia：Son cubano",
+     "u": "https://en.wikipedia.org/wiki/Son_cubano"
+    },
+    {
+     "t": "Wikipedia：Anacaona (band)",
+     "u": "https://en.wikipedia.org/wiki/Anacaona_(band)"
+    }
+   ]
+  },
+  {
+   "id": "tango",
+   "name": "Tango",
+   "zh": "探戈",
+   "country": "阿根廷／烏拉圭",
+   "countryEn": "Argentina",
+   "place": "布宜諾斯艾利斯與蒙特維多（拉普拉塔河兩岸）",
+   "lat": -34.63,
+   "lon": -58.36,
+   "year": 1880,
+   "era": "1880 年代前後在港口移民區成形；1920–30 年代女歌手崛起；2000 年代電子探戈與酷兒探戈",
+   "tags": [
+    "queer",
+    "women",
+    "club"
+   ],
+   "roots": "融合非裔 candombe、古巴 habanera、鄉村 milonga 與歐洲移民的音樂。有一種說法是：早期移民男性遠多於女性，男人們在街角互相練舞。",
+   "club": "1999 年巴黎的 Gotan Project（阿根廷、法國、瑞士成員）把探戈與電子節拍結合，2001 年專輯《La Revancha del Tango》讓「electrotango」進入全球酒吧與舞池；Gustavo Santaolalla 的 Bajofondo 也延續這條路。",
+   "voices": [
+    {
+     "name": "Azucena Maizani",
+     "tag": "women",
+     "note": "1920–30 年代的 cancionista，開場常說「先生們，我就是探戈」，以男裝與男性角色登台，在 1933 年電影《Tango!》穿西裝演出。"
+    },
+    {
+     "name": "María Luisa Carnelli",
+     "tag": "women",
+     "note": "用男性筆名寫歌，以便作品在男性主導的產業裡被公平對待。"
+    },
+    {
+     "name": "La Marshall／Tango Queer",
+     "tag": "queer",
+     "note": "Augusto Balizano 2002 年在布宜諾斯艾利斯開了第一個酷兒 milonga「La Marshall」；Mariana Docampo 2005 年在 San Telmo 創辦每週的 Tango Queer。角色不再綁定性別：誰都可以帶、誰都可以跟。"
+    }
+   ],
+   "resistance": "酷兒探戈拆解了「男帶女跟」的舞蹈父權結構，把探戈可能本來就有的同性共舞歷史拿回來。",
+   "sources": [
+    {
+     "t": "JSTOR Daily：女歌手如何顛覆探戈的陽剛",
+     "u": "https://daily.jstor.org/how-women-singers-subverted-tangos-masculinity/"
+    },
+    {
+     "t": "Wikipedia：Queer Tango",
+     "u": "https://en.wikipedia.org/wiki/Queer_Tango"
+    },
+    {
+     "t": "Wikipedia：Gotan Project",
+     "u": "https://en.wikipedia.org/wiki/Gotan_Project"
+    }
+   ]
+  },
+  {
+   "id": "samba",
+   "name": "Samba",
+   "zh": "森巴",
+   "country": "巴西",
+   "countryEn": "Brazil",
+   "place": "里約熱內盧 Praça Onze 一帶的「小非洲」（Pequena África）",
+   "lat": -22.91,
+   "lon": -43.2,
+   "year": 1916,
+   "era": "1916 年第一首 samba 錄音〈Pelo Telefone〉",
+   "tags": [
+    "women",
+    "resist"
+   ],
+   "roots": "從巴伊亞遷來的非裔巴西人在里約聚居，宗教儀式（Candomblé）、鼓與舞的聚會孕育出 samba。",
+   "club": "Samba 的切分與打擊樂是後來 bossa nova、巴西 funk 與大量 Latin house 取樣的源頭。",
+   "voices": [
+    {
+     "name": "Tia Ciata（1854–1924）",
+     "tag": "women",
+     "note": "Candomblé 女祭司。她家後院是 samba 的搖籃，被視為第一首 samba 的〈Pelo Telefone〉就與她家的聚會相連。"
+    }
+   ],
+   "resistance": "警察取締黑人樂手與非裔宗教。Tia Ciata 的聚會把鼓藏在後屋、前廳演奏較「體面」的 choro，警察來時就說是 choro 派對：以女性主持的家屋作為文化庇護所。",
+   "sources": [
+    {
+     "t": "Wikipedia：Tia Ciata",
+     "u": "https://en.wikipedia.org/wiki/Tia_Ciata"
+    }
+   ]
+  },
+  {
+   "id": "cumbia",
+   "name": "Cumbia",
+   "zh": "昆比亞",
+   "country": "哥倫比亞",
+   "countryEn": "Colombia",
+   "place": "加勒比海岸，傳統說法以 Depresión Momposina（蒙波斯窪地）為中心",
+   "lat": 9.24,
+   "lon": -74.43,
+   "year": 1940,
+   "era": "19 世紀已有類似 cumbia 的聚會紀錄；1940 年代起商業化並席捲拉美",
+   "tags": [
+    "women",
+    "queer",
+    "club"
+   ],
+   "roots": "原住民的笛（gaita、caña de millo）、被奴役非洲人的鼓與節奏、西班牙的詩歌與服飾。傳統舞蹈中女性手持點燃的蠟燭，讓男伴保持距離，兩人不碰觸。",
+   "club": "Cumbia 可能是拉美傳播最廣的節奏：在祕魯變成 chicha、在墨西哥變成 sonidero 與 cumbia rebajada、在阿根廷變成 villera 與數位 cumbia，再透過這些在地變體進入全球 bass／global club 圈。",
+   "voices": [
+    {
+     "name": "Delia Zapata Olivella",
+     "tag": "women",
+     "note": "民俗學者與舞蹈家，研究並推廣哥倫比亞的傳統舞蹈。"
+    },
+    {
+     "name": "Lido Pimienta",
+     "tag": "queer",
+     "note": "1986 年生於巴蘭基亞，非裔哥倫比亞與 Wayuu 原住民血統、公開酷兒身分；把加勒比傳統與電子流行結合，2017 年以《La Papessa》獲加拿大 Polaris 音樂獎，《Miss Colombia》（2020）入圍拉丁葛萊美。"
+    }
+   ],
+   "resistance": "舞蹈本身就寫著性別協商：女性用燭火控制距離。",
+   "sources": [
+    {
+     "t": "Wikipedia：Cumbia (Colombia)",
+     "u": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)"
+    },
+    {
+     "t": "Wikipedia：Lido Pimienta",
+     "u": "https://en.wikipedia.org/wiki/Lido_Pimienta"
+    }
+   ]
+  },
+  {
+   "id": "salsa",
+   "name": "Salsa",
+   "zh": "薩爾薩",
+   "country": "美國紐約（拉美移民）",
+   "countryEn": "United States of America",
+   "place": "紐約，波多黎各與古巴移民社群",
+   "lat": 40.79,
+   "lon": -73.94,
+   "year": 1965,
+   "era": "1960–70 年代",
+   "tags": [
+    "women",
+    "club"
+   ],
+   "roots": "以古巴 son 為地基，主要由紐約的波多黎各人錄製，加入爵士、bomba、plena 等元素。",
+   "club": "Masters at Work（Louie Vega 與 Kenny \"Dope\" Gonzalez）1997 年的 Nuyorican Soul 計畫把 salsa、Latin jazz 與 house 縫在一起，Tito Puente、Eddie Palmieri 參與；Vega 的舅舅正是 salsa 歌手 Héctor Lavoe。這是 Latin house 的關鍵時刻。",
+   "voices": [
+    {
+     "name": "La India",
+     "tag": "women",
+     "note": "在 Nuyorican Soul 擔任主唱，橫跨 salsa 與 house，是舞池裡的 diva。"
+    }
+   ],
+   "resistance": "",
+   "sources": [
+    {
+     "t": "DJ Mag：Nuyorican Soul 如何讓 MAW 回到拉丁根源",
+     "u": "https://djmag.com/longreads/how-masters-works-nuyorican-soul-took-duo-back-their-latin-roots"
+    }
+   ]
+  },
+  {
+   "id": "bachata",
+   "name": "Bachata",
+   "zh": "巴恰塔",
+   "country": "多明尼加",
+   "countryEn": "Dominican Rep.",
+   "place": "聖多明哥的貧民區（來自鄉村的移民）",
+   "lat": 18.49,
+   "lon": -69.93,
+   "year": 1962,
+   "era": "1962 年首次錄音（Trujillo 遇刺一年後）；1990 年代去污名化",
+   "tags": [
+    "women",
+    "resist"
+   ],
+   "roots": "以吉他為主，吸收古巴 bolero、son 與墨西哥 ranchera，歌詞多寫心碎。",
+   "club": "1965 年美國移民法後大量多明尼加人移居紐約，Aventura 把 bachata 結合 hip-hop；西班牙發展出 bachata sensual，全球都有 bachata 舞會。2019 年列入 UNESCO 非物質文化遺產。",
+   "voices": [
+    {
+     "name": "Andre Veloz、Judy Santos、Leslie Grace",
+     "tag": "women",
+     "note": "在傳統上由男性主導的樂種裡建立事業的女性歌手。"
+    }
+   ],
+   "resistance": "長年被城市中產視為「妓院與貧窮黑人的音樂」；1980 年代樂手改稱 música de amargue（苦澀之歌）來爭取尊重。階級、種族、性的污名疊在一起。",
+   "sources": [
+    {
+     "t": "WLRN／AP：Bachata 如何從妓院與貧民區走向全球",
+     "u": "https://www.wlrn.org/arts-culture/2025-07-30/how-bachata-rose-from-dominican-republics-brothels-and-shantytowns-to-become-a-global-sensation"
+    },
+    {
+     "t": "UNESCO：Bachata",
+     "u": "https://ich.unesco.org/en/RL/dominican-bachata-01514"
+    }
+   ]
+  },
+  {
+   "id": "chicha",
+   "name": "Chicha（Cumbia peruana）",
+   "zh": "祕魯 chicha",
+   "country": "祕魯",
+   "countryEn": "Peru",
+   "place": "亞馬遜石油城鎮 → 利馬的安地斯與亞馬遜移民社區",
+   "lat": -12.05,
+   "lon": -77.04,
+   "year": 1966,
+   "era": "1960 年代；1966 年 Los Destellos 在利馬成軍；1980 年代中成為祕魯最普及的城市音樂",
+   "tags": [
+    "resist",
+    "club"
+   ],
+   "roots": "Cumbia 加上電吉他、Farfisa 風琴、迷幻搖滾與安地斯 huayno。Juaneco y Su Combo 帶入亞馬遜元素，Chacalón 的〈Soy provinciano〉（我是外省人）唱出移民心聲。",
+   "club": "2007 年布魯克林 Barbès 唱片發行合輯《The Roots of Chicha》，讓 chicha 的迷幻吉他進入歐美 DJ 與樂團的語彙。",
+   "voices": [],
+   "resistance": "以原住民為主的新移民的音樂，歌詞寫流離、剝削，和總被警察威脅的非正式經濟。",
+   "sources": [
+    {
+     "t": "Wikipedia：Peruvian cumbia",
+     "u": "https://en.wikipedia.org/wiki/Peruvian_cumbia"
+    }
+   ]
+  },
+  {
+   "id": "champeta",
+   "name": "Champeta",
+   "zh": "香佩塔",
+   "country": "哥倫比亞",
+   "countryEn": "Colombia",
+   "place": "卡塔赫納（Bazurto 市場）與 San Basilio de Palenque",
+   "lat": 10.39,
+   "lon": -75.51,
+   "year": 1975,
+   "era": "1970 年代「非洲音樂」熱；1980 年代 champeta criolla 成形",
+   "tags": [
+    "resist",
+    "club"
+   ],
+   "roots": "1950 年代起，手工打造的 picó 音響系統主宰加勒比海岸派對。可能經由西非水手帶來的 soukous、highlife、Fela Kuti 唱片點燃熱潮，在地樂手再創作，部分以 Palenquero 語演唱。Palenque 是逃脫奴隸建立的自由村落。",
+   "club": "Palenque Records（Lucas Silva）1998 年起把 champeta 帶向國際；picó 的 sound-system 文化和非洲—加勒比的循環，正是今天 Afro-Latin club 音樂的核心。",
+   "voices": [],
+   "resistance": "名稱可能來自市場工人用的刀 champeta，保守派把它和暴力連在一起；這種音樂曾遭遇帶有種族與階級偏見的禁播企圖。",
+   "sources": [
+    {
+     "t": "FACT：Champeta is liberation",
+     "u": "https://factmag.com/2016/08/21/champeta-colombia-sound-system-music-lucas-silva-palenque"
+    }
+   ]
+  },
+  {
+   "id": "punta-rock",
+   "name": "Punta rock",
+   "zh": "龐塔搖滾",
+   "country": "貝里斯／宏都拉斯",
+   "countryEn": "Belize",
+   "place": "貝里斯 Dangriga（境內第一個 Garifuna 聚落）",
+   "lat": 16.97,
+   "lon": -88.22,
+   "year": 1978,
+   "era": "1970 年代末起現代化；1990 年代在宏都拉斯爆紅（Banda Blanca〈Sopa de Caracol〉1991）",
+   "tags": [
+    "women"
+   ],
+   "roots": "Garifuna 族的傳統 punta 加上電吉他與鍵盤。Garifuna 是西非人與加勒比原住民在聖文森島通婚的後代，1790 年代被英國流放到中美洲。Pen Cayetano 被視為開創者。",
+   "club": "Garifuna 鼓與舞是中美洲加勒比岸 Afro-Indigenous 舞曲的代表，影響宏都拉斯的熱帶舞曲。",
+   "voices": [
+    {
+     "name": "Umalali：The Garifuna Women's Project",
+     "tag": "women",
+     "note": "製作人 Ivan Duran 1997 年起在海邊小屋錄下貝里斯、宏都拉斯、尼加拉瓜、瓜地馬拉的 Garifuna 女性，大多不是職業歌手，唱颶風、失去家人、分娩與日常。"
+    }
+   ],
+   "resistance": "被殖民者流放的民族，用語言與歌保存自己。",
+   "sources": [
+    {
+     "t": "Wikipedia：Punta rock",
+     "u": "https://en.wikipedia.org/wiki/Punta_rock"
+    },
+    {
+     "t": "Wikipedia：The Garifuna Women's Project",
+     "u": "https://en.wikipedia.org/wiki/The_Garifuna_Women%27s_Project"
+    }
+   ]
+  },
+  {
+   "id": "reggae-espanol",
+   "name": "Reggae en español",
+   "zh": "西語雷鬼",
+   "country": "巴拿馬",
+   "countryEn": "Panama",
+   "place": "巴拿馬地峽，西印度群島移民後裔社群",
+   "lat": 8.98,
+   "lon": -79.52,
+   "year": 1985,
+   "era": "1980 年代；Nando Boom 1985 年的單曲被視為最早的熱門作品之一",
+   "tags": [
+    "club"
+   ],
+   "roots": "興建巴拿馬運河時，大批西印度群島（加勒比英語區）非裔工人移入。他們的後代把牙買加 reggae 與 dancehall 翻成西班牙語。El General 是代表人物。",
+   "club": "這是 reggaeton 的直接前身：沒有巴拿馬的西語雷鬼，就沒有波多黎各的 reggaeton，也沒有今天全球化的 dembow 節奏。",
+   "voices": [],
+   "resistance": "",
+   "sources": [
+    {
+     "t": "Wikipedia：Panamanian reggaetón",
+     "u": "https://en.wikipedia.org/wiki/Panamanian_reggaet%C3%B3n"
+    }
+   ]
+  },
+  {
+   "id": "funk-carioca",
+   "name": "Funk carioca（Baile funk）",
+   "zh": "里約放克",
+   "country": "巴西",
+   "countryEn": "Brazil",
+   "place": "里約熱內盧的 favela（貧民窟社區）",
+   "lat": -22.87,
+   "lon": -43.33,
+   "year": 1985,
+   "era": "1980 年代中；2000 年代走向國際",
+   "tags": [
+    "queer",
+    "women",
+    "resist",
+    "club"
+   ],
+   "roots": "里約 DJ 經邁阿密轉機時買回 Miami bass、freestyle 唱片，在 baile 舞會中循環播放鼓機節奏。DJ Marlboro 說 Afrika Bambaataa 的〈Planet Rock〉是關鍵影響。",
+   "club": "2001 年合輯《Favela Chic》、2004 年 Diplo 的 mixtape、M.I.A. 2005 年〈Bucky Done Gun〉把 baile funk 推向全球；如今 funk 的鼓型是全球 club 音樂最常被借用的節奏之一。",
+   "voices": [
+    {
+     "name": "Tati Quebra Barraco、Deize Tigrona",
+     "tag": "women",
+     "note": "2000 年代初的女性 MC，用露骨歌詞翻轉 funk 中的性別權力。"
+    },
+    {
+     "name": "MC Carol",
+     "tag": "women",
+     "note": "1993 年生於尼泰羅伊，2016 年與 Karol Conká 合作〈100% Feminista〉；2018 年參選州議員，曾與遇刺的 Marielle Franco 討論參政。"
+    },
+    {
+     "name": "Linn da Quebrada",
+     "tag": "queer",
+     "note": "聖保羅的 travesti 藝術家，2016 年 funk 歌曲〈Enviadescer〉竄紅，2017 年專輯《Pajubá》自稱「afro-funk-vogue」，紀錄片《Bixa Travesty》（2018）。"
+    },
+    {
+     "name": "Tetine",
+     "tag": "queer",
+     "note": "製作實驗性、DIY 的酷兒 funk carioca。"
+    }
+   ],
+   "resistance": "Funk 長期被當作犯罪：部分 proibidão 歌曲被視為違法。2017 年有民眾向巴西參議院提案將 funk 入罪，最後被否決；2024 年總統 Lula 簽署法律，定 7 月 12 日為「全國 Funk 日」。",
+   "sources": [
+    {
+     "t": "Wikipedia：Funk carioca",
+     "u": "https://en.wikipedia.org/wiki/Funk_carioca"
+    },
+    {
+     "t": "Wikipedia：MC Carol",
+     "u": "https://en.wikipedia.org/wiki/MC_Carol"
+    },
+    {
+     "t": "Wikipedia：Linn da Quebrada",
+     "u": "https://en.wikipedia.org/wiki/Linn_da_Quebrada"
+    },
+    {
+     "t": "Politize：Funk 的入罪化",
+     "u": "https://www.politize.com.br/criminalizacao-funk/"
+    },
+    {
+     "t": "Agência Senado：7 月 12 日全國 Funk 日",
+     "u": "https://www12.senado.leg.br/noticias/materias/2024/07/31/lei-institui-12-de-julho-como-o-dia-nacional-do-funk"
+    }
+   ]
+  },
+  {
+   "id": "cumbia-rebajada",
+   "name": "Cumbia rebajada",
+   "zh": "慢速昆比亞",
+   "country": "墨西哥",
+   "countryEn": "Mexico",
+   "place": "蒙特雷 Colonia Independencia（哥倫比亞音樂迷的街區）",
+   "lat": 25.66,
+   "lon": -100.32,
+   "year": 1990,
+   "era": "1990 年代",
+   "tags": [
+    "club"
+   ],
+   "roots": "蒙特雷的勞工階級街區熱愛哥倫比亞 cumbia 與 vallenato（「Kolombia」現象）。sonidero Gabriel Dueñez 的音響過熱、轉速變慢，意外讓 cumbia 降到約 76 BPM：銅管更厚、人聲更低。",
+   "club": "Toy Selectah 稱它是「cumbia 的 dubstep」。這種降速美學和後來的 slowed、screwed 文化、以及 dub、dubstep 混搭彼此呼應。",
+   "voices": [],
+   "resistance": "",
+   "sources": [
+    {
+     "t": "Mexico News Daily：Cumbia rebajada",
+     "u": "https://mexiconewsdaily.com/culture/cumbia-rebajada-monterreys-accidental-music-genre"
+    },
+    {
+     "t": "Wikipedia：Cumbia rebajada",
+     "u": "https://en.wikipedia.org/wiki/Cumbia_rebajada"
+    }
+   ]
+  },
+  {
+   "id": "reggaeton",
+   "name": "Reggaeton",
+   "zh": "雷鬼動",
+   "country": "波多黎各",
+   "countryEn": "Puerto Rico",
+   "place": "聖胡安的 underground 場景",
+   "lat": 18.4,
+   "lon": -66.06,
+   "year": 1994,
+   "era": "1990 年代「underground」；DJ Playero 說 1994 年 Daddy Yankee 首次用了「reggaeton」這個字",
+   "tags": [
+    "queer",
+    "women",
+    "resist",
+    "club"
+   ],
+   "roots": "巴拿馬的西語雷鬼、牙買加 dancehall 的 Dem Bow 節奏，加上紐約 hip-hop。DJ 自錄卡帶與 CD，在俱樂部、街頭流通。",
+   "club": "從 underground 卡帶到 2020 年代的全球串流榜首，reggaeton 的 dembow 節奏可能是當代流行音樂最普及的律動。",
+   "voices": [
+    {
+     "name": "Ivy Queen",
+     "tag": "women",
+     "note": "「Reggaeton 女王」。2003 年〈Quiero Bailar〉唱出：答應跳舞不等於答應上床，被視為第一首女性主義 reggaeton 頌歌。"
+    },
+    {
+     "name": "Villano Antillano",
+     "tag": "queer",
+     "note": "2022 年 6 月與 Bizarrap 合作 Music Session Vol. 51，成為第一位進入 Spotify 全球 Top 50 的跨性別女性。"
+    },
+    {
+     "name": "Kata Té、Perra Mística",
+     "tag": "queer",
+     "note": "2019 年抗議中在聖胡安主教座堂台階上帶 perreo 的酷兒 DJ。"
+    }
+   ],
+   "resistance": "1995 年警察與國民兵以「猥褻」為由突襲聖胡安一帶 6 家唱片行，沒收數百卷 underground 卡帶與 CD。2019 年 7 月民眾逼退總督 Rosselló 時，perreo 變成抗議語言：酷兒群眾在主教座堂前跳 perreo、集體接吻。",
+   "sources": [
+    {
+     "t": "NPR：Hasta 'Bajo reggaeton 檔案庫",
+     "u": "https://www.npr.org/2023/03/14/1161312448/hasta-bajo-reggaeton-archive"
+    },
+    {
+     "t": "Wikipedia：Quiero Bailar",
+     "u": "https://en.wikipedia.org/wiki/Quiero_Bailar_(song)"
+    },
+    {
+     "t": "Rolling Stone：總督辭職夜的 perreo",
+     "u": "https://www.rollingstone.com/music/music-latin/puerto-rico-governor-rossello-resigns-protest-perreo-intenso-863473/"
+    },
+    {
+     "t": "Wikipedia：Bzrp Music Sessions Vol. 51",
+     "u": "https://en.wikipedia.org/wiki/Villano_Antillano:_Bzrp_Music_Sessions,_Vol._51"
+    }
+   ]
+  },
+  {
+   "id": "changa-tuki",
+   "name": "Changa tuki／Raptor house",
+   "zh": "Changa tuki",
+   "country": "委內瑞拉",
+   "countryEn": "Venezuela",
+   "place": "卡拉卡斯山坡上的 barrio（Propatria、Petare）",
+   "lat": 10.48,
+   "lon": -66.9,
+   "year": 1995,
+   "era": "1990 年代至 2000 年代初；DJ Baba 2001 年發行〈Lomas〉",
+   "tags": [
+    "queer",
+    "resist",
+    "club"
+   ],
+   "roots": "由 DJ 與舞者共同塑造、快到 150 BPM 的 house 變體，在流動音響 minitecas 的中午場（matinée）派對發展。DJ Baba 與 DJ Yirvin 組成 Raptor Crew 並命名為 raptor house。",
+   "club": "近年經 Boiler Room、Mixmag、DJ Mag 報導進入全球 club 圈。Arca 為 Lady Gaga 與 Ariana Grande〈Rain on Me〉做的 remix 取樣了 Yirvin 的〈Sácalo Mételo〉。",
+   "voices": [
+    {
+     "name": "Arca",
+     "tag": "queer",
+     "note": "1989 年生於卡拉卡斯，2018 年以非二元身分出櫃，之後表示認同為跨性別女性。《KiCk i》（2020）入圍葛萊美，《KiCk ii》大量使用 reggaeton；把加勒比舞曲帶進前衛 club 的關鍵人物。"
+    }
+   ],
+   "resistance": "主要由貧困家庭的黑人與膚色較深的青少年組成；暴力事件引發道德恐慌，政府立法管制 matinée，「tuki」變成針對 barrio 居民的階級歧視用語。",
+   "sources": [
+    {
+     "t": "Crack Magazine：Changa tuki 的歷史",
+     "u": "https://crackmagazine.net/article/profiles/history-of-changa-tuki-caracas-venezuela-dj-baba-yirvin/"
+    },
+    {
+     "t": "Wikipedia：Arca",
+     "u": "https://en.wikipedia.org/wiki/Arca_(musician)"
+    }
+   ]
+  },
+  {
+   "id": "cumbia-villera",
+   "name": "Cumbia villera → 數位 cumbia",
+   "zh": "貧民區昆比亞／數位昆比亞",
+   "country": "阿根廷",
+   "countryEn": "Argentina",
+   "place": "大布宜諾斯艾利斯的 villas（貧民區），再到市區的 Zizek 派對",
+   "lat": -34.45,
+   "lon": -58.56,
+   "year": 1999,
+   "era": "1999 年第一支樂團成軍；2007 Kumbia Queers；2008 ZZK Records",
+   "tags": [
+    "queer",
+    "women",
+    "resist",
+    "club"
+   ],
+   "roots": "1990 年代末經濟崩潰下，Pablo Lescano 的 Flor de Piedra、Damas Gratis 把 cumbia 唱成貧民區的日常：貧窮、毒品、足球、和警察的衝突。",
+   "club": "ZZK Records（2008）與 Zizek 派對把 cumbia 結合電子節拍，Chancha Vía Circuito、La Yegros 等人讓「digital cumbia」成為全球 global bass 的重要支流。",
+   "voices": [
+    {
+     "name": "Kumbia Queers",
+     "tag": "queer",
+     "note": "2007 年在布宜諾斯艾利斯成立，阿根廷與墨西哥的女性成員把 The Cure、Madonna、Ramones 改編成 cumbia，結合 punk 與 queercore，自稱 tropical punk。"
+    }
+   ],
+   "resistance": "Villera 歌詞常被批評充滿性別歧視；2003 年後廣電監理機關 COMFER 的審查讓它降溫。Kumbia Queers 則用同一種節奏改寫誰能在 cumbia 裡發聲。",
+   "sources": [
+    {
+     "t": "Wikipedia：Cumbia villera",
+     "u": "https://en.wikipedia.org/wiki/Cumbia_villera"
+    },
+    {
+     "t": "Wikipedia：Kumbia Queers",
+     "u": "https://en.wikipedia.org/wiki/Kumbia_Queers"
+    },
+    {
+     "t": "Bandcamp Daily：ZZK Records",
+     "u": "https://daily.bandcamp.com/label-profile/zzk-records-label-profile"
+    }
+   ]
+  },
+  {
+   "id": "nortec",
+   "name": "Nortec",
+   "zh": "Nortec",
+   "country": "墨西哥",
+   "countryEn": "Mexico",
+   "place": "提華納（美墨邊境）",
+   "lat": 32.51,
+   "lon": -117.04,
+   "year": 1999,
+   "era": "1999 年起；2008 年集體解散為個人計畫",
+   "tags": [
+    "club"
+   ],
+   "roots": "Norteño（北方音樂）加 techno：取樣 tambora 鼓與北方樂團的銅管、手風琴。",
+   "club": "Nortec Collective 的《Tijuana Sessions》系列入圍拉丁葛萊美，2000 年為世博墨西哥館配樂，證明邊境的地方音樂可以直接進入國際電子圈。",
+   "voices": [],
+   "resistance": "",
+   "sources": [
+    {
+     "t": "Wikipedia：Nortec Collective",
+     "u": "https://en.wikipedia.org/wiki/Nortec_Collective"
+    }
+   ]
+  },
+  {
+   "id": "tribal",
+   "name": "Tribal guarachero",
+   "zh": "部落 guarachero",
+   "country": "墨西哥",
+   "countryEn": "Mexico",
+   "place": "墨西哥城的中下階層街區 → 2007 年傳到蒙特雷",
+   "lat": 19.43,
+   "lon": -99.13,
+   "year": 2000,
+   "era": "約 2000–2001 年在墨西哥城出現；2010 年代初高峰",
+   "tags": [
+    "club"
+   ],
+   "roots": "Techno、electro house 加上 cumbia、technobanda、非裔古巴節奏，常用康加鼓、güira、笛聲。蒙特雷的 3Ball MTY 讓它成為主流，舞者穿著誇張的尖頭靴。",
+   "club": "從墨西哥擴散到美國墨裔社群，再到哥倫比亞，直接催生了 guaracha。",
+   "voices": [],
+   "resistance": "",
+   "sources": [
+    {
+     "t": "Wikipedia：Tribal guarachero",
+     "u": "https://en.wikipedia.org/wiki/Tribal_guarachero"
+    }
+   ]
+  },
+  {
+   "id": "tecnobrega",
+   "name": "Tecnobrega",
+   "zh": "科技布雷加",
+   "country": "巴西",
+   "countryEn": "Brazil",
+   "place": "亞馬遜河口的貝倫（Pará 州）",
+   "lat": -1.46,
+   "lon": -48.49,
+   "year": 1998,
+   "era": "1990 年代末萌芽；2000 年代成為 Pará 的主流派對音樂",
+   "tags": [
+    "queer",
+    "women",
+    "club"
+   ],
+   "roots": "被嘲為「俗氣」（brega）的浪漫流行歌，加上電子節拍，在巨型音響車隊 aparelhagem 的派對中發展。誰是創始者沒有共識，Tonny Brasil 在 2023 年獲州議會表揚為創造者。",
+   "club": "Aparelhagem 的燈光與音響奇觀是巴西最具代表性的 sound-system 文化之一，2025 年 COP30 在貝倫舉行時也成為全國話題。",
+   "voices": [
+    {
+     "name": "Gaby Amarantos",
+     "tag": "women",
+     "note": "生於貝倫的 Jurunas 區，2002 年起在 tecnobrega 場景成名，被稱為「亞馬遜的碧昂絲」；專輯《Treme》（2012）入圍拉丁葛萊美。"
+    },
+    {
+     "name": "Pabllo Vittar",
+     "tag": "queer",
+     "note": "在 Pará 長大、聽 tecnobrega 與 carimbó 的 drag 歌手，2022 年表示自己是性別流動，被稱為全球追蹤數與串流量最高的 drag queen。"
+    }
+   ],
+   "resistance": "「Brega」本身就是階級貶義詞；tecnobrega 把被嘲笑的品味變成驕傲。",
+   "sources": [
+    {
+     "t": "Correio da Manhã：誰是 tecnobrega 之父？",
+     "u": "https://www.correiodamanha.com.br/cultura/musica/2024/01/110322-afinal-quem-e-o-pai-do-tecnobrega.html"
+    },
+    {
+     "t": "Wikipedia：Gaby Amarantos",
+     "u": "https://en.wikipedia.org/wiki/Gaby_Amarantos"
+    },
+    {
+     "t": "Wikipedia：Pabllo Vittar",
+     "u": "https://en.wikipedia.org/wiki/Pabllo_Vittar"
+    }
+   ]
+  },
+  {
+   "id": "dembow",
+   "name": "Dembow dominicano",
+   "zh": "多明尼加 dembow",
+   "country": "多明尼加",
+   "countryEn": "Dominican Rep.",
+   "place": "聖多明哥",
+   "lat": 18.47,
+   "lon": -69.88,
+   "year": 2005,
+   "era": "1990 年代末至 2000 年代成形，2010 年代國際化",
+   "tags": [
+    "queer",
+    "women",
+    "resist",
+    "club"
+   ],
+   "roots": "名稱來自 Shabba Ranks 的〈Dem Bow〉。當波多黎各 reggaeton 在 2000 年代轉向旋律與浪漫，多明尼加保留更粗獷、更快的版本。",
+   "club": "擴散到西班牙、美國、智利、義大利；Bad Bunny〈Tití Me Preguntó〉、Rosalía 都借用 dembow。El Alfa 是代表人物。",
+   "voices": [
+    {
+     "name": "Tokischa",
+     "tag": "queer",
+     "note": "1996 年生，公開說自己喜歡女人也喜歡男人，並因此在國內受到攻擊；2021 年與 Rosalía 合作〈Linda〉。2020 年〈Desacato Escolar〉因歌詞爭議被 YouTube 下架；2021 年在聖母聖殿半裸拍照後，被檢方禁止一年內造訪該省聖殿。"
+    }
+   ],
+   "resistance": "女性說唱者直接用性與身體作為武器，挑戰天主教保守社會的道德審查。",
+   "sources": [
+    {
+     "t": "Wikipedia：Dominican dembow",
+     "u": "https://en.wikipedia.org/wiki/Dominican_dembow"
+    },
+    {
+     "t": "Wikipedia：Tokischa",
+     "u": "https://en.wikipedia.org/wiki/Tokischa"
+    }
+   ]
+  },
+  {
+   "id": "guaracha",
+   "name": "Guaracha（Aleteo／Zapateo）",
+   "zh": "哥倫比亞 guaracha",
+   "country": "哥倫比亞",
+   "countryEn": "Colombia",
+   "place": "麥德林",
+   "lat": 6.24,
+   "lon": -75.58,
+   "year": 2012,
+   "era": "2010 年代",
+   "tags": [
+    "club"
+   ],
+   "roots": "麥德林 DJ（Víctor Cárdenas、DJ Pereira 等）把加勒比 cumbia 的小號、tambora 鼓、手風琴放進電子舞曲，承接墨西哥 tribal。和古巴傳統的 guaracha 無關。",
+   "club": "2020 年代在拉美與西班牙的大型派對無所不在，Farruko〈Pepas〉讓 tribal／guaracha 的能量進入全球流行。",
+   "voices": [],
+   "resistance": "",
+   "sources": [
+    {
+     "t": "Wikipedia：Guaracha (Colombia)",
+     "u": "https://en.wikipedia.org/wiki/Guaracha_(Colombia)"
+    }
+   ]
+  },
+  {
+   "id": "andean-electronic",
+   "name": "Andean electronic（Andes Step）",
+   "zh": "安地斯電子",
+   "country": "厄瓜多",
+   "countryEn": "Ecuador",
+   "place": "基多與安地斯高地",
+   "lat": -0.18,
+   "lon": -78.47,
+   "year": 2015,
+   "era": "2015 年 Nicola Cruz《Prender el Alma》",
+   "tags": [
+    "club"
+   ],
+   "roots": "安地斯的排笛、鼓與儀式音樂，加上慢速 house 與 downtempo。",
+   "club": "Nicola Cruz 的作品把厄瓜多節奏帶進國際俱樂部，和阿根廷的 Chancha Vía Circuito 同屬「數位民俗」浪潮，讓安地斯音色成為全球 downtempo 與慢速 house 舞池常見的聲音。",
+   "voices": [],
+   "resistance": "",
+   "sources": [
+    {
+     "t": "Bandcamp Daily：ZZK Records（Nicola Cruz）",
+     "u": "https://daily.bandcamp.com/label-profile/zzk-records-label-profile"
+    }
+   ]
+  },
+  {
+   "id": "neoperreo",
+   "name": "Neoperreo",
+   "zh": "新 perreo",
+   "country": "智利",
+   "countryEn": "Chile",
+   "place": "Tomasa del Real 的家鄉伊基克；場景以網路連結智利、墨西哥城、洛杉磯",
+   "lat": -20.21,
+   "lon": -70.15,
+   "year": 2016,
+   "era": "2010 年代後期；Tomasa del Real 2016 年在 SoundCloud 走紅",
+   "tags": [
+    "queer",
+    "women",
+    "club"
+   ],
+   "roots": "Reggaeton 加上網路美學、低傳真電子與俱樂部實驗。名稱由 Tomasa del Real 與阿根廷的 Ms Nina 以 hashtag 推廣。",
+   "club": "Arca 的《KiCk》系列、Rosalía《Motomami》都和這個場景對話；製作人 Dinamarca、El Licenciado、Paul Marmota 串起拉美與西班牙的地下 club。",
+   "voices": [
+    {
+     "name": "Tomasa del Real",
+     "tag": "women",
+     "note": "智利伊基克出身，被 Rolling Stone 稱為 reggaeton 數位地下場景的女王；她拒絕被貼上「女性主義 reggaeton」標籤，但場景本身由女性與酷兒主導。"
+    },
+    {
+     "name": "Ms Nina、Bad Gyal、La Goony Chonga、Isabella Lovestory",
+     "tag": "women",
+     "note": "以女性視角重寫 perreo 的性與慾望。"
+    }
+   ],
+   "resistance": "把原本男性主導的 reggaeton 改造成女性與酷兒的安全空間；歌詞挪用、翻轉性別刻板印象，延續 Ivy Queen 的身體自主。",
+   "sources": [
+    {
+     "t": "Wikipedia：Neoperreo",
+     "u": "https://en.wikipedia.org/wiki/Neoperreo"
+    },
+    {
+     "t": "Crack Magazine：Tomasa del Real 的 neoperreo 遊樂場",
+     "u": "https://crackmagazine.net/article/long-reads/tomasa-del-real-neoperreo-playground/"
+    }
+   ]
+  },
+  {
+   "id": "brega-funk",
+   "name": "Brega funk",
+   "zh": "布雷加放克",
+   "country": "巴西",
+   "countryEn": "Brazil",
+   "place": "東北部伯南布哥州（累西腓一帶）",
+   "lat": -8.05,
+   "lon": -34.88,
+   "year": 2011,
+   "era": "2010 年代",
+   "tags": [
+    "women",
+    "club"
+   ],
+   "roots": "東北部的 brega 情歌加上 funk carioca 的鼓型，由當地 MC 與舞者推動。",
+   "club": "2018 年 MC Loma e as Gêmeas Lacração 的〈Envolvimento〉衝上 Spotify 全球 Viral 榜第一，成為當年嘉年華神曲。",
+   "voices": [
+    {
+     "name": "MC Loma e as Gêmeas Lacração",
+     "tag": "women",
+     "note": "伯南布哥的少女組合，自拍 MV 爆紅，Anitta 等巨星翻唱。"
+    }
+   ],
+   "resistance": "被視為「次等」的東北部與郊區文化，透過網路直接繞過南部主流產業。",
+   "sources": [
+    {
+     "t": "Wikipedia：Envolvimento",
+     "u": "https://en.wikipedia.org/wiki/Envolvimento"
+    }
+   ]
+  },
+  {
+   "id": "bouyon",
+   "name": "Bouyon",
+   "zh": "布雍",
+   "country": "多米尼克",
+   "countryEn": "Dominica",
+   "place": "多米尼克（加勒比海小安地列斯群島）",
+   "lat": 15.3,
+   "lon": -61.38,
+   "year": 1988,
+   "era": "1980 年代末；WCK 樂團開創，2020 年代再度席捲加勒比與法語歐洲",
+   "tags": [
+    "women",
+    "club"
+   ],
+   "roots": "名字來自克里奧語的一道燉湯（源自法文 bouillon），就像這道湯一樣把多米尼克的克里奧文化燉在一起：jing ping、cadence-lypso、bèlè、quadrille、mazurka、zouk。WCK（Windward Caribbean Kulture）的 Cornell \"Fingaz\" Philip 和團員少年時把傳統樂器換成鼓機、貝斯和鍵盤。",
+   "club": "Bouyon 歌手現在巡演加勒比、美國和法語歐洲；2025 年 Miimii KDS 的熱門曲〈Sé Miimii〉用的還是 WCK 1980 年代〈Balance Batty〉的節奏。在瓜地洛普發展成更硬的 Gwada-bouyon。",
+   "voices": [
+    {
+     "name": "Carlyn XP",
+     "tag": "women",
+     "note": "現任的「Bouyon 女王」，支持露骨歌詞，也呼籲給女性更多彼此連結、一起成長的機會。"
+    }
+   ],
+   "resistance": "",
+   "sources": [
+    {
+     "t": "Wikipedia：Bouyon music",
+     "u": "https://en.wikipedia.org/wiki/Bouyon_music"
+    },
+    {
+     "t": "The FADER：Bouyon 席捲世界",
+     "u": "https://thefader.com/2026/12/07/bouyon-infectious-dominica-genre-wck-band-asa-bantan"
+    }
+   ]
+  },
+  {
+   "id": "kuduro",
+   "name": "Kuduro",
+   "zh": "庫杜羅",
+   "country": "安哥拉",
+   "countryEn": "Angola",
+   "place": "盧安達的 musseques（非正式街區）",
+   "lat": -8.84,
+   "lon": 13.23,
+   "year": 1989,
+   "era": "1980 年代末，內戰期間",
+   "tags": [
+    "queer",
+    "resist",
+    "club"
+   ],
+   "roots": "製作人把非洲打擊樂取樣混進加勒比的 zouk béton、soca，以及歐洲的 house 和 techno，最早被叫做 batida。自稱創始人的 Tony Amado 說，舞步靈感來自 1989 年電影《Kickboxer》裡的尚克勞德范達美。",
+   "club": "葡萄牙與安哥拉組成的 Buraka Som Sistema（名字取自里斯本郊區 Buraca）用〈Yah!〉把 kuduro 帶到國際；Love Kuduro 音樂節在盧安達、巴黎、柏林、紐約舉辦。它的根本身就是加勒比節奏回流非洲，再經葡萄牙移民流向歐洲。",
+   "voices": [
+    {
+     "name": "Titica",
+     "tag": "queer",
+     "note": "1987 年生於盧安達的跨性別女性 kuduro 歌手與舞者，藝名意思是「沒用的東西」，把罵她的話收回來當名字；BBC 稱她是 kuduro 的「新面孔」，2013 年擔任 UNAIDS 親善大使。她說：「我因為做自己被打、被丟石頭。」"
+    }
+   ],
+   "resistance": "歌詞寫內戰與 musseques 的艱難生活，是許多人撐過去的方式。Titica 擁抱女性氣質與低音文化，被許多人視為對安哥拉壓抑同性戀與酷兒的法律的反抗。",
+   "sources": [
+    {
+     "t": "Wikipedia：Kuduro",
+     "u": "https://en.wikipedia.org/wiki/Kuduro"
+    },
+    {
+     "t": "Wikipedia：Titica",
+     "u": "https://en.wikipedia.org/wiki/Titica"
+    }
+   ]
+  },
+  {
+   "id": "batida",
+   "name": "Batida（Lisbon ghetto sound）",
+   "zh": "里斯本 batida",
+   "country": "葡萄牙",
+   "countryEn": "Portugal",
+   "place": "里斯本郊區的國宅社區（如北緣的 Quinta do Mocho）",
+   "lat": 38.79,
+   "lon": -9.11,
+   "year": 2011,
+   "era": "源自郊區街區派對；2011 年 Príncipe Discos 發行 DJ Marfox 首張個人作品《Eu Sei Quem Sou》",
+   "tags": [
+    "women",
+    "resist",
+    "club"
+   ],
+   "roots": "Batida 就是「節拍」，約 140 BPM，像是安哥拉 kuduro 的純器樂版，再混進 kizomba、funaná、tarraxinha 與 house、techno。製作人大多是來自安哥拉、維德角、聖多美普林西比的第一、二代移民。DJ Marfox 說 batida 是「車禍時你的心跳」。",
+   "club": "Príncipe Discos 每月在 Musicbox 辦 Noite Príncipe，讓原本只在街區派對放歌的 DJ 用上俱樂部音響；這批作品被全球前衛 club 圈視為最令人興奮的聲音之一。",
+   "voices": [
+    {
+     "name": "Nídia（Nidia Minaj）",
+     "tag": "women",
+     "note": "Príncipe Discos 的製作人，在幾乎全是男性的 batida 場景中發行自己的作品。"
+    }
+   ],
+   "resistance": "被稱為里斯本的「ghetto sound」：殖民帝國前首都邊緣的非洲移民後代，用自己的節奏回到城市中心的舞池。",
+   "sources": [
+    {
+     "t": "Bandcamp Daily：Príncipe 與里斯本新聲音",
+     "u": "https://daily.bandcamp.com/label-profile/principe-records-feature"
+    },
+    {
+     "t": "Wikipedia：DJ Marfox",
+     "u": "https://en.wikipedia.org/wiki/DJ_Marfox"
+    }
+   ]
+  },
+  {
+   "id": "gqom",
+   "name": "Gqom",
+   "zh": "Gqom",
+   "country": "南非",
+   "countryEn": "South Africa",
+   "place": "德班（夸祖魯—納塔爾省）的城鎮",
+   "lat": -29.86,
+   "lon": 31.03,
+   "year": 2012,
+   "era": "2010 年代初；2010 年代中走向倫敦與拉哥斯",
+   "tags": [
+    "queer",
+    "women",
+    "club"
+   ],
+   "roots": "德班的 kwaito、isicathamiya、mbube 合唱傳統，加上 house、techno 和 broken beat。先驅包括 Naked Boyz、Rudeboyz、Griffit Vigo、DJ Lag、Distruction Boyz。",
+   "club": "義大利人 Nane Kolè 的 Gqom Oh! 唱片把先驅們帶到歐洲；DJ Lag 參與碧昂絲《The Lion King: The Gift》，gqom 也出現在 Kendrick Lamar《Black Panther》原聲帶與 BTS〈Idol〉。2021 年南非音樂獎設立 gqom 獎項。",
+   "voices": [
+    {
+     "name": "Babes Wodumo、Busiswa、Moonchild Sanelly",
+     "tag": "women",
+     "note": "把 gqom 帶進主流的女歌手；Babes Wodumo 曾獲 BET 獎提名。"
+    },
+    {
+     "name": "FAKA",
+     "tag": "queer",
+     "note": "約翰尼斯堡的黑人酷兒表演雙人組 Fela Gucci 與 Desire Marea，把作品稱為「gqom 福音式的哀歌」，以黑人酷兒身體為核心。"
+    }
+   ],
+   "resistance": "",
+   "sources": [
+    {
+     "t": "Wikipedia：Gqom",
+     "u": "https://en.wikipedia.org/wiki/Gqom"
+    },
+    {
+     "t": "OkayAfrica：FAKA",
+     "u": "https://www.okayafrica.com/south-african-performance-artists-faka-on-their-gqom-gospel-lamentation-for-dick/142772"
+    }
+   ]
+  }
+ ]
 }
