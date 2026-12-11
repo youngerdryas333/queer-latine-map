@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>酷兒拉丁搖地圖</title>
+<meta name="claude:search" content="nectar 風格的互動網站：可旋轉的地球標出拉丁美洲與黑色大西洋各種舞曲的發源地，例如 cumbia、reggaeton、baile funk、tango、kuduro、gqom、bouyon。點光點進入每種風格的獨立頁面，看歷史文化根源、全球俱樂部連結、酷兒與女性音樂人、反抗父權的故事，以及 YouTube、Instagram 等媒體小格。開頭有一段談「拉丁」「Hispanic」「Latinx」「Abya Yala」等命名的盲點。附講座模式，可全螢幕用方向鍵依序播放。洞穴夜色、潟湖青綠玻璃地球、蜂蜜光球與粉紅蜜滴的夢幻派對風格。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,600..900,0..100,0..1&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a club-night talk, warm, tender and political, in nectar's world
+   IDEA nectar's dusk cave: the globe is a glass bubble of lagoon water, genres are honey-lit orbs, the chosen one a falling nectar drop, routes are pearl strings
+   PICTURE map view: a large draggable night globe; genre page: a small globe turned to that place beside the title, then a grid of media tiles
+   COLOUR cave plum-black ground with a pink glow, lagoon teal, honey amber, nectar pink, coral for resistance
+   TYPE Fraunces soft and wonky for genre names (echoing the nectar wordmark), Noto Sans TC for Chinese
+   LAYOUT map: title band, full-width globe, year index, data help. page: back bar, title beside mini globe, text beside voices, media grid, routes. talk mode: same page, bigger, no chrome */
+:root{color-scheme:dark;--bg:#140c17;--bg2:rgba(255,232,244,.06);--ink:#fbf1f4;--mute:#cdb9c6;--line:rgba(255,190,220,.18);--q:#ff8fc4;--w:#ffc65c;--r:#fa792e;--c:#5fe0c8;--fr:"Fraunces",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.6 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip;background:radial-gradient(1100px 700px at 35% 30%,#3b1d34 0%,#1d1120 45%,#140c17 80%) fixed}
+a{color:var(--c)}
+button{font:inherit;color:inherit}
+[hidden]{display:none!important}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.wrap{max-width:1320px;margin:0 auto}
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:end;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:12px;margin-bottom:14px;color:var(--mute);font-size:14px}
+.logo img{height:clamp(34px,4vw,48px);width:auto}
+h1{font:900 clamp(30px,4.4vw,50px)/1.08 "Noto Sans TC",sans-serif;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h1 span{display:block;font:500 clamp(15px,1.6vw,19px)/1.5 "Noto Sans TC",sans-serif;color:var(--mute);margin-top:10px;letter-spacing:0;max-width:46em}
+.stats{display:flex;gap:28px;flex-wrap:wrap;align-items:end}
+@media(max-width:600px){.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.stats small{line-height:1.3;display:block;margin-top:4px}}
+.stats b{display:block;font:900 clamp(30px,3.4vw,44px)/1 var(--fr);font-variation-settings:"SOFT" 100,"WONK" 1;color:var(--w);text-shadow:0 0 18px rgba(255,198,92,.45)}
+.stats small{font-size:13px;color:var(--mute)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:8px 16px;min-height:40px;cursor:pointer;font-size:15px;display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.chip:hover{border-color:var(--q)}
+.chip[aria-pressed=true]{background:#ffe3ef;color:#2b1d2c;border-color:#ffe3ef}
+.chip.talk{background:var(--q);color:#2b1d2c;border-color:var(--q);font-weight:700}
+.chip:focus-visible,.btn:focus-visible,.row:focus-visible,.tile:focus-visible{outline:2px solid var(--w);outline-offset:2px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none;box-shadow:0 0 8px currentColor}
+.d-queer{background:var(--q);color:var(--q)}.d-women{background:var(--w);color:var(--w)}.d-resist{background:var(--r);color:var(--r)}.d-club{background:var(--c);color:var(--c)}
+.fig{position:relative;height:clamp(420px,72vh,780px);border-radius:28px;overflow:hidden;background:radial-gradient(circle at 50% 60%,rgba(255,143,196,.16),transparent 60%),linear-gradient(#1a0f1c,#0f0a12);border:1px solid var(--line)}
+@media(max-width:600px){.fig{height:min(112vw,500px)}}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}
+.fig>svg:active{cursor:grabbing}
+.zoom{position:absolute;right:12px;top:12px;display:flex;flex-direction:column;gap:6px}
+.btn{min-width:44px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:rgba(30,18,32,.75);backdrop-filter:blur(6px);cursor:pointer;font-size:15px;padding:0 14px;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.btn:hover{border-color:var(--q)}
+.hint{position:absolute;left:16px;bottom:12px;font-size:13px;color:var(--mute);pointer-events:none}
+.tip{position:absolute;pointer-events:none;background:rgba(30,18,32,.92);border:1px solid var(--line);border-radius:14px;padding:8px 12px;font-size:14px;max-width:240px;transform:translate(-50%,calc(-100% - 26px))}
+.tip b{font:800 17px var(--fr);display:block;color:#ffe3ef}
+.load{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute)}
+.time{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:12px}
+.time label{font-size:15px;color:var(--mute)}
+.time output{font:900 22px var(--fr);font-variation-settings:"SOFT" 100,"WONK" 1;color:var(--w);white-space:nowrap;min-width:5ch}
+input[type=range]{flex:1 1 200px;accent-color:var(--q);height:44px}
+h2.sec{font:900 clamp(24px,3vw,34px)/1.1 "Noto Sans TC",sans-serif;margin:0 0 14px}
+.list{display:grid;gap:2px}
+.row{display:grid;grid-template-columns:4.5em minmax(0,1.3fr) minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 14px;border-radius:16px;text-decoration:none;color:var(--ink)}
+.row:hover{background:var(--bg2)}
+.row.dim{opacity:.35}
+.row .y{font:900 18px var(--fr);font-variation-settings:"SOFT" 100,"WONK" 1;color:var(--w);white-space:nowrap}
+.row .n{font-weight:700}
+.row .p{color:var(--mute);font-size:14px}
+.row .ds{display:flex;gap:5px}
+@media(max-width:600px){.row{grid-template-columns:4em minmax(0,1fr) auto}.row .p{display:none}}
+.two{display:grid;gap:24px}
+@media(min-width:900px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}}
+pre{background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:16px;padding:14px;overflow-x:auto;font-size:13px;line-height:1.5;margin:8px 0 0}
+footer{color:var(--mute);font-size:13px}
+.where{font-size:15px;color:var(--mute);margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+.tag{font-size:13px;padding:3px 10px;border-radius:999px;color:#2b1d2c;font-weight:700}
+.t-queer{background:var(--q)}.t-women{background:var(--w)}.t-resist{background:var(--r)}.t-club{background:var(--c)}
+.pbar{position:sticky;top:0;z-index:5;background:rgba(20,12,23,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px max(4vw,16px);display:flex;gap:8px;align-items:center;justify-content:space-between}
+.pbar .mid{font-size:14px;color:var(--mute);text-align:center;flex:1}
+.hero{display:grid;gap:24px;align-items:center}
+@media(min-width:800px){.hero{grid-template-columns:minmax(0,1.3fr) minmax(260px,.9fr)}}
+.hero h2{font:900 clamp(40px,6vw,76px)/1 var(--fr);font-variation-settings:"SOFT" 100,"WONK" 1;margin:8px 0 6px;letter-spacing:-.01em;color:#ffe3ef;overflow-wrap:anywhere;text-shadow:0 0 30px rgba(255,143,196,.35)}
+.hero .zh{font-weight:900;font-size:clamp(18px,2vw,22px);margin:0}
+.era{margin:14px 0 0;padding:12px 16px;border-radius:16px;background:rgba(255,198,92,.10);border:1px solid rgba(255,198,92,.25);font-size:16px;max-width:40em}
+.mini{aspect-ratio:1;max-width:360px;width:100%;justify-self:center}
+@media(max-width:799px){.mini{max-width:240px}}
+.mini svg{width:100%;height:100%;display:block}
+.glass{background:linear-gradient(160deg,rgba(255,214,234,.10),rgba(255,214,234,.03));border:1px solid var(--line);border-radius:24px;padding:20px 22px;box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
+.cols{display:grid;gap:20px}
+@media(min-width:900px){.cols{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}}
+.glass h3{font-size:16px;margin:0 0 6px;color:var(--q)}
+.glass p{margin:0}
+.stackg{display:grid;gap:16px;align-content:start}
+.voice{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.voice li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px}
+.voice .dot{margin-top:9px}
+.voice b{display:block;font-size:17px}
+.media{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.tile{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:rgba(0,0,0,.25);display:flex;flex-direction:column;text-decoration:none;color:var(--ink)}
+.tile:hover{border-color:var(--c)}
+.tile .frame{position:relative;aspect-ratio:16/9;background:radial-gradient(circle at 30% 30%,rgba(95,224,200,.25),transparent 60%),radial-gradient(circle at 75% 70%,rgba(255,143,196,.25),transparent 55%),#1b1020;display:grid;place-items:center}
+.tile.tall .frame{aspect-ratio:4/5}
+.tile.audio .frame{aspect-ratio:auto;height:152px}
+.tile iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.tile .plat{font:900 28px var(--fr);font-variation-settings:"SOFT" 100,"WONK" 1;color:#ffe3ef}
+.tile .cap{padding:12px 14px;display:grid;gap:2px}
+.tile .cap b{font-size:15px}
+.tile .cap small{color:var(--mute);font-size:13px}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{border:1px solid var(--line);background:rgba(95,224,200,.06);border-radius:14px;padding:8px 12px;font-size:15px;text-decoration:none;color:var(--ink)}
+.links a:hover{border-color:var(--c)}
+.src{font-size:14px;padding-left:18px;margin:0}
+.note{font-size:13px;color:var(--mute);margin:8px 0 0}
+body.talk .pbar .mid{font-size:16px;color:var(--ink)}
+body.talk .hero h2{font-size:clamp(56px,8vw,110px)}
+body.talk .glass p,body.talk .voice{font-size:19px}
+body.talk .meta-only{display:none}
+.ncards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:18px}
+.lead{font-size:clamp(16px,1.6vw,19px);max-width:46em;margin:0;color:var(--ink)}
+body.talk .lead{font-size:22px}
+svg text{paint-order:stroke;stroke:#140c17;stroke-width:4px;stroke-linejoin:round}
+.flow{fill:none;stroke-width:3;stroke-linecap:round;stroke-dasharray:0 8;animation:run 2.4s linear infinite}
+@keyframes run{to{stroke-dashoffset:-16}}
+@media(prefers-reduced-motion:reduce){.flow{animation:none}}
+</style>
+</head>
+<body>
+<div id="vMap">
+<header class="band top"><div class="wrap">
+  <div><div class="logo"><img src="nectar-logo.png" alt="nectar"><span>× 拉丁美洲與黑色大西洋舞曲</span></div>
+  <h1>酷兒拉丁搖：拉丁美洲舞曲起源地圖<span>從殖民、遷徙與禁令，到全球俱樂部的低音；也沿著黑色大西洋，連到非洲與加勒比的姊妹節奏。點光點進入每一種節奏的頁面。</span></h1></div>
+  <div class="stats" id="stats"></div>
+</div></header>
+<main>
+<section class="band" id="namingSec" hidden><div class="wrap" id="namingBox"></div></section>
+<section class="band"><div class="wrap">
+  <div class="bar">
+    <div class="ctrl" id="filters" role="group" aria-label="主題篩選"></div>
+    <a class="chip talk" href="#talk-1" id="talkBtn">講座模式</a>
+  </div>
+  <div class="fig" id="fig">
+    <div class="load" id="load">地圖載入中…</div>
+    <svg id="globe" role="img" aria-label="可拖曳旋轉的地球，標示音樂風格發源地"></svg>
+    <div class="tip" id="tip" hidden></div>
+    <div class="zoom">
+      <button class="btn" id="zin" aria-label="放大">＋</button>
+      <button class="btn" id="zout" aria-label="縮小">－</button>
+      <button class="btn" id="home">拉美</button>
+      <button class="btn" id="africa">非洲</button>
+    </div>
+    <div class="hint">點光點進入頁面・拖曳旋轉・滾輪或雙指縮放</div>
+  </div>
+  <div class="time">
+    <label for="yr">顯示在這一年以前成形的風格</label>
+    <output id="yrv">2025</output>
+    <input type="range" id="yr" min="1800" max="2025" step="1" value="2025">
+    <button class="btn" id="play">播放年代</button>
+  </div>
+</div></section>
+<section class="band"><div class="wrap">
+  <h2 class="sec">依年代排序的所有風格</h2>
+  <div class="list" id="list"></div>
+  <p class="note">年代為大致成形或首次錄音的時間，只用來排序；詳細說法和爭議寫在每一頁裡。</p>
+</div></section>
+<section class="band"><div class="wrap two">
+  <div>
+    <h2 class="sec">加入你的資料</h2>
+    <p>所有內容都在 <code>genres.json</code>。每種風格一筆，在 <code>media</code> 裡放 YouTube、Instagram、Spotify、SoundCloud 或任何網址，頁面就會排成小格。<code>talk</code> 是講座模式的播放順序，寫風格的 id 就好。</p>
+    <p>標籤：<span class="tag t-queer">queer</span> <span class="tag t-women">women</span> <span class="tag t-resist">resist</span> <span class="tag t-club">club</span></p>
+    <p class="note" id="modeNote"></p>
+  </div>
+  <div><button class="btn" id="copy">複製樣板</button><pre id="tpl"></pre></div>
+</div></section>
+</main>
+<footer class="band"><div class="wrap">視覺取自 nectar 瓊漿玉液。底圖：Natural Earth（world-atlas 110m）。</div></footer>
+</div>
+
+<div id="vPage" hidden>
+  <nav class="pbar">
+    <a class="btn" id="back" href="#map">← 地圖</a>
+    <span class="mid" id="pmid"></span>
+    <span style="display:flex;gap:6px"><a class="btn" id="prev" aria-label="上一個">←</a><a class="btn" id="next" aria-label="下一個">→</a></span>
+  </nav>
+  <article id="page"></article>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.8.5/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+{
+const TAGS={queer:"酷兒場景",women:"女性音樂人",resist:"反抗與禁令",club:"全球 club 影響"};
+const HOME=[72,-2],AFR=[-12,8],esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const $=id=>document.getElementById(id);
+const EMBED=(()=>{try{return window.self===window.top}catch(e){return false}})();
+const TEMPLATE={id:"my-genre",name:"Genre name",zh:"中文名稱",country:"國家",countryEn:"Colombia",place:"城市／街區",lat:4.71,lon:-74.07,year:2020,era:"年代描述",tags:["queer","women","resist","club"],roots:"歷史與文化根源",club:"與全球 club scene 的連結",voices:[{name:"音樂人名字",tag:"women",note:"說明"}],resistance:"反抗父權／體制的部分",media:[{type:"youtube",url:"https://www.youtube.com/watch?v=影片ID",title:"影片標題",note:"一句說明"},{type:"instagram",url:"https://www.instagram.com/p/貼文ID/",title:"貼文"},{type:"spotify",url:"https://open.spotify.com/track/歌曲ID",title:"歌曲"}],sources:[{t:"來源標題",u:"https://..."}]};
+$("tpl").textContent=JSON.stringify(TEMPLATE,null,2);
+$("modeNote").textContent=EMBED?"現在是獨立網站模式：影片和貼文會直接在小格裡播放。":"現在是 Claude 頁面預覽：影片與貼文顯示成連結卡，點了會開新分頁。放上獨立網站後會直接在小格裡播放。";
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("tpl").textContent);$("copy").textContent="已複製"}catch(e){$("copy").textContent="請手動選取複製"}setTimeout(()=>$("copy").textContent="複製樣板",1800)};
+
+let INTRO=null,SEQ=[],G=[],F=[],A=[],TALK=[],byId={},world,filt="all",maxY=2025,rot=[...HOME],zoom=1.7,hover=null,ORDER=[];
+const proj=d3.geoOrthographic().clipAngle(90).precision(.6),path=d3.geoPath(proj),grat=d3.geoGraticule10();
+const pass=g=>g.year<=maxY&&(filt==="all"||g.tags.includes(filt));
+const pos=id=>{const o=byId[id];return o?[o.lon,o.lat]:null};
+const DEFS=`<defs><radialGradient id="sea" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#2f7f86"/><stop offset=".45" stop-color="#174a57"/><stop offset="1" stop-color="#0b1d27"/></radialGradient><radialGradient id="halo"><stop offset=".86" stop-color="#5fe0c8" stop-opacity=".28"/><stop offset="1" stop-color="#5fe0c8" stop-opacity="0"/></radialGradient><radialGradient id="orb" cx="35%" cy="35%"><stop offset="0" stop-color="#fff6d6"/><stop offset=".45" stop-color="#ffc65c"/><stop offset="1" stop-color="#e8a53a"/></radialGradient><radialGradient id="drop" cx="35%" cy="65%"><stop offset="0" stop-color="#ffe6f1"/><stop offset=".5" stop-color="#ff8fc4"/><stop offset="1" stop-color="#e0527f"/></radialGradient><radialGradient id="glow"><stop offset="0" stop-color="#ffc65c" stop-opacity=".55"/><stop offset="1" stop-color="#ffc65c" stop-opacity="0"/></radialGradient><radialGradient id="pglow"><stop offset="0" stop-color="#ff8fc4" stop-opacity=".6"/><stop offset="1" stop-color="#ff8fc4" stop-opacity="0"/></radialGradient></defs>`;
+const drop=(x,y)=>`<circle cx="${x}" cy="${y}" r="30" fill="url(#pglow)"/><path d="M${x},${y-24}C${x+3},${y-15} ${x+10},${y-8} ${x+10},${y}A10,10 0 1 1 ${x-10},${y}C${x-10},${y-8} ${x-3},${y-15} ${x},${y-24}Z" fill="url(#drop)" stroke="#fff" stroke-opacity=".7"/><circle cx="${x-3.5}" cy="${y-2}" r="2.4" fill="#fff" opacity=".85"/>`;
+const orb=(x,y)=>`<circle cx="${x}" cy="${y}" r="17" fill="url(#glow)"/><circle cx="${x}" cy="${y}" r="7" fill="url(#orb)" stroke="#fff6d6" stroke-opacity=".6"/><circle cx="${x-2.2}" cy="${y-2.2}" r="1.6" fill="#fff"/>`;
+
+function globeSVG(W,H,o){
+  proj.translate([W/2,H/2]).scale(Math.min(W,H)/2*.92*o.zoom).rotate(o.rot);
+  const R=proj.scale(),[cx,cy]=proj.translate(),center=proj.invert([W/2,H/2]),vis=p=>d3.geoDistance(p,center)<Math.PI/2-.02;
+  const hot=new Set(G.filter(o.pass).map(g=>g.countryEn)),selC=o.sel&&byId[o.sel].countryEn;
+  let s=DEFS+`<circle cx="${cx}" cy="${cy}" r="${R*1.08}" fill="url(#halo)"/><path d="${path({type:"Sphere"})}" fill="url(#sea)" stroke="#9ff0e0" stroke-opacity=".5" stroke-width="1.2"/><path d="${path(grat)}" fill="none" stroke="#fff" stroke-opacity=".06"/>`;
+  s+=world.features.map(f=>{const n=f.properties.name;return `<path d="${path(f)||""}" fill="${n===selC?"#c47a9a":hot.has(n)?"#8a5a72":"#4a3442"}" stroke="#1b1119" stroke-width=".6"/>`}).join("");
+  const fl=F.filter(f=>{const a=byId[f.from],b=byId[f.to];return(!a.year||o.pass(a))&&(!b.year||o.pass(b))&&(!o.only||f.from===o.sel||f.to===o.sel)});
+  s+=fl.map(f=>{const on=o.sel&&(f.from===o.sel||f.to===o.sel),d=path({type:"LineString",coordinates:[pos(f.from),pos(f.to)]});return d?`<path class="flow" d="${d}" stroke="${on?"#ffe3ef":"#f4ead8"}" stroke-opacity="${on?1:.55}"/>`:""}).join("");
+  if(!o.only)s+=A.filter(a=>vis([a.lon,a.lat])).map(a=>{const[x,y]=proj([a.lon,a.lat]);return `<rect x="${x-4}" y="${y-4}" width="8" height="8" fill="none" stroke="#9ff0e0" stroke-width="1.5" transform="rotate(45 ${x} ${y})"/><text x="${x+9}" y="${y+4}" font-size="13" fill="#bfeee4">${esc(a.zh)}</text>`}).join("");
+  const pins=G.filter(g=>g.year<=maxY&&vis([g.lon,g.lat])&&(!o.only||g.id===o.sel));
+  s+=pins.map(g=>{const[x,y]=proj([g.lon,g.lat]),on=g.id===o.sel||g.id===o.hover;return `<g class="pin" data-id="${esc(g.id)}" style="cursor:pointer" opacity="${o.pass(g)?1:.25}">${on?drop(x,y):orb(x,y)}<circle cx="${x}" cy="${y}" r="22" fill="transparent"/></g>`}).join("");
+  s+=`<ellipse cx="${cx-R*.32}" cy="${cy-R*.52}" rx="${R*.34}" ry="${R*.12}" transform="rotate(-28 ${cx-R*.32} ${cy-R*.52})" fill="#fff" opacity=".07" pointer-events="none"/>`;
+  return s;
+}
+const svg=d3.select("#globe");
+function draw(){const el=svg.node(),W=el.clientWidth,H=el.clientHeight;if(!W||!world)return;el.innerHTML=globeSVG(W,H,{rot,zoom,pass,hover})}
+const ro=new ResizeObserver(draw);ro.observe($("fig"));
+
+function tip(id,x,y){const t=$("tip");if(!id){t.hidden=true;return}const g=byId[id];t.innerHTML=`<b>${esc(g.name.split("（")[0])}</b>${esc(g.zh)}・${esc(g.country)}<br><small>點擊進入</small>`;t.style.left=x+"px";t.style.top=y+"px";t.hidden=false}
+let down=null;
+const pinAt=(x,y)=>{const el=document.elementFromPoint(x,y);return el&&el.closest?el.closest(".pin"):null};
+svg.node().addEventListener("pointerdown",e=>{down={x:e.clientX,y:e.clientY,pin:pinAt(e.clientX,e.clientY)}},true);
+addEventListener("pointerup",e=>{if(!down)return;const m=Math.hypot(e.clientX-down.x,e.clientY-down.y),p=down.pin;down=null;if(p&&m<10)location.hash=p.dataset.id},true);
+svg.on("mousemove",e=>{const p=e.target.closest(".pin"),id=p?p.dataset.id:null;if(id){proj.rotate(rot);const g=byId[id],[x,y]=proj([g.lon,g.lat]);tip(id,x,y)}else tip(null);if(id!==hover){hover=id;draw()}});
+svg.on("mouseleave",()=>{tip(null);if(hover){hover=null;draw()}});
+let last=null;
+const zb=d3.zoom().scaleExtent([.9,7]).clickDistance(10).tapDistance(10).on("start",()=>last=null).on("zoom",e=>{
+  const t=e.transform;if(last&&t.k===last.k){const s=.32/zoom;rot=[rot[0]+(t.x-last.x)*s,Math.max(-80,Math.min(80,rot[1]-(t.y-last.y)*s))]}
+  zoom=t.k;last={k:t.k,x:t.x,y:t.y};draw()});
+svg.call(zb).on("dblclick.zoom",null);svg.call(zb.scaleTo,zoom);
+const spin=(to,k)=>{svg.transition().duration(300).call(zb.scaleTo,k);const it=d3.interpolate(rot,to);d3.transition().duration(800).tween("h",()=>t=>{rot=it(t);draw()})};
+$("zin").onclick=()=>svg.transition().duration(300).call(zb.scaleBy,1.5);
+$("zout").onclick=()=>svg.transition().duration(300).call(zb.scaleBy,1/1.5);
+$("home").onclick=()=>spin([...HOME],1.7);$("africa").onclick=()=>spin([...AFR],1.3);
+const yr=$("yr");yr.oninput=()=>{maxY=+yr.value;$("yrv").textContent=maxY;list();draw()};
+let timer=null;
+$("play").onclick=()=>{if(timer){clearInterval(timer);timer=null;$("play").textContent="播放年代";return}
+  let y=1800;$("play").textContent="停止";timer=setInterval(()=>{y+=5;if(y>=2025){y=2025;clearInterval(timer);timer=null;$("play").textContent="播放年代"}yr.value=y;yr.oninput()},120)};
+
+function list(){
+  $("list").innerHTML=ORDER.map(g=>`<a class="row${pass(g)?"":" dim"}" href="#${esc(g.id)}"><span class="y">${esc(g.year)}</span><span class="n">${esc(g.name)}<br><small style="font-weight:400;color:var(--mute)">${esc(g.zh)}</small></span><span class="p">${esc(g.country)}・${esc(g.place.split("（")[0])}</span><span class="ds">${g.tags.map(t=>`<span class="dot d-${esc(t)}" title="${esc(TAGS[t]||t)}"></span>`).join("")}</span></a>`).join("");
+}
+function filters(){
+  const opts=[["all","全部",""],...Object.entries(TAGS).map(([k,v])=>[k,v,k])];
+  $("filters").innerHTML=opts.map(([k,v,d])=>`<button class="chip" data-f="${k}" aria-pressed="${filt===k}">${d?`<span class="dot d-${d}"></span>`:""}${v}</button>`).join("");
+}
+document.addEventListener("click",e=>{const f=e.target.closest("[data-f]");if(f){filt=f.dataset.f;filters();list();draw()}});
+
+const ytId=u=>{const m=String(u).match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/);return m?m[1]:null};
+const igPath=u=>{const m=String(u).match(/instagram\.com\/(p|reel|tv)\/([\w-]+)/);return m?`${m[1]}/${m[2]}`:null};
+const spPath=u=>{const m=String(u).match(/open\.spotify\.com\/(track|album|playlist|episode|artist)\/(\w+)/);return m?`${m[1]}/${m[2]}`:null};
+const PLAT={youtube:"YouTube",instagram:"Instagram",spotify:"Spotify",soundcloud:"SoundCloud",bandcamp:"Bandcamp",link:"連結",search:"YouTube 搜尋"};
+function embedSrc(m){const u=m.url||"";
+  if(m.type==="youtube"&&ytId(u))return `https://www.youtube-nocookie.com/embed/${ytId(u)}`;
+  if(m.type==="instagram"&&igPath(u))return `https://www.instagram.com/${igPath(u)}/embed`;
+  if(m.type==="spotify"&&spPath(u))return `https://open.spotify.com/embed/${spPath(u)}`;
+  if(m.type==="soundcloud"&&/^https:\/\/soundcloud\.com\//.test(u))return `https://w.soundcloud.com/player/?url=${encodeURIComponent(u)}&color=%23ff8fc4`;
+  return null}
+function tile(m){
+  const type=m.type||"link",url=/^https?:/.test(m.url||"")?m.url:"#",src=EMBED?embedSrc(m):null,lab=PLAT[type]||"連結";
+  const cap=`<div class="cap"><b>${esc(m.title||lab)}</b>${m.note?`<small>${esc(m.note)}</small>`:""}<small>${esc(lab)}${src?"":"・開新分頁 ↗"}</small></div>`;
+  const cls=type==="instagram"?" tall":(type==="spotify"||type==="soundcloud")?" audio":"";
+  if(src)return `<div class="tile${cls}"><div class="frame"><iframe src="${esc(src)}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(m.title||lab)}"></iframe></div>${cap}</div>`;
+  return `<a class="tile" href="${esc(url)}" target="_blank" rel="noopener"><div class="frame"><span class="plat">${esc(lab)}</span></div>${cap}</a>`;
+}
+
+function introHTML(big){const n=INTRO;return `${big?`<p class="where">開場</p>`:""}<h2 class="${big?"":"sec"}" ${big?'style="font-family:Noto Sans TC,sans-serif;font-variation-settings:normal;font-size:clamp(32px,4.6vw,60px);line-height:1.15"':""}>${esc(n.title)}</h2><p class="lead">${esc(n.lead)}</p>
+  <div class="ncards">${(n.cards||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p></div>`).join("")}</div>
+  <p class="note meta-only">資料來源：${(n.sources||[]).map(s=>`<a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join("、")}</p>`}
+let talkIdx=-1;
+function page(id){
+  const g=byId[id],seq=talkIdx>=0?TALK:SEQ,k=seq.indexOf(id),pv=seq[k-1],nx=seq[k+1];
+  const href=x=>talkIdx>=0?`#talk-${seq.indexOf(x)+1}`:`#${x}`;
+  $("prev").href=pv?href(pv):"#map";$("prev").style.visibility=pv?"visible":"hidden";
+  $("next").href=nx?href(nx):"#map";$("next").style.visibility=nx?"visible":"hidden";
+  $("pmid").textContent=talkIdx>=0?`講座模式 ${k+1} / ${seq.length}・← → 切換・Esc 離開`:`${k+1} / ${seq.length}・← → 切換`;
+  if(id==="naming"){$("page").innerHTML=`<section class="band"><div class="wrap">${introHTML(true)}</div></section>`;return}
+  const rel=F.filter(f=>f.from===id||f.to===id).map(f=>{const o=f.from===id?f.to:f.from,O=byId[o];return `<a href="#${O.year?esc(o):"map"}">${f.from===id?"影響":"源自"} ${esc(O.zh)}：${esc(f.label)}</a>`}).join("");
+  const base=g.name.split("（")[0];
+  const media=(g.media||[]).map(tile).join("")||tile({type:"search",url:`https://www.youtube.com/results?search_query=${encodeURIComponent(base+" music")}`,title:`在 YouTube 找 ${base}`,note:"自動產生的搜尋連結，加入你選的影片後就會換掉"});
+  $("page").innerHTML=`
+  <section class="band"><div class="wrap hero">
+    <div><p class="where">${esc(g.country)}・${esc(g.place)}</p><h2>${esc(g.name)}</h2><p class="zh">${esc(g.zh)}</p>
+    <div class="tags">${g.tags.map(t=>`<span class="tag t-${esc(t)}">${esc(TAGS[t]||t)}</span>`).join("")}</div>
+    <div class="era">${esc(g.era)}</div></div>
+    <div class="mini" id="mini"></div>
+  </div></section>
+  <section class="band" style="padding-top:0"><div class="wrap cols">
+    <div class="stackg">
+      <div class="glass"><h3>歷史與文化根源</h3><p>${esc(g.roots)}</p></div>
+      <div class="glass"><h3>與全球 club scene 的連結</h3><p>${esc(g.club)}</p></div>
+      ${g.resistance?`<div class="glass"><h3>反抗父權與體制</h3><p>${esc(g.resistance)}</p></div>`:""}
+    </div>
+    <div class="glass" style="align-self:start"><h3>酷兒與女性的聲音</h3>${g.voices&&g.voices.length?`<ul class="voice">${g.voices.map(v=>`<li><span class="dot d-${esc(v.tag)}"></span><div><b>${esc(v.name)}</b>${esc(v.note)}</div></li>`).join("")}</ul>`:`<p class="note">還沒有收錄，歡迎補上你知道的人。</p>`}</div>
+  </div></section>
+  <section class="band" style="padding-top:0"><div class="wrap">
+    <h2 class="sec">聽與看</h2>
+    <div class="media">${media}</div>
+    ${(g.media||[]).length?"":`<p class="note meta-only">在 genres.json 這一筆加上 media，就會換成你選的 YouTube、Instagram、Spotify 小格。</p>`}
+  </div></section>
+  <section class="band meta-only" style="padding-top:0"><div class="wrap two">
+    <div>${rel?`<h2 class="sec">影響路線</h2><div class="links">${rel}</div>`:""}</div>
+    <div><h2 class="sec">資料來源</h2><ul class="src">${(g.sources||[]).map(s=>`<li><a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("")}</ul></div>
+  </div></section>`;
+  const W=360;
+  $("mini").innerHTML=`<svg viewBox="0 0 ${W} ${W}" role="img" aria-label="${esc(g.country)} 的位置">${globeSVG(W,W,{rot:[-g.lon,-g.lat*.85],zoom:1,sel:id,only:true,pass:()=>true}).replace(/id="/g,'id="m-').replace(/url\(#/g,"url(#m-")}</svg>`;
+}
+function route(){
+  const h=location.hash.slice(1);let id=null;
+  if(/^talk-\d+$/.test(h)){talkIdx=Math.min(TALK.length,Math.max(1,+h.slice(5)))-1;id=TALK[talkIdx]}else{talkIdx=-1;if((byId[h]&&byId[h].year)||(h==="naming"&&INTRO))id=h}
+  document.body.classList.toggle("talk",talkIdx>=0);
+  if(id){$("vMap").hidden=true;$("vPage").hidden=false;tip(null);page(id);scrollTo(0,0)}
+  else{$("vPage").hidden=true;$("vMap").hidden=false;if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});requestAnimationFrame(draw)}
+}
+addEventListener("hashchange",route);
+$("talkBtn").addEventListener("click",()=>{try{const p=document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();if(p&&p.catch)p.catch(()=>{})}catch(e){}});
+document.addEventListener("keydown",e=>{if($("vPage").hidden||e.target.matches("input,textarea"))return;
+  if(e.key==="ArrowRight"&&$("next").style.visibility!=="hidden")location.hash=$("next").getAttribute("href");
+  if(e.key==="ArrowLeft"&&$("prev").style.visibility!=="hidden")location.hash=$("prev").getAttribute("href");
+  if(e.key==="Escape")location.hash="map"});
+
+Promise.all([fetch("genres.json").then(r=>r.json()),fetch("countries-110m.json").then(r=>r.json())]).then(([d,topo])=>{
+  G=d.genres||[];F=d.flows||[];A=d.anchors||[];
+  G.forEach(g=>byId[g.id]=g);A.forEach(a=>byId[a.id]=a);F=F.filter(f=>byId[f.from]&&byId[f.to]);
+  ORDER=G.slice().sort((a,b)=>a.year-b.year);
+  INTRO=d.intro&&d.intro.cards?d.intro:null;
+  TALK=(d.talk||[]).filter(id=>byId[id]&&byId[id].year);if(!TALK.length)TALK=ORDER.map(g=>g.id);
+  SEQ=ORDER.map(g=>g.id);if(INTRO){TALK.unshift("naming");SEQ.unshift("naming");$("namingBox").innerHTML=introHTML(false);$("namingSec").hidden=false}
+  world=topojson.feature(topo,topo.objects.countries);
+  const cs=new Set(G.map(g=>g.country.split("／")[0]));
+  $("stats").innerHTML=[[G.length,"種音樂風格"],[cs.size,"個國家與地區"],[F.length,"條影響路線"],[G.reduce((n,g)=>n+(g.voices||[]).length,0),"組酷兒與女性音樂人"]].map(([n,l])=>`<div><b>${n}</b><small>${l}</small></div>`).join("");
+  $("load").remove();filters();list();route();
+}).catch(err=>{$("load").textContent="資料載入失敗："+err.message});
+}
+</script>
+</body>
+</html>
