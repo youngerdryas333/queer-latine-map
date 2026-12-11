@@ -195,6 +195,36 @@ body.talk .ncards .glass h3{font-size:40px}
 @media(prefers-reduced-motion:reduce){.chip.talk,.chip[aria-pressed=true]{animation:none}}
 .pbar .mid::before,.pbar .mid::after{content:"✦";color:#e0bd57;margin:0 10px}
 @media(max-width:600px){.pbar .mid::before,.pbar .mid::after{content:none}}
+
+/* collage: genre page opens on a loose spread of images as small draggable desktop windows */
+.collage{position:relative;height:clamp(600px,92vh,940px);overflow:hidden;border-bottom:3px solid var(--ink);background:radial-gradient(circle,rgba(238,229,211,.06) 1px,transparent 1.6px) 0 0/9px 9px}
+@media(max-width:700px){.collage{height:1000px}}
+.pc{position:absolute;touch-action:none;user-select:none;box-shadow:6px 6px 0 rgba(0,0,0,.45)}
+.pc.win{background:#1a1714;border:2px solid var(--ink)}
+.pc .bar{height:24px;background:linear-gradient(180deg,#e9e4da,#b9b3a7);border-bottom:2px solid var(--ink);display:flex;align-items:center;justify-content:space-between;padding:0 8px;font:700 12px/1 ui-monospace,Menlo,monospace;color:#1a1714;cursor:grab;white-space:nowrap;overflow:hidden}
+.pc .bar:active{cursor:grabbing}
+.pc .bar i{font-style:normal;letter-spacing:4px}
+.pc .ph{aspect-ratio:4/3;display:grid;place-items:center;background:radial-gradient(circle,rgba(209,73,124,.45) 1.3px,transparent 1.9px) 0 0/7px 7px,#221e1a;color:var(--mute);font-size:13px;text-align:center;padding:10px}
+.pc .ph.alt{background:radial-gradient(circle,rgba(224,189,87,.4) 1.3px,transparent 1.9px) 0 0/7px 7px,#221e1a}
+.pc img{display:block;width:100%;height:auto;pointer-events:none}
+.pc .vid{position:relative;aspect-ratio:16/9;background:#000;cursor:pointer}
+.pc .vid img{height:100%;object-fit:cover}
+.pc .vid::after{content:"▶";position:absolute;inset:0;display:grid;place-items:center;font-size:42px;color:var(--ink);text-shadow:3px 3px 0 var(--q)}
+.pc .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.pc .cp{padding:6px 10px 8px;font-size:13px;color:var(--mute);line-height:1.4}
+.pc .cp b{color:var(--ink);font-weight:700}
+.pc.title{box-shadow:none;cursor:grab;z-index:50}
+.pc.title h2{margin:0;font-family:var(--an);font-weight:400;text-transform:uppercase;font-size:clamp(64px,11vw,170px);line-height:.9;color:var(--ink);text-shadow:6px 6px 0 var(--q);white-space:nowrap}
+.pc.title p{margin:6px 0 0;font-weight:900;font-size:clamp(18px,2vw,24px);color:var(--ink)}
+.pc.globe{box-shadow:none;cursor:grab}
+.pc.globe svg{width:100%;height:auto;display:block;filter:drop-shadow(6px 6px 0 var(--q))}
+.pc.stk{box-shadow:3px 3px 0 rgba(0,0,0,.45);padding:6px 12px;font-weight:900;cursor:grab;font-size:15px;white-space:nowrap}
+.pc.stk.y{background:var(--w);color:#1a1714;font-family:var(--an);font-weight:400;font-size:30px;padding:4px 14px}
+.pc.stk.v{background:var(--ink);color:#1a1714}
+.pc.stk.v::before{content:"";position:absolute;top:-9px;left:50%;width:46px;height:16px;transform:translateX(-50%) rotate(-4deg);background:rgba(224,189,87,.75)}
+.pc.stk.pl{background:var(--q);color:#1a1714}
+.scrollcue{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);font-size:14px;color:var(--mute);z-index:60;pointer-events:none}
+.gtext .tags{margin-top:0}
 </style>
 </head>
 <body>
@@ -358,13 +388,12 @@ function page(id){
   if(id==="naming"){$("page").innerHTML=`<section class="band"><div class="wrap">${introHTML(true)}</div></section>`;return}
   const rel=F.filter(f=>f.from===id||f.to===id).map(f=>{const o=f.from===id?f.to:f.from,O=byId[o];return `<a href="#${O.year?esc(o):"map"}">${f.from===id?"影響":"源自"} ${esc(O.zh)}：${esc(f.label)}</a>`}).join("");
   const base=g.name.split("（")[0];
-  const media=(g.media||[]).map(tile).join("")||tile({type:"search",url:`https://www.youtube.com/results?search_query=${encodeURIComponent(base+" music")}`,title:`在 YouTube 找 ${base}`,note:"自動產生的搜尋連結，加入你選的影片後就會換掉"});
   $("page").innerHTML=`
-  <section class="band"><div class="wrap hero">
-    <div><p class="where">${esc(g.country)}・${esc(g.place)}</p><h2>${esc(g.name)}</h2><p class="zh">${esc(g.zh)}</p>
+  <section class="collage" id="collage" aria-label="${esc(g.name)} 影像拼貼"></section>
+  <section class="band gtext"><div class="wrap">
+    <p class="where">${esc(g.country)}・${esc(g.place)}</p>
     <div class="tags">${g.tags.map(t=>`<span class="tag t-${esc(t)}">${esc(TAGS[t]||t)}</span>`).join("")}</div>
-    <div class="era">${esc(g.era)}</div></div>
-    <div class="mini" id="mini"></div>
+    <div class="era">${esc(g.era)}</div>
   </div></section>
   <section class="band" style="padding-top:0"><div class="wrap cols">
     <div class="stackg">
@@ -374,17 +403,46 @@ function page(id){
     </div>
     <div class="glass" style="align-self:start"><h3>酷兒與女性的聲音</h3>${g.voices&&g.voices.length?`<ul class="voice">${g.voices.map(v=>`<li><span class="dot d-${esc(v.tag)}"></span><div><b>${esc(v.name)}</b>${esc(v.note)}</div></li>`).join("")}</ul>`:`<p class="note">還沒有收錄，歡迎補上你知道的人。</p>`}</div>
   </div></section>
-  <section class="band" style="padding-top:0"><div class="wrap">
-    <h2 class="sec">聽與看</h2>
-    <div class="media">${media}</div>
-    ${(g.media||[]).length?"":`<p class="note meta-only">在 genres.json 這一筆加上 media，就會換成你選的 YouTube、Instagram、Spotify 小格。</p>`}
-  </div></section>
   <section class="band meta-only" style="padding-top:0"><div class="wrap two">
     <div>${rel?`<h2 class="sec">影響路線</h2><div class="links">${rel}</div>`:""}</div>
     <div><h2 class="sec">資料來源</h2><ul class="src">${(g.sources||[]).map(s=>`<li><a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("")}</ul></div>
   </div></section>`;
-  const W=360;
-  $("mini").innerHTML=`<svg viewBox="0 0 ${W} ${W}" role="img" aria-label="${esc(g.country)} 的位置">${globeSVG(W,W,{rot:[-g.lon,-g.lat*.85],zoom:1,sel:id,only:true,pass:()=>true}).replace(/id="/g,'id="m-').replace(/url\(#/g,"url(#m-")}</svg>`;
+  collage(g,base);
+}
+/* seeded random so each genre always gets the same spread */
+function rng(str){let h=2166136261;for(const c of str)h=Math.imul(h^c.charCodeAt(0),16777619);return()=>{h^=h<<13;h^=h>>>17;h^=h<<5;return((h>>>0)%10000)/10000}}
+function collage(g,base){
+  const box=$("collage"),R=rng(g.id),mob=innerWidth<700,W=box.clientWidth,H=box.clientHeight,file=(i,ext)=>`${g.id}_${String(i).padStart(2,"0")}.${ext}`;
+  const P=[];
+  P.push({k:"title",html:`<h2>${esc(base)}</h2><p>${esc(g.zh)}</p>`,w:null});
+  const W0=360;P.push({k:"globe",html:`<svg viewBox="0 0 ${W0} ${W0}" role="img" aria-label="${esc(g.country)} 的位置">${globeSVG(W0,W0,{rot:[-g.lon,-g.lat*.85],zoom:1,sel:g.id,only:true,pass:()=>true}).replace(/id="/g,'id="m-').replace(/url\(#/g,"url(#m-")}</svg>`,w:mob?.5:.2});
+  let n=0;
+  (g.images||[]).forEach(im=>{n++;const src=/^(https?:|images\/)/.test(im.src||"")?im.src:"";if(!src)return;P.push({k:"win",title:im.title||file(n,"jpg"),html:`<img src="${esc(src)}" alt="${esc(im.caption||g.name)}" loading="lazy">${im.caption||im.credit?`<div class="cp">${im.caption?`<b>${esc(im.caption)}</b> `:""}${im.credit?esc(im.credit):""}</div>`:""}`,w:mob?.62:.24+R()*.08})});
+  (g.media||[]).forEach(m=>{n++;const id=m.type==="youtube"&&ytId(m.url||"");const url=/^https?:/.test(m.url||"")?m.url:"#";
+    if(id)P.push({k:"win",title:file(n,"mp4"),html:`<div class="vid" data-yt="${esc(id)}" data-url="${esc(url)}"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt=""></div><div class="cp"><b>${esc(m.title||"YouTube")}</b>${m.note?" "+esc(m.note):""}</div>`,w:mob?.7:.3});
+    else P.push({k:"win",title:(PLAT[m.type]||"link").toLowerCase()+".url",html:`<a class="ph" href="${esc(url)}" target="_blank" rel="noopener" style="text-decoration:none"><span><b style="color:var(--ink);font-size:16px">${esc(m.title||PLAT[m.type]||"連結")}</b><br>${esc(PLAT[m.type]||"")} ↗</span></a>`,w:mob?.55:.2})});
+  for(let i=n;i<4;i++){n++;P.push({k:"win",title:file(n,"jpg"),html:`<div class="ph${i%2?" alt":""}"><span>${esc(base)}<br>影像 ${n}</span></div>`,w:mob?.5:.17+R()*.07})}
+  P.push({k:"stk y",html:esc(g.year),w:null});
+  P.push({k:"stk pl",html:esc(g.country.split("／")[0]),w:null});
+  (g.voices||[]).slice(0,4).forEach(v=>P.push({k:"stk v",html:esc(v.name),w:null}));
+  /* slots: title near middle-left, globe right, others scattered on a jittered grid */
+  const slots=mob?[[.04,.34],[.46,.02],[.02,.02],[.38,.56],[.04,.72],[.5,.78],[.6,.26],[.05,.53],[.55,.6],[.1,.9],[.6,.92],[.3,.45]]
+                 :[[.05,.36],[.70,.06],[.03,.04],[.30,.03],[.52,.42],[.76,.56],[.27,.66],[.02,.72],[.55,.84],[.47,.12],[.84,.40],[.20,.30],[.64,.30]];
+  let z=10;
+  box.innerHTML=P.map((p,i)=>{const [sx,sy]=slots[i%slots.length],jx=(R()-.5)*(mob?.06:.05),jy=(R()-.5)*.05,rot=p.k==="title"?-2:(R()-.5)*(p.k.startsWith("stk")?14:7);
+    const w=p.w?`width:${Math.round(p.w*W)}px;`:"";
+    const inner=p.k==="win"?`<div class="bar"><span>${esc(p.title)}</span><i>_ □ ×</i></div>${p.html}`:p.html;
+    return `<div class="pc ${p.k}" style="left:${Math.round((sx+jx)*W)}px;top:${Math.round((sy+jy)*H)}px;${w}transform:rotate(${rot.toFixed(1)}deg);z-index:${p.k==="title"?50:z++}">${inner}</div>`}).join("")+`<div class="scrollcue">往下讀 ↓</div>`;
+  /* keep pieces inside the box */
+  box.querySelectorAll(".pc").forEach(el=>{const r=el.offsetWidth,h=el.offsetHeight;el.style.left=Math.max(4,Math.min(parseFloat(el.style.left),W-r-8))+"px";el.style.top=Math.max(4,Math.min(parseFloat(el.style.top),H-h-30))+"px"});
+  let drag=null;
+  box.onpointerdown=e=>{const el=e.target.closest(".pc");if(!el||e.target.closest("a,iframe"))return;if(el.classList.contains("win")&&!e.target.closest(".bar"))return;
+    drag={el,x:e.clientX,y:e.clientY,l:parseFloat(el.style.left),t:parseFloat(el.style.top),m:0};el.style.zIndex=++z;el.setPointerCapture(e.pointerId);e.preventDefault()};
+  box.onpointermove=e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.m=Math.max(drag.m,Math.hypot(dx,dy));drag.el.style.left=drag.l+dx+"px";drag.el.style.top=drag.t+dy+"px"};
+  box.onpointerup=()=>{drag=null};
+  box.onclick=e=>{const v=e.target.closest(".vid");if(!v||v.querySelector("iframe"))return;
+    if(EMBED)v.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${esc(v.dataset.yt)}?autoplay=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="YouTube"></iframe>`;
+    else window.open(v.dataset.url,"_blank","noopener")};
 }
 function route(){
   const h=location.hash.slice(1);let id=null;
