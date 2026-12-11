@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>酷兒拉丁搖地圖</title>
-<meta name="claude:search" content="nectar 風格的互動網站：可旋轉的地球標出拉丁美洲與黑色大西洋各種舞曲的發源地，例如 cumbia、reggaeton、baile funk、tango、kuduro、gqom、bouyon。點光點進入每種風格的獨立頁面，看歷史文化根源、全球俱樂部連結、酷兒與女性音樂人、反抗父權的故事，以及 YouTube、Instagram 等媒體小格。開頭有一段談「拉丁」「Hispanic」「Latinx」「Abya Yala」等命名的盲點。附講座模式，可全螢幕用方向鍵依序播放。夢核與池核的 Y2K 風格：清晨空無一人的泳池、白色磁磚、水光與霧氣，玻璃泳池地球上有蜂蜜光球與粉紅蜜滴。">
+<meta name="claude:search" content="nectar 風格的互動網站：可旋轉的地球標出拉丁美洲與黑色大西洋各種舞曲的發源地，例如 cumbia、reggaeton、baile funk、tango、kuduro、gqom、bouyon。點光點進入每種風格的獨立頁面，看歷史文化根源、全球俱樂部連結、酷兒與女性音樂人、反抗父權的故事，以及 YouTube、Instagram 等媒體小格。開頭有一段談「拉丁」「Hispanic」「Latinx」「Abya Yala」等命名的盲點。附講座模式，可全螢幕用方向鍵依序播放。夜晚海邊岩洞的風格：深藍夜空、黑色岩壁、透出粉紅光的門、蜂蜜色路燈與海面，地球上有蜂蜜光球與粉紅蜜滴。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,600..900,0..100,0..1&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
@@ -128,51 +128,41 @@ svg text{paint-order:stroke;stroke:#140c17;stroke-width:4px;stroke-linejoin:roun
 @keyframes run{to{stroke-dashoffset:-16}}
 @media(prefers-reduced-motion:reduce){.flow{animation:none}}
 
-/* ===== dreamcore × poolcore Y2K (v5) =====
-   IDEA an empty indoor pool at dawn, as remembered in a dream: white tile grid, caustic light on the water, hazy sky glow; nectar stays as the honey orbs and the pink nectar drop
-   COLOUR pool aqua, tile white, haze lilac, deep pool navy ink; nectar pink + honey kept as accents; Y2K iridescent pink→violet→aqua on titles, glossy bubble panels */
-:root{color-scheme:light;--bg:#d9f4f7;--bg2:rgba(255,255,255,.55);--ink:#0f2f45;--mute:#43667c;--line:rgba(255,255,255,.95);--edge:rgba(40,130,165,.28);--q:#ff5fae;--w:#f0a531;--r:#f06a2b;--c:#14a9b8;--iri:linear-gradient(100deg,#ff5fae 0%,#a46bff 45%,#17a9c4 90%)}
-html,body{background:#d9f4f7}
+/* ===== younger dryas night shore (v6) =====
+   IDEA ching's render: a quiet rock terrace outside a club at night: navy sky with one star, black cliff, a door glowing pink, a honey lamp, lilac clay sand, dark sea
+   COLOUR navy sky #3d4b6f→#1e2540, cliff ink #15141d, door pink #ff9fb0 / blush #fbe5e2, lamp honey #ffc46b, clay lilac #7c5c7d / mauve #7a5068 */
+:root{color-scheme:dark;--bg:#1b2036;--bg2:rgba(251,229,226,.06);--ink:#f7ecef;--mute:#b9b3c9;--line:rgba(251,229,226,.16);--q:#ff9fb0;--w:#ffc46b;--r:#ff8a6a;--c:#8fc6e8;--door:#ff9fb0}
+html,body{background:#1b2036}
 body{background:
-  radial-gradient(900px 520px at 80% -10%,rgba(255,214,240,.85),transparent 60%),
-  radial-gradient(800px 600px at 0% 20%,rgba(214,206,255,.6),transparent 60%),
-  repeating-linear-gradient(0deg,rgba(255,255,255,.75) 0 2px,transparent 2px 56px),
-  repeating-linear-gradient(90deg,rgba(255,255,255,.75) 0 2px,transparent 2px 56px),
-  linear-gradient(180deg,#e9fbff 0%,#c9eff4 55%,#a9e3ec 100%) fixed;background-attachment:fixed}
-body::before{content:"";position:fixed;inset:-20%;pointer-events:none;z-index:0;opacity:.55;mix-blend-mode:soft-light;
-  background:radial-gradient(60px 22px at 20% 30%,#fff,transparent 70%),radial-gradient(80px 26px at 62% 18%,#fff,transparent 70%),radial-gradient(70px 24px at 40% 70%,#fff,transparent 70%),radial-gradient(90px 30px at 82% 60%,#fff,transparent 70%),radial-gradient(50px 18px at 10% 85%,#fff,transparent 70%);
-  background-size:420px 300px;animation:caus 14s ease-in-out infinite alternate}
-@keyframes caus{to{transform:translate(40px,-30px) rotate(2deg)}}
-@media(prefers-reduced-motion:reduce){body::before{animation:none}}
-body>*{position:relative;z-index:1}
-a{color:#0b7f93}
-.top{border-bottom:1.5px solid var(--line);box-shadow:0 1px 0 var(--edge)}
-.logo img{filter:drop-shadow(0 0 1px #2a7fa3) drop-shadow(0 0 1px #2a7fa3) drop-shadow(0 3px 8px rgba(42,127,163,.45))}
-h1,h2.sec{color:var(--ink)}
-.stats b,.row .y,.time output{color:#c77b0c;text-shadow:0 1px 0 #fff}
-.chip,.btn,.links a{background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(225,245,250,.75));border:1.5px solid #fff;box-shadow:0 2px 8px rgba(30,110,140,.18),inset 0 -2px 0 rgba(120,200,220,.25);color:var(--ink)}
-.chip:hover,.btn:hover,.links a:hover{border-color:#ffb3d9}
-.chip[aria-pressed=true]{background:var(--iri);color:#fff;border-color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.25)}
-.chip.talk{background:linear-gradient(180deg,#ff9ccc,#ff5fae);color:#fff;border-color:#fff;text-shadow:0 1px 2px rgba(150,0,70,.35)}
-.fig{background:radial-gradient(circle at 50% 55%,rgba(255,255,255,.9),transparent 55%),repeating-linear-gradient(0deg,rgba(255,255,255,.7) 0 1.5px,transparent 1.5px 40px),repeating-linear-gradient(90deg,rgba(255,255,255,.7) 0 1.5px,transparent 1.5px 40px),linear-gradient(#e6fbff,#b9e9f1);border:2px solid #fff;box-shadow:0 12px 40px rgba(30,110,140,.22),inset 0 0 60px rgba(255,255,255,.6)}
-.btn{backdrop-filter:blur(6px)}
-.hint{color:var(--mute)}
-.tip{background:rgba(255,255,255,.92);border:1.5px solid #fff;box-shadow:0 6px 20px rgba(30,110,140,.25);color:var(--ink)}
-.tip b{color:#d63b8c}
-.row:hover{background:rgba(255,255,255,.6)}
-pre{background:rgba(255,255,255,.6);border-color:#fff}
-.pbar{background:rgba(236,251,255,.78);border-bottom:1.5px solid #fff;box-shadow:0 2px 12px rgba(30,110,140,.12)}
-.hero h2,.ncards h3,.tile .plat{background:var(--iri);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 1px 0 #fff) drop-shadow(0 2px 6px rgba(164,107,255,.25))}
-.era{background:rgba(255,240,205,.7);border:1.5px solid #fff;box-shadow:0 2px 10px rgba(240,165,49,.18)}
-.glass{background:linear-gradient(180deg,rgba(255,255,255,.88) 0%,rgba(255,255,255,.62) 38%,rgba(230,248,252,.55) 100%);border:1.5px solid #fff;box-shadow:0 10px 30px rgba(30,110,140,.16),inset 0 1px 0 #fff,inset 0 -10px 24px rgba(170,225,240,.25);backdrop-filter:blur(8px)}
-.glass h3{color:#d63b8c}
-.tile{background:rgba(255,255,255,.7);border:1.5px solid #fff;box-shadow:0 8px 24px rgba(30,110,140,.15)}
-.tile:hover{border-color:#ffb3d9}
-.tile .frame{background:radial-gradient(circle at 30% 30%,rgba(255,159,207,.45),transparent 60%),radial-gradient(circle at 75% 70%,rgba(120,220,235,.55),transparent 55%),repeating-linear-gradient(0deg,rgba(255,255,255,.6) 0 1px,transparent 1px 24px),repeating-linear-gradient(90deg,rgba(255,255,255,.6) 0 1px,transparent 1px 24px),#d9f3f8}
-.d-club{background:#14a9b8;color:#14a9b8}
-.t-club{background:#7fe0e8}.t-queer{background:#ffb0d6}.t-women{background:#ffd27a}.t-resist{background:#ffa47a}
-.tag{color:#0f2f45}
-svg text{stroke:#ffffff;stroke-width:4px}
+  radial-gradient(2px 2px at 78% 9%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 96% 15%,rgba(255,255,255,.8) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 60% 22%,rgba(255,255,255,.5) 50%,transparent 51%),
+  radial-gradient(900px 600px at 8% 100%,rgba(255,140,160,.22),transparent 60%),
+  linear-gradient(180deg,#3a4769 0%,#283252 40%,#1b2036 75%,#16182a 100%) fixed}
+a{color:#ffc4cf}
+.top{position:relative;border-bottom:1px solid var(--line);background:linear-gradient(90deg,#1e2540 0%,#1e2540 calc(100% - 640px),rgba(30,37,64,0) calc(100% - 380px)),url(hero.jpg) right 55%/auto 125% no-repeat,#1e2540}
+@media(max-width:700px){.top{background:linear-gradient(180deg,rgba(30,37,64,.55),#1e2540 80%),url(hero.jpg) 30% 45%/cover no-repeat}}
+.top h1{text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.stats b,.row .y,.time output{color:var(--w);text-shadow:0 0 16px rgba(255,196,107,.55)}
+.chip,.btn,.links a{background:rgba(124,92,125,.22);border:1px solid var(--line);color:var(--ink);box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.chip:hover,.btn:hover,.links a:hover{border-color:var(--door)}
+.chip[aria-pressed=true]{background:#fbe5e2;color:#241c2a;border-color:#fbe5e2}
+.chip.talk{background:var(--door);color:#241c2a;border-color:var(--door);box-shadow:0 0 18px rgba(255,159,176,.45)}
+.btn{background:rgba(27,32,54,.75)}
+.fig{background:radial-gradient(circle at 50% 58%,rgba(255,159,176,.14),transparent 60%),linear-gradient(#2b3554,#161a2c);border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.tip{background:rgba(27,32,54,.94);border:1px solid var(--line)}
+.tip b{color:#ffc4cf}
+.row:hover{background:rgba(124,92,125,.18)}
+.pbar{background:rgba(27,32,54,.85);border-bottom:1px solid var(--line)}
+.hero h2,.ncards h3,.tile .plat{color:#fbe5e2;text-shadow:0 0 24px rgba(255,159,176,.55),0 0 2px rgba(255,159,176,.6)}
+.era{background:rgba(255,196,107,.09);border:1px solid rgba(255,196,107,.28)}
+.glass{background:linear-gradient(160deg,rgba(124,92,125,.30),rgba(40,46,74,.55));border:1px solid var(--line);border-left:2px solid rgba(255,159,176,.55);box-shadow:-10px 0 30px -18px rgba(255,159,176,.55),0 14px 34px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.06)}
+.glass h3{color:var(--door)}
+.tile{background:rgba(22,24,42,.6);border:1px solid var(--line)}
+.tile:hover{border-color:var(--door)}
+.tile .frame{background:radial-gradient(circle at 25% 80%,rgba(255,159,176,.35),transparent 55%),radial-gradient(circle at 80% 20%,rgba(255,196,107,.25),transparent 45%),linear-gradient(#34405f,#1b2036)}
+.t-queer{background:#ff9fb0}.t-women{background:#ffc46b}.t-resist{background:#ff8a6a}.t-club{background:#8fc6e8}
+.d-club{background:#8fc6e8;color:#8fc6e8}
+.tag{color:#241c2a}
+svg text{stroke:#1b2036;stroke-width:4px}
 </style>
 </head>
 <body>
@@ -252,7 +242,7 @@ let INTRO=null,SEQ=[],G=[],F=[],A=[],TALK=[],byId={},world,filt="all",maxY=2025,
 const proj=d3.geoOrthographic().clipAngle(90).precision(.6),path=d3.geoPath(proj),grat=d3.geoGraticule10();
 const pass=g=>g.year<=maxY&&(filt==="all"||g.tags.includes(filt));
 const pos=id=>{const o=byId[id];return o?[o.lon,o.lat]:null};
-const DEFS=`<defs><radialGradient id="sea" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#b8f5fb"/><stop offset=".45" stop-color="#4fcde0"/><stop offset="1" stop-color="#1b8db0"/></radialGradient><radialGradient id="halo"><stop offset=".86" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="orb" cx="35%" cy="35%"><stop offset="0" stop-color="#fff6d6"/><stop offset=".45" stop-color="#ffc65c"/><stop offset="1" stop-color="#e8a53a"/></radialGradient><radialGradient id="drop" cx="35%" cy="65%"><stop offset="0" stop-color="#ffe6f1"/><stop offset=".5" stop-color="#ff8fc4"/><stop offset="1" stop-color="#e0527f"/></radialGradient><radialGradient id="glow"><stop offset="0" stop-color="#ffc65c" stop-opacity=".55"/><stop offset="1" stop-color="#ffc65c" stop-opacity="0"/></radialGradient><radialGradient id="pglow"><stop offset="0" stop-color="#ff8fc4" stop-opacity=".6"/><stop offset="1" stop-color="#ff8fc4" stop-opacity="0"/></radialGradient></defs>`;
+const DEFS=`<defs><radialGradient id="sea" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#5a6c98"/><stop offset=".5" stop-color="#2e3b60"/><stop offset="1" stop-color="#161b30"/></radialGradient><radialGradient id="halo"><stop offset=".86" stop-color="#ff9fb0" stop-opacity=".25"/><stop offset="1" stop-color="#ff9fb0" stop-opacity="0"/></radialGradient><radialGradient id="orb" cx="35%" cy="35%"><stop offset="0" stop-color="#fff6d6"/><stop offset=".45" stop-color="#ffc65c"/><stop offset="1" stop-color="#e8a53a"/></radialGradient><radialGradient id="drop" cx="35%" cy="65%"><stop offset="0" stop-color="#ffe6f1"/><stop offset=".5" stop-color="#ff8fc4"/><stop offset="1" stop-color="#e0527f"/></radialGradient><radialGradient id="glow"><stop offset="0" stop-color="#ffc65c" stop-opacity=".55"/><stop offset="1" stop-color="#ffc65c" stop-opacity="0"/></radialGradient><radialGradient id="pglow"><stop offset="0" stop-color="#ff8fc4" stop-opacity=".6"/><stop offset="1" stop-color="#ff8fc4" stop-opacity="0"/></radialGradient></defs>`;
 const drop=(x,y)=>`<circle cx="${x}" cy="${y}" r="30" fill="url(#pglow)"/><path d="M${x},${y-24}C${x+3},${y-15} ${x+10},${y-8} ${x+10},${y}A10,10 0 1 1 ${x-10},${y}C${x-10},${y-8} ${x-3},${y-15} ${x},${y-24}Z" fill="url(#drop)" stroke="#fff" stroke-opacity=".7"/><circle cx="${x-3.5}" cy="${y-2}" r="2.4" fill="#fff" opacity=".85"/>`;
 const orb=(x,y)=>`<circle cx="${x}" cy="${y}" r="17" fill="url(#glow)"/><circle cx="${x}" cy="${y}" r="7" fill="url(#orb)" stroke="#fff6d6" stroke-opacity=".6"/><circle cx="${x-2.2}" cy="${y-2.2}" r="1.6" fill="#fff"/>`;
 
@@ -260,14 +250,14 @@ function globeSVG(W,H,o){
   proj.translate([W/2,H/2]).scale(Math.min(W,H)/2*.92*o.zoom).rotate(o.rot);
   const R=proj.scale(),[cx,cy]=proj.translate(),center=proj.invert([W/2,H/2]),vis=p=>d3.geoDistance(p,center)<Math.PI/2-.02;
   const hot=new Set(G.filter(o.pass).map(g=>g.countryEn)),selC=o.sel&&byId[o.sel].countryEn;
-  let s=DEFS+`<circle cx="${cx}" cy="${cy}" r="${R*1.08}" fill="url(#halo)"/><path d="${path({type:"Sphere"})}" fill="url(#sea)" stroke="#ffffff" stroke-opacity=".95" stroke-width="2"/><path d="${path(grat)}" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.2"/>`;
-  s+=world.features.map(f=>{const n=f.properties.name;return `<path d="${path(f)||""}" fill="${n===selC?"#ff7fbf":hot.has(n)?"#ffb3d9":"#f3e6f6"}" stroke="#ffffff" stroke-width=".8"/>`}).join("");
+  let s=DEFS+`<circle cx="${cx}" cy="${cy}" r="${R*1.08}" fill="url(#halo)"/><path d="${path({type:"Sphere"})}" fill="url(#sea)" stroke="#fbe5e2" stroke-opacity=".35" stroke-width="1.2"/><path d="${path(grat)}" fill="none" stroke="#fff" stroke-opacity=".07"/>`;
+  s+=world.features.map(f=>{const n=f.properties.name;return `<path d="${path(f)||""}" fill="${n===selC?"#ff9fb0":hot.has(n)?"#a7768f":"#5b4660"}" stroke="#1b1a28" stroke-width=".6"/>`}).join("");
   const fl=F.filter(f=>{const a=byId[f.from],b=byId[f.to];return(!a.year||o.pass(a))&&(!b.year||o.pass(b))&&(!o.only||f.from===o.sel||f.to===o.sel)});
-  s+=fl.map(f=>{const on=o.sel&&(f.from===o.sel||f.to===o.sel),d=path({type:"LineString",coordinates:[pos(f.from),pos(f.to)]});return d?`<path class="flow" d="${d}" stroke="${on?"#ff5fae":"#ffffff"}" stroke-opacity="${on?1:.85}"/>`:""}).join("");
-  if(!o.only)s+=A.filter(a=>vis([a.lon,a.lat])).map(a=>{const[x,y]=proj([a.lon,a.lat]);return `<rect x="${x-4}" y="${y-4}" width="8" height="8" fill="none" stroke="#7a4fe0" stroke-width="1.8" transform="rotate(45 ${x} ${y})"/><text x="${x+9}" y="${y+4}" font-size="13" fill="#5a3ab8">${esc(a.zh)}</text>`}).join("");
+  s+=fl.map(f=>{const on=o.sel&&(f.from===o.sel||f.to===o.sel),d=path({type:"LineString",coordinates:[pos(f.from),pos(f.to)]});return d?`<path class="flow" d="${d}" stroke="${on?"#ffc4cf":"#fbe5e2"}" stroke-opacity="${on?1:.5}"/>`:""}).join("");
+  if(!o.only)s+=A.filter(a=>vis([a.lon,a.lat])).map(a=>{const[x,y]=proj([a.lon,a.lat]);return `<rect x="${x-4}" y="${y-4}" width="8" height="8" fill="none" stroke="#8fc6e8" stroke-width="1.5" transform="rotate(45 ${x} ${y})"/><text x="${x+9}" y="${y+4}" font-size="13" fill="#c9def0">${esc(a.zh)}</text>`}).join("");
   const pins=G.filter(g=>g.year<=maxY&&vis([g.lon,g.lat])&&(!o.only||g.id===o.sel));
   s+=pins.map(g=>{const[x,y]=proj([g.lon,g.lat]),on=g.id===o.sel||g.id===o.hover;return `<g class="pin" data-id="${esc(g.id)}" style="cursor:pointer" opacity="${o.pass(g)?1:.25}">${on?drop(x,y):orb(x,y)}<circle cx="${x}" cy="${y}" r="22" fill="transparent"/></g>`}).join("");
-  s+=`<ellipse cx="${cx-R*.32}" cy="${cy-R*.52}" rx="${R*.34}" ry="${R*.12}" transform="rotate(-28 ${cx-R*.32} ${cy-R*.52})" fill="#fff" opacity=".35" pointer-events="none"/>`;
+  s+=`<ellipse cx="${cx-R*.32}" cy="${cy-R*.52}" rx="${R*.34}" ry="${R*.12}" transform="rotate(-28 ${cx-R*.32} ${cy-R*.52})" fill="#fff" opacity=".06" pointer-events="none"/>`;
   return s;
 }
 const svg=d3.select("#globe");
