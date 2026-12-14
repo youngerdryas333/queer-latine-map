@@ -163,6 +163,16 @@
    "from": "guaracha",
    "to": "latincore",
    "label": "加速到 140 BPM 以上，混入 hardcore"
+  },
+  {
+   "from": "salsa",
+   "to": "salsa-calena",
+   "label": "唱片經水手與返鄉者帶到卡利"
+  },
+  {
+   "from": "vallenato",
+   "to": "cumbia",
+   "label": "同在加勒比海岸，彼此混合"
   }
  ],
  "genres": [
@@ -1396,6 +1406,167 @@
     {
      "t": "Remezcla：Latin club music is on the vanguard",
      "u": "https://remezcla.com/features/music/latin-club-music-is-on-the-vanguard-of-the-global-dance-floor"
+    }
+   ]
+  },
+  {
+   "id": "vallenato",
+   "name": "Vallenato",
+   "zh": "巴耶納托",
+   "country": "哥倫比亞",
+   "countryEn": "Colombia",
+   "place": "加勒比海地區，以巴耶杜帕爾（Valledupar）為名",
+   "lat": 10.46,
+   "lon": -73.25,
+   "year": 1905,
+   "era": "20 世紀初成形；1968 年起有巴耶納托傳奇音樂節（Festival de la Leyenda Vallenata）",
+   "tags": [
+    "women"
+   ],
+   "roots": "三件樂器各自來自不同的歷史：德國來的手風琴、被奴役非洲人使用的 caja 鼓，以及原住民的 guacharaca 刮響器。傳統巴耶納托被 UNESCO 列為急需保護的非物質文化遺產。",
+   "club": "不少樂團把巴耶納托和 cumbia 混在一起；Carlos Vives 以 vallenato-pop 把它帶到全世界。",
+   "voices": [
+    {
+     "name": "Rita Fernández Padilla（1946–）",
+     "tag": "women",
+     "note": "1967 年組成 Las Universitarias，被稱為第一個全女性的巴耶納托樂團，1968 年登上第一屆傳奇音樂節；也是哥倫比亞著作權協會 SAYCO 第一位女性主席，寫下〈Sombra Perdida〉。"
+    }
+   ],
+   "resistance": "手風琴長期被視為男人的樂器、男人的比賽；Las Universitarias 在 1960 年代末就以全女性樂團站上最重要的舞台。",
+   "sources": [
+    {
+     "t": "Wikipedia：Vallenato",
+     "u": "https://en.wikipedia.org/wiki/Vallenato"
+    },
+    {
+     "t": "Wikipedia：Rita Fernández Padilla",
+     "u": "https://en.wikipedia.org/wiki/Rita_Fern%C3%A1ndez_Padilla"
+    }
+   ]
+  },
+  {
+   "id": "bullerengue",
+   "name": "Bullerengue",
+   "zh": "布耶倫蓋",
+   "country": "哥倫比亞",
+   "countryEn": "Colombia",
+   "place": "加勒比海地區的 palenque（逃奴聚落）",
+   "lat": 10.1,
+   "lon": -75.2,
+   "year": 1800,
+   "era": "殖民時期起，在逃奴（cimarrón）聚落發展，年代無確切紀錄",
+   "tags": [
+    "women",
+    "resist"
+   ],
+   "roots": "由被奴役的非洲人、逃奴與原住民共同形成，以非洲鼓樂為基礎，配上手工鼓、clave、güiro、gaita 笛與沙鈴。歌曲主要由年長女性演唱與保存。",
+   "club": "Petrona Martínez 與 Totó la Momposina 讓布耶倫蓋走向國際；它和 cumbia 同屬加勒比海岸的非裔鼓樂家族。",
+   "voices": [
+    {
+     "name": "Petrona Martínez（1939–）",
+     "tag": "women",
+     "note": "來自 San Cayetano 的歌者，2021 年以《Ancestras》獲拉丁葛萊美最佳民謠專輯，之前也兩度入圍（2002、2010）。"
+    },
+    {
+     "name": "Graciela Salgado、Etelvina Maldonado、Ceferina Banquez 等",
+     "tag": "women",
+     "note": "一代代年長女性歌者，是這個傳統主要的保存者。"
+    }
+   ],
+   "resistance": "誕生在逃離奴役者建立的自由聚落；而把它一代代傳下來的，是年長的女性。",
+   "sources": [
+    {
+     "t": "Wikipedia：Bullerengue",
+     "u": "https://en.wikipedia.org/wiki/Bullerengue"
+    },
+    {
+     "t": "Wikipedia：Petrona Martínez",
+     "u": "https://en.wikipedia.org/wiki/Petrona_Mart%C3%ADnez"
+    }
+   ]
+  },
+  {
+   "id": "currulao",
+   "name": "Currulao（Marimba del Pacífico）",
+   "zh": "庫魯勞／太平洋馬林巴",
+   "country": "哥倫比亞／厄瓜多",
+   "countryEn": "Colombia",
+   "place": "哥倫比亞南太平洋沿岸與厄瓜多 Esmeraldas 省",
+   "lat": 1.8,
+   "lon": -78.76,
+   "year": 1800,
+   "era": "非裔社群長久流傳的傳統；2015 年以「哥倫比亞南太平洋與厄瓜多 Esmeraldas 的馬林巴音樂、傳統歌謠與舞蹈」列入 UNESCO 人類非物質文化遺產",
+   "tags": [
+    "women",
+    "resist"
+   ],
+   "roots": "用棕櫚木琴鍵、竹管共鳴的馬林巴，配上鼓與沙鈴；男女在儀式、宗教與節慶場合吟唱故事與詩。傳統上女性唱歌、搖 guasá，男性彈馬林巴、打 bombo 與 cununo 鼓。",
+   "club": "卡利的 Petronio Álvarez 太平洋音樂節讓它成為全國焦點；也有研究者認為，音樂節放大了馬林巴的即興，反而把女性推到背景。",
+   "voices": [
+    {
+     "name": "La Red de Cantadoras del Pacífico Sur",
+     "tag": "women",
+     "note": "南太平洋女歌者網絡，把女性放回傳統的中心。創辦人 Paola Navia：「這些女性一代一代守護著太平洋的傳統知識。」"
+    },
+    {
+     "name": "Eriyen Korath",
+     "tag": "women",
+     "note": "年輕的馬林巴樂手，從五歲開始學會所有樂器。她說有些老一輩老師認為打擊樂只能由男人來彈，她的樂團 Cantares del Pacífico 讓女性擔任主唱與打擊。"
+    }
+   ],
+   "resistance": "女性長期被放在「合唱」與「伴奏」的位置；現在有女歌者網絡與女性馬林巴手，直接挑戰「只有男人能打」的規矩。",
+   "sources": [
+    {
+     "t": "UNESCO：Marimba music, traditional chants and dances",
+     "u": "https://ich.unesco.org/en/RL/01099"
+    },
+    {
+     "t": "Smithsonian Folklife：Women marimberas of Colombia and Ecuador",
+     "u": "https://folklife.si.edu/magazine/women-marimberas-of-colombia-ecuador"
+    }
+   ]
+  },
+  {
+   "id": "salsa-calena",
+   "name": "Salsa caleña",
+   "zh": "卡利騷莎",
+   "country": "哥倫比亞",
+   "countryEn": "Colombia",
+   "place": "卡利（Cali）",
+   "lat": 3.45,
+   "lon": -76.53,
+   "year": 1970,
+   "era": "1960 年代 pachanga 與 bugalú 從紐約傳入；1970 年代卡利把騷莎當成自己的音樂",
+   "tags": [
+    "women",
+    "club"
+   ],
+   "roots": "唱片經三條路進入卡利：去美國讀書工作的人帶回來、商船水手帶回來，還有毒品貿易。1930 到 1970 年代，música antillana（加勒比音樂）早已主宰城市的一部分。",
+   "club": "卡利舞者跳得又快又花俏：有 DJ 把 33 轉的 bugalú 唱片調到 45 轉。Grupo Niche 1978 年在波哥大成立、1982 年搬到卡利，1984 年〈Cali Pachanguero〉成為代表作；騷莎的重心也從紐約移到了卡利。",
+   "voices": [
+    {
+     "name": "Luz Aydé Moncayo",
+     "tag": "women",
+     "note": "卡利舞者與舞團總監，說出 33 轉調成 45 轉的故事。"
+    },
+    {
+     "name": "La Vieja Guardia（老派舞者）",
+     "tag": "women",
+     "note": "多半 1980 年以前出生、自學出身的舞者，在週末的 viejoteca 舞廳延續卡利騷莎。"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Smithsonian Folklife：La Vieja Guardia",
+     "u": "https://folklife.si.edu/magazine/la-vieja-guardia-salsa-dancing-cali-colombia"
+    },
+    {
+     "t": "NPR：Cali, a legacy of salsa",
+     "u": "https://www.npr.org/transcripts/807488279"
+    },
+    {
+     "t": "Wikipedia：Grupo Niche",
+     "u": "https://en.wikipedia.org/wiki/Grupo_Niche"
     }
    ]
   }
