@@ -32,15 +32,38 @@
   ],
   "sources": []
  },
- "talk": [],
+ "talk": [
+  "cumbia",
+  "champeta",
+  "guaracha",
+  "reggae-espanol",
+  "changa-tuki",
+  "bachata",
+  "dembow",
+  "son",
+  "merengue",
+  "reggaeton",
+  "andean-electronic",
+  "bouyon",
+  "punta-rock",
+  "chicha",
+  "tribal",
+  "cumbia-rebajada",
+  "tecnobrega",
+  "salsa",
+  "neoperreo",
+  "brega-funk",
+  "nortec",
+  "funk-carioca",
+  "samba",
+  "cumbia-villera",
+  "tango",
+  "candombe",
+  "batida",
+  "kuduro",
+  "gqom"
+ ],
  "anchors": [
-  {
-   "id": "jamaica",
-   "zh": "牙買加",
-   "lat": 18.0,
-   "lon": -76.8,
-   "note": "Dancehall／Shabba Ranks〈Dem Bow〉"
-  },
   {
    "id": "miami",
    "zh": "邁阿密",
@@ -72,7 +95,7 @@
  ],
  "flows": [
   {
-   "from": "jamaica",
+   "from": "dancehall",
    "to": "reggae-espanol",
    "label": "Dancehall 傳入，改唱西班牙語"
   },
@@ -155,6 +178,21 @@
    "from": "bouyon",
    "to": "guadeloupe",
    "label": "與瓜地洛普合作出 hardcore 的 Gwada-bouyon"
+  },
+  {
+   "from": "reggae",
+   "to": "dancehall",
+   "label": "Sound system 文化加速、數位化"
+  },
+  {
+   "from": "dancehall",
+   "to": "bubbling",
+   "label": "DJ Moortje 把 dancehall 唱片調快"
+  },
+  {
+   "from": "guaracha",
+   "to": "latincore",
+   "label": "加速到 140 BPM 以上，混入 hardcore"
   }
  ],
  "genres": [
@@ -1213,6 +1251,181 @@
     {
      "t": "OkayAfrica：FAKA",
      "u": "https://www.okayafrica.com/south-african-performance-artists-faka-on-their-gqom-gospel-lamentation-for-dick/142772"
+    }
+   ]
+  },
+  {
+   "id": "reggae",
+   "name": "Reggae",
+   "zh": "雷鬼",
+   "country": "牙買加",
+   "countryEn": "Jamaica",
+   "place": "京斯敦（Kingston）",
+   "lat": 17.99,
+   "lon": -76.79,
+   "year": 1968,
+   "era": "1960 年代末，從 ska 與 rocksteady 演變而來；1968 年 Toots and the Maytals〈Do the Reggay〉第一次在流行歌裡用到這個字",
+   "tags": [
+    "women",
+    "resist",
+    "club"
+   ],
+   "roots": "融合 mento、R&B、爵士，以及 Nyabinghi、burru 等傳統鼓樂。拉斯塔法里（Rastafari）這個 1930 年代在牙買加出現、主張泛非主義的信仰，透過 Count Ossie 等鼓手進入錄音。",
+   "club": "京斯敦的 sound system 與 deejay（U-Roy、Big Youth）文化，後來衍生出 dub 與 dancehall；巴西聖路易斯的 radiola 等世界各地的 sound system 都承接了這套形式。",
+   "voices": [
+    {
+     "name": "Marcia Griffiths（1949–）",
+     "tag": "women",
+     "note": "被稱為「Queen of Reggae」。1974–1981 年是 Bob Marley & the Wailers 合音團 I Threes 的成員；〈Electric Boogie〉是女性雷鬼歌手史上最暢銷的單曲。"
+    }
+   ],
+   "resistance": "歌詞常談反殖民、反種族主義、反資本主義，批判「Babylon」。2018 年列入 UNESCO 人類非物質文化遺產，理由之一是它對不公、反抗、愛與人性等國際討論的貢獻。",
+   "sources": [
+    {
+     "t": "Wikipedia：Reggae",
+     "u": "https://en.wikipedia.org/wiki/Reggae"
+    },
+    {
+     "t": "Wikipedia：Marcia Griffiths",
+     "u": "https://en.wikipedia.org/wiki/Marcia_Griffiths"
+    }
+   ]
+  },
+  {
+   "id": "dancehall",
+   "name": "Dancehall",
+   "zh": "舞廳雷鬼",
+   "country": "牙買加",
+   "countryEn": "Jamaica",
+   "place": "京斯敦內城（Kingston inner city）",
+   "lat": 18.02,
+   "lon": -76.76,
+   "year": 1979,
+   "era": "1970 年代末，京斯敦內城的勞工階層；1985 年〈(Under Me) Sleng Teng〉開啟全數位節奏",
+   "tags": [
+    "women",
+    "resist",
+    "club"
+   ],
+   "roots": "由進不了上城舞會的內城年輕人發展出來，名字就來自舞會的場地「dance hall」。King Jammy 製作的〈Sleng Teng〉用完全數位的節奏，之後被超過 200 首歌重複使用。",
+   "club": "1980 年代末到 1990 年代更快、更簡化的電子節奏，直接影響巴拿馬的 reggae en español，再演變成 reggaeton 與 dembow；2010 年代 Rihanna〈Work〉、Drake〈One Dance〉等歐美熱門歌也大量借用。",
+   "voices": [
+    {
+     "name": "Sister Nancy（1962–）",
+     "tag": "women",
+     "note": "被稱為「第一位女性 dancehall DJ」。1982 年的〈Bam Bam〉被重錄與取樣超過 80 次，包括 Kanye West〈Famous〉。"
+    },
+    {
+     "name": "Lady Saw（Marion Hall，1969–）",
+     "tag": "women",
+     "note": "曾被稱為「Queen of Dancehall」。她的 slack 表演在牙買加部分地區被禁，同樣露骨的男性表演卻沒有，這個雙重標準促成她的〈Freedom of Speech〉。"
+    }
+   ],
+   "resistance": "女性 DJ 在男性主導的場景裡爭取說性與身體的權利。同時要誠實面對：1990 年代起，Buju Banton〈Boom Bye Bye〉等恐同歌詞受到批評，英國 OutRage! 等團體發起 Stop Murder Music 運動，部分歌手因此簽署 Reggae Compassionate Act。",
+   "sources": [
+    {
+     "t": "Wikipedia：Dancehall",
+     "u": "https://en.wikipedia.org/wiki/Dancehall"
+    },
+    {
+     "t": "Wikipedia：Sister Nancy",
+     "u": "https://en.wikipedia.org/wiki/Sister_Nancy"
+    },
+    {
+     "t": "Wikipedia：Lady Saw",
+     "u": "https://en.wikipedia.org/wiki/Lady_Saw"
+    }
+   ]
+  },
+  {
+   "id": "bubbling",
+   "name": "Bubbling",
+   "zh": "泡泡舞曲",
+   "country": "荷蘭（安地列斯與蘇利南移民社群）",
+   "countryEn": "Netherlands",
+   "place": "鹿特丹，也在海牙、阿姆斯特丹與庫拉索",
+   "lat": 51.92,
+   "lon": 4.48,
+   "year": 1988,
+   "era": "1980 年代末由庫拉索出生的 DJ Moortje 開始；1990 年代中期在荷蘭大流行；2000 年代初海牙與鹿特丹的青少年發展出 bubbling house",
+   "tags": [
+    "women",
+    "resist",
+    "club"
+   ],
+   "roots": "DJ Moortje 把 dancehall 唱片從 33 轉調快到 45 轉現場放，MC 在旁邊炒熱氣氛。早期幾乎沒有「經典錄音」，因為它是 DJ 當下的即興。舞蹈融合庫拉索的 Robbe dop、嘻哈、霹靂舞與蘇利南的 skanking。",
+   "club": "Chuckie、DJ Memmie 等人在 1990 年代末把 bubbling 做成舞曲，之後演變成 Dutch house 並進入 EDM 主流。moombahton 推手 Munchi 也公開推崇 bubbling house。",
+   "voices": [
+    {
+     "name": "Raziyah Heath（DJ Chinnamasta）",
+     "tag": "women",
+     "note": "Crack Magazine 提到她與探討女性在場景中角色的展覽《Bubbling Baby》。有受訪者說：「如果女孩們不跳，你就不算好 DJ。」"
+    }
+   ],
+   "resistance": "這是前殖民地蘇利南與安地列斯移民在荷蘭創造的聲音，卻常被當成「荷蘭的」。Munchi 說：「Dutch house 完全抄了它。它不是荷蘭的，是蘇利南和安地列斯的。」",
+   "sources": [
+    {
+     "t": "Crack Magazine：The story of bubbling house",
+     "u": "https://crackmagazine.net/article/profiles/bubbling-house-genre-nyege-nyege-tapes/"
+    },
+    {
+     "t": "Patta：Bubbling in the 90s",
+     "u": "https://www.patta.nl/blogs/news/bubbling-in-the-90s"
+    },
+    {
+     "t": "Immaterieel Erfgoed：Bubbling Groove Kings Style",
+     "u": "https://www.immaterieelerfgoed.nl/en/id/16132"
+    }
+   ]
+  },
+  {
+   "id": "latincore",
+   "name": "Latincore（Latin club）",
+   "zh": "拉丁核",
+   "country": "哥倫比亞",
+   "countryEn": "Colombia",
+   "place": "波哥大",
+   "lat": 4.65,
+   "lon": -74.08,
+   "year": 2020,
+   "era": "2020 年前後（疫情後）在 SoundCloud 與波哥大派對上出現的標籤，名稱本身仍有爭議",
+   "tags": [
+    "queer",
+    "women",
+    "club"
+   ],
+   "roots": "把 guaracha、dembow、reggaeton、cumbia 等節奏加速到 140 BPM 以上，混入 techno、hardcore、drum and bass；「core」借自 nightcore 與 hardcore。CRRDR 說這個詞一開始是半開玩笑，因為這些音樂很難分類。",
+   "club": "從波哥大、麥德林擴散到柏林等地；常被提到的有 CRRDR、MUAKK、TraTraTrax（麥德林）、Putivuelta、DJ Babatr、Nick León。也有人批評「Latin club」這種標籤會把差異很大的聲音壓平，反映歐洲中心的舞曲標準。",
+   "voices": [
+    {
+     "name": "María Mestiza",
+     "tag": "women",
+     "note": "波哥大 DJ、哲學研究者，和 Gugol Maps 一起創立 Sisya，把 Latin club 稱為「拉丁美洲團結的新聲音典範」。"
+    },
+    {
+     "name": "Gugol Maps",
+     "tag": "women",
+     "note": "DJ 與錄音工程師，Sisya 共同創辦人。"
+    },
+    {
+     "name": "Putivuelta、House of Tupamaras",
+     "tag": "queer",
+     "note": "波哥大的派對與集體。CRRDR 說：「在波哥大，這個 Latincore、latin club、guaracha 場景是從酷兒派對開始的。」"
+    }
+   ],
+   "resistance": "酷兒與跨性別友善的派對是這個場景的起點；也有人用它對抗「全球北方」的文化提取：CRRDR 說「以前 reggaeton 不酷，現在全球北方開始認可它」。",
+   "sources": [
+    {
+     "t": "Beatportal：Latinx Music is Not a Trend",
+     "u": "https://www.beatportal.com/articles/700694-latinx-music-is-not-a-trend"
+    },
+    {
+     "t": "Magnetic Magazine：What is Latin Core",
+     "u": "https://www.magneticmag.com/2024/03/what-is-latin-core/"
+    },
+    {
+     "t": "Remezcla：Latin club music is on the vanguard",
+     "u": "https://remezcla.com/features/music/latin-club-music-is-on-the-vanguard-of-the-global-dance-floor"
     }
    ]
   }
