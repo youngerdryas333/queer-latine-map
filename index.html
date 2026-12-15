@@ -217,7 +217,7 @@ body.talk .ncards .glass h3{font-size:40px}
 .pc.title h2{margin:0;font-family:var(--an);font-weight:400;text-transform:uppercase;font-size:clamp(64px,11vw,170px);line-height:.9;color:var(--ink);text-shadow:6px 6px 0 var(--q);white-space:nowrap}
 .pc.title p{margin:6px 0 0;font-weight:900;font-size:clamp(18px,2vw,24px);color:var(--ink)}
 .pc.globe{box-shadow:none;cursor:grab}
-.pc.globe svg{width:100%;height:auto;display:block;filter:drop-shadow(6px 6px 0 var(--q))}
+.pc.globe svg{width:100%;height:auto;display:block;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--q)}
 .pc.stk{box-shadow:3px 3px 0 rgba(0,0,0,.45);padding:6px 12px;font-weight:900;cursor:grab;font-size:15px;white-space:nowrap}
 .pc.stk.y{background:var(--w);color:#1a1714;font-family:var(--an);font-weight:400;font-size:30px;padding:4px 14px}
 .pc.stk.v{background:var(--ink);color:#1a1714}
@@ -251,9 +251,9 @@ h1 span{color:var(--q);font-weight:900;font-size:clamp(20px,2.4vw,30px);letter-s
 #lb button{position:absolute;top:-18px;right:-18px;width:44px;height:44px;border-radius:0;border:2px solid var(--ink);background:var(--q);color:#1a1714;font-size:22px;cursor:pointer;z-index:2}
 /* genre head, origin map, artist pages (2026-12-15) */
 .ghead{display:grid;gap:24px;align-items:start}
-@media(min-width:900px){.ghead{grid-template-columns:minmax(0,1fr) 260px}}
-.omap{display:block;text-decoration:none;color:var(--ink);text-align:center;justify-self:center;width:min(260px,70vw)}
-.omap svg{width:100%;height:auto;display:block;filter:drop-shadow(5px 5px 0 var(--q))}
+@media(min-width:900px){.ghead{grid-template-columns:minmax(0,1fr) 300px}}
+.omap{display:block;text-decoration:none;color:var(--ink);text-align:center;justify-self:center;width:min(300px,86vw)}
+.omap svg{width:100%;height:auto;display:block;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--q)}
 .omap span{display:inline-block;margin-top:12px;font-weight:900;font-size:14px;border:2px solid var(--ink);padding:6px 10px}
 .omap:hover span{background:var(--ink);color:#1a1714}
 .rel{margin-top:20px}.rel h3{font-size:14px;color:var(--q);margin:0 0 8px;letter-spacing:.06em}
@@ -371,6 +371,18 @@ function globeSVG(W,H,o){
   s+=`<ellipse cx="${cx-R*.32}" cy="${cy-R*.52}" rx="${R*.34}" ry="${R*.12}" transform="rotate(-28 ${cx-R*.32} ${cy-R*.52})" fill="#fff" opacity=".18" pointer-events="none"/>`;
   return s;
 }
+/* zoomed-in regional flat map for genre / artist pages (2026-12-15) */
+function regionSVG(W,H,o){
+  const span=o.span||30,pr=d3.geoMercator().center([o.lon,o.lat]).scale(W/(span*Math.PI/180)).translate([W/2,H/2]),pa=d3.geoPath(pr);
+  const hot=new Set(G.map(g=>g.countryEn)),selC=o.selC||(o.sel&&byId[o.sel]&&byId[o.sel].countryEn),inV=([x,y])=>x>-20&&x<W+20&&y>-20&&y<H+20;
+  let s=DEFS+`<rect width="${W}" height="${H}" fill="#93b0ad"/><path d="${pa(d3.geoGraticule().step([5,5])())}" fill="none" stroke="#2b2621" stroke-opacity=".1"/>`;
+  s+=world.features.map(f=>{const n=f.properties.name;return `<path d="${pa(f)||""}" fill="${n===selC?"#d1497c":hot.has(n)?"#e9b3c3":"#eee5d3"}" stroke="#2b2621" stroke-width=".8"/>`}).join("");
+  if(o.sel)s+=F.filter(f=>f.from===o.sel||f.to===o.sel).map(f=>{const d=pa({type:"LineString",coordinates:[pos(f.from),pos(f.to)]});return d?`<path d="${d}" fill="none" stroke="#d1497c" stroke-width="2.2" stroke-dasharray="6 5"/>`:""}).join("");
+  const lab=(x,y,t,b)=>`<text x="${x+12}" y="${y+5}" font-size="${b?15:12}" font-weight="${b?900:700}" style="fill:#1a1714;stroke:#eee5d3;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round">${esc(t)}</text>`;
+  const m=pr([o.lon,o.lat]);
+  (o.ids||[]).forEach(id=>{const g=byId[id];if(!g||!g.year)return;const p=pr([g.lon,g.lat]);if(!inV(p))return;s+=`<g>${orb(p[0],p[1])}${Math.hypot(p[0]-m[0],p[1]-m[1])>46?lab(p[0],p[1],gname(g),0):""}</g>`});s+=drop(m[0],m[1])+(o.label?lab(m[0]+2,m[1],o.label,1):"");
+  return s;
+}
 const svg=d3.select("#globe");
 function draw(){const el=svg.node(),W=el.clientWidth,H=el.clientHeight;if(!W||!world)return;el.innerHTML=globeSVG(W,H,{rot,zoom,pass,hover,start:true})}
 const ro=new ResizeObserver(draw);ro.observe($("fig"));
@@ -430,10 +442,11 @@ function openHTML(){return `<section class="band openslide"><div class="wrap">
   <div class="otext"><p class="where">開場</p><h2>${esc($("openTitle").firstChild.textContent)}</h2><p class="osub">${esc($("openSub").textContent)}</p>${$("openBody").innerHTML}</div>
   <svg class="oglobe" id="oglobe" viewBox="0 0 560 560" role="img" aria-label="地球轉到哥倫比亞與加勒比海"></svg></div></section>`}
 let talkIdx=-1,ART={};
+const short=t=>String(t||"").split(/[，（、：,(]/)[0].trim();
 const gname=o=>o.year?o.name.split("（")[0]:o.zh;
 const slug=n=>String(n).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")||encodeURIComponent(n);
 function goMap(lon,lat){rot=[-lon,-lat];location.hash="map"}
-function miniMap(o){return `<a class="omap" href="#map" data-lon="${o.lon}" data-lat="${o.lat}" aria-label="回到全球地圖"><svg viewBox="0 0 300 300" role="img" aria-label="${esc(o.label)}">${globeSVG(300,300,{rot:[-o.lon,-o.lat*.85],zoom:1,sel:o.sel,selC:o.selC,ids:o.ids,only:true,pass:()=>true}).replace(/id="/g,'id="t-').replace(/url\(#/g,"url(#t-")}</svg><span>← 回到全球地圖</span></a>`}
+function miniMap(o){return `<a class="omap" href="#map" data-lon="${o.lon}" data-lat="${o.lat}" aria-label="回到全球地圖"><svg viewBox="0 0 300 240" role="img" aria-label="${esc(o.aria||o.label)}">${regionSVG(300,240,o).replace(/id="/g,'id="t-').replace(/url\(#/g,"url(#t-")}</svg><span>← 回到全球地圖</span></a>`}
 function wireMini(){document.querySelectorAll(".omap").forEach(a=>a.onclick=e=>{e.preventDefault();goMap(+a.dataset.lon,+a.dataset.lat)})}
 function relLinks(id){
   const into=F.filter(f=>f.to===id).map(f=>{const O=byId[f.from];return `<a href="#${O.year?esc(f.from):"map"}">← 源自 ${esc(gname(O))}<small>${esc(f.label)}</small></a>`});
@@ -456,7 +469,7 @@ function page(id){
     <div class="tags">${g.tags.map(t=>`<span class="tag t-${esc(t)}">${esc(TAGS[t]||t)}</span>`).join("")}</div>
     <div class="era">${esc(g.era)}</div>
     ${rel?`<div class="rel"><h3>相關曲風</h3><div class="links">${rel}</div></div>`:""}
-  </div>${miniMap({lon:g.lon,lat:g.lat,sel:g.id,ids:near,label:g.name+" 從 "+g.country+" 來"})}</div></section>
+  </div>${miniMap({lon:g.lon,lat:g.lat,sel:g.id,ids:near,label:short(g.place),aria:g.name+" 的發源地"})}</div></section>
   <section class="band" style="padding-top:0"><div class="wrap cols">
     <div class="stackg">
       <div class="glass"><h3>歷史與文化根源</h3><p>${esc(g.roots)}</p></div>
@@ -483,7 +496,7 @@ function artistPage(k){
     <div class="tags">${tags.map(t=>`<span class="tag t-${esc(t)}">${esc(TAGS[t]||t)}</span>`).join("")}</div>
     ${a.tagline?`<div class="era">${esc(a.tagline)}</div>`:""}
     <div class="rel"><h3>出現在這些曲風</h3><div class="links">${gs.map(g=>`<a href="#${esc(g.id)}">${esc(gname(g))} →<small>${esc(g.country)}</small></a>`).join("")}</div></div>
-  </div>${miniMap({lon:home.lon,lat:home.lat,selC:a.countryEn||gs[0].countryEn,ids:gs.map(g=>g.id),label:a.name})}</div></section>
+  </div>${miniMap({lon:home.lon,lat:home.lat,selC:a.countryEn||gs[0].countryEn,ids:gs.map(g=>g.id),label:a.base||"",aria:a.name+" 的據點"})}</div></section>
   <section class="band" style="padding-top:0"><div class="wrap cols">
     <div class="stackg">
       ${(a.points||[]).length?`<div class="glass"><h3>重點</h3><ul class="points">${a.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:""}
@@ -501,7 +514,7 @@ function collage(g,base){
   const box=$("collage"),R=rng(g.id),mob=innerWidth<700,W=box.clientWidth,H=box.clientHeight,file=(i,ext)=>`${g.id.replace(/^artist-/,"")}_${String(i).padStart(2,"0")}.${ext}`;
   const P=[];
   P.push({k:"title",html:`<h2 style="font-size:min(clamp(64px,11vw,170px),${Math.max(40,Math.floor(W*(mob?.9:.6)/(base.length*.46)))}px)">${esc(base)}</h2>${(g.sub||(g.name.split("（")[1]||"").replace("）",""))?`<p>${esc(g.sub||g.name.split("（")[1].replace("）",""))}</p>`:""}`,w:null});
-  const W0=360;P.push({k:"globe",html:`<svg viewBox="0 0 ${W0} ${W0}" role="img" aria-label="${esc(g.country)} 的位置">${globeSVG(W0,W0,Object.assign({rot:[-g.lon,-g.lat*.85],zoom:1,only:true,pass:()=>true},g.globe||{sel:g.id,ids:F.filter(f=>f.from===g.id||f.to===g.id).map(f=>f.from===g.id?f.to:f.from)})).replace(/id="/g,'id="m-').replace(/url\(#/g,"url(#m-")}</svg><span class="gocap">點地球回全球地圖</span>`,w:mob?.5:.2});
+  P.push({k:"globe",html:`<svg viewBox="0 0 360 270" role="img" aria-label="${esc(g.country)} 的位置">${regionSVG(360,270,Object.assign({lon:g.lon,lat:g.lat,label:g.globe?g.country:short(g.place)},g.globe||{sel:g.id,ids:F.filter(f=>f.from===g.id||f.to===g.id).map(f=>f.from===g.id?f.to:f.from)})).replace(/id="/g,'id="m-').replace(/url\(#/g,"url(#m-")}</svg><span class="gocap">點地圖回全球地圖</span>`,w:mob?.5:.2});
   let n=0;
   const cap=(a,b)=>a||b?`<div class="cp">${a?`<b>${esc(a)}</b> `:""}${b?esc(b):""}</div>`:"";
   const isVid=(u,t)=>t==="video"||/\.(mp4|webm|mov|m4v)(\?|$)/i.test(u||"");
@@ -529,6 +542,18 @@ function collage(g,base){
     return `<div class="pc ${p.k}"${p.href?` data-href="${esc(p.href)}"`:""} style="left:${Math.round((sx+jx)*W)}px;top:${Math.round((sy+jy)*H)}px;${w}transform:rotate(${rot.toFixed(1)}deg);z-index:${p.k==="title"?50:z++}">${inner}</div>`}).join("")+`<div class="scrollcue">往下讀 ↓</div>`;
   /* keep pieces inside the box */
   box.querySelectorAll(".pc").forEach(el=>{const r=el.offsetWidth,h=el.offsetHeight;el.style.left=Math.max(4,Math.min(parseFloat(el.style.left),W-r-8))+"px";el.style.top=Math.max(4,Math.min(parseFloat(el.style.top),H-h-30))+"px"});
+  /* title gets its own band at the bottom-left; images and the map are laid out on a loose grid above it, never under the title */
+  {const t=box.querySelector(".pc.title"),tw=t.offsetWidth,th=t.offsetHeight,tl=mob?12:Math.round(W*.03),tt=H-th-(mob?44:48);t.style.left=tl+"px";t.style.top=tt+"px";
+   const map=box.querySelector(".pc.globe"),side=W-(tl+tw+24)-12,useSide=map&&!mob&&side>=220;
+   if(useSide){const mw=Math.min(side,W*.26);map.style.width=mw+"px";map.style.left=(W-mw-16-R()*Math.max(0,side-mw-16))+"px";map.style.top=Math.max(8,H-map.offsetHeight-56)+"px"}
+   const els=[...box.querySelectorAll(".pc.win"+(useSide?"":",.pc.globe"))],n=els.length;
+   if(n){const cols=mob?2:Math.min(4,Math.max(2,Math.ceil(n/2))),rows=Math.ceil(n/cols),top=8,bot=Math.min(tt,useSide?parseFloat(map.style.top):tt)-14,cw=(W-24)/cols,ch=(bot-top)/rows;
+     els.forEach((el,i)=>{const r=Math.floor(i/cols),c=i%cols,shift=(r%2)*(cw*.18);
+       let w=Math.min(el.offsetWidth,cw*1.05);el.style.width=w+"px";
+       if(el.offsetHeight>ch*1.08){w=w*ch*1.08/el.offsetHeight;el.style.width=w+"px"}
+       const h=el.offsetHeight,x=12+c*cw+shift+R()*Math.max(0,cw-w-shift),y=top+r*ch+R()*Math.max(0,ch-h);
+       el.style.left=Math.max(4,Math.min(x,W-w-8))+"px";el.style.top=Math.max(4,Math.min(y,bot-h))+"px"})}
+   box.querySelectorAll(".pc.stk").forEach(el=>{const l=parseFloat(el.style.left),w=el.offsetWidth,h=el.offsetHeight,tp=parseFloat(el.style.top);if(l<tl+tw&&l+w>tl&&tp+h>tt-6)el.style.top=Math.max(4,tt-h-10)+"px"})}
   let drag=null;
   box.onpointerdown=e=>{const el=e.target.closest(".pc");if(!el||e.target.closest("a,iframe"))return;if(el.classList.contains("win")&&!e.target.closest(".bar"))return;
     drag={el,x:e.clientX,y:e.clientY,l:parseFloat(el.style.left),t:parseFloat(el.style.top),m:0};el.style.zIndex=++z;el.setPointerCapture(e.pointerId);e.preventDefault()};
