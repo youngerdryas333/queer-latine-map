@@ -183,6 +183,11 @@
    "from": "cumbia-amazonica",
    "to": "chicha",
    "label": "叢林樂團移到利馬，匯入 chicha"
+  },
+  {
+   "from": "guaracha-cubana",
+   "to": "salsa",
+   "label": "被吸收進 salsa，被稱為 salsa 的起源之一"
   }
  ],
  "genres": [
@@ -984,16 +989,31 @@
    "year": 2012,
    "era": "2010 年代",
    "tags": [
+    "women",
     "club"
    ],
-   "roots": "麥德林 DJ（Víctor Cárdenas、DJ Pereira 等）把加勒比 cumbia 的小號、tambora 鼓、手風琴放進電子舞曲，承接墨西哥 tribal。和古巴傳統的 guaracha 無關。",
+   "roots": "麥德林 DJ（Víctor Cárdenas、DJ Pereira 等）把加勒比 cumbia 的小號、tambora 鼓、手風琴放進電子舞曲，承接墨西哥 tribal house。aleteo（拍翅）和 zapateo（踏腳）是派對上常說的舞蹈特徵。 和古巴傳統 guaracha 只是同名，音樂上幾乎無關。老一輩的「guaracha 之王」Aníbal Velásquez 說：「那不是 guaracha，那是電子節奏。」",
    "club": "2020 年代在拉美與西班牙的大型派對無所不在，Farruko〈Pepas〉讓 tribal／guaracha 的能量進入全球流行。",
-   "voices": [],
-   "resistance": "",
+   "voices": [
+    {
+     "name": "Susan Díaz",
+     "tag": "women",
+     "note": "來自聖瑪爾塔的歌手，被 El Heraldo 稱為電子 guaracha 的先驅。她說兩種 guaracha 同名，「但不是同一個 guaracha」。"
+    },
+    {
+     "name": "Marcela Reyes",
+     "tag": "women",
+     "note": "麥德林的電子 guaracha DJ，常被點名的代表人物之一。"
+    }
+   ],
    "sources": [
     {
      "t": "Wikipedia：Guaracha (Colombia)",
      "u": "https://en.wikipedia.org/wiki/Guaracha_(Colombia)"
+    },
+    {
+     "t": "El Heraldo：El duelo entre dos guarachas con sello colombiano",
+     "u": "https://www.elheraldo.co/musica/el-duelo-entre-dos-guarachas-con-sello-colombiano-791210"
     }
    ]
   },
@@ -1623,6 +1643,169 @@
     {
      "t": "NPR／GBH：Peru chicha（2025）",
      "u": "https://www.wgbh.org/news/2025-10-10/peru-chicha-the-electric-pulse-of-cumbia"
+    }
+   ]
+  },
+  {
+   "id": "guaracha-cubana",
+   "name": "Guaracha cubana",
+   "zh": "古巴傳統 guaracha",
+   "country": "古巴",
+   "countryEn": "Cuba",
+   "place": "哈瓦那與古巴各地的喜劇劇場",
+   "lat": 23.13,
+   "lon": -82.38,
+   "year": 1800,
+   "era": "18 世紀末起；目前最早的紀錄是 1789 年；19 世紀中成為古巴 bufo 喜劇劇場的固定節目",
+   "tags": [
+    "women",
+    "club"
+   ],
+   "roots": "節奏快，歌詞滑稽、帶點鹹濕，滿是俚語，愛拿新聞裡的人和事開玩笑。結構是一個獨唱者和合唱團一問一答，加上即興和機智的嘴炮。 和哥倫比亞電子 guaracha 是兩回事。Aníbal Velásquez 說：「那不是 guaracha，那是電子節奏。」",
+   "club": "很多樂團同時演 son 和 guaracha；今天它已經被吸收進 salsa，也被認為影響了 rumba，有人稱它是「salsa 的起源」。1960 年代透過 Sonora Matancera 與 Celia Cruz 傳到哥倫比亞，巴蘭基亞的 Aníbal Velásquez 加進手風琴，被叫做「guaracha 之王」。",
+   "voices": [
+    {
+     "name": "Celia Cruz",
+     "tag": "women",
+     "note": "能唱這種快速歌詞的歌手被稱為 guarachero／guarachera，Celia Cruz 就是最有名的 guarachera。"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia：Guaracha",
+     "u": "https://en.wikipedia.org/wiki/Guaracha"
+    },
+    {
+     "t": "El Heraldo：El duelo entre dos guarachas con sello colombiano",
+     "u": "https://www.elheraldo.co/musica/el-duelo-entre-dos-guarachas-con-sello-colombiano-791210"
+    }
+   ]
+  },
+  {
+   "id": "bolero",
+   "name": "Bolero",
+   "zh": "波麗露（拉美情歌）",
+   "country": "古巴",
+   "countryEn": "Cuba",
+   "place": "聖地牙哥－德古巴（Santiago de Cuba）",
+   "lat": 20.02,
+   "lon": -75.82,
+   "year": 1883,
+   "era": "19 世紀最後四分之一，源自 trova 吟遊詩人傳統；1883 年 Pepe Sánchez 寫下〈Tristezas〉",
+   "tags": [
+    "women"
+   ],
+   "roots": "Trova 吟遊詩人的浪漫民間詩歌。Pepe Sánchez 被視為 trova 之父和古巴 bolero 的創造者。被稱為「二十世紀最典型的拉丁美洲情歌」。",
+   "club": "20 世紀初傳到墨西哥，約 1915 年靠電台走紅，Agustín Lara 是代表作曲家；1930 年代 Trío Matamoros 讓 bolero-son 出名，1940、50 年代 Trío Los Panchos 走紅；哈瓦那作曲家則發展出取名自英文「feeling」的 filin。",
+   "voices": [
+    {
+     "name": "Olga Guillot、Elena Burke",
+     "tag": "women",
+     "note": "在電台和夜總會把 bolero 唱紅的女歌手。"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia：Bolero",
+     "u": "https://en.wikipedia.org/wiki/Bolero"
+    }
+   ]
+  },
+  {
+   "id": "corrido",
+   "name": "Corrido",
+   "zh": "墨西哥敘事歌",
+   "country": "墨西哥",
+   "countryEn": "Mexico",
+   "place": "墨西哥；narcocorrido 生於 Rio Grande 邊境",
+   "lat": 28.63,
+   "lon": -106.07,
+   "year": 1910,
+   "era": "墨西哥獨立戰爭（1810–1821）到墨西哥革命（1910–1921）時期盛行；1960 年代邊境出現 narcocorrido；2023 年起 corridos tumbados 爆紅",
+   "tags": [
+    "women",
+    "resist",
+    "club"
+   ],
+   "roots": "主要源自西班牙的敘事歌謠 romance。用歌講新聞、戰爭、英雄與事件，早期很多是改編西班牙或歐洲的故事。",
+   "club": "受嘻哈與拉丁 trap 影響的 corridos tumbados 由 Natanael Cano 帶起，Peso Pluma、Fuerza Regida、Junior H 讓它在 2023 年後席捲全球串流。",
+   "voices": [
+    {
+     "name": "Jenni Rivera（1969–2012）",
+     "tag": "women",
+     "note": "「La Diva de la Banda」，也被稱為「La Primera Dama del Corrido」，是最早唱 narcocorrido 的女性之一。她唱家暴、離婚與身體，是全國反家暴聯盟的代言人；研究者說她的音樂讓年輕拉丁裔女性有空間表達非傳統的女性氣質。"
+    }
+   ],
+   "resistance": "革命時期就有以女性為主角的 corrido，例如〈La Adelita〉〈La Venganza de María〉。墨西哥政府一再嘗試禁止 narcocorrido，歌卻透過美國電台和 YouTube 繼續流傳。",
+   "sources": [
+    {
+     "t": "Wikipedia：Corrido",
+     "u": "https://en.wikipedia.org/wiki/Corrido"
+    },
+    {
+     "t": "Wikipedia：Jenni Rivera",
+     "u": "https://en.wikipedia.org/wiki/Jenni_Rivera"
+    }
+   ]
+  },
+  {
+   "id": "forro",
+   "name": "Forró",
+   "zh": "佛后舞曲",
+   "country": "巴西",
+   "countryEn": "Brazil",
+   "place": "巴西東北部的腹地（Sertão）：Bahia、Pernambuco、Paraíba 等州",
+   "lat": -7.23,
+   "lon": -35.88,
+   "year": 1890,
+   "era": "19 世紀在東北部各州出現；1940 年代 Luiz Gonzaga 的〈Asa Branca〉紅遍全國；2021 年列為巴西文化遺產",
+   "tags": [
+    "women",
+    "club"
+   ],
+   "roots": "手風琴、zabumba 大鼓、三角鐵三件組，是 Luiz Gonzaga 定下的基本編制。名字一般認為是「forrobodó」（盛大派對、喧鬧）的縮寫。",
+   "club": "1990 年代起東北部樂團加入鼓組、鍵盤與電吉他，出現更商業的 forró eletrônico；東南部大學生則跳 forró universitário。",
+   "voices": [
+    {
+     "name": "Marinês",
+     "tag": "women",
+     "note": "和 Luiz Gonzaga、Jackson do Pandeiro 並列的早期 forró 歌手。"
+    }
+   ],
+   "resistance": "很多歌詞在唱為了工作而離鄉的東北移民。",
+   "sources": [
+    {
+     "t": "Wikipedia：Forró",
+     "u": "https://en.wikipedia.org/wiki/Forr%C3%B3"
+    }
+   ]
+  },
+  {
+   "id": "guarania",
+   "name": "Guarania",
+   "zh": "瓜拉尼亞",
+   "country": "巴拉圭",
+   "countryEn": "Paraguay",
+   "place": "巴拉圭",
+   "lat": -25.28,
+   "lon": -57.64,
+   "year": 1925,
+   "era": "1925 年由 José Asunción Flores 創造，成為 20 世紀巴拉圭最大的音樂現象",
+   "tags": [
+    "resist"
+   ],
+   "roots": "緩慢、憂鬱的節奏與旋律，Flores 想用它表達巴拉圭人民的性格。第一首 guarania 是〈Jejuí〉，接著有〈Kerasy〉〈India〉；〈India〉在 1944 年被政府定為「國歌曲」。Flores 說：「Guarania 來自我的人民，為人民而寫，也由人民而寫。」",
+   "club": "在城市很受歡迎，鄉村則偏好較快的巴拉圭 polka。〈Recuerdos de Ypakaraí〉〈Panambí Vera〉等歌傳遍拉美。",
+   "voices": [],
+   "resistance": "1949 年 Flores 拒絕國家功績勳章，抗議一名學生在反政府示威中被殺，被政府稱為「叛徒」；1954 年 Stroessner 上台後他被禁止回國，直到 1972 年病逝於布宜諾斯艾利斯，臨終前也不被允許回鄉。",
+   "sources": [
+    {
+     "t": "Wikipedia：Guarania (music)",
+     "u": "https://en.wikipedia.org/wiki/Guarania_(music)"
+    },
+    {
+     "t": "Wikipedia：José Asunción Flores",
+     "u": "https://en.wikipedia.org/wiki/Jos%C3%A9_Asunci%C3%B3n_Flores"
     }
    ]
   }
