@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>酷兒拉丁搖地圖</title>
+<title>酷兒拉丁搖｜殖民的鼓，酷兒的舞</title>
 <meta name="claude:search" content="nectar 風格的互動網站：可旋轉的地球標出拉丁美洲與黑色大西洋各種舞曲的發源地，例如 cumbia、reggaeton、baile funk、tango、kuduro、gqom、bouyon。點光點進入每種風格的獨立頁面，看歷史文化根源、全球俱樂部連結、酷兒與女性音樂人、反抗父權的故事，以及 YouTube、Instagram 等媒體小格。開頭有一段談「拉丁」「Hispanic」「Latinx」「Abya Yala」等命名的盲點。附講座模式，可全螢幕用方向鍵依序播放。夜晚海邊岩洞的風格：深藍夜空、黑色岩壁、透出粉紅光的門、蜂蜜色路燈與海面，地球上有蜂蜜光球與粉紅蜜滴。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:opsz,wght,SOFT,WONK@9..144,600..900,0..100,0..1&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
@@ -225,6 +225,16 @@ body.talk .ncards .glass h3{font-size:40px}
 .pc.stk.pl{background:var(--q);color:#1a1714}
 .scrollcue{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);font-size:14px;color:var(--mute);z-index:4;pointer-events:none}
 .gtext .tags{margin-top:0}
+/* opening copy (2026-12-12) */
+h1 span{color:var(--q);font-weight:900;font-size:clamp(20px,2.4vw,30px);letter-spacing:.04em}
+.opening{max-width:40em;margin-top:18px}
+.opening p{margin:0 0 10px;font-size:clamp(16px,1.6vw,19px);line-height:1.75;color:var(--ink)}
+.openslide .wrap{display:grid;gap:28px;align-items:center;min-height:calc(100vh - 140px)}
+@media(min-width:900px){.openslide .wrap{grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr)}}
+.openslide h2{margin:8px 0 6px;font-family:"Noto Sans TC",sans-serif;font-weight:900;font-size:clamp(56px,9vw,130px);line-height:1;color:var(--ink);text-shadow:6px 6px 0 var(--q)}
+.openslide .osub{font-weight:900;font-size:clamp(22px,3vw,40px);color:var(--q);margin:14px 0 22px;letter-spacing:.04em}
+.openslide .otext p:not(.where):not(.osub){font-size:clamp(18px,1.8vw,24px);line-height:1.75;margin:0 0 12px;max-width:34em}
+.oglobe{width:100%;aspect-ratio:1;max-width:560px;justify-self:center}
 
 .pc .vid.live::after{content:"點開有聲 ↗";inset:auto 8px 8px auto;display:block;font:700 12px/1 "Noto Sans TC",sans-serif;color:#1a1714;background:var(--ink);padding:5px 8px;text-shadow:none;z-index:3;pointer-events:none}
 .pc .vid iframe,.pc .vid video{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;pointer-events:none}
@@ -241,8 +251,12 @@ body.talk .ncards .glass h3{font-size:40px}
 <body>
 <div id="vMap">
 <header class="band top"><div class="wrap">
-  <div><div class="logo"><img src="nectar-logo.png" alt="nectar"><span>× 拉丁美洲與黑色大西洋舞曲</span></div>
-  <h1>酷兒拉丁搖：拉丁美洲舞曲起源地圖<span>從殖民、遷徙與禁令，到全球俱樂部的低音；也沿著黑色大西洋，連到非洲與加勒比的姊妹節奏。點光點進入每一種節奏的頁面。</span></h1></div>
+  <div><div class="logo"><img src="nectar-logo.png" alt="nectar"><span>× 中南美洲與加勒比海・黑色大西洋舞曲</span></div>
+  <h1 id="openTitle">酷兒拉丁搖<span id="openSub">殖民的鼓，酷兒的舞</span></h1>
+  <div class="opening" id="openBody">
+    <p>攤開世界地圖，這次我們從 Land of a Thousand Rhythms - 哥倫比亞出發，沿著加勒比海往四周擴散。在殖民與反抗之間，音樂在戰火中蔓延。</p>
+    <p>當我們掙脫父權的框架，中南美洲的音樂會呈現出什麼樣貌？而我們口中的「拉丁」，又是誰的拉丁？</p>
+  </div></div>
   <div class="stats" id="stats"></div>
 </div></header>
 <div class="ticker" aria-hidden="true"><div class="tk" id="tk"></div></div>
@@ -260,7 +274,7 @@ body.talk .ncards .glass h3{font-size:40px}
     <div class="zoom">
       <button class="btn" id="zin" aria-label="放大">＋</button>
       <button class="btn" id="zout" aria-label="縮小">－</button>
-      <button class="btn" id="home">拉美</button>
+      <button class="btn" id="home">哥倫比亞</button>
       <button class="btn" id="africa">非洲</button>
     </div>
     <div class="hint">點光點進入頁面・拖曳旋轉・滾輪或雙指縮放</div>
@@ -304,7 +318,7 @@ body.talk .ncards .glass h3{font-size:40px}
 <script>
 {
 const TAGS={queer:"酷兒場景",women:"女性音樂人",resist:"反抗與禁令",club:"全球 club 影響"};
-const HOME=[72,-2],AFR=[-12,8],esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const HOME=[74,-9],START=[-74.3,4.6],AFR=[-12,8],esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const $=id=>document.getElementById(id);
 const EMBED=(()=>{try{return window.self===window.top}catch(e){return false}})();
 const TEMPLATE={id:"my-genre",name:"Genre name",zh:"中文名稱",country:"國家",countryEn:"Colombia",place:"城市／街區",lat:4.71,lon:-74.07,year:2020,era:"年代描述",tags:["queer","women","resist","club"],roots:"歷史與文化根源",club:"與全球 club scene 的連結",voices:[{name:"音樂人名字",tag:"women",note:"說明"}],resistance:"反抗父權／體制的部分",media:[{type:"youtube",url:"https://www.youtube.com/watch?v=影片ID",title:"影片標題",note:"一句說明"},{type:"instagram",url:"https://www.instagram.com/p/貼文ID/",title:"貼文"},{type:"spotify",url:"https://open.spotify.com/track/歌曲ID",title:"歌曲"}],sources:[{t:"來源標題",u:"https://..."}]};
@@ -329,13 +343,14 @@ function globeSVG(W,H,o){
   const fl=F.filter(f=>{const a=byId[f.from],b=byId[f.to];return(!a.year||o.pass(a))&&(!b.year||o.pass(b))&&(!o.only||f.from===o.sel||f.to===o.sel)});
   s+=fl.map(f=>{const on=o.sel&&(f.from===o.sel||f.to===o.sel),d=path({type:"LineString",coordinates:[pos(f.from),pos(f.to)]});return d?`<path class="flow" d="${d}" stroke="${on?"#d1497c":"#2b2621"}" stroke-opacity="${on?1:.6}"/>`:""}).join("");
   if(!o.only)s+=A.filter(a=>vis([a.lon,a.lat])).map(a=>{const[x,y]=proj([a.lon,a.lat]);return `<rect x="${x-4}" y="${y-4}" width="8" height="8" fill="none" stroke="#eee5d3" stroke-width="1.8" transform="rotate(45 ${x} ${y})"/><text x="${x+9}" y="${y+4}" font-size="13" fill="#eee5d3">${esc(a.zh)}</text>`}).join("");
+  if(o.start&&vis(START)){const[x,y]=proj(START),r=Math.max(26,R*.075);s+=`<g class="start" pointer-events="none"><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#d1497c" stroke-width="2.5" stroke-dasharray="5 5"/><text x="${x-r-8}" y="${y+5}" text-anchor="end" font-size="15" font-weight="900" fill="#eee5d3">START・哥倫比亞</text></g>`}
   const pins=G.filter(g=>g.year<=maxY&&vis([g.lon,g.lat])&&(!o.only||g.id===o.sel));
   s+=pins.map(g=>{const[x,y]=proj([g.lon,g.lat]),on=g.id===o.sel||g.id===o.hover;return `<g class="pin" data-id="${esc(g.id)}" style="cursor:pointer" opacity="${o.pass(g)?1:.25}">${on?drop(x,y):orb(x,y)}<circle cx="${x}" cy="${y}" r="22" fill="transparent"/></g>`}).join("");
   s+=`<ellipse cx="${cx-R*.32}" cy="${cy-R*.52}" rx="${R*.34}" ry="${R*.12}" transform="rotate(-28 ${cx-R*.32} ${cy-R*.52})" fill="#fff" opacity=".18" pointer-events="none"/>`;
   return s;
 }
 const svg=d3.select("#globe");
-function draw(){const el=svg.node(),W=el.clientWidth,H=el.clientHeight;if(!W||!world)return;el.innerHTML=globeSVG(W,H,{rot,zoom,pass,hover})}
+function draw(){const el=svg.node(),W=el.clientWidth,H=el.clientHeight;if(!W||!world)return;el.innerHTML=globeSVG(W,H,{rot,zoom,pass,hover,start:true})}
 const ro=new ResizeObserver(draw);ro.observe($("fig"));
 
 function tip(id,x,y){const t=$("tip");if(!id){t.hidden=true;return}const g=byId[id];t.innerHTML=`<b>${esc(g.name.split("（")[0])}</b>${esc(g.zh)}・${esc(g.country)}<br><small>點擊進入</small>`;t.style.left=x+"px";t.style.top=y+"px";t.hidden=false}
@@ -389,6 +404,9 @@ function tile(m){
 function introHTML(big){const n=INTRO;return `${big?`<p class="where">開場</p>`:""}<h2 class="${big?"":"sec"}" ${big?'style="font-family:Noto Sans TC,sans-serif;font-variation-settings:normal;font-size:clamp(32px,4.6vw,60px);line-height:1.15"':""}>${esc(n.title)}</h2><p class="lead">${esc(n.lead)}</p>
   <div class="ncards">${(n.cards||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p></div>`).join("")}</div>
   ${(n.sources||[]).length?`<p class="note meta-only">資料來源：${n.sources.map(s=>`<a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join("、")}</p>`:""}`}
+function openHTML(){return `<section class="band openslide"><div class="wrap">
+  <div class="otext"><p class="where">開場</p><h2>${esc($("openTitle").firstChild.textContent)}</h2><p class="osub">${esc($("openSub").textContent)}</p>${$("openBody").innerHTML}</div>
+  <svg class="oglobe" id="oglobe" viewBox="0 0 560 560" role="img" aria-label="地球轉到哥倫比亞與加勒比海"></svg></div></section>`}
 let talkIdx=-1;
 function page(id){
   const g=byId[id],seq=talkIdx>=0?TALK:SEQ,k=seq.indexOf(id),pv=seq[k-1],nx=seq[k+1];
@@ -396,6 +414,7 @@ function page(id){
   $("prev").href=pv?href(pv):"#map";$("prev").style.visibility=pv?"visible":"hidden";
   $("next").href=nx?href(nx):"#map";$("next").style.visibility=nx?"visible":"hidden";
   $("pmid").textContent=talkIdx>=0?`講座模式 ${k+1} / ${seq.length}・← → 切換・Esc 離開`:`${k+1} / ${seq.length}・← → 切換`;
+  if(id==="open"){$("page").innerHTML=openHTML();$("oglobe").innerHTML=globeSVG(560,560,{rot:[...HOME],zoom:1.05,pass:g=>true,start:true}).replace(/id="/g,'id="o-').replace(/url\(#/g,"url(#o-");return}
   if(id==="naming"){$("page").innerHTML=`<section class="band"><div class="wrap">${introHTML(true)}</div></section>`;return}
   const rel=F.filter(f=>f.from===id||f.to===id).map(f=>{const o=f.from===id?f.to:f.from,O=byId[o];return `<a href="#${O.year?esc(o):"map"}">${f.from===id?"影響":"源自"} ${esc(O.zh)}：${esc(f.label)}</a>`}).join("");
   const base=g.name.split("（")[0];
@@ -472,7 +491,7 @@ function closeLB(){const lb=$("lb");if(lb.hidden)return false;lb.querySelector("
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&closeLB()){e.preventDefault();e.stopImmediatePropagation()}},true);
 function route(){
   const h=location.hash.slice(1);let id=null;
-  if(/^talk-\d+$/.test(h)){talkIdx=Math.min(TALK.length,Math.max(1,+h.slice(5)))-1;id=TALK[talkIdx]}else{talkIdx=-1;if((byId[h]&&byId[h].year)||(h==="naming"&&INTRO))id=h}
+  if(/^talk-\d+$/.test(h)){talkIdx=Math.min(TALK.length,Math.max(1,+h.slice(5)))-1;id=TALK[talkIdx]}else{talkIdx=-1;if((byId[h]&&byId[h].year)||(h==="naming"&&INTRO)||h==="open")id=h}
   document.body.classList.toggle("talk",talkIdx>=0);
   if(id){$("vMap").hidden=true;$("vPage").hidden=false;tip(null);page(id);scrollTo(0,0)}
   else{$("vPage").hidden=true;$("vMap").hidden=false;if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});requestAnimationFrame(draw)}
@@ -490,7 +509,7 @@ Promise.all([fetch("genres.json").then(r=>r.json()),fetch("countries-110m.json")
   ORDER=G.slice().sort((a,b)=>a.year-b.year);
   INTRO=d.intro&&d.intro.cards?d.intro:null;
   TALK=(d.talk||[]).filter(id=>byId[id]&&byId[id].year);if(!TALK.length)TALK=ORDER.map(g=>g.id);
-  SEQ=ORDER.map(g=>g.id);if(INTRO){TALK.unshift("naming");SEQ.unshift("naming");$("namingBox").innerHTML=introHTML(false);$("namingSec").hidden=false}
+  SEQ=ORDER.map(g=>g.id);if(INTRO){TALK.unshift("naming");SEQ.unshift("naming");$("namingBox").innerHTML=introHTML(false);$("namingSec").hidden=false}TALK.unshift("open");SEQ.unshift("open");
   world=topojson.feature(topo,topo.objects.countries);
   const cs=new Set(G.map(g=>g.country.split("／")[0]));
   $("stats").innerHTML=[[G.length,"種音樂風格"],[cs.size,"個國家與地區"],[F.length,"條影響路線"],[G.reduce((n,g)=>n+(g.voices||[]).length,0),"組酷兒與女性音樂人"]].map(([n,l])=>`<div><b>${n}</b><small>${l}</small></div>`).join("");
