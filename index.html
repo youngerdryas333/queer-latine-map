@@ -225,6 +225,17 @@ body.talk .ncards .glass h3{font-size:40px}
 .pc.stk.pl{background:var(--q);color:#1a1714}
 .scrollcue{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);font-size:14px;color:var(--mute);z-index:4;pointer-events:none}
 .gtext .tags{margin-top:0}
+
+.pc .vid.live::after{content:"點開有聲 ↗";inset:auto 8px 8px auto;display:block;font:700 12px/1 "Noto Sans TC",sans-serif;color:#1a1714;background:var(--ink);padding:5px 8px;text-shadow:none;z-index:3;pointer-events:none}
+.pc .vid iframe,.pc .vid video{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;pointer-events:none}
+.pc .vid .hit{position:absolute;inset:0;z-index:2;cursor:zoom-in}
+#lb{position:fixed;inset:0;z-index:200;background:rgba(26,23,20,.88);display:grid;place-items:center;padding:4vw}
+#lb[hidden]{display:none}
+#lb .lbin{position:relative;width:min(1100px,100%);background:#1a1714;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--q)}
+#lb .lbv{position:relative;aspect-ratio:16/9;background:#000}
+#lb .lbv iframe,#lb .lbv video{position:absolute;inset:0;width:100%;height:100%;border:0}
+#lb p{margin:0;padding:10px 14px;color:var(--ink);font-weight:700}
+#lb button{position:absolute;top:-18px;right:-18px;width:44px;height:44px;border-radius:0;border:2px solid var(--ink);background:var(--q);color:#1a1714;font-size:22px;cursor:pointer;z-index:2}
 </style>
 </head>
 <body>
@@ -417,9 +428,17 @@ function collage(g,base){
   P.push({k:"title",html:`<h2 style="font-size:min(clamp(64px,11vw,170px),${Math.max(40,Math.floor(W*(mob?.9:.6)/(base.length*.46)))}px)">${esc(base)}</h2><p>${esc(g.zh)}</p>`,w:null});
   const W0=360;P.push({k:"globe",html:`<svg viewBox="0 0 ${W0} ${W0}" role="img" aria-label="${esc(g.country)} 的位置">${globeSVG(W0,W0,{rot:[-g.lon,-g.lat*.85],zoom:1,sel:g.id,only:true,pass:()=>true}).replace(/id="/g,'id="m-').replace(/url\(#/g,"url(#m-")}</svg>`,w:mob?.5:.2});
   let n=0;
-  (g.images||[]).forEach(im=>{n++;const src=/^(https?:|images\/)/.test(im.src||"")?im.src:"";if(!src)return;P.push({k:"win",title:im.title||file(n,"jpg"),html:`<img src="${esc(src)}" alt="${esc(im.caption||g.name)}" loading="lazy">${im.caption||im.credit?`<div class="cp">${im.caption?`<b>${esc(im.caption)}</b> `:""}${im.credit?esc(im.credit):""}</div>`:""}`,w:mob?.62:.24+R()*.08})});
+  const cap=(a,b)=>a||b?`<div class="cp">${a?`<b>${esc(a)}</b> `:""}${b?esc(b):""}</div>`:"";
+  const isVid=(u,t)=>t==="video"||/\.(mp4|webm|mov|m4v)(\?|$)/i.test(u||"");
+  const ownVid=(src,t)=>`<div class="vid live" data-src="${esc(src)}" data-t="${esc(t)}"><video src="${esc(src)}" muted autoplay loop playsinline preload="metadata"></video><span class="hit" title="點開有聲播放"></span></div>`;
+  (g.images||[]).forEach(im=>{n++;const src=/^(https?:|images\/)/.test(im.src||"")?im.src:"";if(!src)return;
+    if(isVid(src,im.type))P.push({k:"win",title:im.title||file(n,"mp4"),html:ownVid(src,im.caption||g.name)+cap(im.caption,im.credit),w:mob?.66:.26+R()*.06});
+    else P.push({k:"win",title:im.title||file(n,"jpg"),html:`<img src="${esc(src)}" alt="${esc(im.caption||g.name)}" loading="lazy">${cap(im.caption,im.credit)}`,w:mob?.62:.24+R()*.08})});
   (g.media||[]).forEach(m=>{n++;const id=m.type==="youtube"&&ytId(m.url||"");const url=/^https?:/.test(m.url||"")?m.url:"#";
-    if(id)P.push({k:"win",title:file(n,"mp4"),html:`<div class="vid" data-yt="${esc(id)}" data-url="${esc(url)}"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt=""></div><div class="cp"><b>${esc(m.title||"YouTube")}</b>${m.note?" "+esc(m.note):""}</div>`,w:mob?.7:.3});
+    if(id)P.push({k:"win",title:file(n,"mp4"),html:(EMBED
+        ?`<div class="vid live" data-yt="${esc(id)}" data-url="${esc(url)}" data-t="${esc(m.title||"YouTube")}"><iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}?autoplay=1&mute=1&loop=1&playlist=${esc(id)}&controls=0&playsinline=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture" tabindex="-1" title="${esc(m.title||"YouTube")}"></iframe><span class="hit" title="點開有聲播放"></span></div>`
+        :`<div class="vid" data-yt="${esc(id)}" data-url="${esc(url)}"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt=""></div>`)+`<div class="cp"><b>${esc(m.title||"YouTube")}</b>${m.note?" "+esc(m.note):""}</div>`,w:mob?.7:.3});
+    else if(isVid(url,m.type))P.push({k:"win",title:file(n,"mp4"),html:ownVid(url,m.title||g.name)+cap(m.title,m.note),w:mob?.7:.28});
     else P.push({k:"win",title:(PLAT[m.type]||"link").toLowerCase()+".url",html:`<a class="ph" href="${esc(url)}" target="_blank" rel="noopener" style="text-decoration:none"><span><b style="color:var(--ink);font-size:16px">${esc(m.title||PLAT[m.type]||"連結")}</b><br>${esc(PLAT[m.type]||"")} ↗</span></a>`,w:mob?.55:.2})});
   for(let i=n;i<4;i++){n++;P.push({k:"win",title:file(n,"jpg"),html:`<div class="ph${i%2?" alt":""}"><span>${esc(base)}<br>影像 ${n}</span></div>`,w:mob?.5:.17+R()*.07})}
   P.push({k:"stk y",html:esc(g.year),w:null});
@@ -440,10 +459,17 @@ function collage(g,base){
     drag={el,x:e.clientX,y:e.clientY,l:parseFloat(el.style.left),t:parseFloat(el.style.top),m:0};el.style.zIndex=++z;el.setPointerCapture(e.pointerId);e.preventDefault()};
   box.onpointermove=e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.m=Math.max(drag.m,Math.hypot(dx,dy));drag.el.style.left=drag.l+dx+"px";drag.el.style.top=drag.t+dy+"px"};
   box.onpointerup=()=>{drag=null};
-  box.onclick=e=>{const v=e.target.closest(".vid");if(!v||v.querySelector("iframe"))return;
-    if(EMBED)v.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${esc(v.dataset.yt)}?autoplay=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="YouTube"></iframe>`;
-    else window.open(v.dataset.url,"_blank","noopener")};
+  box.onclick=e=>{const v=e.target.closest(".vid");if(!v)return;
+    if(v.dataset.src||EMBED)openLB(v);else window.open(v.dataset.url,"_blank","noopener")};
+  box.querySelectorAll("video").forEach(vd=>{vd.muted=true;const p=vd.play();if(p&&p.catch)p.catch(()=>{})});
 }
+/* lightbox: a clicked video opens large, with sound */
+function openLB(v){const lb=$("lb"),box=lb.querySelector(".lbv");
+  box.innerHTML=v.dataset.yt?`<iframe src="https://www.youtube-nocookie.com/embed/${esc(v.dataset.yt)}?autoplay=1&playsinline=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(v.dataset.t||"YouTube")}"></iframe>`
+    :`<video src="${esc(v.dataset.src)}" controls autoplay playsinline></video>`;
+  lb.querySelector("p").textContent=v.dataset.t||"";lb.hidden=false;lb.querySelector("button").focus()}
+function closeLB(){const lb=$("lb");if(lb.hidden)return false;lb.querySelector(".lbv").innerHTML="";lb.hidden=true;return true}
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&closeLB()){e.preventDefault();e.stopImmediatePropagation()}},true);
 function route(){
   const h=location.hash.slice(1);let id=null;
   if(/^talk-\d+$/.test(h)){talkIdx=Math.min(TALK.length,Math.max(1,+h.slice(5)))-1;id=TALK[talkIdx]}else{talkIdx=-1;if((byId[h]&&byId[h].year)||(h==="naming"&&INTRO))id=h}
@@ -472,5 +498,7 @@ Promise.all([fetch("genres.json").then(r=>r.json()),fetch("countries-110m.json")
 }).catch(err=>{$("load").textContent="資料載入失敗："+err.message});
 }
 </script>
+<div id="lb" hidden role="dialog" aria-modal="true" aria-label="影片播放"><div class="lbin"><button type="button" aria-label="關閉">×</button><div class="lbv"></div><p></p></div></div>
+<script>document.getElementById("lb").addEventListener("click",e=>{if(e.target.id==="lb"||e.target.closest("#lb button"))closeLB()})</script>
 </body>
 </html>
