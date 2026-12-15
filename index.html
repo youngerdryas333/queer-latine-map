@@ -558,7 +558,13 @@ function collage(g,base){
        if(el.offsetHeight>ch*1.08){w=w*ch*1.08/el.offsetHeight;el.style.width=w+"px"}
        const h=el.offsetHeight,x=12+c*cw+shift+R()*Math.max(0,cw-w-shift),y=top+r*ch+R()*Math.max(0,ch-h);
        el.style.left=Math.max(4,Math.min(x,W-w-8))+"px";el.style.top=Math.max(4,Math.min(y,bot-h))+"px"})}
-   box.querySelectorAll(".pc.stk").forEach(el=>{const l=parseFloat(el.style.left),w=el.offsetWidth,h=el.offsetHeight,tp=parseFloat(el.style.top);if(l<tl+tw&&l+w>tl&&tp+h>tt-6)el.style.top=Math.max(4,tt-h-10)+"px"})}
+   /* stickers go only in empty space: never on top of a video, image, the map or the title */
+   const rect=el=>({l:parseFloat(el.style.left),t:parseFloat(el.style.top),r:parseFloat(el.style.left)+el.offsetWidth,b:parseFloat(el.style.top)+el.offsetHeight});
+   const taken=[...box.querySelectorAll(".pc.win,.pc.globe,.pc.title")].map(rect),hit=(a,m)=>taken.some(o=>a.l<o.r+m&&a.r>o.l-m&&a.t<o.b+m&&a.b>o.t-m);
+   box.querySelectorAll(".pc.stk").forEach(el=>{const w=el.offsetWidth,h=el.offsetHeight;let best=null;
+     for(let k=0;k<400&&!best;k++){const m=k<250?14:7,x=4+R()*Math.max(1,W-w-12),y=4+R()*Math.max(1,H-h-40),c={l:x,t:y,r:x+w,b:y+h};if(!hit(c,m))best=c}
+     if(!best){/* no room left: hide rather than cover a picture */el.style.display="none";return}
+     el.style.left=best.l+"px";el.style.top=best.t+"px";taken.push(best)})}
   let drag=null;
   box.onpointerdown=e=>{const el=e.target.closest(".pc");if(!el||e.target.closest("a,iframe"))return;if(el.classList.contains("win")&&!e.target.closest(".bar"))return;
     drag={el,x:e.clientX,y:e.clientY,l:parseFloat(el.style.left),t:parseFloat(el.style.top),m:0};el.style.zIndex=++z;el.setPointerCapture(e.pointerId);e.preventDefault()};
