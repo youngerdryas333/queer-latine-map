@@ -414,7 +414,7 @@ function rng(str){let h=2166136261;for(const c of str)h=Math.imul(h^c.charCodeAt
 function collage(g,base){
   const box=$("collage"),R=rng(g.id),mob=innerWidth<700,W=box.clientWidth,H=box.clientHeight,file=(i,ext)=>`${g.id}_${String(i).padStart(2,"0")}.${ext}`;
   const P=[];
-  P.push({k:"title",html:`<h2>${esc(base)}</h2><p>${esc(g.zh)}</p>`,w:null});
+  P.push({k:"title",html:`<h2 style="font-size:min(clamp(64px,11vw,170px),${Math.max(40,Math.floor(W*(mob?.9:.6)/(base.length*.46)))}px)">${esc(base)}</h2><p>${esc(g.zh)}</p>`,w:null});
   const W0=360;P.push({k:"globe",html:`<svg viewBox="0 0 ${W0} ${W0}" role="img" aria-label="${esc(g.country)} 的位置">${globeSVG(W0,W0,{rot:[-g.lon,-g.lat*.85],zoom:1,sel:g.id,only:true,pass:()=>true}).replace(/id="/g,'id="m-').replace(/url\(#/g,"url(#m-")}</svg>`,w:mob?.5:.2});
   let n=0;
   (g.images||[]).forEach(im=>{n++;const src=/^(https?:|images\/)/.test(im.src||"")?im.src:"";if(!src)return;P.push({k:"win",title:im.title||file(n,"jpg"),html:`<img src="${esc(src)}" alt="${esc(im.caption||g.name)}" loading="lazy">${im.caption||im.credit?`<div class="cp">${im.caption?`<b>${esc(im.caption)}</b> `:""}${im.credit?esc(im.credit):""}</div>`:""}`,w:mob?.62:.24+R()*.08})});

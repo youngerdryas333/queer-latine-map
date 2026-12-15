@@ -173,6 +173,16 @@
    "from": "vallenato",
    "to": "cumbia",
    "label": "同在加勒比海岸，彼此混合"
+  },
+  {
+   "from": "cumbia",
+   "to": "cumbia-amazonica",
+   "label": "Cumbia 傳到亞馬遜石油城鎮，接上迷幻吉他"
+  },
+  {
+   "from": "cumbia-amazonica",
+   "to": "chicha",
+   "label": "叢林樂團移到利馬，匯入 chicha"
   }
  ],
  "genres": [
@@ -485,27 +495,31 @@
   },
   {
    "id": "chicha",
-   "name": "Chicha（Cumbia peruana）",
+   "name": "Chicha（Peruvian cumbia）",
    "zh": "祕魯 chicha",
    "country": "祕魯",
    "countryEn": "Peru",
-   "place": "亞馬遜石油城鎮 → 利馬的安地斯與亞馬遜移民社區",
+   "place": "利馬的安地斯與亞馬遜移民社區",
    "lat": -12.05,
    "lon": -77.04,
    "year": 1966,
-   "era": "1960 年代；1966 年 Los Destellos 在利馬成軍；1980 年代中成為祕魯最普及的城市音樂",
+   "era": "1960 年代末成形，1966 年 Los Destellos 在利馬成軍；1980 年代高峰，1983 年 Los Shapis 填滿利馬的體育場",
    "tags": [
     "resist",
     "club"
    ],
-   "roots": "Cumbia 加上電吉他、Farfisa 風琴、迷幻搖滾與安地斯 huayno。Juaneco y Su Combo 帶入亞馬遜元素，Chacalón 的〈Soy provinciano〉（我是外省人）唱出移民心聲。",
-   "club": "2007 年布魯克林 Barbès 唱片發行合輯《The Roots of Chicha》，讓 chicha 的迷幻吉他進入歐美 DJ 與樂團的語彙。",
+   "roots": "1960 年代末的利馬，混合哥倫比亞 cumbia、古巴 guaracha、安地斯 huayno 與迷幻搖滾。「chicha」原本是玉米發酵的神聖飲料，後來被用來嘲笑大量移入利馬的安地斯原住民文化，再被移民自己拿回來當名字。Enrique Delgado（Los Destellos）和 Manzanita 是開創者；Los Shapis 1981 年的〈El Aguajal〉改編自傳統 huayno。",
+   "club": "Barbès 唱片 2007、2010 年發行兩輯《The Roots of Chicha》，讓 chicha 的吉他進入歐美 DJ 與樂團的語彙；美國也出現 Money Chicha、XIXA 等新樂團。Pedro Tolomeo Rojas（Monky）開創的螢光演唱會海報，如今被視為「chicha 藝術」。",
    "voices": [],
-   "resistance": "以原住民為主的新移民的音樂，歌詞寫流離、剝削，和總被警察威脅的非正式經濟。",
+   "resistance": "以原住民為主的新移民的音樂。Chacalón 的〈Soy provinciano〉（我是外省人）唱出移民心聲，他 44 歲過世時有六萬人送葬。研究者 Alfredo Villar 說，chicha 是「祕魯身分最複雜的時刻」。",
    "sources": [
     {
      "t": "Wikipedia：Peruvian cumbia",
      "u": "https://en.wikipedia.org/wiki/Peruvian_cumbia"
+    },
+    {
+     "t": "NPR／GBH：Peru chicha, the electric pulse of cumbia（2025）",
+     "u": "https://www.wgbh.org/news/2025-10-10/peru-chicha-the-electric-pulse-of-cumbia"
     }
    ]
   },
@@ -1567,6 +1581,48 @@
     {
      "t": "Wikipedia：Grupo Niche",
      "u": "https://en.wikipedia.org/wiki/Grupo_Niche"
+    }
+   ]
+  },
+  {
+   "id": "cumbia-amazonica",
+   "name": "Cumbia amazónica（Psychedelic cumbia）",
+   "zh": "亞馬遜迷幻 cumbia",
+   "country": "祕魯",
+   "countryEn": "Peru",
+   "place": "亞馬遜的石油景氣城鎮：Pucallpa、Iquitos、Moyobamba",
+   "lat": -8.38,
+   "lon": -74.55,
+   "year": 1966,
+   "era": "1960 年代；1966 年 Juaneco y Su Combo 在 Pucallpa 成軍，1968 年 Iquitos 的 Los Wembler's 成軍",
+   "tags": [
+    "club"
+   ],
+   "roots": "Chicha 最早出現在 1960 年代祕魯亞馬遜的石油景氣城鎮。電吉他接上 fuzz 和 wah-wah 效果器，配上 Farfisa 風琴與 Moog 合成器，把 cumbia 帶向迷幻與衝浪搖滾。Juaneco y Su Combo 上台時戴鸚鵡羽毛頭飾、穿棉袍，模仿 Shipibo 族的裝扮；1977 年五位團員死於空難。",
+   "club": "Los Mirlos 從 Moyobamba 移到利馬，1972 年成軍，強調和叢林的連結，被許多人直接稱為「迷幻 cumbia」，1970、80 年代的錄音在墨西哥也很紅。2022 年紀錄片《La danza de los Mirlos》讓新一代重新認識他們。",
+   "voices": [
+    {
+     "name": "Estella Gonzalez（Son Estrella）",
+     "tag": "women",
+     "note": "Iquitos 樂團 Son Estrella 的成員，2024 年在 Iquitos 街頭唱歌宣傳樂團；NPR 的報導裡少數被點名的女性 chicha 樂手。"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia：Peruvian cumbia",
+     "u": "https://en.wikipedia.org/wiki/Peruvian_cumbia"
+    },
+    {
+     "t": "Wikipedia：Juaneco y Su Combo",
+     "u": "https://en.wikipedia.org/wiki/Wilindoro_Cacique"
+    },
+    {
+     "t": "Wikipedia：Los Mirlos",
+     "u": "https://en.wikipedia.org/wiki/Los_Mirlos"
+    },
+    {
+     "t": "NPR／GBH：Peru chicha（2025）",
+     "u": "https://www.wgbh.org/news/2025-10-10/peru-chicha-the-electric-pulse-of-cumbia"
     }
    ]
   }
