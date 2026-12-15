@@ -505,8 +505,8 @@
     {
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=UvnxXYkc7Ho",
-     "title": "NTS：Cumbiaton Total 紀錄短片",
-     "note": "NTS 為合輯拍的 cumbiatón DIY 社群短片"
+     "title": "Cumbiaton Total",
+     "note": "NTS 紀錄短片"
     },
     {
      "type": "link",
@@ -1134,6 +1134,20 @@
     {
      "t": "Earth Agency：Rosa Pistola 簡介",
      "u": "https://earth-agency.com/artist/rosa-pistola"
+    }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/shorts/CvbPTl9vMuw",
+     "title": "Rosa Pistola • Boiler Room x Champion: London",
+     "note": "Boiler Room"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/shorts/9yHZOvAAtNM",
+     "title": "Rosa Pistola's biggest sacrifice",
+     "note": "Resident Advisor"
     }
    ]
   },
@@ -1962,9 +1976,15 @@
    "media": [
     {
      "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=MzKJRZETfow",
+     "title": "Rosa Pistola & DJ Chekesito ft Alnz G - Cumbiaton sin freno",
+     "note": "NTS"
+    },
+    {
+     "type": "youtube",
      "url": "https://www.youtube.com/watch?v=UvnxXYkc7Ho",
-     "title": "NTS：Cumbiaton Total 紀錄短片",
-     "note": "cumbiatón 的 DIY 社群"
+     "title": "Cumbiaton Total",
+     "note": "NTS 紀錄短片"
     },
     {
      "type": "link",
