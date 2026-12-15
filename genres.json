@@ -2028,5 +2028,110 @@
     }
    ]
   }
- ]
+ ],
+ "artists": {
+  "rosa-pistola": {
+   "name": "Rosa Pistola",
+   "from": "哥倫比亞",
+   "base": "墨西哥城",
+   "countryEn": "Mexico",
+   "lat": 19.43,
+   "lon": -99.13,
+   "tagline": "「墨西哥城最搶手的 reggaetón DJ」（Dazed，2019）",
+   "points": [
+    "哥倫比亞出身，18 歲搬到墨西哥城",
+    "約 2016 年和 DJ Sueño、DJ Krizis 組成 Perreo Pesado，宗旨是「擴展貧民區的聲音頻率」",
+    "原本不太喜歡 reggaetón，在墨西哥街區派對遇見 cumbiatón 後成為代表人物",
+    "2023 年為 NTS 編選合輯《Cumbiaton Total》",
+    "混音橫跨 underground reggaetón、guaracha、cumbia、dembow、merengue",
+    "「因為我是女人，批評更猛烈。」"
+   ],
+   "facts": [
+    [
+     "出身",
+     "哥倫比亞"
+    ],
+    [
+     "據點",
+     "墨西哥城"
+    ],
+    [
+     "團體／廠牌",
+     "Perreo Pesado、La Chekera"
+    ],
+    [
+     "代表作",
+     "Cumbiaton Total（NTS，2023）、RA.713（2020）、Dazed Mix（2019）"
+    ],
+    [
+     "舞台",
+     "EDC México、Primavera Sound、Glastonbury、Boiler Room London、fabric"
+    ]
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=MzKJRZETfow",
+     "title": "Rosa Pistola & DJ Chekesito ft Alnz G - Cumbiaton sin freno",
+     "note": "NTS"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/shorts/CvbPTl9vMuw",
+     "title": "Rosa Pistola • Boiler Room x Champion: London",
+     "note": "Boiler Room"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=UvnxXYkc7Ho",
+     "title": "Cumbiaton Total",
+     "note": "NTS 紀錄短片"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/shorts/9yHZOvAAtNM",
+     "title": "Rosa Pistola's biggest sacrifice",
+     "note": "Resident Advisor"
+    },
+    {
+     "type": "link",
+     "url": "https://ra.co/podcast/713",
+     "title": "RA.713 Rosa Pistola",
+     "note": "2020"
+    },
+    {
+     "type": "link",
+     "url": "https://www.dazeddigital.com/music/article/45049/1/rosa-pistola-dazed-mix-interview",
+     "title": "Dazed Mix：Rosa Pistola",
+     "note": "2019"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Dazed：Rosa Pistola 訪談與 Dazed Mix（2019）",
+     "u": "https://www.dazeddigital.com/music/article/45049/1/rosa-pistola-dazed-mix-interview"
+    },
+    {
+     "t": "Playground：Rosa Pistola 在墨西哥街區與 cumbia 裡重新發現 reguetón（2023）",
+     "u": "https://www.playgroundweb.com/?p=26967"
+    },
+    {
+     "t": "NTS：Cumbiaton Total（2023）",
+     "u": "https://nts.live/incoming/cumbiaton-total-rosa-pistola"
+    },
+    {
+     "t": "Mixmag：The Mix 015 DJ Sueño（2024）",
+     "u": "https://mixmag.net/feature/the-mix-015-dj-sueno-reggaeton-mexa-cumbiaton-mexico-underground-interview"
+    },
+    {
+     "t": "Chilango：Reguetón mexa（2024）",
+     "u": "https://www.chilango.com/que-hacer/musica/regueton-mexa-cdmx-expandiendo-las-frecuencias-sonoras-del-gueto/"
+    },
+    {
+     "t": "Resident Advisor：RA.713（2020）",
+     "u": "https://ra.co/podcast/713"
+    }
+   ]
+  }
+ }
 }
