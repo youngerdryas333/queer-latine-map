@@ -496,6 +496,11 @@
      "name": "Lido Pimienta",
      "tag": "queer",
      "note": "1986 年生於巴蘭基亞，非裔哥倫比亞與 Wayuu 原住民血統、公開酷兒身分；把加勒比傳統與電子流行結合，2017 年以《La Papessa》獲加拿大 Polaris 音樂獎，《Miss Colombia》（2020）入圍拉丁葛萊美。"
+    },
+    {
+     "name": "Sudor Marika",
+     "tag": "queer",
+     "note": "阿根廷九人 cumbia 樂團，把 cumbia 當成酷兒運動：打斷人們對 cumbia、也對 marika 的「常識」。自稱「性顛覆的游擊隊」（Guerrilla de la subversión sexual）。"
     }
    ],
    "resistance": "舞蹈本身就寫著性別協商：女性用燭火控制距離。",
@@ -519,6 +524,10 @@
     {
      "t": "Dazed：Rosa Pistola 訪談與 Dazed Mix（2019）",
      "u": "https://www.dazeddigital.com/music/article/45049/1/rosa-pistola-dazed-mix-interview"
+    },
+    {
+     "t": "Agencia Presentes：Sudor Marika, la banda que le pone cumbia a las luchas LGBTI（2017）",
+     "u": "https://agenciapresentes.org/en/2017/08/18/sudor-marika-la-banda-le-pone-cumbia-las-luchas-lgbti/"
     }
    ],
    "media": [
@@ -527,6 +536,12 @@
      "url": "https://www.youtube.com/watch?v=LnmtdHiKdTE",
      "title": "Totó La Momposina - La Candela Viva (live at Real World Studios)",
      "note": "Real World Records"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=fnG5Pydz2uI",
+     "title": "Sudor Marika - Porque nos da la gana",
+     "note": "官方影片"
     },
     {
      "type": "link",
