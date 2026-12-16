@@ -462,14 +462,14 @@
    "lat": 9.24,
    "lon": -74.43,
    "year": 1940,
-   "era": "19 世紀已有類似 cumbia 的聚會紀錄；1940 年代起商業化並席捲拉美",
+   "era": "19 世紀已有類似 cumbia 的聚會紀錄；1940 年代起商業化並席捲中南美洲",
    "tags": [
     "women",
     "queer",
     "club"
    ],
    "roots": "原住民的笛（gaita、caña de millo）、被奴役非洲人的鼓與節奏、西班牙的詩歌與服飾。傳統舞蹈中女性手持點燃的蠟燭，讓男伴保持距離，兩人不碰觸。",
-   "club": "Cumbia 可能是拉美傳播最廣的節奏：在祕魯變成 chicha、在墨西哥變成 sonidero 與 cumbia rebajada、在阿根廷變成 villera 與數位 cumbia，再透過這些在地變體進入全球 bass／global club 圈。 2010 年代起，墨西哥城周邊的 cumbiatón 把 cumbia 的鼓與 reggaetón 的 dembow 疊在一起，Rosa Pistola 等 DJ 再把它帶到歐洲大型俱樂部與音樂節。",
+   "club": "Cumbia 可能是中南美洲與加勒比海傳播最廣的節奏：在祕魯變成 chicha、在墨西哥變成 sonidero 與 cumbia rebajada、在阿根廷變成 villera 與數位 cumbia，再透過這些在地變體進入全球 bass／global club 圈。 2010 年代起，墨西哥城周邊的 cumbiatón 把 cumbia 的鼓與 reggaetón 的 dembow 疊在一起，Rosa Pistola 等 DJ 再把它帶到歐洲大型俱樂部與音樂節。",
    "voices": [
     {
      "name": "Rosa Pistola",
@@ -541,7 +541,7 @@
    "id": "salsa",
    "name": "Salsa",
    "zh": "薩爾薩",
-   "country": "美國紐約（拉美移民）",
+   "country": "美國紐約（加勒比海移民）",
    "countryEn": "United States of America",
    "place": "紐約，波多黎各與古巴移民社群",
    "lat": 40.79,
@@ -1113,7 +1113,7 @@
     "club"
    ],
    "roots": "麥德林 DJ（Víctor Cárdenas、DJ Pereira 等）把加勒比 cumbia 的小號、tambora 鼓、手風琴放進電子舞曲，承接墨西哥 tribal house。aleteo（拍翅）和 zapateo（踏腳）是派對上常說的舞蹈特徵。 和古巴傳統 guaracha 只是同名，音樂上幾乎無關。老一輩的「guaracha 之王」Aníbal Velásquez 說：「那不是 guaracha，那是電子節奏。」",
-   "club": "2020 年代在拉美與西班牙的大型派對無所不在，Farruko〈Pepas〉讓 tribal／guaracha 的能量進入全球流行。",
+   "club": "2020 年代在中南美洲與西班牙的大型派對無所不在，Farruko〈Pepas〉讓 tribal／guaracha 的能量進入全球流行。",
    "voices": [
     {
      "name": "Susan Díaz",
@@ -1202,7 +1202,7 @@
     "club"
    ],
    "roots": "Reggaeton 加上網路美學、低傳真電子與俱樂部實驗。名稱由 Tomasa del Real 與阿根廷的 Ms Nina 以 hashtag 推廣。",
-   "club": "Arca 的《KiCk》系列、Rosalía《Motomami》都和這個場景對話；製作人 Dinamarca、El Licenciado、Paul Marmota 串起拉美與西班牙的地下 club。",
+   "club": "Arca 的《KiCk》系列、Rosalía《Motomami》都和這個場景對話；製作人 Dinamarca、El Licenciado、Paul Marmota 串起中南美洲與西班牙的地下 club。",
    "voices": [
     {
      "name": "Tomasa del Real",
@@ -1827,7 +1827,7 @@
   {
    "id": "bolero",
    "name": "Bolero",
-   "zh": "波麗露（拉美情歌）",
+   "zh": "波麗露",
    "country": "古巴",
    "countryEn": "Cuba",
    "place": "聖地牙哥－德古巴（Santiago de Cuba）",
@@ -1938,7 +1938,7 @@
     "resist"
    ],
    "roots": "緩慢、憂鬱的節奏與旋律，Flores 想用它表達巴拉圭人民的性格。第一首 guarania 是〈Jejuí〉，接著有〈Kerasy〉〈India〉；〈India〉在 1944 年被政府定為「國歌曲」。Flores 說：「Guarania 來自我的人民，為人民而寫，也由人民而寫。」",
-   "club": "在城市很受歡迎，鄉村則偏好較快的巴拉圭 polka。〈Recuerdos de Ypakaraí〉〈Panambí Vera〉等歌傳遍拉美。",
+   "club": "在城市很受歡迎，鄉村則偏好較快的巴拉圭 polka。〈Recuerdos de Ypakaraí〉〈Panambí Vera〉等歌傳遍中南美洲。",
    "voices": [],
    "resistance": "1949 年 Flores 拒絕國家功績勳章，抗議一名學生在反政府示威中被殺，被政府稱為「叛徒」；1954 年 Stroessner 上台後他被禁止回國，直到 1972 年病逝於布宜諾斯艾利斯，臨終前也不被允許回鄉。",
    "sources": [
@@ -2162,7 +2162,7 @@
    },
    {
     "h": "反抗也特別強",
-    "p": "阿根廷 2010 年成為拉美第一個通過同婚的國家；Ni Una Menos（2015）與 LasTesis〈Un violador en tu camino〉（2019）傳遍全世界。"
+    "p": "阿根廷 2010 年成為中南美洲第一個通過同婚的國家；Ni Una Menos（2015）與 LasTesis〈Un violador en tu camino〉（2019）傳遍全世界。"
    },
    {
     "h": "Cuir／Kuir",
@@ -2183,7 +2183,7 @@
     "u": "https://en.wikipedia.org/wiki/Machismo"
    },
    {
-    "t": "France 24：阿根廷同婚 15 年，拉美第一個",
+    "t": "France 24：阿根廷同婚 15 年，中南美洲第一個",
     "u": "https://acento.com.do/france24/15-anos-del-matrimonio-igualitario-en-argentina-primer-pais-de-america-latina-en-reconocerlo-9524009.html"
    },
    {
