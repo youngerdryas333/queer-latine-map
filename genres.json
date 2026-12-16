@@ -2444,6 +2444,63 @@
      "url": "https://www.youtube.com/shorts/ZHFFZUxyeOU",
      "title": "In Conversation With Titica",
      "note": "Boiler Room × Ballantine's True Music Studios: Luanda"
+    },
+    {
+     "type": "link",
+     "url": "https://redbullmusicacademy.com/lectures/titica",
+     "title": "Red Bull Music Academy 講座",
+     "note": "Berlin 2018"
+    }
+   ],
+   "from": "安哥拉 Luanda",
+   "base": "Luanda",
+   "countryEn": "Angola",
+   "lat": -8.84,
+   "lon": 13.23,
+   "tagline": "「與眾不同不是罪，只是不一樣。」",
+   "points": [
+    "本名 Teca Miguel Garcia，1987 年生於 Luanda 的跨性別女性",
+    "藝名 Titica 在葡語裡是「沒用的東西」，她把罵她的話拿回來當名字",
+    "學過芭蕾，先在 kuduro 歌手 Noite & Dia、Própria Lixa 身後當伴舞大約三年，聲音意外被錄進合唱後開始唱",
+    "2011 年〈Chão〉走紅，2012 年和 Ary 合作〈Olha o Boneco〉",
+    "曾被人丟石頭、被拒絕進入一些場所；她說音樂和年輕歌迷改變了大家的態度",
+    "2013 年成為 UNAIDS 安哥拉親善大使",
+    "談到安哥拉 2019 年同性戀除罪化：「這是真正的進步，但還有很多事要做。」"
+   ],
+   "facts": [
+    [
+     "出身",
+     "安哥拉 Luanda（1987）"
+    ],
+    [
+     "曲風",
+     "kuduro"
+    ],
+    [
+     "專輯",
+     "Chão（2011）、De Última à Primeira（2014）、Pra Quê Julgar?（2018）、Passarelas da Vida（2025）"
+    ],
+    [
+     "舞台",
+     "Rock in Rio Lisboa、Red Bull Music Academy Berlin（2018）"
+    ],
+    [
+     "合作",
+     "Paulo Flores、BaianaSystem、Pabllo Vittar"
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia：Titica",
+     "u": "https://en.wikipedia.org/wiki/Titica"
+    },
+    {
+     "t": "Red Bull Music Academy：Titica 講座（Berlin 2018）",
+     "u": "https://redbullmusicacademy.com/lectures/titica"
+    },
+    {
+     "t": "Rolling Stone Africa：Titica, the Voice of Kuduro, the Face of Freedom",
+     "u": "https://rollingstoneafrica.com/music/titica-the-voice-of-kuduro-the-face-of-freedom/"
     }
    ]
   }
