@@ -6,18 +6,20 @@
 <title>酷兒拉丁搖｜殖民的鼓，酷兒的舞</title>
 <meta name="claude:search" content="nectar 風格的互動網站：可旋轉的地球標出中南美洲、加勒比海與黑色大西洋各種舞曲的發源地，例如 cumbia、reggaeton、baile funk、tango、kuduro、gqom、bouyon。點光點進入每種風格的獨立頁面，看歷史文化根源、全球俱樂部連結、酷兒與女性音樂人、反抗父權的故事，以及 YouTube、Instagram 等媒體小格。開頭有一段談「拉丁」「Hispanic」「Latinx」「Abya Yala」等命名的盲點。附講座模式，可全螢幕用方向鍵依序播放。夜晚海邊岩洞的風格：深藍夜空、黑色岩壁、透出粉紅光的門、蜂蜜色路燈與海面，地球上有蜂蜜光球與粉紅蜜滴。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:opsz,wght,SOFT,WONK@9..144,600..900,0..100,0..1&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:opsz,wght,SOFT,WONK@9..144,600..900,0..100,0..1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts/taipei-sans-tc/Regular/TaipeiSansTCBeta-Regular.css">
+<link rel="stylesheet" href="fonts/taipei-sans-tc/Bold/TaipeiSansTCBeta-Bold.css">
 <style>
 /* VOICE occasion: a club-night talk, warm, tender and political, in nectar's world
    IDEA nectar's dusk cave: the globe is a glass bubble of lagoon water, genres are honey-lit orbs, the chosen one a falling nectar drop, routes are pearl strings
    PICTURE map view: a large draggable night globe; genre page: a small globe turned to that place beside the title, then a grid of media tiles
    COLOUR cave plum-black ground with a pink glow, lagoon teal, honey amber, nectar pink, coral for resistance
-   TYPE Fraunces soft and wonky for genre names (echoing the nectar wordmark), Noto Sans TC for Chinese
+   TYPE Fraunces soft and wonky for genre names (echoing the nectar wordmark), Taipei Sans TC (台北黑體) for Chinese
    LAYOUT map: title band, full-width globe, year index, data help. page: back bar, title beside mini globe, text beside voices, media grid, routes. talk mode: same page, bigger, no chrome */
 :root{color-scheme:dark;--bg:#140c17;--bg2:rgba(255,232,244,.06);--ink:#fbf1f4;--mute:#cdb9c6;--line:rgba(255,190,220,.18);--q:#ff8fc4;--w:#ffc65c;--r:#fa792e;--c:#5fe0c8;--fr:"Fraunces",Georgia,serif}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;background:var(--bg);color:var(--ink)}
-body{font:16px/1.6 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip;background:radial-gradient(1100px 700px at 35% 30%,#3b1d34 0%,#1d1120 45%,#140c17 80%) fixed}
+body{font:16px/1.6 "Taipei Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip;background:radial-gradient(1100px 700px at 35% 30%,#3b1d34 0%,#1d1120 45%,#140c17 80%) fixed}
 a{color:var(--c)}
 button{font:inherit;color:inherit}
 [hidden]{display:none!important}
@@ -27,8 +29,8 @@ button{font:inherit;color:inherit}
 .top .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:end;justify-content:space-between}
 .logo{display:flex;align-items:center;gap:12px;margin-bottom:14px;color:var(--mute);font-size:14px}
 .logo img{height:clamp(34px,4vw,48px);width:auto}
-h1{font:900 clamp(30px,4.4vw,50px)/1.08 "Noto Sans TC",sans-serif;margin:0;letter-spacing:-.01em;text-wrap:balance}
-h1 span{display:block;font:500 clamp(15px,1.6vw,19px)/1.5 "Noto Sans TC",sans-serif;color:var(--mute);margin-top:10px;letter-spacing:0;max-width:46em}
+h1{font:900 clamp(30px,4.4vw,50px)/1.08 "Taipei Sans TC",sans-serif;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h1 span{display:block;font:500 clamp(15px,1.6vw,19px)/1.5 "Taipei Sans TC",sans-serif;color:var(--mute);margin-top:10px;letter-spacing:0;max-width:46em}
 .stats{display:flex;gap:28px;flex-wrap:wrap;align-items:end}
 @media(max-width:600px){.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.stats small{line-height:1.3;display:block;margin-top:4px}}
 .stats b{display:block;font:900 clamp(30px,3.4vw,44px)/1 var(--fr);font-variation-settings:"SOFT" 100,"WONK" 1;color:var(--w);text-shadow:0 0 18px rgba(255,198,92,.45)}
@@ -57,7 +59,7 @@ h1 span{display:block;font:500 clamp(15px,1.6vw,19px)/1.5 "Noto Sans TC",sans-se
 .time label{font-size:15px;color:var(--mute)}
 .time output{font:900 22px var(--fr);font-variation-settings:"SOFT" 100,"WONK" 1;color:var(--w);white-space:nowrap;min-width:5ch}
 input[type=range]{flex:1 1 200px;accent-color:var(--q);height:44px}
-h2.sec{font:900 clamp(24px,3vw,34px)/1.1 "Noto Sans TC",sans-serif;margin:0 0 14px}
+h2.sec{font:900 clamp(24px,3vw,34px)/1.1 "Taipei Sans TC",sans-serif;margin:0 0 14px}
 .list{display:grid;gap:2px}
 .row{display:grid;grid-template-columns:4.5em minmax(0,1.3fr) minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 14px;border-radius:16px;text-decoration:none;color:var(--ink)}
 .row:hover{background:var(--bg2)}
@@ -131,13 +133,13 @@ svg text{paint-order:stroke;stroke:#140c17;stroke-width:4px;stroke-linejoin:roun
 /* ===== club flyer × Y2K (v7) =====
    IDEA a xeroxed party flyer pasted on a wall: black ground, huge condensed type, one hot pink and one acid lime, halftone grain, hard offset shadows, sticker tags
    COLOUR black #1a1714, paper white #eee5d3, nectar hot pink #d1497c, acid lime #e0bd57, grey #8d8a86 */
-:root{color-scheme:dark;--bg:#1a1714;--bg2:rgba(238,229,211,.05);--ink:#eee5d3;--mute:#a19d97;--line:rgba(238,229,211,.22);--q:#d1497c;--w:#e0bd57;--r:#c46a43;--c:#7d9ea6;--an:"Anton","Archivo Black","Noto Sans TC",sans-serif}
+:root{color-scheme:dark;--bg:#1a1714;--bg2:rgba(238,229,211,.05);--ink:#eee5d3;--mute:#a19d97;--line:rgba(238,229,211,.22);--q:#d1497c;--w:#e0bd57;--r:#c46a43;--c:#7d9ea6;--an:"Anton","Archivo Black","Taipei Sans TC",sans-serif}
 html,body{background:#1a1714}
 body{background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .07 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"),radial-gradient(circle,rgba(255,255,255,.05) 1px,transparent 1.5px) 0 0/6px 6px,#1a1714}
 a{color:var(--w)}
 .top{border-bottom:3px solid var(--ink)}
 .logo img{filter:none}
-h1{font-family:"Noto Sans TC",sans-serif;font-weight:900;font-size:clamp(34px,5.4vw,68px);line-height:1;letter-spacing:-.02em}
+h1{font-family:"Taipei Sans TC",sans-serif;font-weight:900;font-size:clamp(34px,5.4vw,68px);line-height:1;letter-spacing:-.02em}
 h1 span{color:var(--mute)}
 .stats b{font-family:var(--an);font-variation-settings:normal;color:var(--w);text-shadow:none;font-size:clamp(40px,4.6vw,64px)}
 .row .y,.time output{font-family:var(--an);font-variation-settings:normal;color:var(--w);text-shadow:none}
@@ -231,12 +233,12 @@ h1 span{color:var(--q);font-weight:900;font-size:clamp(20px,2.4vw,30px);letter-s
 .opening p{margin:0 0 10px;font-size:clamp(16px,1.6vw,19px);line-height:1.75;color:var(--ink)}
 .openslide .wrap{display:grid;gap:28px;align-items:center;min-height:calc(100vh - 140px)}
 @media(min-width:900px){.openslide .wrap{grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr)}}
-.openslide h2{margin:8px 0 6px;font-family:"Noto Sans TC",sans-serif;font-weight:900;font-size:clamp(56px,9vw,130px);line-height:1;color:var(--ink);text-shadow:6px 6px 0 var(--q)}
+.openslide h2{margin:8px 0 6px;font-family:"Taipei Sans TC",sans-serif;font-weight:900;font-size:clamp(56px,9vw,130px);line-height:1;color:var(--ink);text-shadow:6px 6px 0 var(--q)}
 .openslide .osub{font-weight:900;font-size:clamp(22px,3vw,40px);color:var(--q);margin:14px 0 22px;letter-spacing:.04em}
 .openslide .otext p:not(.where):not(.osub){font-size:clamp(18px,1.8vw,24px);line-height:1.75;margin:0 0 12px;max-width:34em}
 .oglobe{width:100%;aspect-ratio:1;max-width:560px;justify-self:center}
 
-.pc .vid.live::after{content:"點開有聲 ↗";inset:auto 8px 8px auto;display:block;font:700 12px/1 "Noto Sans TC",sans-serif;color:#1a1714;background:var(--ink);padding:5px 8px;text-shadow:none;z-index:3;pointer-events:none}
+.pc .vid.live::after{content:"點開有聲 ↗";inset:auto 8px 8px auto;display:block;font:700 12px/1 "Taipei Sans TC",sans-serif;color:#1a1714;background:var(--ink);padding:5px 8px;text-shadow:none;z-index:3;pointer-events:none}
 .pc .vid iframe,.pc .vid video{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;pointer-events:none}
 .pc .vid .hit{position:absolute;inset:0;z-index:2;cursor:zoom-in}
 #lb{position:fixed;inset:0;z-index:200;background:rgba(26,23,20,.88);display:grid;place-items:center;padding:4vw}
@@ -266,7 +268,7 @@ h1 span{color:var(--q);font-weight:900;font-size:clamp(20px,2.4vw,30px);letter-s
 .facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:0}
 .facts dt{color:var(--mute);font-size:14px}.facts dd{margin:0;font-weight:700}
 .points{margin:0;padding-left:1.1em;display:grid;gap:8px}
-.backbtn{background:transparent;border:2px solid var(--ink);color:var(--ink);font:700 14px "Noto Sans TC",sans-serif;padding:6px 12px;cursor:pointer;margin-bottom:14px}
+.backbtn{background:transparent;border:2px solid var(--ink);color:var(--ink);font:700 14px "Taipei Sans TC",sans-serif;padding:6px 12px;cursor:pointer;margin-bottom:14px}
 .pc .vid.live::after{content:none}
 .pc.stk.lk{background:#1a1714;color:var(--ink);border:2px solid var(--ink);font-size:13px;white-space:normal;max-width:230px;cursor:pointer;box-shadow:4px 4px 0 var(--w)}
 .backbtn:hover{background:var(--ink);color:#1a1714}
@@ -438,7 +440,7 @@ function tile(m){
   return `<a class="tile" href="${esc(url)}" target="_blank" rel="noopener"><div class="frame"><span class="plat">${esc(lab)}</span></div>${cap}</a>`;
 }
 
-function introHTML(big,n=INTRO){return `${big?`<p class="where">開場</p>`:""}<h2 class="${big?"":"sec"}" ${big?'style="font-family:Noto Sans TC,sans-serif;font-variation-settings:normal;font-size:clamp(32px,4.6vw,60px);line-height:1.15"':""}>${esc(n.title)}</h2><p class="lead">${esc(n.lead)}</p>
+function introHTML(big,n=INTRO){return `${big?`<p class="where">開場</p>`:""}<h2 class="${big?"":"sec"}" ${big?'style="font-family:Taipei Sans TC,sans-serif;font-variation-settings:normal;font-size:clamp(32px,4.6vw,60px);line-height:1.15"':""}>${esc(n.title)}</h2><p class="lead">${esc(n.lead)}</p>
   <div class="ncards">${(n.cards||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p></div>`).join("")}</div>
   ${(n.sources||[]).length?`<p class="note meta-only">資料來源：${n.sources.map(s=>`<a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join("、")}</p>`:""}`}
 function openHTML(){return `<section class="band openslide"><div class="wrap">
