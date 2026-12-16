@@ -244,6 +244,14 @@ h1 span{color:var(--q);font-weight:900;font-size:clamp(20px,2.4vw,30px);letter-s
 .ovid b{font-size:18px;line-height:1.3;color:var(--ink)}.ovid small{display:block;margin-top:4px;font-weight:400;color:var(--mute);font-size:14px}
 .ovid:hover,.ovid:focus-visible{box-shadow:6px 6px 0 var(--q);outline:none}
 @media(max-width:600px){.ovid{grid-template-columns:130px 1fr}.ovid img,.ovid .play{width:130px}.ovid b{font-size:15px}}
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.jump a,.jump button{font:inherit;font-weight:700;font-size:15px;padding:8px 14px;border:2px solid var(--ink);background:transparent;color:var(--ink);text-decoration:none;cursor:pointer;box-shadow:4px 4px 0 var(--q)}
+.jump a:hover,.jump button:hover{background:var(--ink);color:#1a1714}
+#projBar{position:fixed;right:14px;bottom:14px;z-index:150;display:flex;gap:6px}
+#projBar button{font:inherit;font-weight:700;font-size:13px;padding:7px 11px;border:2px solid var(--ink);background:#1a1714;color:var(--ink);cursor:pointer;opacity:.75}
+#projBar button:hover,#projBar button[aria-pressed="true"]{opacity:1;background:var(--q);color:#1a1714}
+html.proj{zoom:1.25}
+html.proj #devSec{display:none}
 .oglobe{width:100%;aspect-ratio:1;max-width:560px;justify-self:center}
 
 .pc .vid.live::after{content:"點開有聲 ↗";inset:auto 8px 8px auto;display:block;font:700 12px/1 "Taipei Sans TC",sans-serif;color:#1a1714;background:var(--ink);padding:5px 8px;text-shadow:none;z-index:3;pointer-events:none}
@@ -292,17 +300,15 @@ h1 span{color:var(--q);font-weight:900;font-size:clamp(20px,2.4vw,30px);letter-s
   <div class="opening" id="openBody">
     <p>攤開世界地圖，這次我們從 Land of a Thousand Rhythms - 哥倫比亞出發，沿著加勒比海往四周擴散。在殖民與反抗之間，音樂在戰火中蔓延。</p>
     <p>當我們掙脫父權的框架，中南美洲的音樂會呈現出什麼樣貌？而我們口中的「拉丁」，又是誰的拉丁？</p>
-  </div><div id="openVid"></div></div>
+  </div><div id="openVid"></div><nav class="jump" aria-label="開場段落"><a href="#naming">命名：你的拉丁不是他們的拉丁</a><a href="#queer">為什麼是酷兒</a><button type="button" data-go="mapSec">看地圖 ↓</button></nav></div>
   <div class="stats" id="stats"></div>
 </div></header>
 <div class="ticker" aria-hidden="true"><div class="tk" id="tk"></div></div>
 <main>
-<section class="band" id="namingSec" hidden><div class="wrap" id="namingBox"></div></section>
-<section class="band" id="queerSec" hidden><div class="wrap" id="queerBox"></div></section>
-<section class="band"><div class="wrap">
+<section class="band" id="mapSec"><div class="wrap">
   <div class="bar">
     <div class="ctrl" id="filters" role="group" aria-label="主題篩選"></div>
-    <a class="chip talk" href="#talk-1" id="talkBtn">講座模式</a>
+    <a class="chip talk" href="#talk-1" id="talkBtn">講座模式（備用）</a>
   </div>
   <div class="fig" id="fig">
     <div class="load" id="load">地圖載入中…</div>
@@ -323,12 +329,14 @@ h1 span{color:var(--q);font-weight:900;font-size:clamp(20px,2.4vw,30px);letter-s
     <button class="btn" id="play">播放年代</button>
   </div>
 </div></section>
+<section class="band" id="namingSec" hidden><div class="wrap" id="namingBox"></div></section>
+<section class="band" id="queerSec" hidden><div class="wrap" id="queerBox"></div></section>
 <section class="band"><div class="wrap">
   <h2 class="sec">依年代排序的所有風格</h2>
   <div class="list" id="list"></div>
   <p class="note">年代為大致成形或首次錄音的時間，只用來排序；詳細說法和爭議寫在每一頁裡。</p>
 </div></section>
-<section class="band"><div class="wrap two">
+<section class="band" id="devSec"><div class="wrap two">
   <div>
     <h2 class="sec">加入你的資料</h2>
     <p>所有內容都在 <code>genres.json</code>。每種風格一筆，在 <code>media</code> 裡放 YouTube、Instagram、Spotify、SoundCloud 或任何網址，頁面就會排成小格。<code>talk</code> 是講座模式的播放順序，寫風格的 id 就好。</p>
@@ -646,7 +654,16 @@ Promise.all([fetch("genres.json").then(r=>r.json()),fetch("countries-110m.json")
 }).catch(err=>{$("load").textContent="資料載入失敗："+err.message});
 }
 </script>
+<div id="projBar" role="group" aria-label="投影設定"><button type="button" id="projBtn" aria-pressed="false" title="放大字體（P）">投影放大</button><button type="button" id="fsBtn" title="全螢幕（F）">全螢幕</button></div>
 <div id="lb" hidden role="dialog" aria-modal="true" aria-label="影片播放"><div class="lbin"><button type="button" aria-label="關閉">×</button><div class="lbv"></div><div class="lbcap" hidden aria-live="polite"></div><p></p></div></div>
+<script>(()=>{const H=document.documentElement,pb=document.getElementById("projBtn"),fb=document.getElementById("fsBtn");
+const setP=on=>{H.classList.toggle("proj",on);pb.setAttribute("aria-pressed",on);try{localStorage.setItem("proj",on?"1":"")}catch(e){};window.dispatchEvent(new Event("resize"))};
+try{if(localStorage.getItem("proj"))setP(true)}catch(e){}
+const fs=()=>{if(document.fullscreenElement)document.exitFullscreen();else if(H.requestFullscreen)H.requestFullscreen().catch(()=>{})};
+pb.onclick=()=>setP(!H.classList.contains("proj"));fb.onclick=fs;
+document.addEventListener("fullscreenchange",()=>fb.textContent=document.fullscreenElement?"離開全螢幕":"全螢幕");
+document.addEventListener("keydown",e=>{if(e.target.closest&&e.target.closest("input,textarea,select")||e.metaKey||e.ctrlKey||e.altKey)return;if(e.key==="p"||e.key==="P")setP(!H.classList.contains("proj"));if(e.key==="f"||e.key==="F")fs()});
+document.querySelectorAll(".jump [data-go]").forEach(b=>b.onclick=()=>document.getElementById(b.dataset.go).scrollIntoView({behavior:"smooth"}));})()</script>
 <script>document.getElementById("lb").addEventListener("click",e=>{if(e.target.id==="lb"||e.target.closest("#lb button"))closeLB()})</script>
 </body>
 </html>
