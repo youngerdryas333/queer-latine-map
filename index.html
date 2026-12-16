@@ -286,6 +286,7 @@ h1 span{color:var(--q);font-weight:900;font-size:clamp(20px,2.4vw,30px);letter-s
 <div class="ticker" aria-hidden="true"><div class="tk" id="tk"></div></div>
 <main>
 <section class="band" id="namingSec" hidden><div class="wrap" id="namingBox"></div></section>
+<section class="band" id="queerSec" hidden><div class="wrap" id="queerBox"></div></section>
 <section class="band"><div class="wrap">
   <div class="bar">
     <div class="ctrl" id="filters" role="group" aria-label="主題篩選"></div>
@@ -350,7 +351,7 @@ $("tpl").textContent=JSON.stringify(TEMPLATE,null,2);
 $("modeNote").textContent=EMBED?"現在是獨立網站模式：影片和貼文會直接在小格裡播放。":"現在是 Claude 頁面預覽：影片與貼文顯示成連結卡，點了會開新分頁。放上獨立網站後會直接在小格裡播放。";
 $("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("tpl").textContent);$("copy").textContent="已複製"}catch(e){$("copy").textContent="請手動選取複製"}setTimeout(()=>$("copy").textContent="複製樣板",1800)};
 
-let INTRO=null,SEQ=[],G=[],F=[],A=[],TALK=[],byId={},world,filt="all",maxY=2025,rot=[...HOME],zoom=1.7,hover=null,ORDER=[];
+let INTRO=null,QUEER=null,SEQ=[],G=[],F=[],A=[],TALK=[],byId={},world,filt="all",maxY=2025,rot=[...HOME],zoom=1.7,hover=null,ORDER=[];
 const proj=d3.geoOrthographic().clipAngle(90).precision(.6),path=d3.geoPath(proj),grat=d3.geoGraticule10();
 const pass=g=>g.year<=maxY&&(filt==="all"||g.tags.includes(filt));
 const pos=id=>{const o=byId[id];return o?[o.lon,o.lat]:null};
@@ -437,7 +438,7 @@ function tile(m){
   return `<a class="tile" href="${esc(url)}" target="_blank" rel="noopener"><div class="frame"><span class="plat">${esc(lab)}</span></div>${cap}</a>`;
 }
 
-function introHTML(big){const n=INTRO;return `${big?`<p class="where">開場</p>`:""}<h2 class="${big?"":"sec"}" ${big?'style="font-family:Noto Sans TC,sans-serif;font-variation-settings:normal;font-size:clamp(32px,4.6vw,60px);line-height:1.15"':""}>${esc(n.title)}</h2><p class="lead">${esc(n.lead)}</p>
+function introHTML(big,n=INTRO){return `${big?`<p class="where">開場</p>`:""}<h2 class="${big?"":"sec"}" ${big?'style="font-family:Noto Sans TC,sans-serif;font-variation-settings:normal;font-size:clamp(32px,4.6vw,60px);line-height:1.15"':""}>${esc(n.title)}</h2><p class="lead">${esc(n.lead)}</p>
   <div class="ncards">${(n.cards||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p></div>`).join("")}</div>
   ${(n.sources||[]).length?`<p class="note meta-only">資料來源：${n.sources.map(s=>`<a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join("、")}</p>`:""}`}
 function openHTML(){return `<section class="band openslide"><div class="wrap">
@@ -463,6 +464,7 @@ function page(id){
   $("next").href=nx?href(nx):"#map";$("next").style.visibility=nx?"visible":"hidden";
   $("pmid").textContent=talkIdx>=0?`講座模式 ${k+1} / ${seq.length}・← → 切換・Esc 離開`:`${k+1} / ${seq.length}・← → 切換`;
   if(id==="open"){$("page").innerHTML=openHTML();$("oglobe").innerHTML=globeSVG(560,560,{rot:[...HOME],zoom:1.05,pass:g=>true,start:true}).replace(/id="/g,'id="o-').replace(/url\(#/g,"url(#o-");return}
+  if(id==="queer"){$("page").innerHTML=`<section class="band"><div class="wrap">${introHTML(true,QUEER)}</div></section>`;return}
   if(id==="naming"){$("page").innerHTML=`<section class="band"><div class="wrap">${introHTML(true)}</div></section>`;return}
   const rel=relLinks(id),near=F.filter(f=>f.from===id||f.to===id).map(f=>f.from===id?f.to:f.from);
   const base=g.name.split("（")[0];
@@ -584,7 +586,7 @@ function closeLB(){const lb=$("lb");if(lb.hidden)return false;lb.querySelector("
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&closeLB()){e.preventDefault();e.stopImmediatePropagation()}},true);
 function route(){
   const h=location.hash.slice(1);let id=null;
-  if(/^talk-\d+$/.test(h)){talkIdx=Math.min(TALK.length,Math.max(1,+h.slice(5)))-1;id=TALK[talkIdx]}else{talkIdx=-1;if((byId[h]&&byId[h].year)||(h==="naming"&&INTRO)||h==="open")id=h}
+  if(/^talk-\d+$/.test(h)){talkIdx=Math.min(TALK.length,Math.max(1,+h.slice(5)))-1;id=TALK[talkIdx]}else{talkIdx=-1;if((byId[h]&&byId[h].year)||(h==="naming"&&INTRO)||(h==="queer"&&QUEER)||h==="open")id=h}
   if(!id&&h.startsWith("artist-")&&ART[h.slice(7)]){document.body.classList.remove("talk");$("vMap").hidden=true;$("vPage").hidden=false;tip(null);artistPage(h.slice(7));scrollTo(0,0);return}
   document.body.classList.toggle("talk",talkIdx>=0);
   if(id){$("vMap").hidden=true;$("vPage").hidden=false;tip(null);page(id);scrollTo(0,0)}
@@ -603,9 +605,9 @@ Promise.all([fetch("genres.json").then(r=>r.json()),fetch("countries-110m.json")
   ORDER=G.slice().sort((a,b)=>a.year-b.year);
   G.forEach(g=>(g.voices||[]).forEach(v=>{const k=slug(v.name);(ART[k]=ART[k]||{name:v.name,apps:[]}).apps.push({g,note:v.note,tag:v.tag})}));
   Object.entries(d.artists||{}).forEach(([k,a])=>{if(ART[k])ART[k]=Object.assign({},a,{apps:ART[k].apps,name:a.name||ART[k].name})});
-  INTRO=d.intro&&d.intro.cards?d.intro:null;
+  INTRO=d.intro&&d.intro.cards?d.intro:null;QUEER=d.queer&&d.queer.cards?d.queer:null;
   TALK=(d.talk||[]).filter(id=>byId[id]&&byId[id].year);if(!TALK.length)TALK=ORDER.map(g=>g.id);
-  SEQ=ORDER.map(g=>g.id);if(INTRO){TALK.unshift("naming");SEQ.unshift("naming");$("namingBox").innerHTML=introHTML(false);$("namingSec").hidden=false}TALK.unshift("open");SEQ.unshift("open");
+  SEQ=ORDER.map(g=>g.id);if(QUEER){TALK.unshift("queer");SEQ.unshift("queer");$("queerBox").innerHTML=introHTML(false,QUEER);$("queerSec").hidden=false}if(INTRO){TALK.unshift("naming");SEQ.unshift("naming");$("namingBox").innerHTML=introHTML(false);$("namingSec").hidden=false}TALK.unshift("open");SEQ.unshift("open");
   world=topojson.feature(topo,topo.objects.countries);
   const cs=new Set(G.map(g=>g.country.split("／")[0]));
   $("stats").innerHTML=[[G.length,"種音樂風格"],[cs.size,"個國家與地區"],[F.length,"條影響路線"],[G.reduce((n,g)=>n+(g.voices||[]).length,0),"組酷兒與女性音樂人"]].map(([n,l])=>`<div><b>${n}</b><small>${l}</small></div>`).join("");

@@ -2142,5 +2142,62 @@
     }
    ]
   }
+ },
+ "queer": {
+  "id": "queer",
+  "title": "為什麼是酷兒",
+  "lead": "只談殖民不談性別，故事只講了一半。",
+  "cards": [
+   {
+    "h": "殖民帶來的性別規範",
+    "p": "天主教與殖民法律把多元性別打成「罪」。墨西哥瓦哈卡 Juchitán 的 muxe，至今仍是 Zapotec 社群裡的第三性。"
+   },
+   {
+    "h": "Machismo 是什麼",
+    "p": "來自西語 macho（雄性）：男人要強悍、主導、不示弱、掌控女人。被認為「像女人」的男人會被嘲笑，所以它也是恐同的根源之一。"
+   },
+   {
+    "h": "Marianismo",
+    "p": "Machismo 的另一面：以聖母瑪利亞為範本，要求女人純潔、順從、為家庭犧牲。兩者都是殖民、教會與政治的產物，不是民族性。"
+   },
+   {
+    "h": "反抗也特別強",
+    "p": "阿根廷 2010 年成為拉美第一個通過同婚的國家；Ni Una Menos（2015）與 LasTesis〈Un violador en tu camino〉（2019）傳遍全世界。"
+   },
+   {
+    "h": "Cuir／Kuir",
+    "p": "用西語發音改寫 queer，把被說成「有口音」的發音變成立場，不照搬英美。"
+   },
+   {
+    "h": "舞池",
+    "p": "Reggaetón、cumbia 常被看成很陽剛，舞池卻一直是酷兒與女性搶回身體與空間的地方。接下來每個曲風，都會看到她們。"
+   }
+  ],
+  "sources": [
+   {
+    "t": "Wikipedia：Muxe",
+    "u": "https://en.wikipedia.org/wiki/Muxe"
+   },
+   {
+    "t": "Wikipedia：Machismo",
+    "u": "https://en.wikipedia.org/wiki/Machismo"
+   },
+   {
+    "t": "France 24：阿根廷同婚 15 年，拉美第一個",
+    "u": "https://acento.com.do/france24/15-anos-del-matrimonio-igualitario-en-argentina-primer-pais-de-america-latina-en-reconocerlo-9524009.html"
+   },
+   {
+    "t": "Wikipedia：Ni Una Menos",
+    "u": "https://en.wikipedia.org/wiki/Ni_una_menos"
+   },
+   {
+    "t": "Wikipedia：A Rapist in Your Path（LasTesis）",
+    "u": "https://en.wikipedia.org/wiki/A_Rapist_in_Your_Path"
+   },
+   {
+    "t": "Sayak Valencia：Del queer al cuir（2015）",
+    "u": "https://philarchive.org/archive/VALDQA"
+   }
+  ]
  }
 }
