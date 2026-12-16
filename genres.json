@@ -1026,7 +1026,8 @@
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=FHINWmRKksg",
      "title": "Raptor House（Mixtura Global）",
-     "note": "DJ Babatr"
+     "note": "DJ Babatr",
+     "subs": "subs/FHINWmRKksg.zh.json"
     }
    ]
   },
