@@ -854,9 +854,14 @@
      "name": "Rosa Pistola",
      "tag": "women",
      "note": "哥倫比亞出身、墨西哥城的 underground reggaetón DJ，Perreo Pesado 創辦人之一；Dazed 2019 年稱她是「墨西哥城最搶手的 reggaetón DJ」。"
+    },
+    {
+     "name": "Ana Macho",
+     "tag": "queer",
+     "note": "波多黎各非二元變裝表演者，疫情封城時開始做 reggaeton（〈Blin Blin〉）。他們說：「這是和不敬緊緊綁在一起的音樂類型。」"
     }
    ],
-   "resistance": "1995 年警察與國民兵以「猥褻」為由突襲聖胡安一帶 6 家唱片行，沒收數百卷 underground 卡帶與 CD。2019 年 7 月民眾逼退總督 Rosselló 時，perreo 變成抗議語言：酷兒群眾在主教座堂前跳 perreo、集體接吻。",
+   "resistance": "1995 年警察與國民兵以「猥褻」為由突襲聖胡安一帶 6 家唱片行，沒收數百卷 underground 卡帶與 CD。2002 年波多黎各參議院舉行聽證會想審查 reggaeton，批評 perreo「煽動性行為」；審查失敗，reggaeton 反而走紅。2019 年 7 月民眾逼退總督 Rosselló 時，perreo 變成抗議語言：酷兒群眾在主教座堂前跳 perreo、集體接吻。",
    "sources": [
     {
      "t": "NPR：Hasta 'Bajo reggaeton 檔案庫",
@@ -881,6 +886,14 @@
     {
      "t": "Resident Advisor：RA.713 Rosa Pistola（2020）",
      "u": "https://ra.co/podcast/713"
+    },
+    {
+     "t": "Norient：Spectacular Copulative Dance Today（Wayne Marshall，2012）",
+     "u": "https://norient.com/stories/copulativedances/"
+    },
+    {
+     "t": "Worldcrunch／Global Press Journal：LGBTQ Reggaeton, Hitting Macho Music Scene",
+     "u": "https://worldcrunch.com/lgbtq-plus/reggaeton-music-lgtbq/"
     }
    ]
   },
@@ -1201,8 +1214,8 @@
     "women",
     "club"
    ],
-   "roots": "Reggaeton 加上網路美學、低傳真電子與俱樂部實驗。名稱由 Tomasa del Real 與阿根廷的 Ms Nina 以 hashtag 推廣。",
-   "club": "Arca 的《KiCk》系列、Rosalía《Motomami》都和這個場景對話；製作人 Dinamarca、El Licenciado、Paul Marmota 串起中南美洲與西班牙的地下 club。",
+   "roots": "Reggaeton 的 dembow 加上 hyperpop、witch house、工業與 trap，以及網路美學與臥室製作。Tomasa del Real 說，她不是波多黎各人，直接說自己做 reggaeton 怕被看成文化挪用，所以叫它 neoperreo：新的 perreo。名稱由她與阿根廷的 Ms Nina 以 hashtag 推廣。",
+   "club": "場景靠網路連起來，不靠地方：iPhone 影片、數位藝術、製作人、刺青師在線上互相找到彼此。墨西哥城的酷兒派對 Mami Slut（2014 年起）與 Perreo Millennial 是重要據點。Arca、Rosalía《Motomami》都和這個場景對話；製作人 Dinamarca、El Licenciado、Paul Marmota、Safety Trance 串起中南美洲與西班牙的地下 club。",
    "voices": [
     {
      "name": "Tomasa del Real",
@@ -1210,12 +1223,22 @@
      "note": "智利伊基克出身，被 Rolling Stone 稱為 reggaeton 數位地下場景的女王；她拒絕被貼上「女性主義 reggaeton」標籤，但場景本身由女性與酷兒主導。"
     },
     {
+     "name": "DJ Lizz",
+     "tag": "women",
+     "note": "智利 DJ，與 Tomasa del Real 在派對上認識，一起把 neoperreo 從地下帶到國際。她說在保守的智利，女人唱 reggaeton、打碟，本身就是在做「男人做的事」。"
+    },
+    {
      "name": "Ms Nina、Bad Gyal、La Goony Chonga、Isabella Lovestory",
      "tag": "women",
      "note": "以女性視角重寫 perreo 的性與慾望。"
+    },
+    {
+     "name": "Arca",
+     "tag": "queer",
+     "note": "委內瑞拉卡拉卡斯出身，2019 年公開跨性別女性身分；〈Tiro〉〈Luna Llena〉和與 Safety Trance 合作的〈El Alma Que Te Trajo〉把 reggaeton 帶進實驗與酷兒的語境。"
     }
    ],
-   "resistance": "把原本男性主導的 reggaeton 改造成女性與酷兒的安全空間；歌詞挪用、翻轉性別刻板印象，延續 Ivy Queen 的身體自主。",
+   "resistance": "「Neoperreo 證明了文化形式可以從內部被改造。」（Neoperreo demonstrates how cultural forms can be transformed from within.）它把原本男性主導的 reggaeton 改造成女性與酷兒的安全空間；墨西哥城的地下 reggaeton 派對被形容為 LGBTIQA+ 社群的家。",
    "sources": [
     {
      "t": "Wikipedia：Neoperreo",
@@ -1224,6 +1247,38 @@
     {
      "t": "Crack Magazine：Tomasa del Real 的 neoperreo 遊樂場",
      "u": "https://crackmagazine.net/article/long-reads/tomasa-del-real-neoperreo-playground/"
+    },
+    {
+     "t": "1A+ Dispatch：Neoperreo: Reggaetón's Dark, Queer, DIY Revolution（2025）",
+     "u": "https://1a-mais.ghost.io/neoperreo-reggaetons-dark-queer-diy-revolution/"
+    },
+    {
+     "t": "Norient：Queer Fightback: Reggaetón Underground（Beatriz Hernández Caraveo，2018）",
+     "u": "https://norient.com/blog/reggaeton-underground"
+    },
+    {
+     "t": "INK Magazine：How Arca and Queer Creators are Redefining Reggaeton（2024）",
+     "u": "https://inkmagazinevcu.com/how-arca-and-queer-creators-are-redefining-reggaeton/"
+    },
+    {
+     "t": "LatiNation：Neoperreo explained with Tomasa del Real（YouTube）",
+     "u": "https://www.youtube.com/watch?v=hcTZ6-_Loi4"
+    }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=hcTZ6-_Loi4",
+     "title": "Neoperreo explained with Tomasa del Real | The Zoo",
+     "note": "LatiNation",
+     "zh": [
+      "Tomasa del Real：「我做 reggaeton，但我不是波多黎各人，是智利人，怕這像文化挪用。所以我說，這不是一般的 perreo，是 neoperreo。」",
+      "「我們不能一直聽〈Gasolina〉。」neoperreo 是給俱樂部的新浪潮：dancehall、dembow、trap 都可以。",
+      "場景不是從某個地方長出來的，而是網路世代：她先用 iPhone 拍影片、玩數位工具，才開始做音樂，再和各國的藝術家、製作人、刺青師連起來。",
+      "「我來自智利，我不是 latina，我是南美洲人。我們是 Mapuche，是另一種文化，他們來了、殺了所有人，現在我們就成了 latinos。」",
+      "DJ Lizz：在傳統的智利，女人唱 reggaeton、打碟，就是在做「男人的事」；她們在派對上相遇，一起把 neoperreo 從地下帶到國際。",
+      "訪談中提到 Ivy Queen 是第一名的影響：沒有她，就不會有這麼有力量、這麼女性的唱法。"
+     ]
     }
    ]
   },
