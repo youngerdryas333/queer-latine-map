@@ -79,6 +79,7 @@
   "funk-carioca",
   "samba",
   "cumbia-villera",
+  "rkt",
   "guarania",
   "tango",
   "candombe",
@@ -252,6 +253,16 @@
    "from": "reggaeton",
    "to": "cumbiaton",
    "label": "Dembow 加速，疊上 cumbia 的鼓"
+  },
+  {
+   "from": "cumbia-villera",
+   "to": "rkt",
+   "label": "Rescate 的 DJ 把 villera 混進 reggaeton"
+  },
+  {
+   "from": "reggaeton",
+   "to": "rkt",
+   "label": "Reggaeton 的小鼓疊上 cumbia"
   }
  ],
  "genres": [
@@ -859,6 +870,11 @@
      "name": "Ana Macho",
      "tag": "queer",
      "note": "波多黎各非二元變裝表演者，疫情封城時開始做 reggaeton（〈Blin Blin〉）。他們說：「這是和不敬緊緊綁在一起的音樂類型。」"
+    },
+    {
+     "name": "Chocolate Remix",
+     "tag": "queer",
+     "note": "阿根廷 Tucumán 出身的 Romina Bernardo（Choco），2013 年開始做「reggaetón lésbico」，從酷兒與女性主義的角度把 reggaeton 拿回來；BBC 2017 年 100 位女性之一。"
     }
    ],
    "resistance": "1995 年警察與國民兵以「猥褻」為由突襲聖胡安一帶 6 家唱片行，沒收數百卷 underground 卡帶與 CD。2002 年波多黎各參議院舉行聽證會想審查 reggaeton，批評 perreo「煽動性行為」；審查失敗，reggaeton 反而走紅。2019 年 7 月民眾逼退總督 Rosselló 時，perreo 變成抗議語言：酷兒群眾在主教座堂前跳 perreo、集體接吻。",
@@ -894,6 +910,22 @@
     {
      "t": "Worldcrunch／Global Press Journal：LGBTQ Reggaeton, Hitting Macho Music Scene",
      "u": "https://worldcrunch.com/lgbtq-plus/reggaeton-music-lgtbq/"
+    },
+    {
+     "t": "Chocolate Remix：Press dossier",
+     "u": "https://chocolateremix.com/dossier_en.html"
+    },
+    {
+     "t": "Agencia Presentes：Reggaetón lésbico feminista, Chocolate Remix（2017）",
+     "u": "https://agenciapresentes.org/en/2017/03/30/reggaeton-lesbico-feminista-las-vueltas-al-genero-chocolate-remix/"
+    }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=yQDXNTPyfnQ",
+     "title": "Chocolate Remix - Abanico y Antifaz",
+     "note": "官方影片"
     }
    ]
   },
@@ -2092,6 +2124,69 @@
      "u": "https://www.dazeddigital.com/music/article/45049/1/rosa-pistola-dazed-mix-interview"
     }
    ]
+  },
+  {
+   "id": "rkt",
+   "name": "RKT",
+   "country": "阿根廷",
+   "countryEn": "Argentina",
+   "place": "布宜諾斯艾利斯省 San Martín 的舞廳 Rescate Bailable",
+   "lat": -34.575,
+   "lon": -58.537,
+   "year": 2009,
+   "era": "2000 年代末在 Rescate 誕生；2012 舞廳關門；2020〈L-Gante RKT〉爆紅",
+   "tags": [
+    "women",
+    "club"
+   ],
+   "roots": "2000 年代末，San Martín 舞廳 Rescate Bailable 的駐場 DJ 把 cumbia villera 和 reggaeton 混在一起：留下 cumbia 的速度、güiro 和手風琴，加上 reggaeton 乾硬的小鼓。remix 檔名前面都加上「RKT」，名字就這樣留下來。",
+   "club": "從大布宜諾斯艾利斯郊區的「barrio 音樂」長成阿根廷最熱的舞池聲音：2020 年〈L-Gante RKT〉、2021 年 L-Gante 和 Bizarrap 的 session，再到 DJ Tao 的 Turreo Sessions。",
+   "voices": [
+    {
+     "name": "La Joaqui",
+     "tag": "women",
+     "note": "從饒舌對戰出身，被稱為「RKT 女王」；Remezcla 2023 年寫她仍是 RKT 頂端少數的女性。"
+    },
+    {
+     "name": "La T y La M",
+     "tag": "women",
+     "note": "女性雙人組合，SoundCloud 的 RKT 史把她們列為場景裡的核心女性。"
+    },
+    {
+     "name": "Chocolate Remix",
+     "tag": "queer",
+     "note": "來自 Tucumán 的 reggaetón lésbico 先驅；她的新聞資料把 RKT 列進混合的曲風之一。"
+    }
+   ],
+   "resistance": "和 cumbia villera 一樣，RKT 背著「貧民區音樂」的污名，卻拿下數百萬播放。SoundCloud 的 RKT 史寫道，女性在這個場景佔有中心位置。",
+   "media": [
+    {
+     "type": "link",
+     "url": "https://soundcloud.com/stories/post/rkt-only-playlist",
+     "title": "La historia del RKT",
+     "note": "SoundCloud"
+    },
+    {
+     "type": "link",
+     "url": "https://remezcla.com/lists/music/7-argentinian-rkt-artists-lighting-up-dance-floors/",
+     "title": "7 Argentinian RKT Artists",
+     "note": "Remezcla 2023"
+    }
+   ],
+   "sources": [
+    {
+     "t": "SoundCloud：La historia del RKT y las canciones que definieron el género",
+     "u": "https://soundcloud.com/stories/post/rkt-only-playlist"
+    },
+    {
+     "t": "Remezcla：7 Argentinian RKT Artists Lighting Up Dance Floors（2023）",
+     "u": "https://remezcla.com/lists/music/7-argentinian-rkt-artists-lighting-up-dance-floors/"
+    },
+    {
+     "t": "La Izquierda Diario：El RKT entre el estigma y los millones de reproducciones",
+     "u": "https://www.laizquierdadiario.com/El-RKT-entre-el-estigma-y-los-millones-de-reproducciones"
+    }
+   ]
   }
  ],
  "artists": {
@@ -2195,6 +2290,77 @@
     {
      "t": "Resident Advisor：RA.713（2020）",
      "u": "https://ra.co/podcast/713"
+    }
+   ]
+  },
+  "chocolate-remix": {
+   "name": "Chocolate Remix",
+   "from": "阿根廷 Tucumán",
+   "base": "布宜諾斯艾利斯",
+   "countryEn": "Argentina",
+   "lat": -34.6,
+   "lon": -58.38,
+   "tagline": "reggaetón lésbico 的先驅",
+   "points": [
+    "本名 Romina Bernardo（Choco），來自 Tucumán，2004 年搬到布宜諾斯艾利斯",
+    "2013 年開始 Chocolate Remix，從酷兒與女性主義的角度重新拿回 reggaeton",
+    "歌裡唱女性的愉悅、LGBTQ+ 歧視、審查與暴力，常用諷刺和幽默",
+    "〈Ni Una Menos〉成為阿根廷女性運動的歌",
+    "2017 年入選 BBC 100 位最具啟發性與創新的女性",
+    "「如果會讓人不舒服，就代表有效。」（Si molesta es que surge efecto）"
+   ],
+   "facts": [
+    [
+     "出身",
+     "阿根廷 Tucumán"
+    ],
+    [
+     "據點",
+     "布宜諾斯艾利斯"
+    ],
+    [
+     "開始",
+     "2013"
+    ],
+    [
+     "專輯",
+     "Sátira（2017）、Pajuerana、MINGA"
+    ],
+    [
+     "混合",
+     "reggaeton、dembow、cumbia、funk carioca、guaracha、RKT"
+    ],
+    [
+     "影響",
+     "Kumbia Queers"
+    ]
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=yQDXNTPyfnQ",
+     "title": "Chocolate Remix - Abanico y Antifaz",
+     "note": "官方影片"
+    },
+    {
+     "type": "link",
+     "url": "https://chocolateremix.com/dossier_en.html",
+     "title": "Chocolate Remix 新聞資料",
+     "note": "官方"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Chocolate Remix：Press dossier",
+     "u": "https://chocolateremix.com/dossier_en.html"
+    },
+    {
+     "t": "Agencia Presentes：Reggaetón lésbico feminista, Chocolate Remix（2017）",
+     "u": "https://agenciapresentes.org/en/2017/03/30/reggaeton-lesbico-feminista-las-vueltas-al-genero-chocolate-remix/"
+    },
+    {
+     "t": "BBC Mundo（via T13）：Chocolate Remix 與她的 reggaetón lésbico",
+     "u": "https://www.t13.cl/noticia/bbc/chocolate-remix-la-artista-argentina-que-reta-a-los-reggaetoneros-machos-con-su-sexual-reggaeton-lesbico"
     }
    ]
   }
