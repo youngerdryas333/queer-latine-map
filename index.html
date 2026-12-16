@@ -247,9 +247,11 @@ h1 span{color:var(--q);font-weight:900;font-size:clamp(20px,2.4vw,30px);letter-s
 .pc .vid.tall{aspect-ratio:9/16}
 #lb.tall .lbin{width:min(420px,100%,calc((100vh - 8vw - 60px)*9/16))}
 #lb.tall .lbv{aspect-ratio:9/16}
-#lb .lbin{position:relative;width:min(1100px,100%);background:#1a1714;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--q)}
+#lb .lbin{position:relative;width:min(1100px,100%,calc((100vh - 8vw - 140px)*16/9));background:#1a1714;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--q)}
 #lb .lbv{position:relative;aspect-ratio:16/9;background:#000}
 #lb .lbv iframe,#lb .lbv video{position:absolute;inset:0;width:100%;height:100%;border:0}
+#lb .lbcap{min-height:3.2em;padding:10px 16px;background:#000;color:var(--ink);font-size:clamp(15px,1.7vw,21px);line-height:1.45;text-align:center;font-weight:700}
+#lb .lbcap[hidden]{display:none}
 #lb p{margin:0;padding:10px 14px;color:var(--ink);font-weight:700}
 #lb button{position:absolute;top:-18px;right:-18px;width:44px;height:44px;border-radius:0;border:2px solid var(--ink);background:var(--q);color:#1a1714;font-size:22px;cursor:pointer;z-index:2}
 /* genre head, origin map, artist pages (2026-12-15) */
@@ -536,8 +538,8 @@ function collage(g,base){
     else P.push({k:"win",title:im.title||file(n,"jpg"),html:`<img src="${esc(src)}" alt="${esc(im.caption||g.name)}" loading="lazy">${cap(im.caption,im.credit)}`,w:mob?.62:.24+R()*.08})});
   (g.media||[]).forEach(m=>{n++;const id=m.type==="youtube"&&ytId(m.url||"");const url=/^https?:/.test(m.url||"")?m.url:"#";const tall=/\/shorts\//.test(url)?" tall":"";
     if(id)P.push({k:"win",title:file(n,"mp4"),html:(EMBED
-        ?`<div class="vid live${tall}" data-yt="${esc(id)}" data-url="${esc(url)}" data-t="${esc(m.title||"YouTube")}"><iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}?autoplay=1&mute=1&loop=1&playlist=${esc(id)}&controls=0&playsinline=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture" tabindex="-1" title="${esc(m.title||"YouTube")}"></iframe><span class="hit" title="點開有聲播放"></span></div>`
-        :`<div class="vid${tall}" data-yt="${esc(id)}" data-url="${esc(url)}"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt=""></div>`)+`<div class="cp"><b>${esc(m.title||"YouTube")}</b>${m.note?" "+esc(m.note):""}</div>`,w:tall?(mob?.42:.15):(mob?.7:.3)});
+        ?`<div class="vid live${tall}" data-yt="${esc(id)}" data-url="${esc(url)}" data-t="${esc(m.title||"YouTube")}"${m.subs?` data-subs="${esc(m.subs)}"`:""}><iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}?autoplay=1&mute=1&loop=1&playlist=${esc(id)}&controls=0&playsinline=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture" tabindex="-1" title="${esc(m.title||"YouTube")}"></iframe><span class="hit" title="點開有聲播放"></span></div>`
+        :`<div class="vid${tall}" data-yt="${esc(id)}" data-url="${esc(url)}" data-t="${esc(m.title||"YouTube")}"${m.subs?` data-subs="${esc(m.subs)}"`:""}><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt=""></div>`)+`<div class="cp"><b>${esc(m.title||"YouTube")}</b>${m.note?" "+esc(m.note):""}</div>`,w:tall?(mob?.42:.15):(mob?.7:.3)});
     else if(isVid(url,m.type))P.push({k:"win",title:file(n,"mp4"),html:ownVid(url,m.title||g.name)+cap(m.title,m.note),w:mob?.7:.28});
     else{n--;P.push({k:"stk lk",html:esc(m.title||PLAT[m.type]||"連結")+" ↗",ext:url,w:null})}});
   if(g.year!=="")P.push({k:"stk y",html:esc(g.year),w:null});
@@ -582,11 +584,27 @@ function collage(g,base){
   box.querySelectorAll("video").forEach(vd=>{vd.muted=true;const p=vd.play();if(p&&p.catch)p.catch(()=>{})});
 }
 /* lightbox: a clicked video opens large, with sound */
-function openLB(v){const lb=$("lb"),box=lb.querySelector(".lbv");
-  box.innerHTML=v.dataset.yt?`<iframe src="https://www.youtube-nocookie.com/embed/${esc(v.dataset.yt)}?autoplay=1&playsinline=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(v.dataset.t||"YouTube")}"></iframe>`
+function openLB(v){const lb=$("lb"),box=lb.querySelector(".lbv"),cap=lb.querySelector(".lbcap");stopSubs();
+  const subs=v.dataset.yt&&v.dataset.subs;
+  box.innerHTML=v.dataset.yt?`<iframe${subs?' id="lbyt"':""} src="https://www.youtube-nocookie.com/embed/${esc(v.dataset.yt)}?autoplay=1&playsinline=1&rel=0${subs?"&enablejsapi=1&origin="+encodeURIComponent(location.origin):""}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(v.dataset.t||"YouTube")}"></iframe>`
     :`<video src="${esc(v.dataset.src)}" controls autoplay playsinline></video>`;
-  lb.querySelector("p").textContent=v.dataset.t||"";lb.classList.toggle("tall",v.classList.contains("tall"));lb.hidden=false;lb.querySelector("button").focus()}
-function closeLB(){const lb=$("lb");if(lb.hidden)return false;lb.querySelector(".lbv").innerHTML="";lb.hidden=true;return true}
+  cap.hidden=!subs;cap.textContent=subs?"中文字幕載入中…":"";
+  lb.querySelector("p").textContent=v.dataset.t||"";lb.classList.toggle("tall",v.classList.contains("tall"));lb.hidden=false;lb.querySelector("button").focus();
+  if(subs)startSubs(subs,cap)}
+function closeLB(){const lb=$("lb");if(lb.hidden)return false;stopSubs();lb.querySelector(".lbv").innerHTML="";const c=lb.querySelector(".lbcap");c.hidden=true;c.textContent="";lb.hidden=true;return true}
+/* synced Chinese subtitles for YouTube in the lightbox (needs the YouTube iframe API, so only when self-hosted) */
+const SUBS={};let subT=null,subP=null;
+function ytAPI(){return window.YT&&YT.Player?Promise.resolve():new Promise(r=>{const prev=window.onYouTubeIframeAPIReady;window.onYouTubeIframeAPIReady=()=>{prev&&prev();r()};
+  if(!document.querySelector('script[src*="youtube.com/iframe_api"]')){const sc=document.createElement("script");sc.src="https://www.youtube.com/iframe_api";document.head.appendChild(sc)}})}
+function startSubs(url,cap){
+  Promise.all([SUBS[url]||(SUBS[url]=fetch(url).then(r=>r.json())),ytAPI()]).then(([cues])=>{
+    const f=$("lbyt");if(!f)return;
+    subP=new YT.Player(f,{events:{onReady:()=>{cap.textContent="";let last=-1;
+      subT=setInterval(()=>{let t;try{t=subP.getCurrentTime()}catch(e){return}
+        let i=-1;for(let k=0;k<cues.length;k++){if(t>=cues[k][0]&&t<cues[k][1]+.6){i=k}if(cues[k][0]>t)break}
+        if(i!==last){last=i;cap.textContent=i<0?"":cues[i][2]}},200)}}});
+  }).catch(()=>{cap.textContent="中文字幕載入失敗"})}
+function stopSubs(){clearInterval(subT);subT=null;if(subP){try{subP.destroy()}catch(e){}subP=null}}
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&closeLB()){e.preventDefault();e.stopImmediatePropagation()}},true);
 function route(){
   const h=location.hash.slice(1);let id=null;
@@ -619,7 +637,7 @@ Promise.all([fetch("genres.json").then(r=>r.json()),fetch("countries-110m.json")
 }).catch(err=>{$("load").textContent="資料載入失敗："+err.message});
 }
 </script>
-<div id="lb" hidden role="dialog" aria-modal="true" aria-label="影片播放"><div class="lbin"><button type="button" aria-label="關閉">×</button><div class="lbv"></div><p></p></div></div>
+<div id="lb" hidden role="dialog" aria-modal="true" aria-label="影片播放"><div class="lbin"><button type="button" aria-label="關閉">×</button><div class="lbv"></div><div class="lbcap" hidden aria-live="polite"></div><p></p></div></div>
 <script>document.getElementById("lb").addEventListener("click",e=>{if(e.target.id==="lb"||e.target.closest("#lb button"))closeLB()})</script>
 </body>
 </html>
