@@ -498,12 +498,22 @@
      "note": "1986 年生於巴蘭基亞，非裔哥倫比亞與 Wayuu 原住民血統、公開酷兒身分；把加勒比傳統與電子流行結合，2017 年以《La Papessa》獲加拿大 Polaris 音樂獎，《Miss Colombia》（2020）入圍拉丁葛萊美。"
     },
     {
+     "name": "Miss Bolivia",
+     "tag": "women",
+     "note": "本名 Paz Ferreyra，阿根廷 electrocumbia：rap 混 cumbia、reggae、dancehall（〈Bien warrior〉）。2018 年〈Paren de matarnos〉回應 Ni Una Menos、控訴殺害女性。"
+    },
+    {
+     "name": "Sara Hebe",
+     "tag": "queer",
+     "note": "1983 年生於 Chubut 省 Trelew 的饒舌歌手，作品遊走在 rap、punk、reggaeton 與 cumbia 之間；自稱 transfeminista，女同志，為 LGBT 權利發聲。"
+    },
+    {
      "name": "Sudor Marika",
      "tag": "queer",
      "note": "阿根廷九人 cumbia 樂團，把 cumbia 當成酷兒運動：打斷人們對 cumbia、也對 marika 的「常識」。自稱「性顛覆的游擊隊」（Guerrilla de la subversión sexual）。"
     }
    ],
-   "resistance": "舞蹈本身就寫著性別協商：女性用燭火控制距離。",
+   "resistance": "舞蹈本身就寫著性別協商：女性用燭火控制距離。到了布宜諾斯艾利斯，「cumbia feminista」把同一種節奏接上性別與性政治：Kumbia Queers、Miss Bolivia、Tita Print（Novick，2022）。",
    "sources": [
     {
      "t": "Wikipedia：Cumbia (Colombia)",
@@ -528,6 +538,22 @@
     {
      "t": "Agencia Presentes：Sudor Marika, la banda que le pone cumbia a las luchas LGBTI（2017）",
      "u": "https://agenciapresentes.org/en/2017/08/18/sudor-marika-la-banda-le-pone-cumbia-las-luchas-lgbti/"
+    },
+    {
+     "t": "Daniela Novick：De gladiadoras, warriors y queers：cumbia feminista（TRANS 26，2022）",
+     "u": "https://www.sibetrans.com/trans/public/docs/6-cumbia-feminista-daniela-novick.pdf"
+    },
+    {
+     "t": "La Nación：Miss Bolivia, electrocumbia en el prime time（2016）",
+     "u": "https://www.lanacion.com.ar/espectaculos/miss-bolivia-electro-cumbia-en-el-prime-time-nid1864140/"
+    },
+    {
+     "t": "Montevideo Portal：〈Paren de matarnos〉與 Ni Una Menos（2018）",
+     "u": "https://www.montevideo.com.uy/Archivo/-Paren-de-matarnos--el-poderoso-videoclip-de-Miss-Bolivia-que-se-hace-eco-del-Ni-una-menos--uc681388"
+    },
+    {
+     "t": "Wikipedia：Sara Hebe",
+     "u": "https://en.wikipedia.org/wiki/Sara_Hebe"
     }
    ],
    "media": [
