@@ -980,7 +980,7 @@
    "lat": 10.48,
    "lon": -66.9,
    "year": 1995,
-   "era": "1990 年代至 2000 年代初；DJ Baba 2001 年發行〈Lomas〉",
+   "era": "1990 年代末至 2000 年代初；DJ Baba 2001 年發行〈Lomas〉；2005-08-21 第一次官方週年派對",
    "tags": [
     "queer",
     "resist",
@@ -989,6 +989,11 @@
    "roots": "由 DJ 與舞者共同塑造、快到 150 BPM 的 house 變體，在流動音響 minitecas 的中午場（matinée）派對發展。DJ Baba 與 DJ Yirvin 組成 Raptor Crew 並命名為 raptor house。",
    "club": "近年經 Boiler Room、Mixmag、DJ Mag 報導進入全球 club 圈。Arca 為 Lady Gaga 與 Ariana Grande〈Rain on Me〉做的 remix 取樣了 Yirvin 的〈Sácalo Mételo〉。",
    "voices": [
+    {
+     "name": "DJ Babatr",
+     "tag": "club",
+     "note": "本名 Pedro Elías Corro，在卡拉卡斯西區 Propatria 長大，被視為 raptor house 的創造者。2005 年 8 月 21 日，Parque Naciones Unidas 擠滿人慶祝這個曲風的第一次官方週年。他對用帶有階級歧視的「tuki」當統稱有所保留。"
+    },
     {
      "name": "Arca",
      "tag": "queer",
@@ -1004,6 +1009,18 @@
     {
      "t": "Wikipedia：Arca",
      "u": "https://en.wikipedia.org/wiki/Arca_(musician)"
+    },
+    {
+     "t": "DJ Mag：DJ Babatr 與 raptor house",
+     "u": "https://djmag.com/dj-babatr-roar-raptor-house-interview-changa-tuki-caracas"
+    }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=GF1I3kvds8w",
+     "title": "Raptor house（aniversario）21-08-2005",
+     "note": "DJ Babatr"
     }
    ]
   },
@@ -1714,14 +1731,7 @@
      "u": "https://remezcla.com/features/music/latin-club-music-is-on-the-vanguard-of-the-global-dance-floor"
     }
    ],
-   "media": [
-    {
-     "type": "youtube",
-     "url": "https://www.youtube.com/watch?v=Ompk7xg-nvg",
-     "title": "The Rise of Latin Club Sounds",
-     "note": "Voltage Labs"
-    }
-   ]
+   "media": []
   },
   {
    "id": "vallenato",
@@ -2476,5 +2486,13 @@
     "u": "https://philarchive.org/archive/VALDQA"
    }
   ]
- }
+ },
+ "openMedia": [
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/watch?v=Ompk7xg-nvg",
+   "title": "The Rise of Latin Club Sounds",
+   "note": "Voltage Labs"
+  }
+ ]
 }

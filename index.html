@@ -238,6 +238,12 @@ h1 span{color:var(--q);font-weight:900;font-size:clamp(20px,2.4vw,30px);letter-s
 .openslide h2{margin:8px 0 6px;font-family:"Taipei Sans TC",sans-serif;font-weight:900;font-size:clamp(56px,9vw,130px);line-height:1;color:var(--ink);text-shadow:6px 6px 0 var(--q)}
 .openslide .osub{font-weight:900;font-size:clamp(22px,3vw,40px);color:var(--q);margin:14px 0 22px;letter-spacing:.04em}
 .openslide .otext p:not(.where):not(.osub){font-size:clamp(18px,1.8vw,24px);line-height:1.75;margin:0 0 12px;max-width:34em}
+.ovid{position:relative;display:grid;grid-template-columns:200px 1fr;gap:14px;align-items:center;margin-top:22px;max-width:34em;padding:8px;background:#1a1714;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--w);cursor:pointer}
+.ovid img{width:200px;aspect-ratio:16/9;object-fit:cover;display:block}
+.ovid .play{position:absolute;left:8px;top:8px;width:200px;aspect-ratio:16/9;display:grid;place-items:center;font-size:34px;color:var(--ink);text-shadow:0 2px 8px #000}
+.ovid b{font-size:18px;line-height:1.3;color:var(--ink)}.ovid small{display:block;margin-top:4px;font-weight:400;color:var(--mute);font-size:14px}
+.ovid:hover,.ovid:focus-visible{box-shadow:6px 6px 0 var(--q);outline:none}
+@media(max-width:600px){.ovid{grid-template-columns:130px 1fr}.ovid img,.ovid .play{width:130px}.ovid b{font-size:15px}}
 .oglobe{width:100%;aspect-ratio:1;max-width:560px;justify-self:center}
 
 .pc .vid.live::after{content:"點開有聲 ↗";inset:auto 8px 8px auto;display:block;font:700 12px/1 "Taipei Sans TC",sans-serif;color:#1a1714;background:var(--ink);padding:5px 8px;text-shadow:none;z-index:3;pointer-events:none}
@@ -357,7 +363,7 @@ $("tpl").textContent=JSON.stringify(TEMPLATE,null,2);
 $("modeNote").textContent=EMBED?"現在是獨立網站模式：影片和貼文會直接在小格裡播放。":"現在是 Claude 頁面預覽：影片與貼文顯示成連結卡，點了會開新分頁。放上獨立網站後會直接在小格裡播放。";
 $("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("tpl").textContent);$("copy").textContent="已複製"}catch(e){$("copy").textContent="請手動選取複製"}setTimeout(()=>$("copy").textContent="複製樣板",1800)};
 
-let INTRO=null,QUEER=null,SEQ=[],G=[],F=[],A=[],TALK=[],byId={},world,filt="all",maxY=2025,rot=[...HOME],zoom=1.7,hover=null,ORDER=[];
+let INTRO=null,QUEER=null,OPENM=[],SEQ=[],G=[],F=[],A=[],TALK=[],byId={},world,filt="all",maxY=2025,rot=[...HOME],zoom=1.7,hover=null,ORDER=[];
 const proj=d3.geoOrthographic().clipAngle(90).precision(.6),path=d3.geoPath(proj),grat=d3.geoGraticule10();
 const pass=g=>g.year<=maxY&&(filt==="all"||g.tags.includes(filt));
 const pos=id=>{const o=byId[id];return o?[o.lon,o.lat]:null};
@@ -447,8 +453,9 @@ function tile(m){
 function introHTML(big,n=INTRO){return `${big?`<p class="where">開場</p>`:""}<h2 class="${big?"":"sec"}" ${big?'style="font-family:Taipei Sans TC,sans-serif;font-variation-settings:normal;font-size:clamp(32px,4.6vw,60px);line-height:1.15"':""}>${esc(n.title)}</h2><p class="lead">${esc(n.lead)}</p>
   <div class="ncards">${(n.cards||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p></div>`).join("")}</div>
   ${(n.sources||[]).length?`<p class="note meta-only">資料來源：${n.sources.map(s=>`<a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join("、")}</p>`:""}`}
+const openVids=()=>OPENM.map(m=>{const id=ytId(m.url||"");return id?`<div class="ovid vid" data-yt="${esc(id)}" data-url="${esc(m.url)}" data-t="${esc(m.title||"YouTube")}" role="button" tabindex="0" aria-label="播放：${esc(m.title||"")}"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt=""><span class="play">▶</span><b>${esc(m.title||"")}<small>${esc(m.note||"")}</small></b></div>`:""}).join("");
 function openHTML(){return `<section class="band openslide"><div class="wrap">
-  <div class="otext"><p class="where">開場</p><h2>${esc($("openTitle").firstChild.textContent)}</h2><p class="osub">${esc($("openSub").textContent)}</p>${$("openBody").innerHTML}</div>
+  <div class="otext"><p class="where">開場</p><h2>${esc($("openTitle").firstChild.textContent)}</h2><p class="osub">${esc($("openSub").textContent)}</p>${$("openBody").innerHTML}${openVids()}</div>
   <svg class="oglobe" id="oglobe" viewBox="0 0 560 560" role="img" aria-label="地球轉到哥倫比亞與加勒比海"></svg></div></section>`}
 let talkIdx=-1,ART={};
 const short=t=>String(t||"").split(/[，（、：,(]/)[0].trim();
@@ -470,7 +477,7 @@ function page(id){
   $("prev").href=pv?href(pv):"#map";$("prev").style.visibility=pv?"visible":"hidden";
   $("next").href=nx?href(nx):"#map";$("next").style.visibility=nx?"visible":"hidden";
   $("pmid").textContent=talkIdx>=0?`講座模式 ${k+1} / ${seq.length}・← → 切換・Esc 離開`:`${k+1} / ${seq.length}・← → 切換`;
-  if(id==="open"){$("page").innerHTML=openHTML();$("oglobe").innerHTML=globeSVG(560,560,{rot:[...HOME],zoom:1.05,pass:g=>true,start:true}).replace(/id="/g,'id="o-').replace(/url\(#/g,"url(#o-");return}
+  if(id==="open"){$("page").innerHTML=openHTML();$("page").querySelectorAll(".ovid").forEach(v=>{const go=()=>EMBED?openLB(v):window.open(v.dataset.url,"_blank","noopener");v.onclick=go;v.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}}});$("oglobe").innerHTML=globeSVG(560,560,{rot:[...HOME],zoom:1.05,pass:g=>true,start:true}).replace(/id="/g,'id="o-').replace(/url\(#/g,"url(#o-");return}
   if(id==="queer"){$("page").innerHTML=`<section class="band"><div class="wrap">${introHTML(true,QUEER)}</div></section>`;return}
   if(id==="naming"){$("page").innerHTML=`<section class="band"><div class="wrap">${introHTML(true)}</div></section>`;return}
   const rel=relLinks(id),near=F.filter(f=>f.from===id||f.to===id).map(f=>f.from===id?f.to:f.from);
@@ -628,7 +635,7 @@ Promise.all([fetch("genres.json").then(r=>r.json()),fetch("countries-110m.json")
   ORDER=G.slice().sort((a,b)=>a.year-b.year);
   G.forEach(g=>(g.voices||[]).forEach(v=>{const k=slug(v.name);(ART[k]=ART[k]||{name:v.name,apps:[]}).apps.push({g,note:v.note,tag:v.tag})}));
   Object.entries(d.artists||{}).forEach(([k,a])=>{if(ART[k])ART[k]=Object.assign({},a,{apps:ART[k].apps,name:a.name||ART[k].name})});
-  INTRO=d.intro&&d.intro.cards?d.intro:null;QUEER=d.queer&&d.queer.cards?d.queer:null;
+  INTRO=d.intro&&d.intro.cards?d.intro:null;OPENM=d.openMedia||[];QUEER=d.queer&&d.queer.cards?d.queer:null;
   TALK=(d.talk||[]).filter(id=>byId[id]&&byId[id].year);if(!TALK.length)TALK=ORDER.map(g=>g.id);
   SEQ=ORDER.map(g=>g.id);if(QUEER){TALK.unshift("queer");SEQ.unshift("queer");$("queerBox").innerHTML=introHTML(false,QUEER);$("queerSec").hidden=false}if(INTRO){TALK.unshift("naming");SEQ.unshift("naming");$("namingBox").innerHTML=introHTML(false);$("namingSec").hidden=false}TALK.unshift("open");SEQ.unshift("open");
   world=topojson.feature(topo,topo.objects.countries);
