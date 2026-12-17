@@ -177,7 +177,7 @@
   {
    "from": "cumbia",
    "to": "cumbia-villera",
-   "label": "Cumbia 在阿根廷變成 villera 與數位 cumbia"
+   "label": "Cumbia 在阿根廷變成 villera 與digital cumbia"
   },
   {
    "from": "tribal",
@@ -480,7 +480,7 @@
     "club"
    ],
    "roots": "原住民的笛（gaita、caña de millo）、被奴役非洲人的鼓與節奏、西班牙的詩歌與服飾。傳統舞蹈中女性手持點燃的蠟燭，讓男伴保持距離，兩人不碰觸。",
-   "club": "Cumbia 可能是中南美洲與加勒比海傳播最廣的節奏：在祕魯變成 chicha、在墨西哥變成 sonidero 與 cumbia rebajada、在阿根廷變成 villera 與數位 cumbia，再透過這些在地變體進入全球 bass／global club 圈。 2010 年代起，墨西哥城周邊的 cumbiatón 把 cumbia 的鼓與 reggaetón 的 dembow 疊在一起，Rosa Pistola 等 DJ 再把它帶到歐洲大型俱樂部與音樂節。",
+   "club": "Cumbia 可能是中南美洲與加勒比海傳播最廣的節奏：在祕魯變成 chicha、在墨西哥變成 sonidero 與 cumbia rebajada、在阿根廷變成 villera 與digital cumbia，再透過這些在地變體進入全球 bass／global club 圈。 2010 年代起，墨西哥城周邊的 cumbiatón 把 cumbia 的鼓與 reggaetón 的 dembow 疊在一起，Rosa Pistola 等 DJ 再把它帶到歐洲大型俱樂部與音樂節。",
    "voices": [
     {
      "name": "Rosa Pistola",
@@ -496,6 +496,11 @@
      "name": "Lido Pimienta",
      "tag": "queer",
      "note": "1986 年生於巴蘭基亞，非裔哥倫比亞與 Wayuu 原住民血統、公開酷兒身分；把加勒比傳統與電子流行結合，2017 年以《La Papessa》獲加拿大 Polaris 音樂獎，《Miss Colombia》（2020）入圍拉丁葛萊美。"
+    },
+    {
+     "name": "Kumbia Queers",
+     "tag": "queer",
+     "note": "2007 年在布宜諾斯艾利斯成立，阿根廷與墨西哥的女性成員把 The Cure、Madonna、Ramones 改編成 cumbia，結合 punk 與 queercore，自稱 tropical punk；Novick 2022 年的論文把她們列為 cumbia feminista 的代表。"
     },
     {
      "name": "Miss Bolivia",
@@ -554,6 +559,10 @@
     {
      "t": "Wikipedia：Sara Hebe",
      "u": "https://en.wikipedia.org/wiki/Sara_Hebe"
+    },
+    {
+     "t": "Wikipedia：Kumbia Queers",
+     "u": "https://en.wikipedia.org/wiki/Kumbia_Queers"
     }
    ],
    "media": [
@@ -1033,17 +1042,16 @@
   },
   {
    "id": "cumbia-villera",
-   "name": "Cumbia villera → 數位 cumbia",
-   "zh": "貧民區昆比亞／數位昆比亞",
+   "name": "Cumbia villera → digital cumbia",
+   "zh": "貧民區昆比亞／digital cumbia",
    "country": "阿根廷",
    "countryEn": "Argentina",
    "place": "大布宜諾斯艾利斯的 villas（貧民區），再到市區的 Zizek 派對",
    "lat": -34.45,
    "lon": -58.56,
    "year": 1999,
-   "era": "1999 年第一支樂團成軍；2007 Kumbia Queers；2008 ZZK Records",
+   "era": "1999 年第一支樂團成軍；2008 ZZK Records 與 Zizek 派對",
    "tags": [
-    "queer",
     "women",
     "resist",
     "club"
@@ -1052,24 +1060,24 @@
    "club": "ZZK Records（2008）與 Zizek 派對把 cumbia 結合電子節拍，Chancha Vía Circuito、La Yegros 等人讓「digital cumbia」成為全球 global bass 的重要支流。",
    "voices": [
     {
-     "name": "Kumbia Queers",
-     "tag": "queer",
-     "note": "2007 年在布宜諾斯艾利斯成立，阿根廷與墨西哥的女性成員把 The Cure、Madonna、Ramones 改編成 cumbia，結合 punk 與 queercore，自稱 tropical punk。"
+     "name": "La Yegros",
+     "tag": "women",
+     "note": "本名 Mariana Yegros，來自布宜諾斯艾利斯省 Morón。2013 年在 ZZK 發行首張專輯《Viene de Mí》，把 digital cumbia 和 chamamé、carnavalito 等傳統節奏混在一起，是這股浪潮最知名的女性聲音之一。"
     }
    ],
-   "resistance": "Villera 歌詞常被批評充滿性別歧視；2003 年後廣電監理機關 COMFER 的審查讓它降溫。Kumbia Queers 則用同一種節奏改寫誰能在 cumbia 裡發聲。",
+   "resistance": "Villera 歌詞常被批評充滿性別歧視；2003 年後廣電監理機關 COMFER 的審查讓它降溫。",
    "sources": [
     {
      "t": "Wikipedia：Cumbia villera",
      "u": "https://en.wikipedia.org/wiki/Cumbia_villera"
     },
     {
-     "t": "Wikipedia：Kumbia Queers",
-     "u": "https://en.wikipedia.org/wiki/Kumbia_Queers"
-    },
-    {
      "t": "Bandcamp Daily：ZZK Records",
      "u": "https://daily.bandcamp.com/label-profile/zzk-records-label-profile"
+    },
+    {
+     "t": "Wikipedia：La Yegros",
+     "u": "https://en.wikipedia.org/wiki/La_Yegros"
     }
    ]
   },
