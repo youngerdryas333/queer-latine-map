@@ -578,8 +578,28 @@ function collage(g,base){
    const map=box.querySelector(".pc.globe"),side=W-(tl+tw+24)-12,useSide=map&&!mob&&side>=220;
    const els=[...box.querySelectorAll(".pc.win"+(useSide?"":",.pc.globe"))],n=els.length,many=n>3;
    /* many pictures: a smaller map pinned bottom-right, pictures get the full width above it */
-   if(useSide){const mw=Math.min(side,W*(many?.2:.26));map.style.width=mw+"px";map.style.left=(many?W-mw-16:(W-mw-16-R()*Math.max(0,side-mw-16)))+"px";map.style.top=Math.max(8,H-map.offsetHeight-56)+"px"}
-   if(n){const GW=W-24,cols=mob?2:(n<=3?n:Math.min(4,Math.ceil(n/2))),rows=Math.ceil(n/cols),top=8,bot=(useSide&&!many?Math.min(tt,parseFloat(map.style.top)):tt)-14,cw=GW/cols,ch=(bot-top)/rows;
+   if(useSide){const mw=Math.min(side,W*(many?.2:.26));map.style.width=mw+"px";map.style.left=(W-mw-16)+"px";map.style.top=Math.max(8,H-map.offsetHeight-56)+"px"}
+   /* ordered collage (desktop): moving videos large on top, album covers / photos small in a row below; positions come from the page's seed, so they never jump */
+   const vids=els.filter(e=>e.querySelector(".vid")),pics=els.filter(e=>!e.querySelector(".vid"));
+   if(n&&useSide){const top=8,bot=tt-14,ml=parseFloat(map.style.left),mt=parseFloat(map.style.top),nv=vids.length,np=pics.length;
+     const availW=ml-20-12;let S=Math.max(120,Math.min(165,W*.12)),per=np,prow=np?1:0;
+     /* no videos: covers get the whole area, as a neat grid sized to fit */
+     if(!nv&&np){S=110;for(let c=1;c<=np;c++){const r=Math.ceil(np/c),sz=Math.min((availW+22)/c-22,(bot-top)/r-62);if(sz>S){S=sz;per=c;prow=r}}S=Math.min(S,190)}
+     pics.forEach(el=>{el.style.width=S+"px"});const ph=np?Math.max(...pics.map(e=>e.offsetHeight)):0;
+     const bandH=np?prow*(ph+14):0,vBot=np?(nv?bot-bandH-4:top-10):Math.min(bot,mt-14);
+     if(nv){/* videos by width weight (vertical shorts count half); one row if they stay big enough, else two */
+       const wt=e=>e.querySelector(".vid.tall")?.5:1,sumW=vids.reduce((a,e)=>a+wt(e),0),rows=(W-24)/sumW>=230?1:2,rw=[];let acc=0,r=0;
+       const rowOf=vids.map(e=>{if(rows>1&&r===0&&acc+wt(e)/2>sumW/2)r=1;rw[r]=(rw[r]||0)+wt(e);acc+=wt(e);return r});
+       const ch=(vBot-top)/rows,xs=[12,12];
+       vids.forEach((el,i)=>{const r=rowOf[i],tall=wt(el)<1,cw=(W-24)/rw[r]*wt(el);
+         let w=Math.min(tall?240:560,cw*.92);el.style.width=w+"px";
+         for(let k=0;k<14&&el.offsetHeight>ch*.96&&w>(tall?100:170);k++){w=Math.max(tall?100:170,w*Math.min(.93,ch*.96/el.offsetHeight+.02));el.style.width=w+"px"}
+         const h=el.offsetHeight,x=xs[r]+R()*Math.max(0,cw-w-8),y=top+r*ch+R()*Math.max(0,ch-h)*.7;xs[r]+=cw;
+         el.style.left=Math.min(x,W-w-14)+"px";el.style.top=Math.max(4,Math.min(y,vBot-h))+"px"})}
+     if(np){const y0=vBot+10;
+       pics.forEach((el,i)=>{const r=Math.floor(i/per),c=i%per,inRow=Math.min(per,np-r*per),step=inRow>1?Math.min(S+(nv?22:40),(availW-S)/(inRow-1)):0;
+         el.style.left=(12+c*step+R()*6)+"px";el.style.top=(y0+r*(ph+14)+R()*Math.max(0,ph+14-el.offsetHeight)*.5)+"px"})}}
+   else if(n){const GW=W-24,cols=mob?2:(n<=3?n:Math.min(4,Math.ceil(n/2))),rows=Math.ceil(n/cols),top=8,bot=(useSide&&!many?Math.min(tt,parseFloat(map.style.top)):tt)-14,cw=GW/cols,ch=(bot-top)/rows;
      els.forEach((el,i)=>{const r=Math.floor(i/cols),c=i%cols,shift=(r%2)*(cw*.18);
        const fw=n>3?.86:1.05,fh=n>3?.88:1.04;let w=Math.min(el.offsetWidth,cw*fw);el.style.width=w+"px";
        const minW=Math.min(w,el.querySelector(".vid.tall")?120:(el.querySelector(".cp")?(mob?130:190):(mob?90:110)));for(let k=0;k<12&&el.offsetHeight>ch*fh&&w>minW;k++){w=Math.max(minW,w*Math.min(.92,ch*fh/el.offsetHeight+.02));el.style.width=w+"px"}
