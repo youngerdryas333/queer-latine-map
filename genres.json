@@ -1060,6 +1060,11 @@
    "club": "ZZK Records（2008）與 Zizek 派對把 cumbia 結合電子節拍，Chancha Vía Circuito、La Yegros 等人讓「digital cumbia」成為全球 global bass 的重要支流。",
    "voices": [
     {
+     "name": "Chancha Vía Circuito",
+     "tag": "club",
+     "note": "本名 Pedro Pablo Canale，大布宜諾斯艾利斯出身，ZZK Records 的代表製作人。2010 年《Río Arriba》讓他成為 digital cumbia 偏 minimal 一派的指標：把電子音色疊在民謠吟唱、candombe 鼓和 dub 上。"
+    },
+    {
      "name": "La Yegros",
      "tag": "women",
      "note": "本名 Mariana Yegros，來自布宜諾斯艾利斯省 Morón。2013 年在 ZZK 發行首張專輯《Viene de Mí》，把 digital cumbia 和 chamamé、carnavalito 等傳統節奏混在一起，是這股浪潮最知名的女性聲音之一。"
@@ -1078,6 +1083,10 @@
     {
      "t": "Wikipedia：La Yegros",
      "u": "https://en.wikipedia.org/wiki/La_Yegros"
+    },
+    {
+     "t": "Wikipedia：Chancha Vía Circuito",
+     "u": "https://en.wikipedia.org/wiki/Chancha_V%C3%ADa_Circuito"
     }
    ]
   },
