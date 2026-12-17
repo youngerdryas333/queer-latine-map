@@ -516,6 +516,11 @@
      "name": "Sudor Marika",
      "tag": "queer",
      "note": "阿根廷九人 cumbia 樂團，把 cumbia 當成酷兒運動：打斷人們對 cumbia、也對 marika 的「常識」。自稱「性顛覆的游擊隊」（Guerrilla de la subversión sexual）。"
+    },
+    {
+     "name": "Meridian Brothers",
+     "tag": "club",
+     "note": "波哥大的 Eblis Álvarez 1998 年開始的計畫，2007 年變成樂團，把電子與前衛音樂混進 cumbia、vallenato、salsa。2020 年《Cumbia Siglo XXI》用合成器、鼓機和演算法重寫 1980 年代的哥倫比亞 cumbia。"
     }
    ],
    "resistance": "舞蹈本身就寫著性別協商：女性用燭火控制距離。到了布宜諾斯艾利斯，「cumbia feminista」把同一種節奏接上性別與性政治：Kumbia Queers、Miss Bolivia、Tita Print（Novick，2022）。",
@@ -563,6 +568,14 @@
     {
      "t": "Wikipedia：Kumbia Queers",
      "u": "https://en.wikipedia.org/wiki/Kumbia_Queers"
+    },
+    {
+     "t": "Wikipedia：Meridian Brothers",
+     "u": "https://en.wikipedia.org/wiki/Meridian_Brothers"
+    },
+    {
+     "t": "Bandcamp Daily：Meridian Brothers《Cumbia Siglo XXI》訪談（2020）",
+     "u": "https://daily.bandcamp.com/features/meridian-brothers-cumbia-siglo-xxi-interview"
     }
    ],
    "media": [
@@ -595,6 +608,13 @@
      "url": "https://nts.live/incoming/cumbiaton-total-rosa-pistola",
      "title": "Cumbiaton Total（NTS）",
      "note": "Rosa Pistola 編選的 cumbiatón 合輯，2023"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://f4.bcbits.com/img/a1715394194_5.jpg",
+     "caption": "Meridian Brothers《Cumbia Siglo XXI》（2020）",
+     "link": "https://meridianbrothers.bandcamp.com/album/cumbia-siglo-xxi"
     }
    ]
   },
@@ -2666,6 +2686,78 @@
      "src": "https://f4.bcbits.com/img/a3206230874_5.jpg",
      "caption": "Animal Chuki《Capicua》（2013）",
      "link": "https://animalchuki.bandcamp.com/album/capicua"
+    }
+   ]
+  },
+  "meridian-brothers": {
+   "name": "Meridian Brothers",
+   "from": "哥倫比亞波哥大",
+   "base": "波哥大",
+   "countryEn": "Colombia",
+   "lat": 4.71,
+   "lon": -74.07,
+   "tagline": "實驗 cumbia：「比較是態度，不是聲音。」",
+   "points": [
+    "1998 年由受古典訓練的 Eblis Álvarez 在波哥大以個人計畫開始，2007 年和哈維里亞納大學的朋友組成樂團",
+    "把電子與前衛音樂混進哥倫比亞傳統：cumbia、vallenato、salsa",
+    "《Meridian Brothers VII》（2011）部分由電腦演算法作曲",
+    "《Cumbia Siglo XXI》（2020）以 1980 年代的哥倫比亞 cumbia 為起點，用合成器、鼓機和演算法重寫，帶點 Kraftwerk 和 Devo",
+    "《Mi Latinoamérica Sufre》（2024）是概念專輯，混進非洲 highlife 與 soukous 吉他"
+   ],
+   "facts": [
+    [
+     "出身",
+     "波哥大（1998）"
+    ],
+    [
+     "核心",
+     "Eblis Álvarez"
+    ],
+    [
+     "廠牌",
+     "Soundway、Bongo Joe、Ansonia"
+    ],
+    [
+     "代表作",
+     "Desesperanza（2012）、¿Dónde Estás María?（2017）、Cumbia Siglo XXI（2020）、Mi Latinoamérica Sufre（2024）"
+    ],
+    [
+     "舞台",
+     "Roskilde、Paléo、Big Ears（2023）"
+    ]
+   ],
+   "images": [
+    {
+     "src": "https://f4.bcbits.com/img/a1715394194_5.jpg",
+     "caption": "Meridian Brothers《Cumbia Siglo XXI》（2020）",
+     "link": "https://meridianbrothers.bandcamp.com/album/cumbia-siglo-xxi"
+    },
+    {
+     "src": "https://f4.bcbits.com/img/a0822254130_5.jpg",
+     "caption": "Meridian Brothers《Mi Latinoamérica Sufre》（2024）",
+     "link": "https://meridianbrothers.bandcamp.com/album/mi-latinoam-rica-sufre-2"
+    }
+   ],
+   "media": [
+    {
+     "type": "link",
+     "url": "https://daily.bandcamp.com/features/meridian-brothers-cumbia-siglo-xxi-interview",
+     "title": "Bandcamp Daily 訪談",
+     "note": "2020"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia：Meridian Brothers",
+     "u": "https://en.wikipedia.org/wiki/Meridian_Brothers"
+    },
+    {
+     "t": "Bandcamp Daily：Cumbia Siglo XXI 訪談（2020）",
+     "u": "https://daily.bandcamp.com/features/meridian-brothers-cumbia-siglo-xxi-interview"
+    },
+    {
+     "t": "Bandcamp：Mi Latinoamérica Sufre",
+     "u": "https://meridianbrothers.bandcamp.com/album/mi-latinoam-rica-sufre-2"
     }
    ]
   }
