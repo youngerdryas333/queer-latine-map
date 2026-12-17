@@ -526,6 +526,11 @@
      "name": "Meridian Brothers",
      "tag": "club",
      "note": "波哥大的 Eblis Álvarez 1998 年開始的計畫，2007 年變成樂團，把電子與前衛音樂混進 cumbia、vallenato、salsa。2020 年《Cumbia Siglo XXI》用合成器、鼓機和演算法重寫 1980 年代的哥倫比亞 cumbia。"
+    },
+    {
+     "name": "Susobrino",
+     "tag": "club",
+     "note": "本名 Bart Van Obbergen Pérez，生於玻利維亞蘇克雷、在比利時長大，2020 年起住布魯塞爾。用老笛子、打擊樂和田野錄音混電子，把 cumbia、dembow 帶進歐洲音樂節（Roskilde、Pukkelpop）；名字是西語的「姪子」，他說這更接近自己的玻利維亞根。"
     }
    ],
    "resistance": "舞蹈本身就寫著性別協商：女性用燭火控制距離。到了布宜諾斯艾利斯，「cumbia feminista」把同一種節奏接上性別與性政治：Kumbia Queers、Miss Bolivia、Tita Print（Novick，2022）。",
@@ -589,6 +594,10 @@
     {
      "t": "NPR：Argentina, the queen of bailanta（2025）",
      "u": "https://www.wgbh.org/news/international-news/2025-10-15/argentina-the-queen-of-bailanta"
+    },
+    {
+     "t": "Bruzz：Susobrino（2021）",
+     "u": "https://www.bruzz.be/en/culture/music-nightlife/susobrino-his-new-ep-my-roots-show-me-way-2021-10-28"
     }
    ],
    "media": [
@@ -639,6 +648,11 @@
      "src": "https://f4.bcbits.com/img/a2325724351_5.jpg",
      "caption": "Rosa Pistola ft. DJ Chekesito《Mi Cordillera》（2024）",
      "link": "https://rosapistola.bandcamp.com/album/mi-cordillera"
+    },
+    {
+     "src": "https://f4.bcbits.com/img/a1311052295_5.jpg",
+     "caption": "Susobrino《SUSONIDOS // número dos》（2024）",
+     "link": "https://susobrino.bandcamp.com/album/susonidos-n-mero-dos"
     }
    ]
   },
@@ -2799,6 +2813,56 @@
      "url": "https://www.youtube.com/watch?v=hldVpswGtts",
      "title": "Kumbia Queers - Puesta",
      "note": "官方 MV"
+    }
+   ]
+  },
+  "susobrino": {
+   "name": "Susobrino",
+   "from": "玻利維亞蘇克雷",
+   "base": "布魯塞爾",
+   "countryEn": "Belgium",
+   "lat": 50.85,
+   "lon": 4.35,
+   "tagline": "在布魯塞爾做 cumbia 的玻利維亞「姪子」",
+   "points": [
+    "生於玻利維亞蘇克雷，在比利時 Arendonk 長大，2020 年 3 月搬到布魯塞爾，和朋友經營 Noannaos 集體",
+    "用老笛子、打擊樂、非裔與中南美洲樂器和亞馬遜田野錄音，跟電子混在一起；Bandcamp 標籤有 cumbia、cumbia wepa、dembow",
+    "2023 年到阿根廷、厄瓜多、哥倫比亞、墨西哥巡演，之後登上 Roskilde、Pukkelpop 等歐洲音樂節",
+    "《SUSONIDOS // número dos》（2024）是他的第二張 bootleg 合輯"
+   ],
+   "facts": [
+    [
+     "本名",
+     "Bart Van Obbergen Pérez"
+    ],
+    [
+     "出生",
+     "玻利維亞蘇克雷"
+    ],
+    [
+     "據點",
+     "布魯塞爾"
+    ]
+   ],
+   "images": [
+    {
+     "src": "https://f4.bcbits.com/img/a1311052295_5.jpg",
+     "caption": "Susobrino《SUSONIDOS // número dos》（2024）",
+     "link": "https://susobrino.bandcamp.com/album/susonidos-n-mero-dos"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Bruzz：Susobrino（2021）",
+     "u": "https://www.bruzz.be/en/culture/music-nightlife/susobrino-his-new-ep-my-roots-show-me-way-2021-10-28"
+    },
+    {
+     "t": "Roskilde Festival：Susobrino",
+     "u": "https://www.roskilde-festival.dk/en/line-up/music/susobrino"
+    },
+    {
+     "t": "Bandcamp：SUSONIDOS // número dos",
+     "u": "https://susobrino.bandcamp.com/album/susonidos-n-mero-dos"
     }
    ]
   }
