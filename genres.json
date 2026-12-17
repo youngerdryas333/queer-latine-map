@@ -1705,7 +1705,7 @@
     "club"
    ],
    "roots": "把 guaracha、dembow、reggaeton、cumbia 等節奏加速到 140 BPM 以上，混入 techno、hardcore、drum and bass；「core」借自 nightcore 與 hardcore。CRRDR 說這個詞一開始是半開玩笑，因為這些音樂很難分類。",
-   "club": "從波哥大、麥德林擴散到柏林等地；常被提到的有 CRRDR、MUAKK、TraTraTrax（麥德林）、Putivuelta、DJ Babatr、Nick León。也有人批評「Latin club」這種標籤會把差異很大的聲音壓平，反映歐洲中心的舞曲標準。",
+   "club": "從波哥大、麥德林擴散到柏林等地；常被提到的有 CRRDR、MUAKK、TraTraTrax（麥德林）、Putivuelta、DJ Babatr、Nick León。",
    "voices": [
     {
      "name": "María Mestiza",
@@ -1721,9 +1721,14 @@
      "name": "Putivuelta、House of Tupamaras",
      "tag": "queer",
      "note": "波哥大的派對與集體。CRRDR 說：「在波哥大，這個 Latincore、latin club、guaracha 場景是從酷兒派對開始的。」"
+    },
+    {
+     "name": "Aleroj",
+     "tag": "queer",
+     "note": "波哥大 DJ／製作人，和 CRRDR、2AT 把自己的音樂叫 uwuaracha（也有人叫 Latin Core）：guaracha 加 hardcore、gabber、drum and bass，混進迷因、動漫和網路文化。他說「我們擁有自己的根與身分，不再依賴全球北方」，也說 Putivuelta 酷兒、跨性別友善的派對讓 rave「不必只有黑白，也可以是粉紅、綠和藍」。"
     }
    ],
-   "resistance": "酷兒與跨性別友善的派對是這個場景的起點；也有人用它對抗「全球北方」的文化提取：CRRDR 說「以前 reggaeton 不酷，現在全球北方開始認可它」。",
+   "resistance": "酷兒與跨性別友善的派對是這個場景的起點；也有人用它對抗「全球北方」的文化提取：CRRDR 說「以前 reggaeton 不酷，現在全球北方開始認可它」。標籤本身也有爭議：DJ Mag 說，只叫它「拉丁美洲音樂」，就像把東西歸成「非洲音樂」一樣誤導；Dazed 說「Latin club」把里約、卡拉卡斯、聖地牙哥的差異壓成一個標籤，還讓大型音樂節只要排滿「拉丁名額」就算交差（tokenism）。",
    "sources": [
     {
      "t": "Beatportal：Latinx Music is Not a Trend",
@@ -1736,6 +1741,14 @@
     {
      "t": "Remezcla：Latin club music is on the vanguard",
      "u": "https://remezcla.com/features/music/latin-club-music-is-on-the-vanguard-of-the-global-dance-floor"
+    },
+    {
+     "t": "DJ Mag：Latin America's electronic underground",
+     "u": "https://djmag.com/features/latin-americas-electronic-underground-breaking-barriers-secure-its-global-future"
+    },
+    {
+     "t": "Dazed：Five artists speak on the future of Latin club",
+     "u": "https://www.dazeddigital.com/music/article/69049/1/five-artists-speak-on-the-future-of-latin-club-electronic-music"
     }
    ],
    "media": []
