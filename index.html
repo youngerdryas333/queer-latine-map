@@ -552,7 +552,7 @@ function collage(g,base){
   const ownVid=(src,t)=>`<div class="vid live" data-src="${esc(src)}" data-t="${esc(t)}"><video src="${esc(src)}" muted autoplay loop playsinline preload="metadata"></video><span class="hit" title="點開有聲播放"></span></div>`;
   (g.images||[]).forEach(im=>{n++;const src=/^(https?:|images\/)/.test(im.src||"")?im.src:"";if(!src)return;
     if(isVid(src,im.type))P.push({k:"win",title:im.title||file(n,"mp4"),html:ownVid(src,im.caption||g.name)+cap(im.caption,im.credit),w:mob?.66:.26+R()*.06});
-    else P.push({k:"win",title:im.title||file(n,"jpg"),html:`<img src="${esc(src)}" alt="${esc(im.caption||g.name)}" loading="lazy">${cap(im.caption,im.credit)}`,w:mob?.62:.24+R()*.08})});
+    else P.push({k:"win",title:im.title||(im.link&&im.caption)||file(n,"jpg"),html:(/^https?:/.test(im.link||"")?`<a href="${esc(im.link)}" target="_blank" rel="noopener" title="開啟來源">`:"")+`<img src="${esc(src)}" alt="${esc(im.caption||g.name)}" loading="lazy" referrerpolicy="no-referrer" style="aspect-ratio:${esc(im.ar||"1/1")};object-fit:cover;width:100%;display:block">`+(/^https?:/.test(im.link||"")?"</a>":"")+(im.link?"":cap(im.caption,im.credit)),w:mob?.62:.24+R()*.08})});
   (g.media||[]).forEach(m=>{n++;const id=m.type==="youtube"&&ytId(m.url||"");const url=/^https?:/.test(m.url||"")?m.url:"#";const tall=/\/shorts\//.test(url)?" tall":"";
     if(id)P.push({k:"win",title:file(n,"mp4"),html:(EMBED
         ?`<div class="vid live${tall}" data-yt="${esc(id)}" data-url="${esc(url)}" data-t="${esc(m.title||"YouTube")}"${m.subs?` data-subs="${esc(m.subs)}"`:""}><iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}?autoplay=1&mute=1&loop=1&playlist=${esc(id)}&controls=0&playsinline=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture" tabindex="-1" title="${esc(m.title||"YouTube")}"></iframe><span class="hit" title="點開有聲播放"></span></div>`
@@ -577,12 +577,12 @@ function collage(g,base){
    const map=box.querySelector(".pc.globe"),side=W-(tl+tw+24)-12,useSide=map&&!mob&&side>=220;
    if(useSide){const mw=Math.min(side,W*.26);map.style.width=mw+"px";map.style.left=(W-mw-16-R()*Math.max(0,side-mw-16))+"px";map.style.top=Math.max(8,H-map.offsetHeight-56)+"px"}
    const els=[...box.querySelectorAll(".pc.win"+(useSide?"":",.pc.globe"))],n=els.length;
-   if(n){const cols=mob?2:Math.min(4,Math.max(2,Math.ceil(n/2))),rows=Math.ceil(n/cols),top=8,bot=Math.min(tt,useSide?parseFloat(map.style.top):tt)-14,cw=(W-24)/cols,ch=(bot-top)/rows;
+   if(n){const GW=useSide&&n>4?parseFloat(map.style.left)-20:W-24,cols=mob?2:Math.min(4,Math.max(2,Math.ceil(n/2))),rows=Math.ceil(n/cols),top=8,bot=(useSide&&n<=4?Math.min(tt,parseFloat(map.style.top)):tt)-14,cw=GW/cols,ch=(bot-top)/rows;
      els.forEach((el,i)=>{const r=Math.floor(i/cols),c=i%cols,shift=(r%2)*(cw*.18);
-       let w=Math.min(el.offsetWidth,cw*1.05);el.style.width=w+"px";
-       if(el.offsetHeight>ch*1.08){w=w*ch*1.08/el.offsetHeight;el.style.width=w+"px"}
+       const fw=n>4?.86:1.05,fh=n>4?.88:1.04;let w=Math.min(el.offsetWidth,cw*fw);el.style.width=w+"px";
+       for(let k=0;k<12&&el.offsetHeight>ch*fh&&w>90;k++){w=Math.max(90,w*Math.min(.92,ch*fh/el.offsetHeight+.02));el.style.width=w+"px"}
        const h=el.offsetHeight,x=12+c*cw+shift+R()*Math.max(0,cw-w-shift),y=top+r*ch+R()*Math.max(0,ch-h);
-       el.style.left=Math.max(4,Math.min(x,W-w-8))+"px";el.style.top=Math.max(4,Math.min(y,bot-h))+"px"})}
+       el.style.left=Math.max(4,Math.min(x,12+GW-w-6))+"px";el.style.top=Math.max(4,Math.min(y,bot-h-6))+"px"})}
    /* stickers go only in empty space: never on top of a video, image, the map or the title */
    const rect=el=>({l:parseFloat(el.style.left),t:parseFloat(el.style.top),r:parseFloat(el.style.left)+el.offsetWidth,b:parseFloat(el.style.top)+el.offsetHeight});
    const taken=[...box.querySelectorAll(".pc.win,.pc.globe,.pc.title")].map(rect),hit=(a,m)=>taken.some(o=>a.l<o.r+m&&a.r>o.l-m&&a.t<o.b+m&&a.b>o.t-m);

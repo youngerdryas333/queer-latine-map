@@ -1057,7 +1057,7 @@
     "club"
    ],
    "roots": "1990 年代末經濟崩潰下，Pablo Lescano 的 Flor de Piedra、Damas Gratis 把 cumbia 唱成貧民區的日常：貧窮、毒品、足球、和警察的衝突。",
-   "club": "ZZK Records（2008）與 Zizek 派對把 cumbia 結合電子節拍，Chancha Vía Circuito、La Yegros 等人讓「digital cumbia」成為全球 global bass 的重要支流。",
+   "club": "2008 年 3 月，Zizek 派對的 Grant C. Dull、DJ Nim、Villa Diamante 成立 ZZK Records，同年的合輯《ZZK Sound Vol. 1: Cumbia Digital》替這股聲音命名。Chancha Vía Circuito、El Remolón、King Coya、Frikstailers、La Yegros 讓 digital cumbia 成為全球 global bass 的重要支流，也傳到祕魯的 Animal Chuki。",
    "voices": [
     {
      "name": "Chancha Vía Circuito",
@@ -1068,6 +1068,31 @@
      "name": "La Yegros",
      "tag": "women",
      "note": "本名 Mariana Yegros，來自布宜諾斯艾利斯省 Morón。2013 年在 ZZK 發行首張專輯《Viene de Mí》，把 digital cumbia 和 chamamé、carnavalito 等傳統節奏混在一起，是這股浪潮最知名的女性聲音之一。"
+    },
+    {
+     "name": "El Remolón",
+     "tag": "club",
+     "note": "布宜諾斯艾利斯的製作人，2008 年《Pibe Cosmo》是 ZZK 第三張完整專輯，之後有《Boxeo Constitución》（2013）、《Selva》（2014）。"
+    },
+    {
+     "name": "King Coya",
+     "tag": "club",
+     "note": "本名 Gaby Kerpel，來自阿根廷北部安地斯地區、住在布宜諾斯艾利斯。《Cumbias de Villa Donde》（2009）把 cumbia、阿根廷民謠和電子音樂混在一起，是 ZZK 最實驗的一位。"
+    },
+    {
+     "name": "Frikstailers",
+     "tag": "club",
+     "note": "Rafa Caivano 與 Lisandro Sona 的阿根廷雙人組，後來移居墨西哥城；在 Mutek 布宜諾斯艾利斯的 Zizek 場認識 ZZK，代表作《Bicho de Luz》（2010）。"
+    },
+    {
+     "name": "Dat Garcia",
+     "tag": "women",
+     "note": "在布宜諾斯艾利斯郊區 Monte Grande 長大，從小接觸阿根廷民謠；2013 年和 Chancha Vía Circuito 一起轉向數位音樂，2017 年在 ZZK 發行《Maleducada》。"
+    },
+    {
+     "name": "Animal Chuki",
+     "tag": "women",
+     "note": "來自利馬的 Andrea Campos 與 Daniel Valle-Riestra，2013 年替 La Yegros 的〈Viene de Mí〉做 remix，同年在 ZZK 發首張 EP《Capicua》。"
     }
    ],
    "resistance": "Villera 歌詞常被批評充滿性別歧視；2003 年後廣電監理機關 COMFER 的審查讓它降溫。",
@@ -1087,6 +1112,46 @@
     {
      "t": "Wikipedia：Chancha Vía Circuito",
      "u": "https://en.wikipedia.org/wiki/Chancha_V%C3%ADa_Circuito"
+    },
+    {
+     "t": "Bandcamp Daily：The Future Sound of Latin America（2014）",
+     "u": "https://daily.bandcamp.com/2014/06/17/the-future-sound-of-latin-america/"
+    },
+    {
+     "t": "ZZK Records（Bandcamp）",
+     "u": "https://zzkrecords.bandcamp.com/music"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://f4.bcbits.com/img/a3459198983_5.jpg",
+     "caption": "ZZK Sound Vol. 1: Cumbia Digital（2008）",
+     "link": "https://zzkrecords.bandcamp.com/album/zzk-sound-vol-1"
+    },
+    {
+     "src": "https://zzkrecords.com/files/2016-03/zzk-015-chancha-via-circuito-rio-arriba-cover-art1.jpg",
+     "caption": "Chancha Vía Circuito《Río Arriba》（2010）",
+     "link": "https://zzkrecords.com/album/rio-arriba"
+    },
+    {
+     "src": "https://f4.bcbits.com/img/a1179720027_5.jpg",
+     "caption": "La Yegros《Viene de Mí》（2013）",
+     "link": "https://layegroswax.bandcamp.com/album/viene-de-mi"
+    },
+    {
+     "src": "https://f4.bcbits.com/img/a2804687606_5.jpg",
+     "caption": "El Remolón《Pibe Cosmo》（2008）",
+     "link": "https://zzkrecords.bandcamp.com/album/pibe-cosmo-2"
+    },
+    {
+     "src": "https://f4.bcbits.com/img/a3421956507_5.jpg",
+     "caption": "King Coya《Cumbias de Villa Donde》（2009）",
+     "link": "https://kingcoya.bandcamp.com/album/cumbias-de-villa-donde"
+    },
+    {
+     "src": "https://f4.bcbits.com/img/a1443256176_5.jpg",
+     "caption": "Dat Garcia《Maleducada》（2017）",
+     "link": "https://datgarcia.bandcamp.com/album/maleducada"
     }
    ]
   },
@@ -2531,6 +2596,76 @@
     {
      "t": "Rolling Stone Africa：Titica, the Voice of Kuduro, the Face of Freedom",
      "u": "https://rollingstoneafrica.com/music/titica-the-voice-of-kuduro-the-face-of-freedom/"
+    }
+   ]
+  },
+  "chancha-via-circuito": {
+   "name": "Chancha Vía Circuito",
+   "images": [
+    {
+     "src": "https://zzkrecords.com/files/2016-03/zzk-015-chancha-via-circuito-rio-arriba-cover-art1.jpg",
+     "caption": "Chancha Vía Circuito《Río Arriba》（2010）",
+     "link": "https://zzkrecords.com/album/rio-arriba"
+    }
+   ]
+  },
+  "la-yegros": {
+   "name": "La Yegros",
+   "images": [
+    {
+     "src": "https://f4.bcbits.com/img/a1179720027_5.jpg",
+     "caption": "La Yegros《Viene de Mí》（2013）",
+     "link": "https://layegroswax.bandcamp.com/album/viene-de-mi"
+    }
+   ]
+  },
+  "el-remolon": {
+   "name": "El Remolón",
+   "images": [
+    {
+     "src": "https://f4.bcbits.com/img/a2804687606_5.jpg",
+     "caption": "El Remolón《Pibe Cosmo》（2008）",
+     "link": "https://zzkrecords.bandcamp.com/album/pibe-cosmo-2"
+    }
+   ]
+  },
+  "king-coya": {
+   "name": "King Coya",
+   "images": [
+    {
+     "src": "https://f4.bcbits.com/img/a3421956507_5.jpg",
+     "caption": "King Coya《Cumbias de Villa Donde》（2009）",
+     "link": "https://kingcoya.bandcamp.com/album/cumbias-de-villa-donde"
+    }
+   ]
+  },
+  "dat-garcia": {
+   "name": "Dat Garcia",
+   "images": [
+    {
+     "src": "https://f4.bcbits.com/img/a1443256176_5.jpg",
+     "caption": "Dat Garcia《Maleducada》（2017）",
+     "link": "https://datgarcia.bandcamp.com/album/maleducada"
+    }
+   ]
+  },
+  "frikstailers": {
+   "name": "Frikstailers",
+   "images": [
+    {
+     "src": "https://f4.bcbits.com/img/a2083580107_5.jpg",
+     "caption": "Frikstailers《Bicho de Luz》EP（2010）",
+     "link": "https://zzkrecords.bandcamp.com/album/bicho-de-luz-ep"
+    }
+   ]
+  },
+  "animal-chuki": {
+   "name": "Animal Chuki",
+   "images": [
+    {
+     "src": "https://f4.bcbits.com/img/a3206230874_5.jpg",
+     "caption": "Animal Chuki《Capicua》（2013）",
+     "link": "https://animalchuki.bandcamp.com/album/capicua"
     }
    ]
   }
