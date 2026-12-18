@@ -307,7 +307,7 @@ html.proj #devSec{display:none}
 .gridw .rc{position:absolute}
 .stagew .ring{position:absolute;inset:0}.pc.vstage{position:absolute;transition:left .5s cubic-bezier(.2,.7,.2,1),transform .5s cubic-bezier(.2,.7,.2,1),opacity .4s,filter .4s;box-shadow:6px 6px 0 rgba(0,0,0,.45)}
 .pc.vstage:not(.on){filter:brightness(.5) saturate(.7);cursor:pointer}.pc.vstage:not(.on) .vid,.pc.vstage:not(.on) .igv{pointer-events:none}.pc.vstage .cp{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-</style>
+.ring3w{overflow:visible}.ring3w .ring3{position:absolute;left:50%;width:0;height:0;transform-style:preserve-3d}.ring3 .pc.vstage{transition:none;left:0;top:0;backface-visibility:hidden}.ring3 .pc.vstage:not(.on){cursor:pointer}</style>
 </head>
 <body>
 <div id="vMap">
@@ -614,16 +614,35 @@ function collage(g,base){
          if(!cp){cp=document.createElement("div");cp.className="cp";el.appendChild(cp)}cp.innerHTML=`<b>${esc(t)}</b>${note&&note!==t?" "+esc(note):""}`;el.classList.add("vstage");el.style.width="300px"});
        const capH=Math.max(...vids.map(e=>e.querySelector(".cp").offsetHeight)),mh=Math.max(110,vh*.86-capH);
        vids.forEach(el=>{el.style.width=Math.round(mh*asp(el))+"px"});
-       const wr=document.createElement("div");wr.className="swrap sv stagew";const wW=W-24;Object.assign(wr.style,{left:"12px",top:top+"px",width:wW+"px",height:vh+"px"});box.appendChild(wr);
-       const stage=document.createElement("div");stage.className="ring";wr.appendChild(stage);vids.forEach((el,k)=>{el.dataset.k=k;el.classList.add("inring");stage.appendChild(el)});
-       const cx=wW/2,cy=vh/2,SC=.66,GAP=34;let cur=0;
-       const place=()=>{const fw=vids[cur].offsetWidth;vids.forEach((el,k)=>{let d=k-cur;if(nv>2){if(d>nv/2)d-=nv;if(d<-nv/2)d+=nv}
-           const w=el.offsetWidth,show=Math.abs(d)<=1,sc=d===0?1:Math.min(SC,Math.max(.25,(cx-fw/2-GAP-56)/w)),x=d===0?cx:cx+Math.sign(d)*(fw/2+GAP+w*sc/2);
-           Object.assign(el.style,{left:x+"px",top:cy+"px",transform:`translate(-50%,-50%) scale(${sc})`,opacity:show?1:0,pointerEvents:show?"":"none",zIndex:d===0?60:40-Math.abs(d)});
-           el.classList.toggle("on",d===0)})};place();
-       if(nv>1){arrows(wr,d=>{cur=(cur+d+nv)%nv;place()});
-         let sx=null;stage.onpointerdown=e=>{if(!e.target.closest(".inring.on .vid,.inring.on .igv"))sx=e.clientX};stage.onpointerup=e=>{if(sx!==null&&Math.abs(e.clientX-sx)>50){cur=(cur+(e.clientX<sx?1:-1)+nv)%nv;place();stage.dataset.dragged=1;setTimeout(()=>delete stage.dataset.dragged,0)}sx=null};
-         stage.addEventListener("click",e=>{if(stage.dataset.dragged){e.preventDefault();e.stopPropagation();return}const c=e.target.closest(".inring");if(!c||c.classList.contains("on"))return;e.preventDefault();e.stopPropagation();cur=+c.dataset.k;place()},true)}}
+       /* 3D ring: every video stands on one tilted circle, facing out; the ring turns so one video comes to the front.
+          Back ones turn round (still readable), get smaller and darker. Idle: slow drift; hover stops it */
+       const wr=document.createElement("div");wr.className="swrap sv ring3w";const wW=W-24;Object.assign(wr.style,{left:"12px",top:top+"px",width:wW+"px",height:vh+"px"});box.appendChild(wr);
+       const fh=Math.max(100,vh*.6-capH);vids.forEach(el=>{el.style.width=Math.round(fh*asp(el))+"px"});
+       const stage=document.createElement("div");stage.className="ring3";wr.appendChild(stage);vids.forEach((el,k)=>{el.dataset.k=k;el.classList.add("inring");el.style.left=el.style.top="0px";stage.appendChild(el)});
+       const ws=vids.map(e=>e.offsetWidth),hs=vids.map(e=>e.offsetHeight),G3=Math.max(30,wW*.03),C=ws.reduce((s,w)=>s+w+G3,0),
+         R=Math.max(C/(2*Math.PI),nv>1?wW*.38:0,nv>1?Math.max(...ws)*.9:0),TILT=nv>2?-11:-4;
+       let acc=0;const ang=ws.map(w=>{const c=acc+w/2;acc+=w+G3;return c/C*360});
+       wr.style.perspective=Math.round(R*2.6+600)+"px";wr.style.perspectiveOrigin="50% 20%";
+       Object.assign(stage.style,{top:(vh*.5-R*Math.sin(-TILT*Math.PI/180)*.35)+"px"});
+       let rot=nv>1?-ang[0]:0,goal=rot,cur=0,hover=false,last=performance.now(),raf=0,busy=0;
+       const norm=d=>((d%360)+540)%360-180;
+       const draw=()=>{stage.style.transform=`translateZ(${-R}px) rotateX(${TILT}deg) rotateY(${rot}deg)`;let best=0,bd=999;
+         vids.forEach((el,k)=>{const rel=norm(ang[k]+rot),back=Math.abs(rel)>90,c=Math.cos(rel*Math.PI/180);if(Math.abs(rel)<bd){bd=Math.abs(rel);best=k}
+           el.style.transform=`translate(-50%,-50%) rotateY(${ang[k]}deg) translateZ(${R}px)${back?" rotateY(180deg)":""}`;
+           el.style.filter=`brightness(${(.38+.62*(c+1)/2).toFixed(3)}) saturate(${(.6+.4*(c+1)/2).toFixed(3)})`;el.style.zIndex=Math.round(50+c*40)});
+         cur=best;vids.forEach((el,k)=>el.classList.toggle("on",k===cur&&bd<12))};
+       const tick=t=>{const dt=Math.min(64,t-last);last=t;
+         if(busy){const d=goal-rot;rot+=d*Math.min(1,dt/140);if(Math.abs(d)<.05){rot=goal;busy=0}}
+         else if(!hover&&nv>2&&!wr.dataset.drag){rot-=dt*.004;goal=rot}
+         draw();raf=requestAnimationFrame(tick)};
+       const goTo=k=>{goal=rot+norm(-ang[k]-rot);busy=1};
+       draw();if(nv>1){raf=requestAnimationFrame(tick);const stop=new MutationObserver(()=>{if(!wr.isConnected){cancelAnimationFrame(raf);stop.disconnect()}});stop.observe(box.parentNode||document.body,{childList:true,subtree:true});
+         wr.onmouseenter=()=>{hover=true};wr.onmouseleave=()=>{hover=false;if(!busy)goTo(cur)};
+         arrows(wr,d=>goTo((cur+d+nv)%nv));
+         let sx=null,r0=0,moved=0;stage.onpointerdown=e=>{sx=e.clientX;r0=rot;moved=0};
+         window.addEventListener("pointermove",e=>{if(sx===null)return;const dx=e.clientX-sx;if(Math.abs(dx)>6){moved=1;wr.dataset.drag=1;busy=0;rot=r0+dx*.25;goal=rot}});
+         window.addEventListener("pointerup",()=>{if(sx===null)return;sx=null;if(moved){delete wr.dataset.drag;goTo(cur);stage.dataset.dragged=1;setTimeout(()=>delete stage.dataset.dragged,0)}});
+         stage.addEventListener("click",e=>{if(stage.dataset.dragged){e.preventDefault();e.stopPropagation();return}const c=e.target.closest(".inring");if(!c||c.classList.contains("on"))return;e.preventDefault();e.stopPropagation();goTo(+c.dataset.k)},true)}}
      if(np&&nv){strip(cards,12,top+vh+14,Math.min(ml-28,np*(S+22)+14),ph,"sp")}
      if(np&&!nv){/* covers only: a neat grid of bare pictures, left of the map */
        const aw=ml-20-12;let G=110,per=np;for(let c=1;c<=np;c++){const r=Math.ceil(np/c),sz=Math.min((aw+26)/c-26,(bot-top)/r-26);if(sz>G){G=sz;per=c}}G=Math.min(G,210);
