@@ -2478,7 +2478,7 @@
     "women",
     "club"
    ],
-   "roots": "Reggaetón 的 dembow 疊上 cumbia 的康加鼓與 sonidero 文化，速度約 100–115 BPM，比 reggaetón（80–95 BPM）快，常混入街頭和市集錄音。Neza 的 Under Style 團體（Pablito Mix、DJ Mega 等）讓這個名字流行起來。",
+   "roots": "Reggaetón 的 dembow 疊上 cumbia 的康加鼓與 sonidero 文化，速度約 100–115 BPM，比 reggaetón（80–95 BPM）快，常混入街頭和市集錄音。2000 年代中後期，墨西哥城的 DJ Pablito Mix 和朋友 Mega 開始把熱帶聲音疊進 reggaetón 節奏，在墨西哥城和墨西哥州的派對上傳開。背後是 sonidero 傳統：1950 年代起，街區用自製大音響辦派對，DJ 在麥克風上替整家人喊名致意；和蒙特雷放出 cumbia rebajada 的 sonidero 是同一套文化。",
    "club": "Rosa Pistola、DJ Sueño、DJ Krizis 的 Perreo Pesado 把 cumbiatón 帶到 Primavera Sound、Glastonbury、fabric；2023 年 NTS 出版合輯《Cumbiaton Total》並拍紀錄短片。",
    "voices": [
     {
@@ -2490,9 +2490,24 @@
      "name": "Bea Pelea",
      "tag": "women",
      "note": "DJ Sueño 點名的重要合作者之一。"
+    },
+    {
+     "name": "DJ Sueño",
+     "tag": "club",
+     "note": "和 Rosa Pistola、DJ Krizis 組成 Perreo Pesado，之後和 Rosa Pistola 創立廠牌 La Chekera；把 cumbiatón、guaracha、RKT 混在一起。"
+    },
+    {
+     "name": "Lupita La Cigarrita",
+     "tag": "women",
+     "note": "本名 Guadalupe Tlacomulco Macías，「La Reina de la Música Tropical」。1978 年入行，是最早的女 sonidera 之一，在 Tepito 工作多年，2002 年自立門戶 Sonido Radio Voz。她說：「他們還沒把我們當成真正的 sonideras。」"
+    },
+    {
+     "name": "Musas Sonideras",
+     "tag": "women",
+     "note": "2017 年由 Marisol Mendoza 成立的女 sonideras 團體，起初約 30 人，現在墨西哥和美國有超過 100 位成員；她們也談到同工不同酬，主辦方懷疑女性撐不起場子。"
     }
    ],
-   "resistance": "Rosa Pistola 說 cumbiatón「在美學、視覺和聲音上都和一切作對」，是墨西哥街區文化獨有的表達。她早年在街區派對放歌，曾遇上槍擊與夜間危險。作家 Dahlia de la Cerda 提醒：浪漫化街頭男子氣概的風潮，也會讓女性付出安全代價。",
+   "resistance": "Sonidero 派對長期被貶成「噪音」和「naco」（瞧不起勞工階級的字眼），警察會關場、沒收器材；2024 年墨西哥城才把 sonideros 列為非物質文化遺產。這行也一直是男人的：Lupita La Cigarrita 1978 年入行，是最早的女 sonidera 之一，常被噓、被男同行排擠；2017 年 Marisol Mendoza 成立 Musas Sonideras，集結墨西哥和美國的女 sonideras。Rosa Pistola 說 cumbiatón「在美學、視覺和聲音上都和一切作對」。作家 Dahlia de la Cerda 提醒：浪漫化街頭男子氣概的風潮，也會讓女性付出安全代價。",
    "media": [
     {
      "type": "youtube",
@@ -2505,6 +2520,24 @@
      "url": "https://www.youtube.com/watch?v=UvnxXYkc7Ho",
      "title": "Cumbiaton Total",
      "note": "NTS 紀錄短片"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=rveSTtFTTvk",
+     "title": "DJ Sueño｜Boiler Room Mexico City: TITANES",
+     "note": "Boiler Room"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ySZPWECZNhQ",
+     "title": "Musas Sonideras：Mujeres 'cumbiando' al mundo",
+     "note": "El Financiero Bloomberg"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=TZ8yVWkSeug",
+     "title": "Sonido La Changa｜Boiler Room SYSTEM CDMX: Sonidero Special",
+     "note": "Boiler Room"
     },
     {
      "type": "link",
@@ -2545,6 +2578,18 @@
     {
      "t": "Dazed：Rosa Pistola 訪談與 Dazed Mix（2019）",
      "u": "https://www.dazeddigital.com/music/article/45049/1/rosa-pistola-dazed-mix-interview"
+    },
+    {
+     "t": "Excélsior：Pablito Mix，cumbiatón 的起源（2026）",
+     "u": "https://www.excelsior.com.mx/espectaculos/pablito-mix-dj-que-comenzo-carrera-13-anos-y-dio-origen-cumbiaton"
+    },
+    {
+     "t": "The World：Once marginalized, Mexico City's sonidero parties draw crowds across social divides（2025）",
+     "u": "https://theworld.org/stories/2025/06/10/once-marginalized-mexico-citys-sonidero-parties-draw-crowds-across-social-divides"
+    },
+    {
+     "t": "Chilango：La calle también es de las sonideras（2016）",
+     "u": "https://www.chilango.com/que-hacer/musica/la-calle-tambien-es-de-las-sonideras/"
     }
    ]
   },
