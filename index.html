@@ -307,7 +307,7 @@ html.proj #devSec{display:none}
 .gridw .rc{position:absolute}
 .stagew .ring{position:absolute;inset:0}.pc.vstage{position:absolute;transition:left .5s cubic-bezier(.2,.7,.2,1),transform .5s cubic-bezier(.2,.7,.2,1),opacity .4s,filter .4s;box-shadow:6px 6px 0 rgba(0,0,0,.45)}
 .pc.vstage:not(.on){filter:brightness(.5) saturate(.7);cursor:pointer}.pc.vstage:not(.on) .vid,.pc.vstage:not(.on) .igv{pointer-events:none}.pc.vstage .cp{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ring3w{overflow:visible}.ring3w .ring3{position:absolute;left:50%;width:0;height:0;transform-style:preserve-3d}.ring3 .pc.vstage{transition:none;left:0;top:0;backface-visibility:hidden}.ring3 .pc.vstage:not(.on){cursor:pointer}.ring3 .snd{position:absolute;right:8px;top:8px;z-index:5;font:700 13px/1 var(--tc,system-ui),system-ui;padding:7px 10px;background:#1a1714;color:#eee5d3;border:2px solid #eee5d3;box-shadow:3px 3px 0 #d1497c;cursor:pointer}.ring3 .snd.on{background:#d1497c;color:#fff;border-color:#fff;box-shadow:3px 3px 0 #1a1714}.ring3 .inring:not(.on) .snd{display:none}.ring3 .snd{display:flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0}.ring3 .rcov img{width:100%;height:100%;object-fit:cover;display:block}.ring3 .rcov{box-shadow:4px 4px 0 rgba(0,0,0,.45)}</style>
+.ring3w{overflow:visible}.ring3w .ring3{position:absolute;left:50%;width:0;height:0;transform-style:preserve-3d}.ring3 .pc.vstage{transition:none;left:0;top:0;backface-visibility:hidden}.ring3 .pc.vstage:not(.on){cursor:pointer}.ring3 .snd{position:absolute;right:8px;top:8px;z-index:5;font:700 13px/1 var(--tc,system-ui),system-ui;padding:7px 10px;background:#1a1714;color:#eee5d3;border:2px solid #eee5d3;box-shadow:3px 3px 0 #d1497c;cursor:pointer}.ring3 .snd.on{background:#d1497c;color:#fff;border-color:#fff;box-shadow:3px 3px 0 #1a1714}.ring3 .inring:not(.on) .snd{display:none}.ring3 .snd{display:flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0}.ring3 .rcov img{width:100%;height:100%;object-fit:cover;display:block}.ring3 .rcov{box-shadow:4px 4px 0 rgba(0,0,0,.45)}.ring3 .rcore{position:absolute;left:0;top:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;transform-style:flat;z-index:45}.ring3 .rcore .rc{position:relative;box-shadow:4px 4px 0 rgba(0,0,0,.5)}.ring3 .rcore .rc img{width:100%;height:100%;object-fit:cover;display:block}.ring3 .rcore .rc:hover{transform:translateY(-4px)}</style>
 </head>
 <body>
 <div id="vMap">
@@ -617,12 +617,12 @@ function collage(g,base){
        /* 3D ring: every video stands on one tilted circle, facing out; the ring turns so one video comes to the front.
           Back ones turn round (still readable), get smaller and darker. Idle: slow drift; hover stops it */
        const wr=document.createElement("div");wr.className="swrap sv ring3w";const wW=W-24;Object.assign(wr.style,{left:"12px",top:top+"px",width:wW+"px",height:vh+"px"});box.appendChild(wr);
-       const fh=Math.max(100,vh*.54-capH);vids.forEach(el=>{el.style.width=Math.round(fh*asp(el))+"px"});
-       /* album covers ride the same ring as small bare squares, spread between the videos */
-       const cs=Math.round(Math.max(70,fh*.5));cards.forEach(c=>{c.classList.remove("inrow");c.classList.add("vstage","rcov");c.style.width=c.style.height=cs+"px"});
-       const items=[];{const nc=cards.length;let ci=0;vids.forEach((v,i)=>{items.push(v);const upto=Math.round((i+1)*nc/nv);while(ci<upto)items.push(cards[ci++])});while(ci<nc)items.push(cards[ci++])}
-       const ni=items.length;
+       const fh=Math.max(100,vh*(cards.length?.44:.54)-capH);vids.forEach(el=>{el.style.width=Math.round(fh*asp(el))+"px"});
+       /* album covers sit together in the middle of the ring, facing the viewer; the videos circle around them */
+       const items=vids,ni=items.length;
        const stage=document.createElement("div");stage.className="ring3";wr.appendChild(stage);items.forEach((el,k)=>{el.dataset.k=k;el.classList.add("inring");el.style.left=el.style.top="0px";stage.appendChild(el)});
+       let core=null;if(cards.length){const nc=cards.length,cols=nc<=3?nc:nc<=4?2:3,cs=Math.round(Math.max(64,Math.min(fh*.42,(wW*.24)/cols)));core=document.createElement("div");core.className="rcore";core.style.width=(cols*(cs+10))+"px";
+         cards.forEach(c=>{c.classList.remove("inrow");c.style.width=c.style.height=cs+"px";c.style.left=c.style.top="";core.appendChild(c)});stage.appendChild(core)}
        /* sound switch on the front video (browsers only allow sound after a click) */
        const SPK_ON='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',SPK_OFF='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 9l6 6M22 9l-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';let sndOn=-1;const setSnd=(k,on)=>{const el=items[k];if(!el)return;const f=el.querySelector(".vid iframe"),v=el.querySelector(".vid video"),b=el.querySelector(".snd");
          if(f&&f.contentWindow)f.contentWindow.postMessage(JSON.stringify({event:"command",func:on?"unMute":"mute",args:[]}),"*");if(f&&f.contentWindow&&on)f.contentWindow.postMessage(JSON.stringify({event:"command",func:"setVolume",args:[80]}),"*");
@@ -631,13 +631,13 @@ function collage(g,base){
          b.onclick=e=>{e.preventDefault();e.stopPropagation();const on=sndOn!==k;if(sndOn>=0&&sndOn!==k)setSnd(sndOn,false);setSnd(k,on)};b.onpointerdown=e=>e.stopPropagation();el.appendChild(b)});
        box._muteAll=()=>{if(sndOn>=0)setSnd(sndOn,false)};
        const ws=items.map(e=>e.offsetWidth),G3=Math.max(34,wW*.035),C=ws.reduce((s,w)=>s+w+G3,0),
-         R=Math.max(C/(2*Math.PI),ni>1?wW*.44:0,ni>1?Math.max(...ws)*.9:0),TILT=ni>2?-11:-4;
+         R=Math.max(C/(2*Math.PI),ni>1?wW*.44:0,ni>1?Math.max(...ws)*.9:0),TILT=ni>2?(core?-15:-11):-4;
        let acc=0;const ang=ws.map(w=>{const c=acc+w/2;acc+=w+G3;return c/C*360});
        wr.style.perspective=Math.round(R*2.6+600)+"px";wr.style.perspectiveOrigin="50% 20%";
-       Object.assign(stage.style,{top:(vh*.5-R*Math.sin(-TILT*Math.PI/180)*.35)+"px"});
+       const fH=Math.max(...items.map(e=>e.offsetHeight));Object.assign(stage.style,{top:Math.max(vh*.42,vh-8-fH/2-R*Math.sin(-TILT*Math.PI/180))+"px"});
        let rot=ni>1?-ang[0]:0,goal=rot,cur=0,hover=false,last=performance.now(),raf=0,busy=0;
        const norm=d=>((d%360)+540)%360-180;
-       const draw=()=>{stage.style.transform=`translateZ(${-R}px) rotateX(${TILT}deg) rotateY(${rot}deg)`;let best=0,bd=999;
+       const draw=()=>{stage.style.transform=`translateZ(${-R}px) rotateX(${TILT}deg) rotateY(${rot}deg)`;if(core)core.style.transform=`translate(-50%,-50%) rotateY(${-rot}deg) rotateX(${-TILT}deg)`;let best=0,bd=999;
          items.forEach((el,k)=>{const rel=norm(ang[k]+rot),back=Math.abs(rel)>90,c=Math.cos(rel*Math.PI/180);if(Math.abs(rel)<bd){bd=Math.abs(rel);best=k}
            el.style.transform=`translate(-50%,-50%) rotateY(${ang[k]}deg) translateZ(${R}px)${back?" rotateY(180deg)":""}`;
            el.style.filter=`brightness(${(.38+.62*(c+1)/2).toFixed(3)}) saturate(${(.6+.4*(c+1)/2).toFixed(3)})`;el.style.zIndex=Math.round(50+c*40)});
@@ -647,7 +647,10 @@ function collage(g,base){
          else if(!hover&&ni>2&&!wr.dataset.drag&&sndOn<0){rot-=dt*.004;goal=rot}
          draw();raf=requestAnimationFrame(tick)};
        const goTo=k=>{goal=rot+norm(-ang[k]-rot);busy=1};
-       draw();if(ni>1){raf=requestAnimationFrame(tick);const stop=new MutationObserver(()=>{if(!wr.isConnected){cancelAnimationFrame(raf);stop.disconnect()}});stop.observe(box.parentNode||document.body,{childList:true,subtree:true});
+       draw();{/* fit the whole ring (front video to the back row) inside its band */const W0=wr.getBoundingClientRect();let a=1e9,b=-1e9;
+         [...items,core].filter(Boolean).forEach(e=>{const r=e.getBoundingClientRect();a=Math.min(a,r.top-W0.top);b=Math.max(b,r.bottom-W0.top)});
+         stage.style.top=(parseFloat(stage.style.top)+(vh-(a+b))/2)+"px"}
+       if(ni>1){raf=requestAnimationFrame(tick);const stop=new MutationObserver(()=>{if(!wr.isConnected){cancelAnimationFrame(raf);stop.disconnect()}});stop.observe(box.parentNode||document.body,{childList:true,subtree:true});
          wr.onmouseenter=()=>{hover=true};wr.onmouseleave=()=>{hover=false;if(!busy)goTo(cur)};
          arrows(wr,d=>goTo((cur+d+ni)%ni));
          let sx=null,r0=0,moved=0;stage.onpointerdown=e=>{sx=e.clientX;r0=rot;moved=0};
