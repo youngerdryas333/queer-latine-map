@@ -291,6 +291,7 @@ html.proj #devSec{display:none}
 .pc.stk.lk{background:#1a1714;color:var(--ink);border:2px solid var(--ink);font-size:13px;white-space:normal;max-width:230px;cursor:pointer;box-shadow:4px 4px 0 var(--w)}
 .backbtn:hover{background:var(--ink);color:#1a1714}
 .pc .bar{padding:4px 8px;white-space:normal;flex-wrap:nowrap;margin-bottom:0;align-items:flex-start;gap:6px}.pc .bar span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;min-width:0;flex:1;font-family:ui-monospace,Menlo,monospace,"Taipei Sans TC"}.pc .bar i{flex:none;font-style:normal}
+.igv{background:#fff}.igv iframe{display:block;width:100%;aspect-ratio:9/17;border:0;background:#fff}
 </style>
 </head>
 <body>
@@ -559,6 +560,7 @@ function collage(g,base){
         ?`<div class="vid live${tall}" data-yt="${esc(id)}" data-url="${esc(url)}" data-t="${esc(m.title||"YouTube")}"${m.subs?` data-subs="${esc(m.subs)}"`:""}><iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}?autoplay=1&mute=1&loop=1&playlist=${esc(id)}&controls=0&playsinline=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture" tabindex="-1" title="${esc(m.title||"YouTube")}"></iframe><span class="hit" title="點開有聲播放"></span></div>`
         :`<div class="vid${tall}" data-yt="${esc(id)}" data-url="${esc(url)}" data-t="${esc(m.title||"YouTube")}"${m.subs?` data-subs="${esc(m.subs)}"`:""}><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt=""></div>`)+cap("",m.note),w:tall?(mob?.42:.15):(mob?.7:.3)});
     else if(isVid(url,m.type))P.push({k:"win",title:m.title||file(n,"mp4"),html:ownVid(url,m.title||g.name)+cap("",m.note),w:mob?.7:.28});
+    else if(m.type==="instagram"&&igPath(url)&&EMBED)P.push({k:"win",title:m.title||"Instagram",html:`<div class="igv"><iframe src="https://www.instagram.com/${igPath(url)}/embed" loading="lazy" allowtransparency="true" allow="autoplay; encrypted-media; picture-in-picture" title="${esc(m.title||"Instagram")}"></iframe></div>`+cap("",m.note),w:mob?.42:.15});
     else{n--;P.push({k:"stk lk",html:esc(m.title||PLAT[m.type]||"連結")+" ↗",ext:url,w:null})}});
   if(g.year!=="")P.push({k:"stk y",html:esc(g.year),w:null});
   P.push({k:"stk pl",html:esc(g.country.split("／")[0]),w:null});
@@ -580,7 +582,7 @@ function collage(g,base){
    /* many pictures: a smaller map pinned bottom-right, pictures get the full width above it */
    if(useSide){const mw=Math.min(side,W*(many?.2:.26));map.style.width=mw+"px";map.style.left=(W-mw-16)+"px";map.style.top=Math.max(8,H-map.offsetHeight-56)+"px"}
    /* ordered collage (desktop): moving videos large on top, album covers / photos small in a row below; positions come from the page's seed, so they never jump */
-   const vids=els.filter(e=>e.querySelector(".vid")),pics=els.filter(e=>!e.querySelector(".vid"));
+   const vids=els.filter(e=>e.querySelector(".vid,.igv")),pics=els.filter(e=>!e.querySelector(".vid,.igv"));
    if(n&&useSide){const top=8,bot=tt-14,ml=parseFloat(map.style.left),mt=parseFloat(map.style.top),nv=vids.length,np=pics.length;
      const availW=ml-20-12;let S=Math.max(120,Math.min(165,W*.12)),per=np,prow=np?1:0;
      /* no videos: covers get the whole area, as a neat grid sized to fit */
@@ -588,7 +590,7 @@ function collage(g,base){
      pics.forEach(el=>{el.style.width=S+"px"});const ph=np?Math.max(...pics.map(e=>e.offsetHeight)):0;
      const bandH=np?prow*(ph+14):0,vBot=np?(nv?bot-bandH-4:top-10):Math.min(bot,mt-14);
      if(nv){/* videos by width weight (vertical shorts count half); one row if they stay big enough, else two */
-       const wt=e=>e.querySelector(".vid.tall")?.5:1,sumW=vids.reduce((a,e)=>a+wt(e),0),rows=(W-24)/sumW>=230?1:2,rw=[];let acc=0,r=0;
+       const wt=e=>e.querySelector(".vid.tall,.igv")?.5:1,sumW=vids.reduce((a,e)=>a+wt(e),0),rows=(W-24)/sumW>=230?1:2,rw=[];let acc=0,r=0;
        const rowOf=vids.map(e=>{if(rows>1&&r===0&&acc+wt(e)/2>sumW/2)r=1;rw[r]=(rw[r]||0)+wt(e);acc+=wt(e);return r});
        const ch=(vBot-top)/rows,xs=[12,12];
        vids.forEach((el,i)=>{const r=rowOf[i],tall=wt(el)<1,cw=(W-24)/rw[r]*wt(el);
@@ -602,7 +604,7 @@ function collage(g,base){
    else if(n){const GW=W-24,cols=mob?2:(n<=3?n:Math.min(4,Math.ceil(n/2))),rows=Math.ceil(n/cols),top=8,bot=(useSide&&!many?Math.min(tt,parseFloat(map.style.top)):tt)-14,cw=GW/cols,ch=(bot-top)/rows;
      els.forEach((el,i)=>{const r=Math.floor(i/cols),c=i%cols,shift=(r%2)*(cw*.18);
        const fw=n>3?.86:1.05,fh=n>3?.88:1.04;let w=Math.min(el.offsetWidth,cw*fw);el.style.width=w+"px";
-       const minW=Math.min(w,el.querySelector(".vid.tall")?120:(el.querySelector(".cp")?(mob?130:190):(mob?90:110)));for(let k=0;k<12&&el.offsetHeight>ch*fh&&w>minW;k++){w=Math.max(minW,w*Math.min(.92,ch*fh/el.offsetHeight+.02));el.style.width=w+"px"}
+       const minW=Math.min(w,el.querySelector(".vid.tall,.igv")?120:(el.querySelector(".cp")?(mob?130:190):(mob?90:110)));for(let k=0;k<12&&el.offsetHeight>ch*fh&&w>minW;k++){w=Math.max(minW,w*Math.min(.92,ch*fh/el.offsetHeight+.02));el.style.width=w+"px"}
        const h=el.offsetHeight,x=12+c*cw+shift+R()*Math.max(0,cw-w-shift),y=top+r*ch+R()*Math.max(0,ch-h);
        el.style.left=Math.max(4,Math.min(x,12+GW-w-6))+"px";el.style.top=Math.max(4,Math.min(y,bot-h-6))+"px"});
      /* if the grid still made two pictures touch, move the later one to a free spot */
