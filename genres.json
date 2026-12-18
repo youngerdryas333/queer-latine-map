@@ -1108,6 +1108,12 @@
     },
     {
      "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=KSEeH_TAoJ4",
+     "title": "The Evolution of Cumbia Music in Monterrey",
+     "note": "VICE"
+    },
+    {
+     "type": "youtube",
      "url": "https://www.youtube.com/watch?v=ngl5wCDw840",
      "title": "Ya no estoy aquí｜Tráiler oficial",
      "note": "Netflix Latinoamérica，2019，Fernando Frías de la Parra"
@@ -3278,6 +3284,12 @@
      "title": "The Cholombianos",
      "note": "Dance Policy｜中文字幕",
      "subs": "subs/PAeGiOzxj7I.zh.json"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=KSEeH_TAoJ4",
+     "title": "The Evolution of Cumbia Music in Monterrey",
+     "note": "VICE"
     },
     {
      "type": "youtube",
