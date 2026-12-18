@@ -559,6 +559,8 @@ function artistPage(k){
 /* seeded random so each genre always gets the same spread */
 function rng(str){let h=2166136261;for(const c of str)h=Math.imul(h^c.charCodeAt(0),16777619);return()=>{h^=h<<13;h^=h>>>17;h^=h<<5;return((h>>>0)%10000)/10000}}
 function collage(g,base){
+  /* the title is measured for the layout: if the heading font is still loading, lay out again once it is in */
+  if(document.fonts&&document.fonts.status!=="ready"&&!collage.fw){collage.fw=1;const h=location.hash;document.fonts.ready.then(()=>{if(location.hash===h){collage(g,base);wireMini()}})}
   const box=$("collage"),R=rng(g.id),mob=innerWidth<700,W=box.clientWidth,H=box.clientHeight,file=(i,ext)=>`${g.id.replace(/^artist-/,"")}_${String(i).padStart(2,"0")}.${ext}`;
   const P=[];
   P.push({k:"title",html:`<h2 style="font-size:min(clamp(64px,11vw,170px),${Math.max(40,Math.floor(W*(mob?.9:.6)/(base.length*.46)))}px)">${esc(base)}</h2>${(g.sub||(g.name.split("（")[1]||"").replace("）",""))?`<p>${esc(g.sub||g.name.split("（")[1].replace("）",""))}</p>`:""}`,w:null});
@@ -595,7 +597,7 @@ function collage(g,base){
    const map=box.querySelector(".pc.globe"),side=W-(tl+tw+24)-12,useSide=map&&!mob&&side>=220;
    const els=[...box.querySelectorAll(".pc.win"+(useSide?"":",.pc.globe"))],n=els.length,many=n>3;
    /* many pictures: a smaller map pinned bottom-right, pictures get the full width above it */
-   if(useSide){const mw=Math.min(side,W*(many?.2:.26));map.style.width=mw+"px";map.style.left=(W-mw-16)+"px";map.style.top=Math.max(8,H-map.offsetHeight-56)+"px"}
+   if(useSide){const mw=Math.min(side,W*.2);map.style.width=mw+"px";map.style.left=(W-mw-16)+"px";map.style.top=Math.max(8,H-map.offsetHeight-56)+"px"}
    /* desktop: videos on a turning 3D ring (3+) or a row; album covers as bare pictures in a side-scrolling row below */
    const vids=els.filter(e=>e.querySelector(".vid,.igv")),pics=els.filter(e=>!e.querySelector(".vid,.igv"));
    if(n&&useSide){const top=8,bot=tt-14,ml=parseFloat(map.style.left),mt=parseFloat(map.style.top),nv=vids.length,np=pics.length;
@@ -606,20 +608,20 @@ function collage(g,base){
        box.appendChild(wr);const upd=()=>{wr.classList.toggle("atl",st.scrollLeft<12);wr.classList.toggle("atr",st.scrollLeft+st.clientWidth>st.scrollWidth-12)};st.onscroll=upd;setTimeout(upd,50);upd();return wr};
      /* covers become bare pictures (no frame, no title; the album name shows on hover) */
      const cards=pics.map(el=>{const a=el.querySelector("a"),img=el.querySelector("img"),c=document.createElement("div");c.className="rc pc inrow";c.title=img?img.alt:"";c.appendChild(a||img||el.firstChild);if(img)img.style.aspectRatio="1/1";el.remove();return c});
-     const S=nv?Math.max(92,Math.min(118,W*.085)):Math.max(150,Math.min(200,W*.15)),ph=np?S+16:0,vh=nv?Math.min(bot,mt-14)-top:0;
+     const S=nv?Math.max(92,Math.min(118,W*.085)):Math.max(150,Math.min(200,W*.15)),ph=np?S+16:0,vh=(nv||np>=3)?Math.min(bot,mt-14)-top:0;
      cards.forEach(c=>{c.style.width=c.style.height=S+"px"});
-     if(nv){/* videos: no window bar; title as one line under the picture. One big video in the middle, neighbours smaller and dimmer on each side */
+     if(nv||np>=3){/* videos (and album covers): no window bar; title as one line under the picture. One big video in the middle, neighbours smaller and dimmer on each side */
        const asp=e=>e.querySelector(".vid.tall")?9/16:e.querySelector(".igv")?4/5:16/9;
        vids.forEach(el=>{const b=el.querySelector(".bar"),t=b?b.querySelector("span").textContent:"";if(b)b.remove();let cp=el.querySelector(".cp");const note=cp?cp.textContent.trim():"";
          if(!cp){cp=document.createElement("div");cp.className="cp";el.appendChild(cp)}cp.innerHTML=`<b>${esc(t)}</b>${note&&note!==t?" "+esc(note):""}`;el.classList.add("vstage");el.style.width="300px"});
-       const capH=Math.max(...vids.map(e=>e.querySelector(".cp").offsetHeight)),mh=Math.max(110,vh*.86-capH);
+       const capH=nv?Math.max(...vids.map(e=>e.querySelector(".cp").offsetHeight)):0,mh=Math.max(110,vh*.86-capH);
        vids.forEach(el=>{el.style.width=Math.round(mh*asp(el))+"px"});
        /* 3D ring: every video stands on one tilted circle, facing out; the ring turns so one video comes to the front.
           Back ones turn round (still readable), get smaller and darker. Idle: slow drift; hover stops it */
        const wr=document.createElement("div");wr.className="swrap sv ring3w";const wW=W-24;Object.assign(wr.style,{left:"12px",top:top+"px",width:wW+"px",height:vh+"px"});box.appendChild(wr);
-       const fh=Math.max(100,vh*.54-capH);vids.forEach(el=>{el.style.width=Math.round(fh*asp(el))+"px"});
+       const fh=Math.max(100,vh*(nv+np<=4?.7:.54)-capH);vids.forEach(el=>{el.style.width=Math.round(fh*asp(el))+"px"});
        /* album covers ride the same ring as small bare squares, spread between the videos */
-       const cs=Math.round(Math.max(70,fh*.5));cards.forEach(c=>{c.classList.remove("inrow");c.classList.add("vstage","rcov");c.style.width=c.style.height=cs+"px"});
+       const cs=Math.round(Math.max(70,fh*(nv?.5:.8)));cards.forEach(c=>{c.classList.remove("inrow");c.classList.add("vstage","rcov");c.style.width=c.style.height=cs+"px"});
        const items=[];{const nc=cards.length;let ci=0;vids.forEach((v,i)=>{items.push(v);const upto=Math.round((i+1)*nc/nv);while(ci<upto)items.push(cards[ci++])});while(ci<nc)items.push(cards[ci++])}
        const ni=items.length;
        /* a loose, hand-placed look: each item gets its own size, height and lean (seeded per page, so it never jumps) */
@@ -633,32 +635,33 @@ function collage(g,base){
          b.onclick=e=>{e.preventDefault();e.stopPropagation();const on=sndOn!==k;if(sndOn>=0&&sndOn!==k)setSnd(sndOn,false);setSnd(k,on)};b.onpointerdown=e=>e.stopPropagation();el.appendChild(b)});
        box._muteAll=()=>{if(sndOn>=0)setSnd(sndOn,false)};
        const ws=items.map((e,k)=>e.offsetWidth*jit[k].sc),G3=Math.max(34,wW*.035),C=ws.reduce((s,w)=>s+w+G3,0),
-         RR=Math.max(C/(2*Math.PI),ni>1?wW*.44:0,ni>1?Math.max(...ws)*.9:0),TILT=ni>2?-11:-4;
-       let acc=0;const ang=ws.map(w=>{const c=acc+w/2;acc+=w+G3;return c/C*360});
+         RR=Math.max(C/(2*Math.PI),ni>1?wW*.44:0,ni>1?Math.max(...ws)*.9:0),TILT=ni>2?-11:-4,full=ni>=5;
+       /* few items: they stand side by side on the front arc; many: spread round the whole ring */
+       let acc=0;const ang=ws.map(w=>{const c=acc+w/2;acc+=w+G3;return ni<2?0:full?c/C*360:(c-(C-G3)/2)/Math.max(1,RR)*180/Math.PI});
        wr.style.perspective=Math.round(RR*2.6+600)+"px";wr.style.perspectiveOrigin="50% 20%";
        Object.assign(stage.style,{top:(vh*.5-RR*Math.sin(-TILT*Math.PI/180)*.35)+"px"});
-       let rot=ni>1?-ang[0]:0,goal=rot,cur=0,hover=false,last=performance.now(),raf=0,busy=0;
+       let rot=ni>1&&full?-ang[0]:0,goal=rot,cur=0,hover=false,last=performance.now(),raf=0,busy=0;
        const norm=d=>((d%360)+540)%360-180;
        const draw=()=>{stage.style.transform=`translateZ(${-RR}px) rotateX(${TILT}deg) rotateY(${rot}deg)`;let best=0,bd=999;
          items.forEach((el,k)=>{const rel=norm(ang[k]+rot),back=Math.abs(rel)>90,c=Math.cos(rel*Math.PI/180);if(Math.abs(rel)<bd){bd=Math.abs(rel);best=k}
            const j=jit[k];el.style.transform=`translate(-50%,-50%) rotateY(${ang[k]}deg) translateZ(${RR+j.dz}px)${back?" rotateY(180deg)":""} translateY(${j.dy}px) rotateZ(${back?-j.rz:j.rz}deg) scale(${j.sc})`;
            el.style.filter=`brightness(${(.38+.62*(c+1)/2).toFixed(3)}) saturate(${(.6+.4*(c+1)/2).toFixed(3)})`;el.style.zIndex=Math.round(50+c*40)});
-         if(sndOn>=0&&sndOn!==best)setSnd(sndOn,false);cur=best;items.forEach((el,k)=>el.classList.toggle("on",k===cur&&bd<Math.min(20,180/ni)))};
+         if(sndOn>=0&&sndOn!==best)setSnd(sndOn,false);cur=best;items.forEach((el,k)=>el.classList.toggle("on",k===cur&&bd<(full?Math.min(20,180/ni):35)))};
        const tick=t=>{const dt=Math.min(64,t-last);last=t;
          if(busy){const d=goal-rot;rot+=d*Math.min(1,dt/140);if(Math.abs(d)<.05){rot=goal;busy=0}}
-         else if(!hover&&ni>2&&!wr.dataset.drag&&sndOn<0){rot-=dt*.004;goal=rot}
+         else if(!hover&&ni>2&&full&&!wr.dataset.drag&&sndOn<0){rot-=dt*.004;goal=rot}
          draw();raf=requestAnimationFrame(tick)};
        const goTo=k=>{goal=rot+norm(-ang[k]-rot);busy=1};
        draw();{const W0=wr.getBoundingClientRect();let a=1e9,b=-1e9;items.forEach(e=>{const r=e.getBoundingClientRect();a=Math.min(a,r.top-W0.top);b=Math.max(b,r.bottom-W0.top)});
          stage.style.top=(parseFloat(stage.style.top)+(vh-(a+b))/2)+"px"}
        if(ni>1){raf=requestAnimationFrame(tick);const stop=new MutationObserver(()=>{if(!wr.isConnected){cancelAnimationFrame(raf);stop.disconnect()}});stop.observe(box.parentNode||document.body,{childList:true,subtree:true});
-         wr.onmouseenter=()=>{hover=true};wr.onmouseleave=()=>{hover=false;if(!busy)goTo(cur)};
+         wr.onmouseenter=()=>{hover=true};wr.onmouseleave=()=>{hover=false;if(!busy&&full)goTo(cur)};
          arrows(wr,d=>goTo((cur+d+ni)%ni));
          let sx=null,r0=0,moved=0;stage.onpointerdown=e=>{sx=e.clientX;r0=rot;moved=0};
          window.addEventListener("pointermove",e=>{if(sx===null)return;const dx=e.clientX-sx;if(Math.abs(dx)>6){moved=1;wr.dataset.drag=1;busy=0;rot=r0+dx*.25;goal=rot}});
          window.addEventListener("pointerup",()=>{if(sx===null)return;sx=null;if(moved){delete wr.dataset.drag;goTo(cur);stage.dataset.dragged=1;setTimeout(()=>delete stage.dataset.dragged,0)}});
          stage.addEventListener("click",e=>{if(stage.dataset.dragged){e.preventDefault();e.stopPropagation();return}const c=e.target.closest(".inring");if(!c||c.classList.contains("on"))return;e.preventDefault();e.stopPropagation();goTo(+c.dataset.k)},true)}}
-     if(np&&!nv){/* covers only: a neat grid of bare pictures, left of the map */
+     if(np&&!nv&&np<3){/* covers only: a neat grid of bare pictures, left of the map */
        const aw=ml-20-12;let G=110,per=np;for(let c=1;c<=np;c++){const r=Math.ceil(np/c),sz=Math.min((aw+26)/c-26,(bot-top)/r-26);if(sz>G){G=sz;per=c}}G=Math.min(G,210);
        const wr=document.createElement("div");wr.className="swrap sp gridw";box.appendChild(wr);Object.assign(wr.style,{left:"12px",top:top+"px",width:(per*(G+26))+"px",height:(Math.ceil(np/per)*(G+26))+"px"});
        cards.forEach((c,k)=>{c.classList.remove("inrow");Object.assign(c.style,{width:G+"px",height:G+"px",left:((k%per)*(G+26))+"px",top:(Math.floor(k/per)*(G+26))+"px"});wr.appendChild(c)})}}
