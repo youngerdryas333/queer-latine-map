@@ -307,7 +307,7 @@ html.proj #devSec{display:none}
 .gridw .rc{position:absolute}
 .stagew .ring{position:absolute;inset:0}.pc.vstage{position:absolute;transition:left .5s cubic-bezier(.2,.7,.2,1),transform .5s cubic-bezier(.2,.7,.2,1),opacity .4s,filter .4s;box-shadow:6px 6px 0 rgba(0,0,0,.45)}
 .pc.vstage:not(.on){filter:brightness(.5) saturate(.7);cursor:pointer}.pc.vstage:not(.on) .vid,.pc.vstage:not(.on) .igv{pointer-events:none}.pc.vstage .cp{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ring3w{overflow:visible}.ring3w .ring3{position:absolute;left:50%;width:0;height:0;transform-style:preserve-3d}.ring3 .pc.vstage{transition:none;left:0;top:0}.ring3 .pc.vstage:not(.on){cursor:pointer}.ring3 .snd{position:absolute;right:8px;top:8px;z-index:5;font:700 13px/1 var(--tc,system-ui),system-ui;padding:7px 10px;background:#1a1714;color:#eee5d3;border:2px solid #eee5d3;box-shadow:3px 3px 0 #d1497c;cursor:pointer}.ring3 .snd.on{background:#d1497c;color:#fff;border-color:#fff;box-shadow:3px 3px 0 #1a1714}.ring3 .inring:not(.on) .snd{display:none}.ring3 .snd{display:flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0}.ring3 .rcov img{width:100%;height:100%;object-fit:cover;display:block}.ring3 .rcov{box-shadow:4px 4px 0 rgba(0,0,0,.45)}</style>
+.ring3w{overflow:visible}.ring3w .ring3{position:absolute;left:50%;width:0;height:0;transform-style:preserve-3d}.ring3 .pc.vstage{transition:none;left:0;top:0}.ring3 .pc.vstage:not(.on){cursor:pointer}.ring3 .snd{position:absolute;right:8px;top:8px;z-index:5;font:700 13px/1 var(--tc,system-ui),system-ui;padding:7px 10px;background:#1a1714;color:#eee5d3;border:2px solid #eee5d3;box-shadow:3px 3px 0 #d1497c;cursor:pointer}.ring3 .snd.on{background:#d1497c;color:#fff;border-color:#fff;box-shadow:3px 3px 0 #1a1714}.ring3 .inring:not(.on) .snd{display:none}.ring3 .snd{display:flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0}.ring3 .rcov img{width:100%;height:100%;object-fit:cover;display:block}.ring3 .rcov{box-shadow:4px 4px 0 rgba(0,0,0,.45)}.pc.stk.nx{background:#d1497c;color:#fff;border:2px solid #fff;font-size:15px;box-shadow:4px 4px 0 #1a1714;cursor:pointer}</style>
 </head>
 <body>
 <div id="vMap">
@@ -388,7 +388,7 @@ $("tpl").textContent=JSON.stringify(TEMPLATE,null,2);
 $("modeNote").textContent=EMBED?"現在是獨立網站模式：影片和貼文會直接在小格裡播放。":"現在是 Claude 頁面預覽：影片與貼文顯示成連結卡，點了會開新分頁。放上獨立網站後會直接在小格裡播放。";
 $("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("tpl").textContent);$("copy").textContent="已複製"}catch(e){$("copy").textContent="請手動選取複製"}setTimeout(()=>$("copy").textContent="複製樣板",1800)};
 
-let INTRO=null,QUEER=null,OPENM=[],SEQ=[],G=[],F=[],A=[],TALK=[],byId={},world,filt="all",maxY=2025,rot=[...HOME],zoom=1.7,hover=null,ORDER=[];
+let ROUTE=[],INTRO=null,QUEER=null,OPENM=[],SEQ=[],G=[],F=[],A=[],TALK=[],byId={},world,filt="all",maxY=2025,rot=[...HOME],zoom=1.7,hover=null,ORDER=[];
 const proj=d3.geoOrthographic().clipAngle(90).precision(.6),path=d3.geoPath(proj),grat=d3.geoGraticule10();
 const pass=g=>g.year<=maxY&&(filt==="all"||g.tags.includes(filt));
 const pos=id=>{const o=byId[id];return o?[o.lon,o.lat]:null};
@@ -579,6 +579,7 @@ function collage(g,base){
     else if(isVid(url,m.type))P.push({k:"win",title:m.title||file(n,"mp4"),html:ownVid(url,m.title||g.name)+cap("",m.note),w:mob?.7:.28});
     else if(m.type==="instagram"&&igPath(url)&&EMBED)P.push({k:"win",title:m.title||"Instagram",html:`<div class="igv"><iframe src="https://www.instagram.com/${igPath(url)}/embed" loading="lazy" allowtransparency="true" allow="autoplay; encrypted-media; picture-in-picture" title="${esc(m.title||"Instagram")}"></iframe></div>`+cap("",m.note),w:mob?.42:.15});
     else{n--;P.push({k:"stk lk",html:esc(m.title||PLAT[m.type]||"連結")+" ↗",ext:url,w:null})}});
+  {const i=ROUTE.indexOf(g.id);if(i>=0&&i<ROUTE.length-1){const N=byId[ROUTE[i+1]];P.push({k:"stk nx",html:"下一站 "+esc(gname(N)),href:"#"+N.id,w:null})}}
   if(g.year!=="")P.push({k:"stk y",html:esc(g.year),w:null});
   P.push({k:"stk pl",html:esc(g.country.split("／")[0]),w:null});
   (g.stickers||(g.voices||[]).map(v=>({name:v.name,href:"#artist-"+slug(v.name)}))).slice(0,4).forEach(v=>P.push({k:"stk v",html:esc(v.name),href:v.href,w:null}));
@@ -653,7 +654,7 @@ function collage(g,base){
          draw();raf=requestAnimationFrame(tick)};
        const goTo=k=>{goal=rot+norm(-ang[k]-rot);busy=1};
        draw();{const W0=wr.getBoundingClientRect();let a=1e9,b=-1e9;items.forEach(e=>{const r=e.getBoundingClientRect();a=Math.min(a,r.top-W0.top);b=Math.max(b,r.bottom-W0.top)});
-         stage.style.top=(parseFloat(stage.style.top)+(vh-(a+b))/2)+"px"}
+         stage.style.top=(parseFloat(stage.style.top)+(vh-20-(a+b))/2)+"px"}
        if(ni>1){raf=requestAnimationFrame(tick);const stop=new MutationObserver(()=>{if(!wr.isConnected){cancelAnimationFrame(raf);stop.disconnect()}});stop.observe(box.parentNode||document.body,{childList:true,subtree:true});
          wr.onmouseenter=()=>{hover=true};wr.onmouseleave=()=>{hover=false;if(!busy&&full)goTo(cur)};
          arrows(wr,d=>goTo((cur+d+ni)%ni));
@@ -683,7 +684,7 @@ function collage(g,base){
       First beside the cover row (left of the map), then under the covers right of the title */
    if(useSide){const t=box.querySelector(".pc.title"),ml=parseFloat(map.style.left),sp=box.querySelector(".swrap.sp"),sv=box.querySelector(".swrap.sv"),tr=parseFloat(t.style.left)+t.offsetWidth+28;
      const z={l:tr,r:ml-20,t:sp?rect(sp).t:(sv?rect(sv).b:H*.4)+18,b:H-12};
-     const all=[...box.querySelectorAll(".pc.stk:not(.pl)")],list=[...all.filter(e=>e.classList.contains("lk")),"br",...all.filter(e=>!e.classList.contains("lk"))];
+     const all=[...box.querySelectorAll(".pc.stk:not(.pl)")],list=[...all.filter(e=>e.classList.contains("nx")),"br",...all.filter(e=>e.classList.contains("lk")),"br",...all.filter(e=>!e.classList.contains("lk")&&!e.classList.contains("nx"))];
      box.querySelectorAll(".pc.stk.pl").forEach(e=>e.remove());/* the map already names the place */
      let x=z.l,y=z.t,rh=0;
      for(const el of list){if(el==="br"){if(rh){x=z.l;y+=rh+16;rh=0}continue}
@@ -750,6 +751,7 @@ Promise.all([fetch("genres.json").then(r=>r.json()),fetch("countries-110m.json")
   G.forEach(g=>(g.voices||[]).forEach(v=>{const k=slug(v.name);(ART[k]=ART[k]||{name:v.name,apps:[]}).apps.push({g,note:v.note,tag:v.tag})}));
   Object.entries(d.artists||{}).forEach(([k,a])=>{if(ART[k])ART[k]=Object.assign({},a,{apps:ART[k].apps,name:a.name||ART[k].name})});
   INTRO=d.intro&&d.intro.cards?d.intro:null;OPENM=d.openMedia||[];$("openVid").innerHTML=openVids();wireOvid($("openVid"));QUEER=d.queer&&d.queer.cards?d.queer:null;
+  ROUTE=(d.route||[]).filter(id=>byId[id]);
   TALK=(d.talk||[]).filter(id=>byId[id]&&byId[id].year);if(!TALK.length)TALK=ORDER.map(g=>g.id);
   SEQ=ORDER.map(g=>g.id);if(QUEER){TALK.unshift("queer");SEQ.unshift("queer");$("queerBox").innerHTML=introHTML(false,QUEER);$("queerSec").hidden=false}if(INTRO){TALK.unshift("naming");SEQ.unshift("naming");$("namingBox").innerHTML=introHTML(false);$("namingSec").hidden=false}TALK.unshift("open");SEQ.unshift("open");
   world=topojson.feature(topo,topo.objects.countries);

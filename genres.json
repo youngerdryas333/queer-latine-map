@@ -498,6 +498,16 @@
      "note": "1986 年生於巴蘭基亞，非裔哥倫比亞與 Wayuu 原住民血統、公開酷兒身分；把加勒比傳統與電子流行結合，2017 年以《La Papessa》獲加拿大 Polaris 音樂獎，《Miss Colombia》（2020）入圍拉丁葛萊美。"
     },
     {
+     "name": "Leonor González Mina",
+     "tag": "women",
+     "note": "「La Negra Grande de Colombia」，1934 年生於 Valle del Cauca 的 Jamundí，2024 年過世。非裔哥倫比亞歌手，18 歲從 Delia 與 Manuel Zapata Olivella 的舞團起步，代表曲〈Yo me llamo cumbia〉。1998 年當選國會議員。"
+    },
+    {
+     "name": "Totó La Momposina",
+     "tag": "women",
+     "note": "哥倫比亞加勒比海岸的歌手，把河岸村落的 cumbia、bullerengue 等傳統帶上國際舞台，和 Real World Records 合作。"
+    },
+    {
      "name": "Gilda",
      "tag": "women",
      "note": "本名 Miriam Alejandra Bianchi（1961–1996），布宜諾斯艾利斯中產家庭出身的幼稚園老師，1992 年辭職唱 cumbia，家人強烈反對她進 bailanta。1996 年巡演車禍過世，歌迷把她當成民間聖人，車禍現場成了朝聖地；2016 年拍成電影（Natalia Oreiro 主演）。"
@@ -541,9 +551,24 @@
      "name": "Cholombianos",
      "tag": "resist",
      "note": "cumbia 在墨西哥蒙特雷長出來的青少年場景，自稱 cholombianos，聽的是哥倫比亞 cumbia 和放慢的 cumbia rebajada。"
+    },
+    {
+     "name": "Tita Print",
+     "tag": "women",
+     "note": "布宜諾斯艾利斯的 cumbia 歌手（Maira Jalil）。〈La gladiadora〉是把 cumbia villera 團 Supermerk-2 的〈El Gladiador〉改寫成女性主義版本。也和其他女性音樂人合唱談女性被殺害的〈La espada de Juana〉（2019），和 Chocolate Remix 合唱談跨性別抗爭的〈Santa Trava〉。"
+    },
+    {
+     "name": "Dalila",
+     "tag": "queer",
+     "note": "阿根廷 cumbia 歌手，唱過〈Amor entre mujeres〉（女人之間的愛）。Novick（2022）在談 cumbia feminista 時特別提到這首歌。"
+    },
+    {
+     "name": "Cumbiaton L.A.",
+     "tag": "queer",
+     "note": "2017 年由 Zacil Pech（DJ Sizzle Fantastic）和 Normz La Oaxaqueña 在洛杉磯創辦的 cumbia 派對，是酷兒與拉丁裔社群的安全空間，後來辦到舊金山、西雅圖、紐約。同類的還有亞特蘭大的 La Choloteca（2016）和紐約皇后區的 Arrebato（2019）。"
     }
    ],
-   "resistance": "舞蹈本身就寫著性別協商：女性用燭火控制距離。到了布宜諾斯艾利斯，「cumbia feminista」把同一種節奏接上性別與性政治：Kumbia Queers、Miss Bolivia、Tita Print（Novick，2022）。",
+   "resistance": "舞蹈本身就寫著性別協商：女性用燭火控制距離。到了布宜諾斯艾利斯，「cumbia feminista」把同一種節奏接上性別與性政治：Kumbia Queers、Miss Bolivia、Tita Print。cumbia villera 常把女人寫成身體，cumbia feminista 則改由女人自己來敘述，也唱出異性戀以外的關係（Novick，2022）。在美國，Cumbiaton L.A. 這類酷兒 cumbia 派對把舞池變成安全空間。",
    "sources": [
     {
      "t": "Wikipedia：Cumbia (Colombia)",
@@ -612,6 +637,18 @@
     {
      "t": "El Espectador：《百年孤寂》影集原聲帶怎麼做的",
      "u": "https://www.elespectador.com/entretenimiento/musica/asi-se-construyo-la-banda-sonora-la-serie-cien-anos-de-soledad-de-netflix/"
+    },
+    {
+     "t": "Wikipedia：Leonor González Mina",
+     "u": "https://en.wikipedia.org/wiki/Leonor_Gonz%C3%A1lez_Mina"
+    },
+    {
+     "t": "Novick（2022）：De gladiadoras, warriors y queers（cumbia feminista），TRANS 26",
+     "u": "https://www.sibetrans.com/trans/public/docs/6-cumbia-feminista-daniela-novick.pdf"
+    },
+    {
+     "t": "Refinery29：queer cumbia parties（2023）",
+     "u": "https://www.refinery29.com/en-us/2023/04/11353285/queer-cumbia-parties"
     }
    ],
    "media": [
@@ -693,6 +730,24 @@
      "title": "The Cholombianos",
      "note": "Dance Policy｜中文字幕",
      "subs": "subs/PAeGiOzxj7I.zh.json"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=a2vN--k4w7c",
+     "title": "Leonor González Mina - Yo me llamo cumbia",
+     "note": "官方音訊"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=gFAYJQZKp2U",
+     "title": "Tita Print - La Gladiadora",
+     "note": "官方影片，改寫 cumbia villera〈El Gladiador〉"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=wwagtNj_euA",
+     "title": "Miss Bolivia - Paren de Matarnos",
+     "note": "官方 MV，2017，談女性被殺害"
     }
    ],
    "images": [
@@ -1298,7 +1353,7 @@
      "note": "來自利馬的 Andrea Campos 與 Daniel Valle-Riestra，2013 年替 La Yegros 的〈Viene de Mí〉做 remix，同年在 ZZK 發首張 EP《Capicua》。"
     }
    ],
-   "resistance": "Villera 歌詞常被批評充滿性別歧視；2003 年後廣電監理機關 COMFER 的審查讓它降溫。",
+   "resistance": "Villera 歌詞常被批評充滿性別歧視，女人常被寫成身體；2003 年後廣電監理機關 COMFER 的審查讓它降溫。後來的 cumbia feminista 反過來改寫：Tita Print 把 Supermerk-2 的〈El Gladiador〉改成〈La gladiadora〉，Kumbia Queers 翻唱 Bronco 的歌（Novick，2022）。",
    "sources": [
     {
      "t": "Wikipedia：Cumbia villera",
@@ -1323,6 +1378,10 @@
     {
      "t": "ZZK Records（Bandcamp）",
      "u": "https://zzkrecords.bandcamp.com/music"
+    },
+    {
+     "t": "Novick（2022）：De gladiadoras, warriors y queers（cumbia feminista），TRANS 26",
+     "u": "https://www.sibetrans.com/trans/public/docs/6-cumbia-feminista-daniela-novick.pdf"
     }
    ],
    "images": [
@@ -3199,6 +3258,132 @@
      "u": "https://www.youtube.com/watch?v=PAeGiOzxj7I"
     }
    ]
+  },
+  "leonor-gonzalez-mina": {
+   "name": "Leonor González Mina",
+   "from": "哥倫比亞 Valle del Cauca 的 Jamundí",
+   "base": "Bogotá",
+   "countryEn": "Colombia",
+   "lat": 3.26,
+   "lon": -76.54,
+   "points": [
+    "「La Negra Grande de Colombia」，1934–2024",
+    "非裔哥倫比亞歌手、演員，被視為太平洋岸非裔認同的代表",
+    "18 歲在 Delia 與 Manuel Zapata Olivella 的舞團當舞者，隨團到中國、德國、蘇聯巡演",
+    "代表曲〈Yo me llamo cumbia〉〈Mi Buenaventura〉〈Navidad Negra〉",
+    "1998 年以自由黨身分當選波哥大的國會眾議員"
+   ],
+   "facts": [
+    [
+     "出生",
+     "1934, Jamundí"
+    ],
+    [
+     "過世",
+     "2024"
+    ]
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=a2vN--k4w7c",
+     "title": "Leonor González Mina - Yo me llamo cumbia",
+     "note": "官方音訊"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia：Leonor González Mina",
+     "u": "https://en.wikipedia.org/wiki/Leonor_Gonz%C3%A1lez_Mina"
+    }
+   ]
+  },
+  "tita-print": {
+   "name": "Tita Print",
+   "from": "阿根廷",
+   "base": "Buenos Aires",
+   "countryEn": "Argentina",
+   "lat": -34.6,
+   "lon": -58.38,
+   "points": [
+    "本名 Maira Jalil，cumbia feminista 的代表之一",
+    "〈La gladiadora〉：把 cumbia villera〈El Gladiador〉（Supermerk-2）改寫成女性主義版本",
+    "〈La espada de Juana〉（2019）談女性被殺害；〈Santa Trava〉和 Chocolate Remix 合唱談跨性別抗爭",
+    "專輯《Encuéntrate》《Gladiadora》（2019）"
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=gFAYJQZKp2U",
+     "title": "Tita Print - La Gladiadora",
+     "note": "官方影片"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Novick（2022）：cumbia feminista，TRANS 26",
+     "u": "https://www.sibetrans.com/trans/public/docs/6-cumbia-feminista-daniela-novick.pdf"
+    }
+   ]
+  },
+  "dalila": {
+   "name": "Dalila",
+   "from": "阿根廷",
+   "countryEn": "Argentina",
+   "lat": -31.63,
+   "lon": -60.7,
+   "points": [
+    "阿根廷 cumbia 歌手",
+    "〈Amor entre mujeres〉唱女人之間的愛，Novick（2022）談 cumbia feminista 時提到"
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=DMYbJBcLiRA",
+     "title": "Dalila - Amor entre mujeres",
+     "note": "官方音訊"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Novick（2022）：cumbia feminista，TRANS 26",
+     "u": "https://www.sibetrans.com/trans/public/docs/6-cumbia-feminista-daniela-novick.pdf"
+    }
+   ]
+  },
+  "cumbiaton-l-a": {
+   "name": "Cumbiaton L.A.",
+   "kind": "scene",
+   "from": "美國洛杉磯",
+   "base": "Los Angeles",
+   "countryEn": "United States of America",
+   "lat": 34.05,
+   "lon": -118.24,
+   "tagline": "酷兒與拉丁裔的 cumbia 舞池",
+   "points": [
+    "2017 年由 Zacil Pech（DJ Sizzle Fantastic）和 Normz La Oaxaqueña 創辦",
+    "酷兒和拉丁裔社群的安全空間；Pech：「我們真的需要這些空間才能撐下去。」",
+    "後來辦到舊金山、西雅圖、紐約",
+    "同類派對：亞特蘭大 La Choloteca（2016）、紐約皇后區 Arrebato（2019）"
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=-ZzCgWhu2Ow",
+     "title": "Cumbiatón no es solo música…",
+     "note": "Univision Los Angeles"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Refinery29：queer cumbia parties（2023）",
+     "u": "https://www.refinery29.com/en-us/2023/04/11353285/queer-cumbia-parties"
+    },
+    {
+     "t": "PBS SoCal：Cumbiatón, a Safe Space for L.A.'s Queer and Latinx Communities",
+     "u": "https://pbssocal.org/shows/southland-sessions/this-vibrant-dance-party-is-a-safe-space-for-l-a-s-latinx-and-queer-communities"
+    }
+   ]
   }
  },
  "queer": {
@@ -3266,5 +3451,11 @@
    "note": "Voltage Labs",
    "subs": "subs/Ompk7xg-nvg.zh.json"
   }
+ ],
+ "route": [
+  "cumbia",
+  "cumbiaton",
+  "reggaeton",
+  "neoperreo"
  ]
 }
