@@ -296,6 +296,12 @@ html.proj #devSec{display:none}
 .pc.inrow{position:relative;flex:none;scroll-snap-align:start;transform:none!important;box-shadow:5px 5px 0 rgba(0,0,0,.45)}
 .sarr{position:absolute;top:50%;transform:translateY(-50%);z-index:999;width:40px;height:56px;border:2px solid var(--ink);background:#eee5d3;color:#1a1714;font:700 26px/1 system-ui,sans-serif;cursor:pointer;box-shadow:4px 4px 0 #d1497c}.sarr.l{left:-6px}.sarr.r{right:-6px}.sarr:hover{background:#e0bd57}
 .swrap.atl .sarr.l,.swrap.atr .sarr.r{display:none}
+.ringw .ring{position:absolute;inset:0;perspective:1500px;perspective-origin:50% 30%;display:flex;align-items:center;justify-content:center;cursor:grab;touch-action:pan-y}
+.ringw .rot{position:relative;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.rc{position:absolute;left:0;top:0;box-shadow:5px 5px 0 rgba(0,0,0,.45);background:#000;transition:opacity .4s,filter .4s}
+.rc img,.rc a{display:block;width:100%;height:100%}.rc img{object-fit:cover;pointer-events:none}
+.ringw .rc{opacity:.6;filter:saturate(.75) brightness(.75)}.ringw .rc.on{opacity:1;filter:none}
+.flatw{display:flex;gap:26px}.flatw .rc{position:relative;flex:none;transform:rotate(-1.5deg)}.flatw .rc:nth-child(2){transform:rotate(1.5deg)}
 </style>
 </head>
 <body>
@@ -599,11 +605,24 @@ function collage(g,base){
        const asp=e=>e.querySelector(".vid.tall")?9/16:e.querySelector(".igv")?4/5:16/9,chrome=e=>{const m=e.querySelector(".vid,.igv");return e.offsetHeight-m.offsetHeight};
        vids.forEach(el=>{el.style.width="300px"});const mh=Math.max(120,vh-18-Math.max(...vids.map(chrome)));
        vids.forEach(el=>{el.style.width=Math.round(mh*asp(el))+"px"});strip(vids,12,top,W-24,vh,"sv")}
-     if(np&&nv){const cw=np*(S+22)+14;strip(pics,12,top+vh+12,Math.min(ml-28,cw),ph,"sp")}
-     if(np&&!nv){/* covers only: a neat grid sized to fit, left of the map */
-       const aw=ml-20-12;let G=110,per=np;for(let c=1;c<=np;c++){const r=Math.ceil(np/c),sz=Math.min((aw+22)/c-22,(bot-top)/r-62);if(sz>G){G=sz;per=c}}G=Math.min(G,200);
-       pics.forEach(el=>{el.style.width=G+"px"});const gh=Math.max(...pics.map(e=>e.offsetHeight))+16;
-       pics.forEach((el,i)=>{const r=Math.floor(i/per),c=i%per;el.style.left=(12+c*(G+26)+R()*6)+"px";el.style.top=(top+r*gh+R()*6)+"px"})}}
+     if(np){/* album covers: just the pictures, no window frame or title. 3+ turn on a 3D ring (arrows, drag, or click a side cover to bring it front) */
+       const ringS=nv?Math.max(120,Math.min(160,ph-34)):Math.max(170,Math.min(230,(Math.min(bot,mt-14)-top)*.5)),bandT=nv?top+vh+12:top,bandH=nv?bot-bandT:Math.min(bot,mt-14)-top;
+       const cards=pics.map(el=>{const a=el.querySelector("a"),img=el.querySelector("img"),c=document.createElement("div");c.className="rc";c.title=img?img.alt:"";
+         c.appendChild(a||img||el);if(img){img.style.aspectRatio="1/1"}el.remove();return c});
+       const wr=document.createElement("div");wr.className="swrap sp "+(np>=3?"ringw":"flatw");box.appendChild(wr);
+       if(np<3){cards.forEach(c=>{c.style.width=ringS+"px";wr.appendChild(c)});Object.assign(wr.style,{left:"16px",top:(bandT+8)+"px",width:(np*(ringS+26))+"px",height:(ringS+8)+"px"})}
+       else{const rad=Math.round((ringS/2/Math.tan(Math.PI/np))*1.55+ringS*.25),step=360/np,wW=Math.min((nv?ml-28:ml-20)-12,2*rad+ringS+120),hH=Math.min(bandH,ringS+60);
+         Object.assign(wr.style,{left:"12px",top:(bandT+(bandH-hH)/2)+"px",width:wW+"px",height:hH+"px"});
+         const stage=document.createElement("div");stage.className="ring";const rot=document.createElement("div");rot.className="rot";Object.assign(rot.style,{width:ringS+"px",height:ringS+"px"});
+         stage.appendChild(rot);wr.appendChild(stage);let ang=0,cur=0;
+         cards.forEach((c,k)=>{Object.assign(c.style,{width:ringS+"px",height:ringS+"px",transform:`rotateY(${k*step}deg) translateZ(${rad}px)`});c.dataset.k=k;rot.appendChild(c)});
+         const front=()=>((Math.round(-ang/step)%np)+np)%np,set=()=>{rot.style.transform=`translateY(${-ringS*.14}px) translateZ(${-rad}px) rotateX(-9deg) rotateY(${ang}deg)`;cur=front();cards.forEach((c,k)=>c.classList.toggle("on",k===cur))};set();
+         [["←",1],["→",-1]].forEach(([t,d])=>{const b=document.createElement("button");b.type="button";b.className="sarr "+(d>0?"l":"r");b.textContent=t;b.setAttribute("aria-label",d>0?"往左轉":"往右轉");b.onclick=e=>{e.stopPropagation();ang+=d*step;set()};wr.appendChild(b)});
+         let dr=null;stage.onpointerdown=e=>{dr={x:e.clientX,a:ang,m:0,id:e.pointerId}};
+         stage.onpointermove=e=>{if(!dr)return;const dx=e.clientX-dr.x;dr.m=Math.max(dr.m,Math.abs(dx));if(dr.m>6){if(!dr.cap){dr.cap=1;try{stage.setPointerCapture(dr.id)}catch(_){}}ang=dr.a+dx*.35;rot.style.transform=`translateY(${-ringS*.14}px) translateZ(${-rad}px) rotateX(-9deg) rotateY(${ang}deg)`}};
+         stage.onpointerup=()=>{if(dr&&dr.m>6){ang=Math.round(ang/step)*step;set();stage.dataset.dragged=1;setTimeout(()=>delete stage.dataset.dragged,0)}dr=null};
+         stage.addEventListener("click",e=>{if(stage.dataset.dragged){e.preventDefault();e.stopPropagation();return}const c=e.target.closest(".rc");if(!c)return;const k=+c.dataset.k;
+           if(k!==cur){e.preventDefault();e.stopPropagation();let d=((k-cur)%np+np)%np;if(d>np/2)d-=np;ang-=d*step;set()}},true)}}}
    else if(n){const GW=W-24,cols=mob?2:(n<=3?n:Math.min(4,Math.ceil(n/2))),rows=Math.ceil(n/cols),top=8,bot=(useSide&&!many?Math.min(tt,parseFloat(map.style.top)):tt)-14,cw=GW/cols,ch=(bot-top)/rows;
      els.forEach((el,i)=>{const r=Math.floor(i/cols),c=i%cols,shift=(r%2)*(cw*.18);
        const fw=n>3?.86:1.05,fh=n>3?.88:1.04;let w=Math.min(el.offsetWidth,cw*fw);el.style.width=w+"px";
@@ -633,7 +652,7 @@ function collage(g,base){
      if(!best){/* no room left: hide rather than cover a picture */el.style.display="none";return}
      el.style.left=best.l+"px";el.style.top=best.t+"px";taken.push(best)})}
   let drag=null;
-  box.onpointerdown=e=>{const el=e.target.closest(".pc");if(!el||e.target.closest("a,iframe,.strip,.sarr"))return;if(el.classList.contains("win")&&!e.target.closest(".bar"))return;
+  box.onpointerdown=e=>{const el=e.target.closest(".pc");if(!el||e.target.closest("a,iframe,.strip,.sarr,.ring,.flatw"))return;if(el.classList.contains("win")&&!e.target.closest(".bar"))return;
     drag={el,x:e.clientX,y:e.clientY,l:parseFloat(el.style.left),t:parseFloat(el.style.top),m:0};el.style.zIndex=++z;el.setPointerCapture(e.pointerId);e.preventDefault()};
   box.onpointermove=e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.m=Math.max(drag.m,Math.hypot(dx,dy));drag.el.style.left=drag.l+dx+"px";drag.el.style.top=drag.t+dy+"px"};
   box.onpointerup=()=>{const d=drag;drag=null;if(!d||d.m>=6)return;
