@@ -291,7 +291,11 @@ html.proj #devSec{display:none}
 .pc.stk.lk{background:#1a1714;color:var(--ink);border:2px solid var(--ink);font-size:13px;white-space:normal;max-width:230px;cursor:pointer;box-shadow:4px 4px 0 var(--w)}
 .backbtn:hover{background:var(--ink);color:#1a1714}
 .pc .bar{padding:4px 8px;white-space:normal;flex-wrap:nowrap;margin-bottom:0;align-items:flex-start;gap:6px}.pc .bar span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;min-width:0;flex:1;font-family:ui-monospace,Menlo,monospace,"Taipei Sans TC"}.pc .bar i{flex:none;font-style:normal}
-.igv{background:#fff}.igv iframe{display:block;width:100%;aspect-ratio:9/17;border:0;background:#fff}
+.igv{position:relative;overflow:hidden;aspect-ratio:4/5;background:#111}.igv iframe{position:absolute;left:0;top:-54px;width:100%;height:calc(100% + 480px);border:0;background:#111}
+.swrap{position:absolute;z-index:20}.swrap .strip{display:flex;gap:22px;align-items:flex-start;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;scroll-padding-left:4px;scrollbar-width:none;padding:4px 10px 0 4px;box-sizing:border-box}.swrap .strip::-webkit-scrollbar{display:none}
+.pc.inrow{position:relative;flex:none;scroll-snap-align:start;transform:none!important;box-shadow:5px 5px 0 rgba(0,0,0,.45)}
+.sarr{position:absolute;top:50%;transform:translateY(-50%);z-index:999;width:40px;height:56px;border:2px solid var(--ink);background:#eee5d3;color:#1a1714;font:700 26px/1 system-ui,sans-serif;cursor:pointer;box-shadow:4px 4px 0 #d1497c}.sarr.l{left:-6px}.sarr.r{right:-6px}.sarr:hover{background:#e0bd57}
+.swrap.atl .sarr.l,.swrap.atr .sarr.r{display:none}
 </style>
 </head>
 <body>
@@ -569,7 +573,7 @@ function collage(g,base){
   const slots=mob?[[.04,.34],[.46,.02],[.02,.02],[.38,.56],[.04,.72],[.5,.78],[.6,.26],[.05,.53],[.55,.6],[.1,.9],[.6,.92],[.3,.45]]
                  :[[.05,.36],[.70,.06],[.03,.04],[.30,.03],[.52,.42],[.76,.56],[.27,.66],[.02,.72],[.55,.84],[.47,.12],[.84,.40],[.20,.30],[.64,.30]];
   let z=10;
-  box.innerHTML=P.map((p,i)=>{const [sx,sy]=slots[i%slots.length],jx=(R()-.5)*(mob?.06:.05),jy=(R()-.5)*.05,rot=p.k==="title"?-2:(R()-.5)*(p.k.startsWith("stk")?14:7);
+  box.innerHTML=P.map((p,i)=>{const [sx,sy]=slots[i%slots.length],jx=(R()-.5)*(mob?.06:.05),jy=(R()-.5)*.05,rot=p.k==="title"?-2:(R()-.5)*(p.k.startsWith("stk")?7:6);
     const w=p.w?`width:${Math.round(p.w*W)}px;`:"";
     const inner=p.k==="win"?`<div class="bar"><span>${esc(p.title)}</span><i>_ □ ×</i></div>${p.html}`:p.html;
     return `<div class="pc ${p.k}"${p.href?` data-href="${esc(p.href)}"`:""}${p.ext?` data-ext="${esc(p.ext)}"`:""} style="left:${Math.round((sx+jx)*W)}px;top:${Math.round((sy+jy)*H)}px;${w}transform:rotate(${rot.toFixed(1)}deg);z-index:${p.k==="title"?50:z++}">${inner}</div>`}).join("")+`<div class="scrollcue">往下讀 ↓</div>`;
@@ -581,26 +585,25 @@ function collage(g,base){
    const els=[...box.querySelectorAll(".pc.win"+(useSide?"":",.pc.globe"))],n=els.length,many=n>3;
    /* many pictures: a smaller map pinned bottom-right, pictures get the full width above it */
    if(useSide){const mw=Math.min(side,W*(many?.2:.26));map.style.width=mw+"px";map.style.left=(W-mw-16)+"px";map.style.top=Math.max(8,H-map.offsetHeight-56)+"px"}
-   /* ordered collage (desktop): moving videos large on top, album covers / photos small in a row below; positions come from the page's seed, so they never jump */
+   /* desktop: two side-scrolling strips. Videos on top, all the same height; album covers / photos smaller below. Arrows for clicking while presenting */
    const vids=els.filter(e=>e.querySelector(".vid,.igv")),pics=els.filter(e=>!e.querySelector(".vid,.igv"));
    if(n&&useSide){const top=8,bot=tt-14,ml=parseFloat(map.style.left),mt=parseFloat(map.style.top),nv=vids.length,np=pics.length;
-     const availW=ml-20-12;let S=Math.max(120,Math.min(165,W*.12)),per=np,prow=np?1:0;
-     /* no videos: covers get the whole area, as a neat grid sized to fit */
-     if(!nv&&np){S=110;for(let c=1;c<=np;c++){const r=Math.ceil(np/c),sz=Math.min((availW+22)/c-22,(bot-top)/r-62);if(sz>S){S=sz;per=c;prow=r}}S=Math.min(S,190)}
-     pics.forEach(el=>{el.style.width=S+"px"});const ph=np?Math.max(...pics.map(e=>e.offsetHeight)):0;
-     const bandH=np?prow*(ph+14):0,vBot=np?(nv?bot-bandH-4:top-10):Math.min(bot,mt-14);
-     if(nv){/* videos by width weight (vertical shorts count half); one row if they stay big enough, else two */
-       const wt=e=>e.querySelector(".vid.tall,.igv")?.5:1,sumW=vids.reduce((a,e)=>a+wt(e),0),rows=(W-24)/sumW>=230?1:2,rw=[];let acc=0,r=0;
-       const rowOf=vids.map(e=>{if(rows>1&&r===0&&acc+wt(e)/2>sumW/2)r=1;rw[r]=(rw[r]||0)+wt(e);acc+=wt(e);return r});
-       const ch=(vBot-top)/rows,xs=[12,12];
-       vids.forEach((el,i)=>{const r=rowOf[i],tall=wt(el)<1,cw=(W-24)/rw[r]*wt(el);
-         let w=Math.min(tall?240:560,cw*.92);el.style.width=w+"px";
-         for(let k=0;k<14&&el.offsetHeight>ch*.96&&w>(tall?100:170);k++){w=Math.max(tall?100:170,w*Math.min(.93,ch*.96/el.offsetHeight+.02));el.style.width=w+"px"}
-         const h=el.offsetHeight,x=xs[r]+R()*Math.max(0,cw-w-8),y=top+r*ch+R()*Math.max(0,ch-h)*.7;xs[r]+=cw;
-         el.style.left=Math.min(x,W-w-14)+"px";el.style.top=Math.max(4,Math.min(y,vBot-h))+"px"})}
-     if(np){const y0=vBot+10;
-       pics.forEach((el,i)=>{const r=Math.floor(i/per),c=i%per,inRow=Math.min(per,np-r*per),step=inRow>1?Math.min(S+(nv?22:40),(availW-S)/(inRow-1)):0;
-         el.style.left=(12+c*step+R()*6)+"px";el.style.top=(y0+r*(ph+14)+R()*Math.max(0,ph+14-el.offsetHeight)*.5)+"px"})}}
+     const strip=(items,l,t,w,h,cls)=>{const wr=document.createElement("div");wr.className="swrap "+cls;Object.assign(wr.style,{left:l+"px",top:t+"px",width:w+"px",height:h+"px"});
+       const st=document.createElement("div");st.className="strip";items.forEach(el=>{el.style.left=el.style.top="";el.classList.add("inrow");st.appendChild(el)});
+       wr.appendChild(st);[["‹",-1],["›",1]].forEach(([c,d])=>{const b=document.createElement("button");b.className="sarr "+(d<0?"l":"r");b.type="button";b.textContent=d<0?"←":"→";b.setAttribute("aria-label",d<0?"往左":"往右");
+         b.onclick=e=>{e.stopPropagation();st.scrollBy({left:d*st.clientWidth*.8,behavior:"smooth"})};wr.appendChild(b)});
+       box.appendChild(wr);const upd=()=>{wr.classList.toggle("atl",st.scrollLeft<12);wr.classList.toggle("atr",st.scrollLeft+st.clientWidth>st.scrollWidth-12)};st.onscroll=upd;setTimeout(upd,50);upd();return wr};
+     const S=nv?Math.max(118,Math.min(150,W*.11)):Math.max(150,Math.min(200,W*.15));pics.forEach(el=>{el.style.width=S+"px"});
+     const ph=np?Math.max(...pics.map(e=>e.offsetHeight))+18:0,vh=nv?(np?bot-top-ph-12:Math.min(bot,mt-14)-top):0;
+     if(nv){/* same media height for every video; width follows its shape */
+       const asp=e=>e.querySelector(".vid.tall")?9/16:e.querySelector(".igv")?4/5:16/9,chrome=e=>{const m=e.querySelector(".vid,.igv");return e.offsetHeight-m.offsetHeight};
+       vids.forEach(el=>{el.style.width="300px"});const mh=Math.max(120,vh-18-Math.max(...vids.map(chrome)));
+       vids.forEach(el=>{el.style.width=Math.round(mh*asp(el))+"px"});strip(vids,12,top,W-24,vh,"sv")}
+     if(np&&nv){const cw=np*(S+22)+14;strip(pics,12,top+vh+12,Math.min(ml-28,cw),ph,"sp")}
+     if(np&&!nv){/* covers only: a neat grid sized to fit, left of the map */
+       const aw=ml-20-12;let G=110,per=np;for(let c=1;c<=np;c++){const r=Math.ceil(np/c),sz=Math.min((aw+22)/c-22,(bot-top)/r-62);if(sz>G){G=sz;per=c}}G=Math.min(G,200);
+       pics.forEach(el=>{el.style.width=G+"px"});const gh=Math.max(...pics.map(e=>e.offsetHeight))+16;
+       pics.forEach((el,i)=>{const r=Math.floor(i/per),c=i%per;el.style.left=(12+c*(G+26)+R()*6)+"px";el.style.top=(top+r*gh+R()*6)+"px"})}}
    else if(n){const GW=W-24,cols=mob?2:(n<=3?n:Math.min(4,Math.ceil(n/2))),rows=Math.ceil(n/cols),top=8,bot=(useSide&&!many?Math.min(tt,parseFloat(map.style.top)):tt)-14,cw=GW/cols,ch=(bot-top)/rows;
      els.forEach((el,i)=>{const r=Math.floor(i/cols),c=i%cols,shift=(r%2)*(cw*.18);
        const fw=n>3?.86:1.05,fh=n>3?.88:1.04;let w=Math.min(el.offsetWidth,cw*fw);el.style.width=w+"px";
@@ -613,14 +616,24 @@ function collage(g,base){
        for(let k=0;k<300;k++){const x=4+R()*Math.max(1,GW-w),y=top+R()*Math.max(1,bot-h-top),c={l:x,t:y,r:x+w,b:y+h};if(!done.some(o=>ov(c,o))){el.style.left=x+"px";el.style.top=y+"px";a=c;break}}}
        done.push(a)})}
    /* stickers go only in empty space: never on top of a video, image, the map or the title */
-   const rect=el=>({l:parseFloat(el.style.left),t:parseFloat(el.style.top),r:parseFloat(el.style.left)+el.offsetWidth,b:parseFloat(el.style.top)+el.offsetHeight});
-   const taken=[...box.querySelectorAll(".pc.win,.pc.globe,.pc.title")].map(rect),hit=(a,m)=>taken.some(o=>a.l<o.r+m&&a.r>o.l-m&&a.t<o.b+m&&a.b>o.t-m);
-   box.querySelectorAll(".pc.stk").forEach(el=>{const w=el.offsetWidth,h=el.offsetHeight;let best=null;
+   const B=box.getBoundingClientRect(),rect=el=>{const r=el.getBoundingClientRect();return {l:r.left-B.left,t:r.top-B.top,r:r.right-B.left,b:r.bottom-B.top}};
+   const taken=[...box.querySelectorAll(".pc.win:not(.inrow),.pc.globe,.pc.title,.swrap")].map(rect),hit=(a,m)=>taken.some(o=>a.l<o.r+m&&a.r>o.l-m&&a.t<o.b+m&&a.b>o.t-m);
+   /* ordered pages: stickers line up in free bands (beside the cover strip, then right of the title) instead of scattering */
+   if(useSide){const t=box.querySelector(".pc.title"),sp=box.querySelector(".swrap.sp"),sv=box.querySelector(".swrap.sv"),ml=parseFloat(map.style.left),mt=parseFloat(map.style.top),tr=parseFloat(t.style.left)+t.offsetWidth+20;
+     const low=Math.max(sv?rect(sv).b:0,sp?rect(sp).b:0)+16,zones=[];
+     if(sp){const r=rect(sp);zones.push({l:r.r+24,r:W-16,t:r.t+6,b:mt-12})}else if(sv){zones.push({l:16,r:ml-16,t:rect(sv).b+16,b:parseFloat(t.style.top)-10})}
+     zones.push({l:tr,r:ml-16,t:Math.max(low,H*.35),b:H-36});
+     const st=[...box.querySelectorAll(".pc.stk")];let zi=0,x=zones[0].l,y=zones[0].t,rh=0;
+     st.forEach(el=>{const w=el.offsetWidth,h=el.offsetHeight;
+       for(;zi<zones.length;){const z=zones[zi];if(x+w>z.r&&x>z.l){x=z.l;y+=rh+12;rh=0}
+         const c={l:x,t:y,r:x+w,b:y+h};if(c.r<=z.r&&c.b<=z.b&&!hit(c,6)){el.style.left=x+"px";el.style.top=y+"px";el.dataset.placed=1;taken.push(c);x+=w+14;rh=Math.max(rh,h);return}
+         if(c.b>z.b||c.r>z.r&&x===z.l){zi++;if(zi<zones.length){x=zones[zi].l;y=zones[zi].t;rh=0}}else{x+=10}}})}
+   box.querySelectorAll(".pc.stk:not([data-placed])").forEach(el=>{const w=el.offsetWidth,h=el.offsetHeight;let best=null;
      for(let k=0;k<400&&!best;k++){const m=k<250?14:7,x=4+R()*Math.max(1,W-w-12),y=4+R()*Math.max(1,H-h-40),c={l:x,t:y,r:x+w,b:y+h};if(!hit(c,m))best=c}
      if(!best){/* no room left: hide rather than cover a picture */el.style.display="none";return}
      el.style.left=best.l+"px";el.style.top=best.t+"px";taken.push(best)})}
   let drag=null;
-  box.onpointerdown=e=>{const el=e.target.closest(".pc");if(!el||e.target.closest("a,iframe"))return;if(el.classList.contains("win")&&!e.target.closest(".bar"))return;
+  box.onpointerdown=e=>{const el=e.target.closest(".pc");if(!el||e.target.closest("a,iframe,.strip,.sarr"))return;if(el.classList.contains("win")&&!e.target.closest(".bar"))return;
     drag={el,x:e.clientX,y:e.clientY,l:parseFloat(el.style.left),t:parseFloat(el.style.top),m:0};el.style.zIndex=++z;el.setPointerCapture(e.pointerId);e.preventDefault()};
   box.onpointermove=e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.m=Math.max(drag.m,Math.hypot(dx,dy));drag.el.style.left=drag.l+dx+"px";drag.el.style.top=drag.t+dy+"px"};
   box.onpointerup=()=>{const d=drag;drag=null;if(!d||d.m>=6)return;
