@@ -305,6 +305,8 @@ html.proj #devSec{display:none}
 .ringw .rot{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
 .pc.inring{position:absolute;transition:filter .4s;box-shadow:6px 6px 0 rgba(0,0,0,.45)}.pc.inring:not(.on){cursor:pointer}.pc.inring:not(.on) .vid,.pc.inring:not(.on) .igv{pointer-events:none}
 .gridw .rc{position:absolute}
+.stagew .ring{position:absolute;inset:0}.pc.vstage{position:absolute;transition:left .5s cubic-bezier(.2,.7,.2,1),transform .5s cubic-bezier(.2,.7,.2,1),opacity .4s,filter .4s;box-shadow:6px 6px 0 rgba(0,0,0,.45)}
+.pc.vstage:not(.on){filter:brightness(.5) saturate(.7);cursor:pointer}.pc.vstage:not(.on) .vid,.pc.vstage:not(.on) .igv{pointer-events:none}.pc.vstage .cp{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 </style>
 </head>
 <body>
@@ -604,28 +606,24 @@ function collage(g,base){
        box.appendChild(wr);const upd=()=>{wr.classList.toggle("atl",st.scrollLeft<12);wr.classList.toggle("atr",st.scrollLeft+st.clientWidth>st.scrollWidth-12)};st.onscroll=upd;setTimeout(upd,50);upd();return wr};
      /* covers become bare pictures (no frame, no title; the album name shows on hover) */
      const cards=pics.map(el=>{const a=el.querySelector("a"),img=el.querySelector("img"),c=document.createElement("div");c.className="rc pc inrow";c.title=img?img.alt:"";c.appendChild(a||img||el.firstChild);if(img)img.style.aspectRatio="1/1";el.remove();return c});
-     const S=nv?Math.max(110,Math.min(140,W*.1)):Math.max(150,Math.min(200,W*.15)),ph=np?S+16:0,vh=nv?(np?bot-top-ph-14:Math.min(bot,mt-14)-top):0;
+     const S=nv?Math.max(92,Math.min(118,W*.085)):Math.max(150,Math.min(200,W*.15)),ph=np?S+16:0,vh=nv?(np?bot-top-ph-14:Math.min(bot,mt-14)-top):0;
      cards.forEach(c=>{c.style.width=c.style.height=S+"px"});
-     if(nv){const asp=e=>e.querySelector(".vid.tall")?9/16:e.querySelector(".igv")?4/5:16/9,chrome=e=>{const m=e.querySelector(".vid,.igv");return e.offsetHeight-m.offsetHeight};
-       vids.forEach(el=>{el.style.width="300px"});const ring=nv>=3,ch=Math.max(...vids.map(chrome)),mh=Math.max(110,(ring?vh*.8:vh-18)-ch);
+     if(nv){/* videos: no window bar; title as one line under the picture. One big video in the middle, neighbours smaller and dimmer on each side */
+       const asp=e=>e.querySelector(".vid.tall")?9/16:e.querySelector(".igv")?4/5:16/9;
+       vids.forEach(el=>{const b=el.querySelector(".bar"),t=b?b.querySelector("span").textContent:"";if(b)b.remove();let cp=el.querySelector(".cp");const note=cp?cp.textContent.trim():"";
+         if(!cp){cp=document.createElement("div");cp.className="cp";el.appendChild(cp)}cp.innerHTML=`<b>${esc(t)}</b>${note&&note!==t?" "+esc(note):""}`;el.classList.add("vstage");el.style.width="300px"});
+       const capH=Math.max(...vids.map(e=>e.querySelector(".cp").offsetHeight)),mh=Math.max(110,vh*.86-capH);
        vids.forEach(el=>{el.style.width=Math.round(mh*asp(el))+"px"});
-       if(!ring)strip(vids,12,top,W-24,vh,"sv");
-       else{/* ring: items orbit on a tilted ellipse, always facing you; front is biggest and brightest */
-         const wr=document.createElement("div");wr.className="swrap sv ringw";const wW=W-24;Object.assign(wr.style,{left:"12px",top:top+"px",width:wW+"px",height:vh+"px"});box.appendChild(wr);
-         const stage=document.createElement("div");stage.className="ring";wr.appendChild(stage);
-         const wmax=Math.max(...vids.map(e=>e.offsetWidth)),step=360/nv,cx=wW/2,cy=vh/2,Rx=Math.max(120,Math.min((wW-wmax*.55)/2-70,wmax*1.15)),Ry=vh*.15;
-         vids.forEach((el,k)=>{el.classList.add("inring");el.dataset.k=k;stage.appendChild(el)});
-         let ang=0,cur=0,raf=0;const place=a=>{vids.forEach((el,k)=>{const t=(k*step+a)*Math.PI/180,z=Math.cos(t),d=(z+1)/2,sc=.48+.52*d;
-             el.style.left=(cx+Rx*Math.sin(t))+"px";el.style.top=(cy-Ry*(1-z))+"px";el.style.transform=`translate(-50%,-50%) scale(${sc.toFixed(3)})`;el.style.zIndex=Math.round(100+z*50);el.style.filter=k===cur&&d>.98?"none":`brightness(${(.35+.6*d).toFixed(2)}) saturate(.8)`})};
-         const set=(to,anim=true)=>{cancelAnimationFrame(raf);const from=ang;ang=to;cur=((Math.round(-ang/step)%nv)+nv)%nv;vids.forEach((e,k)=>e.classList.toggle("on",k===cur));
-           if(!anim){place(ang);return}const t0=performance.now();const tick=n=>{const q=Math.min(1,(n-t0)/550),e=1-Math.pow(1-q,3);place(from+(to-from)*e);if(q<1)raf=requestAnimationFrame(tick)};raf=requestAnimationFrame(tick)};set(0,false);
-         arrows(wr,d=>set(ang-d*step));
-         let dr=null;stage.onpointerdown=e=>{if(e.target.closest(".inring.on .vid,.inring.on .igv"))return;dr={x:e.clientX,a:ang,m:0,id:e.pointerId}};
-         stage.onpointermove=e=>{if(!dr)return;const dx=e.clientX-dr.x;dr.m=Math.max(dr.m,Math.abs(dx));if(dr.m>6){if(!dr.cap){dr.cap=1;try{stage.setPointerCapture(dr.id)}catch(_){}}cancelAnimationFrame(raf);place(dr.a+dx*.25)}};
-         stage.onpointerup=e=>{if(dr&&dr.m>6){const a=dr.a+(e.clientX-dr.x)*.25;ang=a;set(Math.round(a/step)*step);stage.dataset.dragged=1;setTimeout(()=>delete stage.dataset.dragged,0)}dr=null};
-         /* a side video turns to the front; only the front one plays / opens */
-         stage.addEventListener("click",e=>{if(stage.dataset.dragged){e.preventDefault();e.stopPropagation();return}const c=e.target.closest(".inring");if(!c)return;const k=+c.dataset.k;
-           if(k!==cur){e.preventDefault();e.stopPropagation();let d=((k-cur)%nv+nv)%nv;if(d>nv/2)d-=nv;set(ang-d*step)}},true)}}
+       const wr=document.createElement("div");wr.className="swrap sv stagew";const wW=W-24;Object.assign(wr.style,{left:"12px",top:top+"px",width:wW+"px",height:vh+"px"});box.appendChild(wr);
+       const stage=document.createElement("div");stage.className="ring";wr.appendChild(stage);vids.forEach((el,k)=>{el.dataset.k=k;el.classList.add("inring");stage.appendChild(el)});
+       const cx=wW/2,cy=vh/2,SC=.66,GAP=34;let cur=0;
+       const place=()=>{const fw=vids[cur].offsetWidth;vids.forEach((el,k)=>{let d=k-cur;if(nv>2){if(d>nv/2)d-=nv;if(d<-nv/2)d+=nv}
+           const w=el.offsetWidth,show=Math.abs(d)<=1,sc=d===0?1:Math.min(SC,Math.max(.25,(cx-fw/2-GAP-56)/w)),x=d===0?cx:cx+Math.sign(d)*(fw/2+GAP+w*sc/2);
+           Object.assign(el.style,{left:x+"px",top:cy+"px",transform:`translate(-50%,-50%) scale(${sc})`,opacity:show?1:0,pointerEvents:show?"":"none",zIndex:d===0?60:40-Math.abs(d)});
+           el.classList.toggle("on",d===0)})};place();
+       if(nv>1){arrows(wr,d=>{cur=(cur+d+nv)%nv;place()});
+         let sx=null;stage.onpointerdown=e=>{if(!e.target.closest(".inring.on .vid,.inring.on .igv"))sx=e.clientX};stage.onpointerup=e=>{if(sx!==null&&Math.abs(e.clientX-sx)>50){cur=(cur+(e.clientX<sx?1:-1)+nv)%nv;place();stage.dataset.dragged=1;setTimeout(()=>delete stage.dataset.dragged,0)}sx=null};
+         stage.addEventListener("click",e=>{if(stage.dataset.dragged){e.preventDefault();e.stopPropagation();return}const c=e.target.closest(".inring");if(!c||c.classList.contains("on"))return;e.preventDefault();e.stopPropagation();cur=+c.dataset.k;place()},true)}}
      if(np&&nv){strip(cards,12,top+vh+14,Math.min(ml-28,np*(S+22)+14),ph,"sp")}
      if(np&&!nv){/* covers only: a neat grid of bare pictures, left of the map */
        const aw=ml-20-12;let G=110,per=np;for(let c=1;c<=np;c++){const r=Math.ceil(np/c),sz=Math.min((aw+26)/c-26,(bot-top)/r-26);if(sz>G){G=sz;per=c}}G=Math.min(G,210);
@@ -645,16 +643,18 @@ function collage(g,base){
    /* stickers go only in empty space: never on top of a video, image, the map or the title */
    const B=box.getBoundingClientRect(),rect=el=>{const r=el.getBoundingClientRect();return {l:r.left-B.left,t:r.top-B.top,r:r.right-B.left,b:r.bottom-B.top}};
    const taken=[...box.querySelectorAll(".pc.win:not(.inrow):not(.inring),.pc.globe,.pc.title,.swrap")].map(rect),hit=(a,m)=>taken.some(o=>a.l<o.r+m&&a.r>o.l-m&&a.t<o.b+m&&a.b>o.t-m);
-   /* ordered pages: stickers line up in free bands (beside the cover strip, then right of the title) instead of scattering */
-   if(useSide){const t=box.querySelector(".pc.title"),sp=box.querySelector(".swrap.sp"),sv=box.querySelector(".swrap.sv"),ml=parseFloat(map.style.left),mt=parseFloat(map.style.top),tr=parseFloat(t.style.left)+t.offsetWidth+20;
-     const low=Math.max(sv?rect(sv).b:0,sp?rect(sp).b:0)+16,zones=[];
-     if(sp){const r=rect(sp);zones.push({l:r.r+24,r:W-16,t:r.t+6,b:mt-12})}else if(sv){zones.push({l:16,r:ml-16,t:rect(sv).b+16,b:parseFloat(t.style.top)-10})}
-     zones.push({l:tr,r:ml-16,t:Math.max(low,H*.35),b:H-36});
-     const st=[...box.querySelectorAll(".pc.stk")];let zi=0,x=zones[0].l,y=zones[0].t,rh=0;
-     st.forEach(el=>{const w=el.offsetWidth,h=el.offsetHeight;
-       for(;zi<zones.length;){const z=zones[zi];if(x+w>z.r&&x>z.l){x=z.l;y+=rh+12;rh=0}
-         const c={l:x,t:y,r:x+w,b:y+h};if(c.r<=z.r&&c.b<=z.b&&!hit(c,6)){el.style.left=x+"px";el.style.top=y+"px";el.dataset.placed=1;taken.push(c);x+=w+14;rh=Math.max(rh,h);return}
-         if(c.b>z.b||c.r>z.r&&x===z.l){zi++;if(zi<zones.length){x=zones[zi].l;y=zones[zi].t;rh=0}}else{x+=10}}})}
+   /* ordered pages: stickers sit straight in a tidy block: outside links first, then place + people on a new line.
+      First beside the cover row (left of the map), then under the covers right of the title */
+   if(useSide){const t=box.querySelector(".pc.title"),ml=parseFloat(map.style.left),sp=box.querySelector(".swrap.sp"),sv=box.querySelector(".swrap.sv"),tr=parseFloat(t.style.left)+t.offsetWidth+28;
+     const z={l:tr,r:ml-20,t:sp?rect(sp).t:(sv?rect(sv).b:H*.4)+18,b:H-12};
+     const all=[...box.querySelectorAll(".pc.stk:not(.pl)")],list=[...all.filter(e=>e.classList.contains("lk")),"br",...all.filter(e=>!e.classList.contains("lk"))];
+     box.querySelectorAll(".pc.stk.pl").forEach(e=>e.remove());/* the map already names the place */
+     let x=z.l,y=z.t,rh=0;
+     for(const el of list){if(el==="br"){if(rh){x=z.l;y+=rh+16;rh=0}continue}
+       el.style.transform="scale(.86)";el.style.transformOrigin="0 0";const w=el.offsetWidth*.86,h=el.offsetHeight*.86;let ok=false;
+       while(y+h<=z.b){if(x+w>z.r){x=z.l;y+=(rh||16)+10;rh=0;continue}const c={l:x,t:y,r:x+w,b:y+h};if(hit(c,8)){x+=12;continue}
+         el.style.left=x+"px";el.style.top=y+"px";el.dataset.placed=1;taken.push(c);x+=w+12;rh=Math.max(rh,h);ok=true;break}
+       if(!ok)break}}
    box.querySelectorAll(".pc.stk:not([data-placed])").forEach(el=>{const w=el.offsetWidth,h=el.offsetHeight;let best=null;
      for(let k=0;k<400&&!best;k++){const m=k<250?14:7,x=4+R()*Math.max(1,W-w-12),y=4+R()*Math.max(1,H-h-40),c={l:x,t:y,r:x+w,b:y+h};if(!hit(c,m))best=c}
      if(!best){/* no room left: hide rather than cover a picture */el.style.display="none";return}
