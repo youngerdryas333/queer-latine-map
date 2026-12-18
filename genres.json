@@ -536,6 +536,11 @@
      "name": "Kings del Wepa",
      "tag": "club",
      "note": "2012 年在墨西哥科阿韋拉州 Monclova 成軍，帶頭的是 Abraham Ismael Perales。做的是 wepa：cumbia 混 rap、reggaetón 等新聲音；他說不是他發明的，但是他讓它紅起來。舞者的現場短影片和舞蹈挑戰讓他們在網路上爆紅。"
+    },
+    {
+     "name": "Cholombianos",
+     "tag": "resist",
+     "note": "cumbia 在墨西哥蒙特雷長出來的青少年場景，自稱 cholombianos，聽的是哥倫比亞 cumbia 和放慢的 cumbia rebajada。"
     }
    ],
    "resistance": "舞蹈本身就寫著性別協商：女性用燭火控制距離。到了布宜諾斯艾利斯，「cumbia feminista」把同一種節奏接上性別與性政治：Kumbia Queers、Miss Bolivia、Tita Print（Novick，2022）。",
@@ -681,6 +686,12 @@
      "url": "https://www.youtube.com/shorts/THGrbbsOD6c",
      "title": "Kings del Wepa：Cumbia",
      "note": "Kings del Wepa 官方 Shorts"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=PAeGiOzxj7I",
+     "title": "The Cholombianos",
+     "note": "Dance Policy"
     }
    ],
    "images": [
@@ -982,12 +993,29 @@
    "year": 1990,
    "era": "1990 年代",
    "tags": [
-    "club"
+    "club",
+    "resist"
    ],
-   "roots": "蒙特雷的勞工階級街區熱愛哥倫比亞 cumbia 與 vallenato（「Kolombia」現象）。sonidero Gabriel Dueñez 的音響過熱、轉速變慢，意外讓 cumbia 降到約 76 BPM：銅管更厚、人聲更低。",
+   "roots": "蒙特雷的勞工階級街區熱愛哥倫比亞 cumbia 與 vallenato（「Kolombia」現象）。sonidero Gabriel Dueñez 的音響過熱、轉速變慢，意外讓 cumbia 降到約 76 BPM：銅管更厚、人聲更低。1990 年代末，這裡的青少年自稱 cholombianos（也叫 Kolombia，cholo＋colombiano），把哥倫比亞 cumbia、vallenato 當成自己的認同。",
    "club": "Toy Selectah 稱它是「cumbia 的 dubstep」。這種降速美學和後來的 slowed、screwed 文化、以及 dub、dubstep 混搭彼此呼應。",
-   "voices": [],
-   "resistance": "",
+   "voices": [
+    {
+     "name": "Cholombianos",
+     "tag": "resist",
+     "note": "蒙特雷街區的青少年場景（1990 年代末到 2000 年代），用哥倫比亞 cumbia、誇張的髮型和寬大衣服打造自己的認同；後來因為被警察看髮型盤查而消退。"
+    },
+    {
+     "name": "Celso Piña",
+     "tag": "",
+     "note": "蒙特雷的手風琴手，被叫作「Rebelde del Acordeón」，把哥倫比亞 cumbia 帶進蒙特雷街區；cholombianos 的夏威夷花襯衫就是跟著他流行起來的。"
+    },
+    {
+     "name": "Gabriel Dueñez",
+     "tag": "club",
+     "note": "sonidero，也是哥倫比亞音樂收藏家。據說他的唱盤轉速壞掉、音樂變慢，cumbia rebajada 就這樣誕生了。"
+    }
+   ],
+   "resistance": "Cholombianos 的造型：大量髮膠、壓平的長鬢角、後腦剃出一塊再留一撮，寬大的 Dickies 和夏威夷花襯衫，加上瓜達露佩聖母圖案。男生女生都有。他們長期被貼上幫派標籤，也承受階級歧視和恐同的眼光。2011 年前後販毒集團暴力升溫，警察看髮型就攔人，很多人把頭髮藏進帽子，這個場景隨之消退。電影《Ya no estoy aquí》（2019）拍的就是這段。",
    "sources": [
     {
      "t": "Mexico News Daily：Cumbia rebajada",
@@ -996,6 +1024,56 @@
     {
      "t": "Wikipedia：Cumbia rebajada",
      "u": "https://en.wikipedia.org/wiki/Cumbia_rebajada"
+    },
+    {
+     "t": "Wikipedia：Kolombia (subculture)",
+     "u": "https://en.wikipedia.org/wiki/Kolombia_(subculture)"
+    },
+    {
+     "t": "Dazed：Cholombianos（Stefan Ruiz 攝影，2019）",
+     "u": "https://www.dazeddigital.com/beauty/article/44708/1/cholombianos-slicked-hairstyles-mexico-subculture-stefan-ruiz"
+    },
+    {
+     "t": "Wikipedia：I'm No Longer Here（Ya no estoy aquí）",
+     "u": "https://en.wikipedia.org/wiki/I%27m_No_Longer_Here"
+    },
+    {
+     "t": "BBC News Mundo：La “Colombia chiquita” de México",
+     "u": "https://www.youtube.com/watch?v=LW8WQHf7jBo"
+    }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=PAeGiOzxj7I",
+     "title": "The Cholombianos",
+     "note": "Dance Policy"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ngl5wCDw840",
+     "title": "Ya no estoy aquí｜Tráiler oficial",
+     "note": "Netflix Latinoamérica，2019，Fernando Frías de la Parra"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=k0jjy2sUjQ0",
+     "title": "Celso Piña - Cumbia Sobre El Río",
+     "note": "Warner Music México"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=LW8WQHf7jBo",
+     "title": "La “Colombia chiquita” de México",
+     "note": "BBC News Mundo"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://images-prod.dazeddigital.com/1200/0-62-1248-832/azure/dazed-prod/1260/7/1267969.jpg",
+     "caption": "Cholombianos，攝影 Stefan Ruiz（Dazed）",
+     "link": "https://www.dazeddigital.com/beauty/article/44708/1/cholombianos-slicked-hairstyles-mexico-subculture-stefan-ruiz",
+     "ar": "3/2"
     }
    ]
   },
@@ -3031,6 +3109,91 @@
     {
      "t": "YouTube：KINGS DEL WEPA 官方頻道",
      "u": "https://www.youtube.com/watch?v=O8GfvuYRTmY"
+    }
+   ]
+  },
+  "cholombianos": {
+   "name": "Cholombianos",
+   "kind": "scene",
+   "from": "墨西哥蒙特雷 Colonia Independencia 一帶",
+   "base": "Monterrey",
+   "countryEn": "Mexico",
+   "lat": 25.66,
+   "lon": -100.32,
+   "tagline": "蒙特雷街區的哥倫比亞 cumbia 青少年場景",
+   "points": [
+    "名字來自 cholo＋colombiano，也叫 Kolombia。1990 年代末在蒙特雷的勞工階級街區出現，2000 年代最盛",
+    "把哥倫比亞 cumbia、vallenato 當成自己的認同；sonidero 放的 cumbia rebajada（放慢的 cumbia）是他們的聲音",
+    "造型：大量髮膠、壓平的長鬢角、後腦剃出一塊再留一撮，寬大的 Dickies、夏威夷花襯衫（Celso Piña 帶起）、瓜達露佩聖母圖案",
+    "大多是 12–20 歲的青少年，男生女生都有，最誇張的髮型多是男生",
+    "長期被貼上幫派標籤，也承受階級歧視和恐同的眼光",
+    "2011 年前後販毒集團暴力升溫，警察看髮型就攔人，很多人把頭髮藏進帽子，場景隨之消退",
+    "電影《Ya no estoy aquí》（2019，Fernando Frías de la Parra）拍的就是這段，主角是一個 cholombiano 少年"
+   ],
+   "facts": [
+    [
+     "城市",
+     "Monterrey, Nuevo León"
+    ],
+    [
+     "高峰",
+     "2000 年代"
+    ],
+    [
+     "音樂",
+     "cumbia、vallenato、cumbia rebajada"
+    ]
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=PAeGiOzxj7I",
+     "title": "The Cholombianos",
+     "note": "Dance Policy"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ngl5wCDw840",
+     "title": "Ya no estoy aquí｜Tráiler oficial",
+     "note": "Netflix Latinoamérica，2019"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=LW8WQHf7jBo",
+     "title": "La “Colombia chiquita” de México",
+     "note": "BBC News Mundo"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=k0jjy2sUjQ0",
+     "title": "Celso Piña - Cumbia Sobre El Río",
+     "note": "Warner Music México"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://images-prod.dazeddigital.com/1200/0-62-1248-832/azure/dazed-prod/1260/7/1267969.jpg",
+     "caption": "Cholombianos，攝影 Stefan Ruiz（Dazed）",
+     "link": "https://www.dazeddigital.com/beauty/article/44708/1/cholombianos-slicked-hairstyles-mexico-subculture-stefan-ruiz",
+     "ar": "3/2"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia：Kolombia (subculture)",
+     "u": "https://en.wikipedia.org/wiki/Kolombia_(subculture)"
+    },
+    {
+     "t": "Dazed：Cholombianos（Stefan Ruiz 攝影，2019）",
+     "u": "https://www.dazeddigital.com/beauty/article/44708/1/cholombianos-slicked-hairstyles-mexico-subculture-stefan-ruiz"
+    },
+    {
+     "t": "Wikipedia：I'm No Longer Here（Ya no estoy aquí）",
+     "u": "https://en.wikipedia.org/wiki/I%27m_No_Longer_Here"
+    },
+    {
+     "t": "YouTube：The Cholombianos（Dance Policy）",
+     "u": "https://www.youtube.com/watch?v=PAeGiOzxj7I"
     }
    ]
   }

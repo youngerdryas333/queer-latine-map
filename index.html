@@ -532,7 +532,7 @@ function page(id){
 }
 function artistPage(k){
   const a=ART[k],gs=a.apps.map(x=>x.g),home=a.lat!=null?{lon:a.lon,lat:a.lat}:{lon:gs[0].lon,lat:gs[0].lat};
-  $("prev").style.visibility="hidden";$("next").style.visibility="hidden";$("pmid").textContent="藝人";
+  $("prev").style.visibility="hidden";$("next").style.visibility="hidden";$("pmid").textContent=a.kind==="scene"?"場景":"藝人";
   const tags=[...new Set(a.apps.map(x=>x.tag).filter(Boolean))];
   const S=a.sources||[];
   $("page").innerHTML=`
@@ -553,7 +553,7 @@ function artistPage(k){
   </div></section>
   ${zhSec(a.media)}${linkSec(linkList(a.media))}
   ${S.length?`<section class="band meta-only" style="padding-top:0"><div class="wrap"><h2 class="sec">資料來源</h2><ul class="src">${S.map(s=>`<li><a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("")}</ul></div></section>`:""}`;
-  collage({id:"artist-"+k,name:a.name,sub:"ARTIST",lon:home.lon,lat:home.lat,country:a.base||gs[0].country,year:a.year||"",images:a.images||[],media:a.media||[],
+  collage({id:"artist-"+k,name:a.name,sub:a.kind==="scene"?"SCENE":"ARTIST",lon:home.lon,lat:home.lat,country:a.base||gs[0].country,year:a.year||"",images:a.images||[],media:a.media||[],
     stickers:gs.map(g=>({name:gname(g),href:"#"+g.id})),globe:{selC:a.countryEn||gs[0].countryEn,ids:gs.map(g=>g.id)}},a.name);wireMini();
 }
 /* seeded random so each genre always gets the same spread */
