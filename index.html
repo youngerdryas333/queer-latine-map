@@ -307,7 +307,7 @@ html.proj #devSec{display:none}
 .gridw .rc{position:absolute}
 .stagew .ring{position:absolute;inset:0}.pc.vstage{position:absolute;transition:left .5s cubic-bezier(.2,.7,.2,1),transform .5s cubic-bezier(.2,.7,.2,1),opacity .4s,filter .4s;box-shadow:6px 6px 0 rgba(0,0,0,.45)}
 .pc.vstage:not(.on){filter:brightness(.5) saturate(.7);cursor:pointer}.pc.vstage:not(.on) .vid,.pc.vstage:not(.on) .igv{pointer-events:none}.pc.vstage .cp{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ring3w{overflow:visible}.ring3w .ring3{position:absolute;left:50%;width:0;height:0;transform-style:preserve-3d}.ring3 .pc.vstage{transition:none;left:0;top:0;backface-visibility:hidden}.ring3 .pc.vstage:not(.on){cursor:pointer}</style>
+.ring3w{overflow:visible}.ring3w .ring3{position:absolute;left:50%;width:0;height:0;transform-style:preserve-3d}.ring3 .pc.vstage{transition:none;left:0;top:0;backface-visibility:hidden}.ring3 .pc.vstage:not(.on){cursor:pointer}.ring3 .snd{position:absolute;right:8px;top:8px;z-index:5;font:700 13px/1 var(--tc,system-ui),system-ui;padding:7px 10px;background:#1a1714;color:#eee5d3;border:2px solid #eee5d3;box-shadow:3px 3px 0 #d1497c;cursor:pointer}.ring3 .snd.on{background:#d1497c;color:#fff;border-color:#fff;box-shadow:3px 3px 0 #1a1714}.ring3 .inring:not(.on) .snd{display:none}</style>
 </head>
 <body>
 <div id="vMap">
@@ -572,7 +572,7 @@ function collage(g,base){
     else P.push({k:"win",title:im.title||im.caption||file(n,"jpg"),html:(/^https?:/.test(im.link||"")?`<a href="${esc(im.link)}" target="_blank" rel="noopener" title="開啟來源">`:"")+`<img src="${esc(src)}" alt="${esc(im.caption||g.name)}" loading="lazy" referrerpolicy="no-referrer" style="aspect-ratio:${esc(im.ar||"1/1")};object-fit:cover;width:100%;display:block">`+(/^https?:/.test(im.link||"")?"</a>":"")+(im.link?"":cap(im.title?im.caption:"",im.credit)),w:mob?.62:.24+R()*.08})});
   (g.media||[]).forEach(m=>{n++;const id=m.type==="youtube"&&ytId(m.url||"");const url=/^https?:/.test(m.url||"")?m.url:"#";const tall=/\/shorts\//.test(url)?" tall":"";
     if(id)P.push({k:"win",title:m.title||"YouTube",html:(EMBED
-        ?`<div class="vid live${tall}" data-yt="${esc(id)}" data-url="${esc(url)}" data-t="${esc(m.title||"YouTube")}"${m.subs?` data-subs="${esc(m.subs)}"`:""}><iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}?autoplay=1&mute=1&loop=1&playlist=${esc(id)}&controls=0&playsinline=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture" tabindex="-1" title="${esc(m.title||"YouTube")}"></iframe><span class="hit" title="點開有聲播放"></span></div>`
+        ?`<div class="vid live${tall}" data-yt="${esc(id)}" data-url="${esc(url)}" data-t="${esc(m.title||"YouTube")}"${m.subs?` data-subs="${esc(m.subs)}"`:""}><iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}?autoplay=1&mute=1&loop=1&playlist=${esc(id)}&controls=0&playsinline=1&rel=0&modestbranding=1&enablejsapi=1" allow="autoplay; encrypted-media; picture-in-picture" tabindex="-1" title="${esc(m.title||"YouTube")}"></iframe><span class="hit" title="點開有聲播放"></span></div>`
         :`<div class="vid${tall}" data-yt="${esc(id)}" data-url="${esc(url)}" data-t="${esc(m.title||"YouTube")}"${m.subs?` data-subs="${esc(m.subs)}"`:""}><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt=""></div>`)+cap("",m.note),w:tall?(mob?.42:.15):(mob?.7:.3)});
     else if(isVid(url,m.type))P.push({k:"win",title:m.title||file(n,"mp4"),html:ownVid(url,m.title||g.name)+cap("",m.note),w:mob?.7:.28});
     else if(m.type==="instagram"&&igPath(url)&&EMBED)P.push({k:"win",title:m.title||"Instagram",html:`<div class="igv"><iframe src="https://www.instagram.com/${igPath(url)}/embed" loading="lazy" allowtransparency="true" allow="autoplay; encrypted-media; picture-in-picture" title="${esc(m.title||"Instagram")}"></iframe></div>`+cap("",m.note),w:mob?.42:.15});
@@ -619,6 +619,13 @@ function collage(g,base){
        const wr=document.createElement("div");wr.className="swrap sv ring3w";const wW=W-24;Object.assign(wr.style,{left:"12px",top:top+"px",width:wW+"px",height:vh+"px"});box.appendChild(wr);
        const fh=Math.max(100,vh*.6-capH);vids.forEach(el=>{el.style.width=Math.round(fh*asp(el))+"px"});
        const stage=document.createElement("div");stage.className="ring3";wr.appendChild(stage);vids.forEach((el,k)=>{el.dataset.k=k;el.classList.add("inring");el.style.left=el.style.top="0px";stage.appendChild(el)});
+       /* sound switch on the front video (browsers only allow sound after a click) */
+       let sndOn=-1;const setSnd=(k,on)=>{const el=vids[k];if(!el)return;const f=el.querySelector(".vid iframe"),v=el.querySelector(".vid video"),b=el.querySelector(".snd");
+         if(f&&f.contentWindow)f.contentWindow.postMessage(JSON.stringify({event:"command",func:on?"unMute":"mute",args:[]}),"*");if(f&&f.contentWindow&&on)f.contentWindow.postMessage(JSON.stringify({event:"command",func:"setVolume",args:[80]}),"*");
+         if(v){v.muted=!on;if(on)v.play().catch(()=>{})}if(b){b.classList.toggle("on",on);b.textContent=on?"關聲音":"開聲音";b.setAttribute("aria-pressed",on)}sndOn=on?k:(sndOn===k?-1:sndOn)};
+       vids.forEach((el,k)=>{if(!el.querySelector(".vid iframe,.vid video"))return;const b=document.createElement("button");b.type="button";b.className="snd";b.textContent="開聲音";b.setAttribute("aria-pressed","false");
+         b.onclick=e=>{e.preventDefault();e.stopPropagation();const on=sndOn!==k;if(sndOn>=0&&sndOn!==k)setSnd(sndOn,false);setSnd(k,on)};b.onpointerdown=e=>e.stopPropagation();el.appendChild(b)});
+       box._muteAll=()=>{if(sndOn>=0)setSnd(sndOn,false)};
        const ws=vids.map(e=>e.offsetWidth),hs=vids.map(e=>e.offsetHeight),G3=Math.max(30,wW*.03),C=ws.reduce((s,w)=>s+w+G3,0),
          R=Math.max(C/(2*Math.PI),nv>1?wW*.38:0,nv>1?Math.max(...ws)*.9:0),TILT=nv>2?-11:-4;
        let acc=0;const ang=ws.map(w=>{const c=acc+w/2;acc+=w+G3;return c/C*360});
@@ -630,10 +637,10 @@ function collage(g,base){
          vids.forEach((el,k)=>{const rel=norm(ang[k]+rot),back=Math.abs(rel)>90,c=Math.cos(rel*Math.PI/180);if(Math.abs(rel)<bd){bd=Math.abs(rel);best=k}
            el.style.transform=`translate(-50%,-50%) rotateY(${ang[k]}deg) translateZ(${R}px)${back?" rotateY(180deg)":""}`;
            el.style.filter=`brightness(${(.38+.62*(c+1)/2).toFixed(3)}) saturate(${(.6+.4*(c+1)/2).toFixed(3)})`;el.style.zIndex=Math.round(50+c*40)});
-         cur=best;vids.forEach((el,k)=>el.classList.toggle("on",k===cur&&bd<12))};
+         if(sndOn>=0&&sndOn!==best)setSnd(sndOn,false);cur=best;vids.forEach((el,k)=>el.classList.toggle("on",k===cur&&bd<Math.min(20,180/nv)))};
        const tick=t=>{const dt=Math.min(64,t-last);last=t;
          if(busy){const d=goal-rot;rot+=d*Math.min(1,dt/140);if(Math.abs(d)<.05){rot=goal;busy=0}}
-         else if(!hover&&nv>2&&!wr.dataset.drag){rot-=dt*.004;goal=rot}
+         else if(!hover&&nv>2&&!wr.dataset.drag&&sndOn<0){rot-=dt*.004;goal=rot}
          draw();raf=requestAnimationFrame(tick)};
        const goTo=k=>{goal=rot+norm(-ang[k]-rot);busy=1};
        draw();if(nv>1){raf=requestAnimationFrame(tick);const stop=new MutationObserver(()=>{if(!wr.isConnected){cancelAnimationFrame(raf);stop.disconnect()}});stop.observe(box.parentNode||document.body,{childList:true,subtree:true});
@@ -689,7 +696,7 @@ function collage(g,base){
   box.querySelectorAll("video").forEach(vd=>{vd.muted=true;const p=vd.play();if(p&&p.catch)p.catch(()=>{})});
 }
 /* lightbox: a clicked video opens large, with sound */
-function openLB(v){const lb=$("lb"),box=lb.querySelector(".lbv"),cap=lb.querySelector(".lbcap");stopSubs();
+function openLB(v){const lb=$("lb"),box=lb.querySelector(".lbv"),cap=lb.querySelector(".lbcap");stopSubs();document.querySelectorAll(".snd.on").forEach(b=>b.click());
   const subs=v.dataset.yt&&v.dataset.subs;
   box.innerHTML=v.dataset.yt?`<iframe${subs?' id="lbyt"':""} src="https://www.youtube-nocookie.com/embed/${esc(v.dataset.yt)}?autoplay=1&playsinline=1&rel=0${subs?"&enablejsapi=1&origin="+encodeURIComponent(location.origin):""}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(v.dataset.t||"YouTube")}"></iframe>`
     :`<video src="${esc(v.dataset.src)}" controls autoplay playsinline></video>`;
