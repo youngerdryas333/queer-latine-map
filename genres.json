@@ -531,6 +531,11 @@
      "name": "Susobrino",
      "tag": "club",
      "note": "本名 Bart Van Obbergen Pérez，生於玻利維亞蘇克雷、在比利時長大，2020 年起住布魯塞爾。用老笛子、打擊樂和田野錄音混電子，把 cumbia、dembow 帶進歐洲音樂節（Roskilde、Pukkelpop）；名字是西語的「姪子」，他說這更接近自己的玻利維亞根。"
+    },
+    {
+     "name": "Kings del Wepa",
+     "tag": "club",
+     "note": "2012 年在墨西哥科阿韋拉州 Monclova 成軍，帶頭的是 Abraham Ismael Perales。做的是 wepa：cumbia 混 rap、reggaetón 等新聲音；他說不是他發明的，但是他讓它紅起來。舞者的現場短影片和舞蹈挑戰讓他們在網路上爆紅。"
     }
    ],
    "resistance": "舞蹈本身就寫著性別協商：女性用燭火控制距離。到了布宜諾斯艾利斯，「cumbia feminista」把同一種節奏接上性別與性政治：Kumbia Queers、Miss Bolivia、Tita Print（Novick，2022）。",
@@ -644,7 +649,20 @@
     {
      "type": "instagram",
      "url": "https://www.instagram.com/reel/Dg6w25pBtYl/",
-     "title": "Instagram reel"
+     "title": "Kings del Wepa",
+     "note": "Instagram"
+    },
+    {
+     "type": "instagram",
+     "url": "https://www.instagram.com/reel/DEdsEAJu9TS/",
+     "title": "Kings del Wepa",
+     "note": "Instagram"
+    },
+    {
+     "type": "instagram",
+     "url": "https://www.instagram.com/reel/Dg9LYqYxnCv/",
+     "title": "Kings del Wepa",
+     "note": "Instagram"
     }
    ],
    "images": [
@@ -2882,6 +2900,68 @@
     {
      "t": "Bandcamp：SUSONIDOS // número dos",
      "u": "https://susobrino.bandcamp.com/album/susonidos-n-mero-dos"
+    }
+   ]
+  },
+  "kings-del-wepa": {
+   "name": "Kings del Wepa",
+   "from": "墨西哥科阿韋拉州 Monclova",
+   "base": "Monclova",
+   "countryEn": "Mexico",
+   "lat": 26.9,
+   "lon": -101.42,
+   "tagline": "街區長出來的 cumbia wepa",
+   "points": [
+    "2012 年在 Monclova 成軍，帶頭的是 Abraham Ismael Perales，一開始只是在家裡的錄音室混歌，鄰居很愛",
+    "wepa：cumbia 混 rap、reggaetón 和其他新聲音；他說不是自己發明的，但讓它紅起來",
+    "加入舞者和編舞，現場短影片和舞蹈挑戰讓他們一夜爆紅",
+    "2025 年出了《Cumbia Lorana》EP，也壓成限量 7 吋黑膠"
+   ],
+   "facts": [
+    [
+     "城市",
+     "Monclova, Coahuila"
+    ],
+    [
+     "成軍",
+     "2012"
+    ]
+   ],
+   "media": [
+    {
+     "type": "instagram",
+     "url": "https://www.instagram.com/reel/Dg6w25pBtYl/",
+     "title": "Kings del Wepa",
+     "note": "Instagram"
+    },
+    {
+     "type": "instagram",
+     "url": "https://www.instagram.com/reel/DEdsEAJu9TS/",
+     "title": "Kings del Wepa",
+     "note": "Instagram"
+    },
+    {
+     "type": "instagram",
+     "url": "https://www.instagram.com/reel/Dg9LYqYxnCv/",
+     "title": "Kings del Wepa",
+     "note": "Instagram"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://f4.bcbits.com/img/a2746813206_5.jpg",
+     "caption": "Kings del Wepa《Cumbia Lorana》（2025）",
+     "link": "https://kingsdelwepa.bandcamp.com"
+    }
+   ],
+   "sources": [
+    {
+     "t": "News247Plus：Kings del Wepa, a contagious neighborhood sound",
+     "u": "https://www.news247plus.com/news/entertainment/kings-del-wepa-a-contagious-neighborhood-sound-46711"
+    },
+    {
+     "t": "Bandcamp：Kings del Wepa",
+     "u": "https://kingsdelwepa.bandcamp.com"
     }
    ]
   }
