@@ -647,16 +647,22 @@
      "note": "官方 MV"
     },
     {
-     "type": "instagram",
-     "url": "https://www.instagram.com/reel/Dg6w25pBtYl/",
-     "title": "Kings del Wepa",
-     "note": "Instagram"
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=O8GfvuYRTmY",
+     "title": "OscaRemix ft. Kings del Wepa - La Víctima Wepa",
+     "note": "Kings del Wepa 官方頻道"
     },
     {
-     "type": "instagram",
-     "url": "https://www.instagram.com/reel/Dg9LYqYxnCv/",
-     "title": "Kings del Wepa",
-     "note": "Instagram"
+     "type": "youtube",
+     "url": "https://www.youtube.com/shorts/EDsvB75bkOU",
+     "title": "Cumbia Wepa en acción",
+     "note": "Kings del Wepa 官方 Shorts"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/shorts/Dw2tWZ76RPQ",
+     "title": "Las chicas Kings",
+     "note": "Kings del Wepa 官方 Shorts"
     }
    ],
    "images": [
@@ -2923,6 +2929,42 @@
    ],
    "media": [
     {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=O8GfvuYRTmY",
+     "title": "OscaRemix ft. Kings del Wepa - La Víctima Wepa",
+     "note": "Kings del Wepa 官方頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/shorts/EDsvB75bkOU",
+     "title": "Cumbia Wepa en acción",
+     "note": "Kings del Wepa 官方 Shorts"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/shorts/Dw2tWZ76RPQ",
+     "title": "Las chicas Kings",
+     "note": "Kings del Wepa 官方 Shorts"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/shorts/AOBsHEmsV3Y",
+     "title": "Kings del Wepa：Dyablos Shop",
+     "note": "Kings del Wepa 官方 Shorts"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/shorts/B3qtoK2r_0I",
+     "title": "Kings del Wepa",
+     "note": "Kings del Wepa 官方 Shorts"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/shorts/THGrbbsOD6c",
+     "title": "Kings del Wepa：Cumbia",
+     "note": "Kings del Wepa 官方 Shorts"
+    },
+    {
      "type": "instagram",
      "url": "https://www.instagram.com/reel/Dg6w25pBtYl/",
      "title": "Kings del Wepa",
@@ -2950,6 +2992,10 @@
     {
      "t": "Bandcamp：Kings del Wepa",
      "u": "https://kingsdelwepa.bandcamp.com"
+    },
+    {
+     "t": "YouTube：KINGS DEL WEPA 官方頻道",
+     "u": "https://www.youtube.com/watch?v=O8GfvuYRTmY"
     }
    ]
   }
