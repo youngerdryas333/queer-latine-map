@@ -1656,7 +1656,7 @@
     "club"
    ],
    "roots": "Reggaeton 的 dembow 加上 hyperpop、witch house、工業與 trap，以及網路美學與臥室製作。Tomasa del Real 說，她不是波多黎各人，直接說自己做 reggaeton 怕被看成文化挪用，所以叫它 neoperreo：新的 perreo。名稱由她與阿根廷的 Ms Nina 以 hashtag 推廣。",
-   "club": "場景靠網路連起來，不靠地方：iPhone 影片、數位藝術、製作人、刺青師在線上互相找到彼此。墨西哥城的酷兒派對 Mami Slut（2014 年起）與 Perreo Millennial 是重要據點。Arca、Rosalía《Motomami》都和這個場景對話；製作人 Dinamarca、El Licenciado、Paul Marmota、Safety Trance 串起中南美洲與西班牙的地下 club。",
+   "club": "場景靠網路連起來，不靠地方：iPhone 影片、數位藝術、製作人、刺青師在線上互相找到彼此。墨西哥城的酷兒派對 Mami Slut（約 2015 年起）與 Perreo Millennial 是重要據點。Arca、Rosalía《Motomami》都和這個場景對話；製作人 Dinamarca、El Licenciado、Paul Marmota、Safety Trance 串起中南美洲與西班牙的地下 club。",
    "voices": [
     {
      "name": "Tomasa del Real",
@@ -1667,6 +1667,11 @@
      "name": "DJ Lizz",
      "tag": "women",
      "note": "智利 DJ，與 Tomasa del Real 在派對上認識，一起把 neoperreo 從地下帶到國際。她說在保守的智利，女人唱 reggaeton、打碟，本身就是在做「男人做的事」。"
+    },
+    {
+     "name": "Mami Slut",
+     "tag": "queer",
+     "note": "墨西哥城的酷兒 perreo 派對，約 2015 年由 La Mendoza（travesti 身分的 vogue 表演者）和 DJ Travieza（Jovan Israel，常扮裝打碟）創辦，固定在 Bahía Bar。放 reggaeton、dembow、cumbia，不是同志派對常見的 house；口號是「desculonialización」，用拉丁節奏解放屁股。駐場 DJ Mataputos、Rosa Pistola，常排全女性陣容，女孩優先。"
     },
     {
      "name": "Ms Nina、Bad Gyal、La Goony Chonga、Isabella Lovestory",
@@ -1704,6 +1709,14 @@
     {
      "t": "LatiNation：Neoperreo explained with Tomasa del Real（YouTube）",
      "u": "https://www.youtube.com/watch?v=hcTZ6-_Loi4"
+    },
+    {
+     "t": "Remezcla：At Mexico City's Mami Slut Parties, Gender-Fluid Perreo Reigns（2017）",
+     "u": "https://remezcla.com/features/music/mami-slut-profile"
+    },
+    {
+     "t": "VICE：Mami Slut Will Decolonize Your Culo（2017）",
+     "u": "https://www.vice.com/en/article/mami-slut-will-decolunize-your-culo/"
     }
    ],
    "media": [
@@ -1721,6 +1734,14 @@
       "DJ Lizz：在傳統的智利，女人唱 reggaeton、打碟，就是在做「男人的事」；她們在派對上相遇，一起把 neoperreo 從地下帶到國際。",
       "訪談中提到 Ivy Queen 是第一名的影響：沒有她，就不會有這麼有力量、這麼女性的唱法。"
      ]
+    }
+   ],
+   "images": [
+    {
+     "src": "https://remezcla.com/wp-content/uploads/sites/3/2017/03/mami-slut-1.jpg",
+     "caption": "Mami Slut（Remezcla，2017）",
+     "link": "https://remezcla.com/features/music/mami-slut-profile",
+     "ar": "3/2"
     }
    ]
   },
@@ -3427,6 +3448,70 @@
     {
      "t": "PBS SoCal：Cumbiatón, a Safe Space for L.A.'s Queer and Latinx Communities",
      "u": "https://pbssocal.org/shows/southland-sessions/this-vibrant-dance-party-is-a-safe-space-for-l-a-s-latinx-and-queer-communities"
+    }
+   ]
+  },
+  "mami-slut": {
+   "name": "Mami Slut",
+   "kind": "scene",
+   "from": "墨西哥城",
+   "base": "Mexico City",
+   "countryEn": "Mexico",
+   "lat": 19.43,
+   "lon": -99.13,
+   "tagline": "墨西哥城的酷兒 perreo 派對",
+   "points": [
+    "約 2015 年由 La Mendoza 和 DJ Travieza（Jovan Israel）創辦，第一場在 Diamond Disco Club，之後固定在 Bahía Bar",
+    "La Mendoza 是 vogue 表演者，自稱 travesti，拒絕西方的性別框架；Travieza 常扮裝打碟，也畫派對海報上的性別酷兒插畫",
+    "放 reggaeton、dembow、cumbia，不是同志派對常見的 house 和 Madonna",
+    "口號「desculonialización」：用拉丁節奏解放屁股，帶著反殖民的意味",
+    "有 perreo 比賽，常排全女性陣容；駐場 DJ Mataputos、Rosa Pistola，女孩優先",
+    "La Mendoza：「我們知道自己存在，而且我們正在墨西哥城製造噪音。」"
+   ],
+   "facts": [
+    [
+     "城市",
+     "Mexico City"
+    ],
+    [
+     "開始",
+     "約 2015"
+    ],
+    [
+     "場地",
+     "Bahía Bar"
+    ]
+   ],
+   "images": [
+    {
+     "src": "https://remezcla.com/wp-content/uploads/sites/3/2017/03/mami-slut-1.jpg",
+     "caption": "Mami Slut（Remezcla，2017）",
+     "link": "https://remezcla.com/features/music/mami-slut-profile",
+     "ar": "3/2"
+    }
+   ],
+   "media": [
+    {
+     "type": "link",
+     "url": "https://remezcla.com/features/music/mami-slut-profile",
+     "title": "Remezcla：Mami Slut 專訪",
+     "note": "2017"
+    },
+    {
+     "type": "link",
+     "url": "https://www.vice.com/en/article/mami-slut-will-decolunize-your-culo/",
+     "title": "VICE：Mami Slut Will Decolonize Your Culo",
+     "note": "2017"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Remezcla（Caitlin Donohue，2017-03-24）",
+     "u": "https://remezcla.com/features/music/mami-slut-profile"
+    },
+    {
+     "t": "VICE（Caitlin Donohue，2017-05-04）",
+     "u": "https://www.vice.com/en/article/mami-slut-will-decolunize-your-culo/"
     }
    ]
   }
