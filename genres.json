@@ -1742,6 +1742,51 @@
      "name": "Arca",
      "tag": "queer",
      "note": "委內瑞拉卡拉卡斯出身，2019 年公開跨性別女性身分；〈Tiro〉〈Luna Llena〉和與 Safety Trance 合作的〈El Alma Que Te Trajo〉把 reggaeton 帶進實驗與酷兒的語境。"
+    },
+    {
+     "name": "La Favi",
+     "tag": "women",
+     "note": "西班牙歌手，和 neoperreo 關鍵製作人 Dinamarca 合作過，常和 Ms Nina 同台。"
+    },
+    {
+     "name": "La Zowi",
+     "tag": "women",
+     "note": "西班牙，Wikipedia neoperreo 條目列名的女性聲音之一。"
+    },
+    {
+     "name": "Bea Pelea",
+     "tag": "women",
+     "note": "西班牙，neoperreo 條目列名；也和 Jedet、Ms Nina、Lizz 合作〈DEVOTOTO〉。"
+    },
+    {
+     "name": "Meth Math",
+     "tag": "club",
+     "note": "墨西哥三人組（2016 年成軍），把 reggaeton 扭曲成 IDM、deconstructed club 與 dembow 交錯的黑暗聲音（Dazed）。"
+    },
+    {
+     "name": "Jedet",
+     "tag": "queer",
+     "note": "西班牙跨性別女性歌手、演員，主演影集《Veneno》；2017 年和 Ms Nina 合作〈Reinas〉起步，在 BESE 紀錄片裡說：「它會變得更大，這才剛開始。」"
+    },
+    {
+     "name": "Sailorfag",
+     "tag": "queer",
+     "note": "墨西哥，Remezcla 列入「讓 reggaeton 與 dembow 更包容的酷兒與跨性別藝人」，作品談 jotería。"
+    },
+    {
+     "name": "Ana Macho",
+     "tag": "queer",
+     "note": "波多黎各非二元變裝表演者，疫情封城時開始做 reggaeton（〈Blin Blin〉）。他們說：「這是和不敬緊緊綁在一起的音樂類型。」"
+    },
+    {
+     "name": "Villano Antillano",
+     "tag": "queer",
+     "note": "2022 年 6 月與 Bizarrap 合作 Music Session Vol. 51，成為第一位進入 Spotify 全球 Top 50 的跨性別女性。"
+    },
+    {
+     "name": "DJ Travieza",
+     "tag": "queer",
+     "note": "墨西哥城非二元 DJ（Jovan Israel），Mami Slut 共同創辦人，常扮裝打碟。"
     }
    ],
    "resistance": "「Neoperreo 證明了文化形式可以從內部被改造。」（Neoperreo demonstrates how cultural forms can be transformed from within.）它把原本男性主導的 reggaeton 改造成女性與酷兒的安全空間；墨西哥城的地下 reggaeton 派對被形容為 LGBTIQA+ 社群的家。",
@@ -1777,6 +1822,18 @@
     {
      "t": "VICE：Mami Slut Will Decolonize Your Culo（2017）",
      "u": "https://www.vice.com/en/article/mami-slut-will-decolunize-your-culo/"
+    },
+    {
+     "t": "Remezcla：11 位酷兒與跨性別 reggaeton／dembow 藝人（2019）",
+     "u": "https://remezcla.com/lists/music/queer-trans-reggaeton-dembow-artists/"
+    },
+    {
+     "t": "Dazed：Meth Math",
+     "u": "https://www.dazeddigital.com/music/article/56560/1/meth-maths-apocalyptic-reggaeton-is-the-stuff-of-club-nightmares"
+    },
+    {
+     "t": "Wikipedia：Jedet",
+     "u": "https://en.wikipedia.org/wiki/Jedet"
     }
    ],
    "media": [
@@ -1855,6 +1912,66 @@
      "url": "https://www.youtube.com/watch?v=NS4RDw65qqk",
      "title": "Arca - KLK ft. ROSALÍA",
      "note": "音訊"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=G6RKl3MZFuc",
+     "title": "JEDET, Ms Nina, BEA PELEA, Kenya Racaile, Lizz - DEVOTOTO",
+     "note": "官方 MV，一支串起整個場景"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=o9C31xPWJuE",
+     "title": "La Favi ft. Ms Nina - No Eres Bueno",
+     "note": "官方"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=NKHJrYMVWUM",
+     "title": "La Zowi - GORDO",
+     "note": "官方 MV"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=73eZzNtDtmY",
+     "title": "BEA PELEA - Si No Te Vuelvo a Ver",
+     "note": "官方 MV"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ztNaPqKnhMY",
+     "title": "Meth Math - Perreando y Llorando",
+     "note": "官方 MV"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=etrQQ6BvMo4",
+     "title": "Sailorfag - Bellakosa",
+     "note": "官方 MV"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=v_djmrSEcn4",
+     "title": "Ana Macho | Boiler Room Miami: El Perreo",
+     "note": "Boiler Room"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=4ffPMAAl3l0",
+     "title": "Ana Macho - BAIROPOLIS: a perreo film",
+     "note": "Ana Macho 的 perreo 短片"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=10-zLAMI1EE",
+     "title": "Villano Antillano x Ana Macho - Muñeca",
+     "note": "官方 MV"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=wvz97-lNPH8",
+     "title": "VILLANO ANTILLANO || BZRP Music Sessions #51",
+     "note": "Bizarrap 官方"
     }
    ]
   },
