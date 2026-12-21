@@ -1624,7 +1624,9 @@
    "era": "2010 年代",
    "tags": [
     "women",
-    "club"
+    "club",
+    "queer",
+    "resist"
    ],
    "roots": "麥德林 DJ（Víctor Cárdenas、DJ Pereira 等）把加勒比 cumbia 的小號、tambora 鼓、手風琴放進電子舞曲，承接墨西哥 tribal house。aleteo（拍翅）和 zapateo（踏腳）是派對上常說的舞蹈特徵。 和古巴傳統 guaracha 只是同名，音樂上幾乎無關。老一輩的「guaracha 之王」Aníbal Velásquez 說：「那不是 guaracha，那是電子節奏。」",
    "club": "2020 年代在中南美洲與西班牙的大型派對無所不在，Farruko〈Pepas〉讓 tribal／guaracha 的能量進入全球流行。",
@@ -1643,6 +1645,26 @@
      "name": "Rosa Pistola",
      "tag": "women",
      "note": "在墨西哥城把 guaracha、tribal 和 underground reggaetón、cumbia 混在一起的哥倫比亞 DJ，把 guaracha 的能量帶進歐洲俱樂部。"
+    },
+    {
+     "name": "Piolinda Marcela",
+     "tag": "queer",
+     "note": "哥倫比亞 DJ、表演者，把 cumbia、electro-cumbia、reggaeton、guaracha 和「maricoteca」（酷兒的音樂文化）混在一起；2024 年巡演墨西哥與歐洲，包括巴塞隆納 Razzmatazz、柏林 Whole Festival。"
+    },
+    {
+     "name": "Grilleo",
+     "tag": "queer",
+     "note": "麥德林的酷兒集體，2022 年 12 月起由 Alexa TMG 和 Anastasia Sánchez 創辦，跨性別者主導、以 femme 創作者為中心，放 guaracha、raptor house、bala。"
+    },
+    {
+     "name": "Putivuelta",
+     "tag": "queer",
+     "note": "波哥大酷兒派對集體（2018 年起），在昂貴、看錢的 guaracha 夜店之外另開場子，和 House of Tupamaras 合作。"
+    },
+    {
+     "name": "Fumaratto",
+     "tag": "club",
+     "note": "被稱為「guaracha 之王」，2024 年的 Boiler Room 波哥大場讓 guaracha 進入國際電子場景。"
     }
    ],
    "sources": [
@@ -1657,9 +1679,81 @@
     {
      "t": "Earth Agency：Rosa Pistola 簡介",
      "u": "https://earth-agency.com/artist/rosa-pistola"
+    },
+    {
+     "t": "Infobae 2021：Marcela Reyes 反駁「montañero y guiso」",
+     "u": "https://www.infobae.com/america/colombia/2021/08/03/video-el-enojo-de-marcela-reyes-porque-wikipedia-afirma-que-la-guaracha-esta-dirigido-a-audiencia-montanera-y-guisa/"
+    },
+    {
+     "t": "VICE 2016：Esto es la guaracha",
+     "u": "https://www.vice.com/es/article/esto-es-la-guaracha-conozca-el-gnero-que-se-tom-los-after-en-colombia/"
+    },
+    {
+     "t": "Hyper-local 2026：The Night Guaracha Found Its Crudeza",
+     "u": "https://hyper---local.com/magazine/the-night-guaracha-found-its-crudeza/"
+    },
+    {
+     "t": "Dazed 2025：Grilleo × Club Stamina",
+     "u": "https://www.dazeddigital.com/fashion/article/66632/1/grilleo-club-stamina-mina-galan-medellin-colombia-club-night-latin-street-style"
+    },
+    {
+     "t": "Infobae 2024：Fumaratto en Boiler Room",
+     "u": "https://www.infobae.com/colombia/2024/10/03/fumaratto-el-rey-de-la-guaracha-paso-por-boiler-room-e-hizo-historia-en-la-musica-electronica-colombiana/"
+    },
+    {
+     "t": "RA：Piolinda Marcela",
+     "u": "https://es.ra.co/dj/piolindamarcela/biography"
     }
    ],
    "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=MdZQ_DUlFOI",
+     "title": "Fumaratto | Boiler Room Bogotá",
+     "note": "Boiler Room"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=y8trd3gjJt0",
+     "title": "Farruko - Pepas",
+     "note": "官方 MV"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=yrUAWqmjgVM",
+     "title": "Marcela Reyes - Made In Medallo",
+     "note": "官方 set"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=XvSkn4ph_1E",
+     "title": "Susan Díaz × Massianello × DJ Goozo - Enséñame a Soñar",
+     "note": "官方 MV"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Vno4mJlKyu0",
+     "title": "DJ Pereira - Guaracha, Aleteo, Zapateo",
+     "note": "DJ Pereira 頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=iENAm60rSbA",
+     "title": "Rosa Pistola | Boiler Room x Primavera Sound Barcelona",
+     "note": "Boiler Room"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=b5as7tg1_pU",
+     "title": "PIOLINDA MARCELA | Four Loko Stage Bogotá",
+     "note": "現場 set"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3jn_vEesIAQ",
+     "title": "PIOLINDA MARCELA @ NOIXE",
+     "note": "DJ set"
+    },
     {
      "type": "youtube",
      "url": "https://www.youtube.com/shorts/CvbPTl9vMuw",
@@ -1672,7 +1766,8 @@
      "title": "Rosa Pistola's biggest sacrifice",
      "note": "Resident Advisor"
     }
-   ]
+   ],
+   "resistance": "Guaracha 一直背著階級污名：2021 年網路把它寫成「montañero y guiso」（土包子、俗氣）聽眾的音樂，Marcela Reyes 公開反駁：「如果這樣，那我就是 montañera。」場景也長期和 after party、毒品綁在一起，女性被貼上「bandidas」的標籤。波哥大的 guaracha 夜店貴、看錢，FLINTA* 常在門口被擋；酷兒集體 Putivuelta（2018 年起）和 House of Tupamaras 另開自己的場子，麥德林的跨性別者主導集體 Grilleo（2022 年起）也把 guaracha、raptor、bala 放進酷兒空間。"
   },
   {
    "id": "andean-electronic",
