@@ -307,7 +307,15 @@ html.proj #devSec{display:none}
 .gridw .rc{position:absolute}
 .stagew .ring{position:absolute;inset:0}.pc.vstage{position:absolute;transition:left .5s cubic-bezier(.2,.7,.2,1),transform .5s cubic-bezier(.2,.7,.2,1),opacity .4s,filter .4s;box-shadow:6px 6px 0 rgba(0,0,0,.45)}
 .pc.vstage:not(.on){filter:brightness(.5) saturate(.7);cursor:pointer}.pc.vstage:not(.on) .vid,.pc.vstage:not(.on) .igv{pointer-events:none}.pc.vstage .cp{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ring3w{overflow:visible}.ring3w .ring3{position:absolute;left:50%;width:0;height:0;transform-style:preserve-3d}.ring3 .pc.vstage{transition:none;left:0;top:0}.ring3 .pc.vstage:not(.on){cursor:pointer}.ring3 .snd{position:absolute;right:8px;top:8px;z-index:5;font:700 13px/1 var(--tc,system-ui),system-ui;padding:7px 10px;background:#1a1714;color:#eee5d3;border:2px solid #eee5d3;box-shadow:3px 3px 0 #d1497c;cursor:pointer}.ring3 .snd.on{background:#d1497c;color:#fff;border-color:#fff;box-shadow:3px 3px 0 #1a1714}.ring3 .inring:not(.on) .snd{display:none}.ring3 .snd{display:flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0}.ring3 .rcov img{width:100%;height:100%;object-fit:cover;display:block}.ring3 .rcov{box-shadow:4px 4px 0 rgba(0,0,0,.45)}.pc.stk.nx{background:#d1497c;color:#fff;border:2px solid #fff;font-size:15px;box-shadow:4px 4px 0 #1a1714;cursor:pointer}</style>
+.ring3w{overflow:visible}.ring3w .ring3{position:absolute;left:50%;width:0;height:0;transform-style:preserve-3d}.ring3 .pc.vstage{transition:none;left:0;top:0}.ring3 .pc.vstage:not(.on){cursor:pointer}.ring3 .snd{position:absolute;right:8px;top:8px;z-index:5;font:700 13px/1 var(--tc,system-ui),system-ui;padding:7px 10px;background:#1a1714;color:#eee5d3;border:2px solid #eee5d3;box-shadow:3px 3px 0 #d1497c;cursor:pointer}.ring3 .snd.on{background:#d1497c;color:#fff;border-color:#fff;box-shadow:3px 3px 0 #1a1714}.ring3 .inring:not(.on) .snd{display:none}.ring3 .snd{display:flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0}.ring3 .rcov img{width:100%;height:100%;object-fit:cover;display:block}.ring3 .rcov{box-shadow:4px 4px 0 rgba(0,0,0,.45)}.pc.stk.nx{background:#d1497c;color:#fff;border:2px solid #fff;font-size:15px;box-shadow:4px 4px 0 #1a1714;cursor:pointer}
+/* 推薦專輯 */
+.albums{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px}
+.alb{display:flex;flex-direction:column;gap:4px;color:var(--cream,#eee5d3);text-decoration:none}
+.alb img{width:100%;aspect-ratio:1/1;object-fit:cover;border:2px solid #eee5d3;box-shadow:5px 5px 0 #d1497c;transition:transform .15s}
+.alb:hover img{transform:translate(-2px,-2px)}
+.alb b{font-size:15px;line-height:1.25;margin-top:6px}
+.alb small{font-size:13px;opacity:.75}
+</style>
 </head>
 <body>
 <div id="vMap">
@@ -492,6 +500,7 @@ function miniMap(o){return `<a class="omap" href="#map" data-lon="${o.lon}" data
 function wireMini(){document.querySelectorAll(".omap").forEach(a=>a.onclick=e=>{e.preventDefault();goMap(+a.dataset.lon,+a.dataset.lat)})}
 function linkList(list){return (list||[]).filter(m=>!(m.type==="youtube"&&ytId(m.url||""))&&!/\.(mp4|webm|mov|m4v)(\?|$)/i.test(m.url||"")&&m.type!=="video").map(m=>`<a href="${esc(/^https?:/.test(m.url||"")?m.url:"#")}" target="_blank" rel="noopener">${esc(m.title||PLAT[m.type]||"連結")} ↗<small>${esc([PLAT[m.type]&&m.type!=="link"?PLAT[m.type]:"",m.note].filter(Boolean).join("・"))}</small></a>`).join("")}
 const zhSec=list=>{const v=(list||[]).filter(m=>(m.zh||[]).length);return v.length?`<section class="band" style="padding-top:0"><div class="wrap">${v.map(m=>`<div class="glass"><h3>影片中文重點：${esc(m.title||"")}</h3><ul class="points">${m.zh.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>`).join("")}</div></section>`:""};
+const albumSec=A=>A&&A.length?`<section class="band" style="padding-top:0"><div class="wrap"><h2 class="sec">推薦專輯</h2><div class="albums">${A.map(x=>`<a class="alb" href="${esc(/^https?:/.test(x.link)?x.link:"#")}" target="_blank" rel="noopener"><img src="${esc(x.src)}" alt="" loading="lazy"><b>${esc(x.title)}</b><small>${esc(x.artist)}${x.year?"・"+esc(String(x.year)):""}</small></a>`).join("")}</div></div></section>`:"";
 const linkSec=l=>l?`<section class="band" style="padding-top:0"><div class="wrap"><h2 class="sec">聆聽與閱讀</h2><div class="links">${l}</div></div></section>`:"";
 function relLinks(id){
   const into=F.filter(f=>f.to===id).map(f=>{const O=byId[f.from];return `<a href="#${O.year?esc(f.from):"map"}">← 源自 ${esc(gname(O))}<small>${esc(f.label)}</small></a>`});
@@ -524,6 +533,7 @@ function page(id){
     </div>
     <div class="glass" style="align-self:start"><h3>酷兒與女性的聲音</h3>${g.voices&&g.voices.length?`<ul class="voice">${g.voices.map(v=>`<li><span class="dot d-${esc(v.tag)}"></span><div><b><a href="#artist-${esc(slug(v.name))}">${esc(v.name)}</a></b>${esc(v.note)}</div></li>`).join("")}</ul>`:`<p class="note">還沒有收錄，歡迎補上你知道的人。</p>`}</div>
   </div></section>
+  ${albumSec(g.albums)}
   ${zhSec(g.media)}${linkSec(linkList(g.media))}
   <section class="band meta-only" style="padding-top:0"><div class="wrap two">
     <div><h2 class="sec">資料來源</h2><ul class="src">${(g.sources||[]).map(s=>`<li><a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("")}</ul></div>
