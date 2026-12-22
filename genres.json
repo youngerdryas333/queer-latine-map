@@ -412,7 +412,8 @@
     {
      "name": "La Marshall／Tango Queer",
      "tag": "queer",
-     "note": "Augusto Balizano 2002 年在布宜諾斯艾利斯開了第一個酷兒 milonga「La Marshall」；Mariana Docampo 2005 年在 San Telmo 創辦每週的 Tango Queer。角色不再綁定性別：誰都可以帶、誰都可以跟。"
+     "note": "Augusto Balizano 2002 年在布宜諾斯艾利斯開了第一個酷兒 milonga「La Marshall」；Mariana Docampo 2005 年在 San Telmo 創辦每週的 Tango Queer。角色不再綁定性別：誰都可以帶、誰都可以跟。",
+     "scene": true
     }
    ],
    "resistance": "酷兒探戈拆解了「男帶女跟」的舞蹈父權結構，把探戈可能本來就有的同性共舞歷史拿回來。",
@@ -2532,6 +2533,18 @@
      "name": "CRRDR",
      "tag": "club",
      "note": "和 Aleroj、2AT 一起做 uwuaracha：guaracha 加上 hardcore、gabber 這類超快節奏。"
+    },
+    {
+     "name": "2CPerrea",
+     "tag": "queer",
+     "scene": true,
+     "note": "倫敦的酷兒拉丁派對，地下 perreo 之夜。"
+    },
+    {
+     "name": "Puticlub",
+     "tag": "queer",
+     "scene": true,
+     "note": "柏林的酷兒拉丁派對，DJ Isa GT 2019 年創辦。"
     }
    ],
    "resistance": "酷兒與跨性別友善的派對是這個場景的起點；也有人用它對抗「全球北方」的文化提取：CRRDR 說「以前 reggaeton 不酷，現在全球北方開始認可它」。標籤本身也有爭議：DJ Mag 說，只叫它「拉丁美洲音樂」，就像把東西歸成「非洲音樂」一樣誤導；Dazed 說「Latin club」把里約、卡拉卡斯、聖地牙哥的差異壓成一個標籤，還讓大型音樂節只要排滿「拉丁名額」就算交差（tokenism）。",
@@ -2555,6 +2568,14 @@
     {
      "t": "Dazed：Five artists speak on the future of Latin club",
      "u": "https://www.dazeddigital.com/music/article/69049/1/five-artists-speak-on-the-future-of-latin-club-electronic-music"
+    },
+    {
+     "t": "Dazed：When London’s queer Latinx community met Valencia’s horniest hyperpop party（2026）",
+     "u": "https://www.dazeddigital.com/fashion/article/71203/1/when-london-s-queer-latinx-community-met-valencia-s-horniest-hyperpop-party"
+    },
+    {
+     "t": "The Berliner：Berlin’s Latin sound wave（2024）",
+     "u": "https://www.the-berliner.com/music-clubs/berlin-reggaton-cumbia-guaracha-latin-sound-wave-parties-clubs-dancing/"
     }
    ],
    "media": [
@@ -2663,7 +2684,8 @@
     {
      "name": "La Red de Cantadoras del Pacífico Sur",
      "tag": "women",
-     "note": "南太平洋女歌者網絡，把女性放回傳統的中心。創辦人 Paola Navia：「這些女性一代一代守護著太平洋的傳統知識。」"
+     "note": "南太平洋女歌者網絡，把女性放回傳統的中心。創辦人 Paola Navia：「這些女性一代一代守護著太平洋的傳統知識。」",
+     "scene": true
     },
     {
      "name": "Eriyen Korath",
@@ -2709,7 +2731,8 @@
     {
      "name": "La Vieja Guardia（老派舞者）",
      "tag": "women",
-     "note": "多半 1980 年以前出生、自學出身的舞者，在週末的 viejoteca 舞廳延續卡利騷莎。"
+     "note": "多半 1980 年以前出生、自學出身的舞者，在週末的 viejoteca 舞廳延續卡利騷莎。",
+     "scene": true
     }
    ],
    "sources": [
@@ -2973,7 +2996,8 @@
     {
      "name": "Musas Sonideras",
      "tag": "women",
-     "note": "2017 年由 Marisol Mendoza 成立的女 sonideras 團體，起初約 30 人，現在墨西哥和美國有超過 100 位成員；她們也談到同工不同酬，主辦方懷疑女性撐不起場子。"
+     "note": "2017 年由 Marisol Mendoza 成立的女 sonideras 團體，起初約 30 人，現在墨西哥和美國有超過 100 位成員；她們也談到同工不同酬，主辦方懷疑女性撐不起場子。",
+     "scene": true
     }
    ],
    "resistance": "Sonidero 派對長期被貶成「噪音」和「naco」（瞧不起勞工階級的字眼），警察會關場、沒收器材；2024 年墨西哥城才把 sonideros 列為非物質文化遺產。這行也一直是男人的：Lupita La Cigarrita 1978 年入行，是最早的女 sonidera 之一，常被噓、被男同行排擠；2017 年 Marisol Mendoza 成立 Musas Sonideras，集結墨西哥和美國的女 sonideras。Rosa Pistola 說 cumbiatón「在美學、視覺和聲音上都和一切作對」。作家 Dahlia de la Cerda 提醒：浪漫化街頭男子氣概的風潮，也會讓女性付出安全代價。",
@@ -4099,6 +4123,47 @@
      "embed": false,
      "img": "images/grilleo/ig-DJHsbnNpEmd.jpg",
      "ar": "0.8"
+    }
+   ]
+  },
+  "2cperrea": {
+   "name": "2CPerrea",
+   "kind": "scene",
+   "from": "倫敦",
+   "base": "倫敦",
+   "countryEn": "United Kingdom",
+   "lat": 51.51,
+   "lon": -0.13,
+   "tagline": "倫敦的酷兒拉丁派對",
+   "points": [
+    "地下 perreo 之夜",
+    "2026 年 9 月和瓦倫西亞的酷兒 rave Neowarras 在柏林合辦一場"
+   ],
+   "sources": [
+    {
+     "t": "Dazed：When London’s queer Latinx community met Valencia’s horniest hyperpop party（2026）",
+     "u": "https://www.dazeddigital.com/fashion/article/71203/1/when-london-s-queer-latinx-community-met-valencia-s-horniest-hyperpop-party"
+    }
+   ]
+  },
+  "puticlub": {
+   "name": "Puticlub",
+   "kind": "scene",
+   "from": "柏林",
+   "base": "柏林",
+   "countryEn": "Germany",
+   "lat": 52.52,
+   "lon": 13.4,
+   "tagline": "柏林的酷兒拉丁派對（2019 年起）",
+   "points": [
+    "DJ Isa GT 2019 年 9 月和朋友創辦",
+    "駐場 DJ：Isa GT、Linapary、Pvssydivx",
+    "給酷兒拉丁裔創作者的舞台"
+   ],
+   "sources": [
+    {
+     "t": "The Berliner：Berlin’s Latin sound wave（2024）",
+     "u": "https://www.the-berliner.com/music-clubs/berlin-reggaton-cumbia-guaracha-latin-sound-wave-parties-clubs-dancing/"
     }
    ]
   }
