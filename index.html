@@ -315,6 +315,7 @@ html.proj #devSec{display:none}
 .alb:hover img{transform:translate(-2px,-2px)}
 .alb b{font-size:15px;line-height:1.25;margin-top:6px}
 .alb small{font-size:13px;opacity:.75}
+.igv.bcv{aspect-ratio:1/1;background:#1a1714}.igv.bcv iframe{top:0;height:100%}
 </style>
 </head>
 <body>
@@ -588,6 +589,7 @@ function collage(g,base){
         :`<div class="vid${tall}" data-yt="${esc(id)}" data-url="${esc(url)}" data-t="${esc(m.title||"YouTube")}"${m.subs?` data-subs="${esc(m.subs)}"`:""}><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt=""></div>`)+cap("",m.note),w:tall?(mob?.42:.15):(mob?.7:.3)});
     else if(isVid(url,m.type))P.push({k:"win",title:m.title||file(n,"mp4"),html:ownVid(url,m.title||g.name)+cap("",m.note),w:mob?.7:.28});
     else if(m.type==="instagram"&&igPath(url)&&EMBED)P.push({k:"win",title:m.title||"Instagram",html:`<div class="igv"><iframe src="https://www.instagram.com/${igPath(url)}/embed" loading="lazy" allowtransparency="true" allow="autoplay; encrypted-media; picture-in-picture" title="${esc(m.title||"Instagram")}"></iframe></div>`+cap("",m.note),w:mob?.42:.15});
+    else if(m.type==="bandcamp"&&/^\d+$/.test(String(m.track||""))&&EMBED)P.push({k:"win",title:m.title||"Bandcamp",html:`<div class="igv bcv"><iframe src="https://bandcamp.com/EmbeddedPlayer/track=${esc(String(m.track))}/size=large/bgcol=1a1714/linkcol=d1497c/minimal=true/transparent=true/" loading="lazy" seamless title="${esc(m.title||"Bandcamp")}"></iframe></div>`+cap("",m.note),w:mob?.42:.15});
     else{n--;P.push({k:"stk lk",html:esc(m.title||PLAT[m.type]||"連結")+" ↗",ext:url,w:null})}});
   {const i=ROUTE.indexOf(g.id);if(i>=0&&i<ROUTE.length-1){const N=byId[ROUTE[i+1]];P.push({k:"stk nx",html:"下一站 "+esc(gname(N)),href:"#"+N.id,w:null})}}
   if(g.year!=="")P.push({k:"stk y",html:esc(g.year),w:null});
@@ -622,7 +624,7 @@ function collage(g,base){
      const S=nv?Math.max(92,Math.min(118,W*.085)):Math.max(150,Math.min(200,W*.15)),ph=np?S+16:0,vh=(nv||np>=3)?Math.min(bot,mt-14)-top:0;
      cards.forEach(c=>{c.style.width=c.style.height=S+"px"});
      if(nv||np>=3){/* videos (and album covers): no window bar; title as one line under the picture. One big video in the middle, neighbours smaller and dimmer on each side */
-       const asp=e=>e.querySelector(".vid.tall")?9/16:e.querySelector(".igv")?4/5:16/9;
+       const asp=e=>e.querySelector(".bcv")?1:e.querySelector(".vid.tall")?9/16:e.querySelector(".igv")?4/5:16/9;
        vids.forEach(el=>{const b=el.querySelector(".bar"),t=b?b.querySelector("span").textContent:"";if(b)b.remove();let cp=el.querySelector(".cp");const note=cp?cp.textContent.trim():"";
          if(!cp){cp=document.createElement("div");cp.className="cp";el.appendChild(cp)}cp.innerHTML=`<b>${esc(t)}</b>${note&&note!==t?" "+esc(note):""}`;el.classList.add("vstage");el.style.width="300px"});
        const capH=nv?Math.max(...vids.map(e=>e.querySelector(".cp").offsetHeight)):0,mh=Math.max(110,vh*.86-capH);

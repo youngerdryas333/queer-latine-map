@@ -1665,6 +1665,26 @@
      "name": "Fumaratto",
      "tag": "club",
      "note": "被稱為「guaracha 之王」，2024 年的 Boiler Room 波哥大場讓 guaracha 進入國際電子場景。"
+    },
+    {
+     "name": "Puppy Sierna",
+     "tag": "queer",
+     "note": "哥倫比亞 DJ、製作人，把 guaracha 混進 flamenco。"
+    },
+    {
+     "name": "Ynfynyt Scroll",
+     "tag": "queer",
+     "note": "波哥大。"
+    },
+    {
+     "name": "Mina Galán",
+     "tag": "queer",
+     "note": "哥倫比亞，現居倫敦。"
+    },
+    {
+     "name": "Anny Sepúlveda",
+     "tag": "women",
+     "note": "哥倫比亞歌手，和 Yilberking 合作〈Guaracha 2〉。"
     }
    ],
    "sources": [
@@ -1771,6 +1791,49 @@
      "url": "https://www.youtube.com/watch?v=x1D6a4je9-A",
      "title": "DJ Piolinda Marcela | Radio Rudina",
      "note": "Radio Rudina"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=mKu7X6JKyXU",
+     "title": "Puppy Sierna｜LIVE SET APOLO 68（Set Guaracha 2023）",
+     "note": "Puppy Sierna"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=yL6AgKb8dEI",
+     "title": "Puppy Sierna, N'Riva, Cami Star｜Las Divas Guaracheras",
+     "note": "Puppy Sierna"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=DPZoH1wbz1o",
+     "title": "Puppy Sierna & Amenadiel Flamenco｜Barquito de Papel",
+     "note": "官方 MV"
+    },
+    {
+     "type": "bandcamp",
+     "track": "3930009224",
+     "url": "https://bzzhound.bandcamp.com/track/tusi-tusi-short-d-ck-edit",
+     "title": "Bzzhound, Clementaum, Linapary｜TUSI TUSI (ShOrT d*ck edit)",
+     "note": "Bandcamp・2025"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=qtIREFEg3Sc",
+     "title": "Ynfynyt Scroll｜Boiler Room Bogotá",
+     "note": "Boiler Room"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=QA0dcTPKq3g",
+     "title": "Mina Galán｜Boiler Room London",
+     "note": "Boiler Room"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=v4l5s2P6M6g",
+     "title": "Yilberking - Guaracha 2 (feat. Anny Sepúlveda)",
+     "note": ""
     },
     {
      "type": "youtube",
