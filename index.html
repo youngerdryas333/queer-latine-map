@@ -316,6 +316,7 @@ html.proj #devSec{display:none}
 .alb b{font-size:15px;line-height:1.25;margin-top:6px}
 .alb small{font-size:13px;opacity:.75}
 .igv.bcv{aspect-ratio:1/1;background:#1a1714}.igv.bcv iframe{top:0;height:100%}
+.social{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}.social a{background:#eee5d3;color:#1a1714;font-weight:700;padding:6px 12px;text-decoration:none;box-shadow:3px 3px 0 #d1497c}.social a:hover{background:#d1497c;color:#eee5d3}
 </style>
 </head>
 <body>
@@ -546,6 +547,13 @@ function artistPage(k){
   $("prev").style.visibility="hidden";$("next").style.visibility="hidden";$("pmid").textContent=a.kind==="scene"?"場景":"藝人";
   const tags=[...new Set(a.apps.map(x=>x.tag).filter(Boolean))];
   const S=a.sources||[];
+  /* everything of theirs that sits on a genre page also shows here (matched by name in the title / caption) */
+  {const nz=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase(),re=new RegExp("(^|[^a-z0-9])"+nz(a.name).replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"($|[^a-z0-9])"),
+     key=m=>ytId(m.url||"")||m.link||m.url||m.src,seen=new Set([...(a.media||[]),...(a.images||[])].map(key));
+   a.allMedia=[...(a.media||[])];a.allImages=[...(a.images||[])];
+   gs.forEach(g=>{(g.media||[]).forEach(m=>{if(re.test(nz(m.title))&&!seen.has(key(m))){seen.add(key(m));a.allMedia.push(m)}});
+     (g.images||[]).forEach(m=>{if(re.test(nz(m.caption)+" "+nz(m.title))&&!seen.has(key(m))){seen.add(key(m));a.allImages.push(m)}})})}
+  const SOC=(a.social||[]).filter(x=>/^https:/.test(x.u));
   $("page").innerHTML=`
   <section class="collage" id="collage" aria-label="${esc(a.name)} 影像拼貼"></section>
   <section class="band gtext"><div class="wrap ghead"><div>
@@ -553,6 +561,7 @@ function artistPage(k){
     <p class="where">${esc([a.from&&("出身 "+a.from),a.base&&("據點 "+a.base)].filter(Boolean).join("・")||gs[0].country)}</p>
     <div class="tags">${tags.map(t=>`<span class="tag t-${esc(t)}">${esc(TAGS[t]||t)}</span>`).join("")}</div>
     ${a.tagline?`<div class="era">${esc(a.tagline)}</div>`:""}
+    ${SOC.length?`<div class="social">${SOC.map(x=>`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)} ↗</a>`).join("")}</div>`:""}
     <div class="rel"><h3>出現在這些曲風</h3><div class="links">${gs.map(g=>`<a href="#${esc(g.id)}">${esc(gname(g))} →<small>${esc(g.country)}</small></a>`).join("")}</div></div>
   </div>${miniMap({lon:home.lon,lat:home.lat,selC:a.countryEn||gs[0].countryEn,ids:gs.map(g=>g.id),label:a.base||"",aria:a.name+" 的據點"})}</div></section>
   <section class="band" style="padding-top:0"><div class="wrap cols">
@@ -562,9 +571,9 @@ function artistPage(k){
     </div>
     ${(a.facts||[]).length?`<div class="glass" style="align-self:start"><h3>基本資料</h3><dl class="facts">${a.facts.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl></div>`:""}
   </div></section>
-  ${zhSec(a.media)}${linkSec(linkList(a.media))}
+  ${zhSec(a.allMedia)}${linkSec(linkList(a.allMedia))}
   ${S.length?`<section class="band meta-only" style="padding-top:0"><div class="wrap"><h2 class="sec">資料來源</h2><ul class="src">${S.map(s=>`<li><a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("")}</ul></div></section>`:""}`;
-  collage({id:"artist-"+k,name:a.name,sub:a.kind==="scene"?"SCENE":"ARTIST",lon:home.lon,lat:home.lat,country:a.base||gs[0].country,year:a.year||"",images:a.images||[],media:a.media||[],
+  collage({id:"artist-"+k,name:a.name,sub:a.kind==="scene"?"SCENE":"ARTIST",lon:home.lon,lat:home.lat,country:a.base||gs[0].country,year:a.year||"",images:a.allImages,media:a.allMedia,
     stickers:gs.map(g=>({name:gname(g),href:"#"+g.id})),globe:{selC:a.countryEn||gs[0].countryEn,ids:gs.map(g=>g.id)}},a.name);wireMini();
 }
 /* seeded random so each genre always gets the same spread */
@@ -655,7 +664,7 @@ function collage(g,base){
        Object.assign(stage.style,{top:(vh*.5-RR*Math.sin(-TILT*Math.PI/180)*.35)+"px"});
        let rot=ni>1&&full?-ang[0]:0,goal=rot,cur=0,hover=false,last=performance.now(),raf=0,busy=0;
        const norm=d=>((d%360)+540)%360-180;
-       const draw=()=>{stage.style.transform=`translateZ(${-RR}px) rotateX(${TILT}deg) rotateY(${rot}deg)`;let best=0,bd=999;
+       let S3=1;const draw=()=>{stage.style.transform=`scale(${S3}) translateZ(${-RR}px) rotateX(${TILT}deg) rotateY(${rot}deg)`;let best=0,bd=999;
          items.forEach((el,k)=>{const rel=norm(ang[k]+rot),back=Math.abs(rel)>90,c=Math.cos(rel*Math.PI/180);if(Math.abs(rel)<bd){bd=Math.abs(rel);best=k}
            const j=jit[k];el.style.transform=`translate(-50%,-50%) rotateY(${ang[k]}deg) translateZ(${RR+j.dz}px)${back?" rotateY(180deg)":""} translateY(${j.dy}px) rotateZ(${back?-j.rz:j.rz}deg) scale(${j.sc})`;
            el.style.filter=`brightness(${(.38+.62*(c+1)/2).toFixed(3)}) saturate(${(.6+.4*(c+1)/2).toFixed(3)})`;el.style.zIndex=Math.round(50+c*40)});
@@ -665,8 +674,10 @@ function collage(g,base){
          else if(!hover&&ni>2&&full&&!wr.dataset.drag&&!sndWant){rot-=dt*.004;goal=rot}
          draw();raf=requestAnimationFrame(tick)};
        const goTo=k=>{goal=rot+norm(-ang[k]-rot);busy=1};
-       draw();{const W0=wr.getBoundingClientRect();let a=1e9,b=-1e9;items.forEach(e=>{const r=e.getBoundingClientRect();a=Math.min(a,r.top-W0.top);b=Math.max(b,r.bottom-W0.top)});
-         stage.style.top=(parseFloat(stage.style.top)+(vh-20-(a+b))/2)+"px"}
+       /* fit the ring into its band for EVERY turn (each item gets its own height and size, so measure with each one in front); shrink if it is too tall */
+       {const W0=wr.getBoundingClientRect(),r0=rot,span=()=>{let a=1e9,b=-1e9;(ni>1?items:[items[0]]).forEach((_,k)=>{if(ni>1)rot=full?-ang[k]:rot;draw();items.forEach(e=>{const r=e.getBoundingClientRect();a=Math.min(a,r.top-W0.top);b=Math.max(b,r.bottom-W0.top)})});rot=r0;return [a,b]};
+         let [a,b]=span();const room=vh-24;if(b-a>room){S3=Math.max(.6,room/(b-a));[a,b]=span()}
+         stage.style.top=(parseFloat(stage.style.top)+(vh-20-(a+b))/2)+"px";draw()}
        if(ni>1){raf=requestAnimationFrame(tick);const stop=new MutationObserver(()=>{if(!wr.isConnected){cancelAnimationFrame(raf);stop.disconnect()}});stop.observe(box.parentNode||document.body,{childList:true,subtree:true});
          wr.onmouseenter=()=>{hover=true};wr.onmouseleave=()=>{hover=false;if(!busy&&full)goTo(cur)};
          arrows(wr,d=>goTo((cur+d+ni)%ni));
