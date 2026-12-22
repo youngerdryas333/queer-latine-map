@@ -4017,15 +4017,27 @@
      "u": "https://www.instagram.com/p/Dg1i9XByZcu/",
      "embed": false
     },
-    "https://www.instagram.com/p/DgYiIqFFlFp/",
-    "https://www.instagram.com/p/DfAU7AwIG_7/",
+    {
+     "u": "https://www.instagram.com/p/DgYiIqFFlFp/",
+     "ar": "1.3"
+    },
+    {
+     "u": "https://www.instagram.com/p/DfAU7AwIG_7/",
+     "ar": "1.8"
+    },
     {
      "u": "https://www.instagram.com/p/DKz-FzxORaL/",
      "embed": false,
      "img": "images/piolinda-marcela/ig-DKz-FzxORaL.jpg"
     },
-    "https://www.instagram.com/p/Cy87cxtOQGP/",
-    "https://www.instagram.com/p/C9BDYyvuusv/"
+    {
+     "u": "https://www.instagram.com/p/Cy87cxtOQGP/",
+     "ar": "1.8"
+    },
+    {
+     "u": "https://www.instagram.com/p/C9BDYyvuusv/",
+     "ar": "1"
+    }
    ]
   }
  },

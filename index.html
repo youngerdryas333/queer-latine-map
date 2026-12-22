@@ -324,7 +324,7 @@ html.proj #devSec{display:none}
 .igpost.iglink{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;min-height:320px;background:#1a1714;color:var(--ink);text-decoration:none;text-align:center;padding:24px}.iglink b{font-family:var(--an,inherit);font-size:28px;letter-spacing:.04em}.iglink span{opacity:.75;line-height:1.6}.iglink i{font-style:normal;font-weight:700;background:var(--q);color:#1a1714;padding:8px 14px}.iglink:hover i{background:var(--ink)}
 .igtag{font-size:.55em;margin-left:12px;color:var(--q);vertical-align:middle;letter-spacing:.02em}
 .igwall{display:flex;flex-wrap:wrap;align-items:flex-start;gap:34px 40px;justify-content:center;padding:18px 0 30px}
-.igfly{position:relative;display:block;width:var(--w);padding:10px 10px 30px;background:#eee5d3;border:0;box-shadow:7px 7px 0 #d1497c;transform:translateY(var(--dy)) rotate(var(--rot));cursor:zoom-in;transition:transform .2s;text-decoration:none;color:#1a1714}
+.igfly{position:relative;display:block;width:var(--w);padding:9px;background:#eee5d3;border:0;box-shadow:7px 7px 0 #d1497c;transform:translateY(var(--dy)) rotate(var(--rot));cursor:zoom-in;transition:transform .2s;text-decoration:none;color:#1a1714}
 .igfly:hover{transform:translateY(calc(var(--dy) - 6px)) rotate(0deg) scale(1.03);z-index:2}
 .igfly .tape{position:absolute;top:-12px;left:50%;width:84px;height:24px;margin-left:-42px;background:rgba(224,189,87,.85);transform:rotate(-3deg);z-index:2}
 .igcrop{position:relative;display:block;aspect-ratio:1/1;overflow:hidden;background:#1a1714}
@@ -568,7 +568,7 @@ function artistPage(k){
    a.allMedia=[...(a.media||[])];a.allImages=[...(a.images||[])];
    gs.forEach(g=>{(g.media||[]).forEach(m=>{if(re.test(nz(m.title))&&!seen.has(key(m))){seen.add(key(m));a.allMedia.push(m)}});
      (g.images||[]).forEach(m=>{if(re.test(nz(m.caption)+" "+nz(m.title))&&!seen.has(key(m))){seen.add(key(m));a.allImages.push(m)}})})}
-  const SOC=(a.social||[]).filter(x=>/^https:/.test(x.u)),IGU=(SOC.map(x=>igUser(x.u)).filter(Boolean)[0])||"",IGP=(a.igposts||[]).map(x=>typeof x==="string"?{u:x}:x).filter(x=>igPath(x.u)).map(x=>({p:igPath(x.u),embed:x.embed!==false,img:/^images\//.test(x.img||"")?x.img:""}));
+  const SOC=(a.social||[]).filter(x=>/^https:/.test(x.u)),IGU=(SOC.map(x=>igUser(x.u)).filter(Boolean)[0])||"",IGP=(a.igposts||[]).map(x=>typeof x==="string"?{u:x}:x).filter(x=>igPath(x.u)).map(x=>({p:igPath(x.u),embed:x.embed!==false,img:/^images\//.test(x.img||"")?x.img:"",ar:/^[\d.]+$/.test(String(x.ar||""))?String(x.ar):"1"}));
   $("page").innerHTML=`
   <section class="collage" id="collage" aria-label="${esc(a.name)} 影像拼貼"></section>
   <section class="band gtext"><div class="wrap ghead"><div>
@@ -588,7 +588,7 @@ function artistPage(k){
     ${(a.facts||[]).length?`</div>`:""}
   </div></section>
   ${(IGP.length||IGU)&&EMBED?`<section class="band" style="padding-top:0"><div class="wrap"><h2 class="sec">Instagram ${IGU?`<a class="igtag" href="https://www.instagram.com/${esc(IGU)}/" data-igu="${esc(IGU)}" target="_blank" rel="noopener">@${esc(IGU)} ↗</a>`:""}</h2>${IGP.length?`<div class="igwall">${IGP.map((x,k)=>{const r=rng(x.p),rot=((r()-.5)*7).toFixed(1),w=Math.round(230+r()*90),dy=Math.round(r()*36);
-      return x.embed?`<button type="button" class="igfly" data-igp="${esc(x.p)}" style="--w:${w}px;--rot:${rot}deg;--dy:${dy}px" aria-label="打開這則 Instagram 貼文"><span class="tape"></span><span class="igcrop"><iframe src="https://www.instagram.com/${esc(x.p)}/embed" loading="lazy" tabindex="-1" title="Instagram"></iframe></span></button>`
+      return x.embed?`<button type="button" class="igfly" data-igp="${esc(x.p)}" style="--w:${Math.round(w*(+x.ar>1.5?1.35:1))}px;--rot:${rot}deg;--dy:${dy}px" aria-label="打開這則 Instagram 貼文"><span class="tape"></span><span class="igcrop" style="aspect-ratio:${x.ar}"><iframe src="https://www.instagram.com/${esc(x.p)}/embed" loading="lazy" tabindex="-1" title="Instagram"></iframe></span></button>`
         :x.img?`<a class="igfly" href="https://www.instagram.com/${esc(x.p)}/" target="_blank" rel="noopener" style="--w:${w}px;--rot:${rot}deg;--dy:${dy}px" title="在 Instagram 看"><span class="tape"></span><span class="igcrop"><img src="${esc(x.img)}" alt="Instagram 貼文" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></span></a>`:`<a class="igfly igno" href="https://www.instagram.com/${esc(x.p)}/" target="_blank" rel="noopener" style="--w:${w}px;--rot:${rot}deg;--dy:${dy}px"><span class="tape"></span><span class="igcrop"><b>Instagram</b><small>這則貼文不能嵌入網頁</small><i>在 Instagram 看 ↗</i></span></a>`}).join("")}</div>`:""}</div></section>`:""}
   ${zhSec(a.allMedia)}${linkSec(linkList(a.allMedia))}
   ${S.length?`<section class="band meta-only" style="padding-top:0"><div class="wrap"><h2 class="sec">資料來源</h2><ul class="src">${S.map(s=>`<li><a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("")}</ul></div></section>`:""}`;
