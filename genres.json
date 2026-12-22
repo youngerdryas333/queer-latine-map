@@ -2588,6 +2588,11 @@
      "name": "João Lágrima de Ouro",
      "tag": "club",
      "note": "巴西製作人，把 neoperreo、guaracha、tribal house、baile funk 混在一起。"
+    },
+    {
+     "name": "Salomelody",
+     "tag": "queer",
+     "note": "布卡拉曼加長大、住在馬德里的非二元 DJ、製作人，混 Latin club、巴西 funk、global bass、reggaetón；巴塞隆納酷兒集體 Ninfekta 成員，和 Perla Preciosa 自己製作、混音、母帶 EP《THEYTHEMBOW》。"
     }
    ],
    "resistance": "酷兒與跨性別友善的派對是這個場景的起點；也有人用它對抗「全球北方」的文化提取：CRRDR 說「以前 reggaeton 不酷，現在全球北方開始認可它」。標籤本身也有爭議：DJ Mag 說，只叫它「拉丁美洲音樂」，就像把東西歸成「非洲音樂」一樣誤導；Dazed 說「Latin club」把里約、卡拉卡斯、聖地牙哥的差異壓成一個標籤，還讓大型音樂節只要排滿「拉丁名額」就算交差（tokenism）。",
@@ -4543,6 +4548,34 @@
     }
    ],
    "name": "João Lágrima de Ouro"
+  },
+  "salomelody": {
+   "name": "Salomelody",
+   "from": "哥倫比亞布卡拉曼加",
+   "base": "馬德里",
+   "countryEn": "Spain",
+   "lat": 40.42,
+   "lon": -3.7,
+   "tagline": "非二元 DJ、製作人",
+   "points": [
+    "在哥倫比亞布卡拉曼加長大，住在馬德里",
+    "自稱非二元",
+    "Latin club、巴西 funk、global bass、reggaetón",
+    "巴塞隆納酷兒集體 Ninfekta 成員",
+    "和 Perla Preciosa 一起從製作、混音到母帶全包，做出 EP《THEYTHEMBOW》"
+   ],
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/salomelodyy/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Vetor Magazine：Vetor Interviews: Salomelody & Perla Preciosa（2026）",
+     "u": "https://www.vetormagazine.com/post/vetor-interviews-salomelody-perla-preciosa"
+    }
+   ]
   }
  },
  "queer": {
