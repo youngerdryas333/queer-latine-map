@@ -320,6 +320,7 @@ html.proj #devSec{display:none}
 .igv.igp{aspect-ratio:.95;background:#fff}.igv.igp iframe{top:0;height:100%}
 #lb.ig .lbin{width:min(540px,100%)}#lb.ig .lbv{aspect-ratio:auto;height:min(760px,calc(100vh - 8vw - 70px));background:#fff}#lb p a{color:var(--q)}
 .igbox h3 a{color:var(--q);font-size:.8em;margin-left:8px}.igbox iframe{display:block;width:100%;height:min(820px,90vh);border:0;background:#fff}
+.igposts{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}.igpost{background:#fff;box-shadow:6px 6px 0 var(--q);border:2px solid var(--ink)}.igpost iframe{display:block;width:100%;height:700px;border:0}
 </style>
 </head>
 <body>
@@ -557,7 +558,7 @@ function artistPage(k){
    a.allMedia=[...(a.media||[])];a.allImages=[...(a.images||[])];
    gs.forEach(g=>{(g.media||[]).forEach(m=>{if(re.test(nz(m.title))&&!seen.has(key(m))){seen.add(key(m));a.allMedia.push(m)}});
      (g.images||[]).forEach(m=>{if(re.test(nz(m.caption)+" "+nz(m.title))&&!seen.has(key(m))){seen.add(key(m));a.allImages.push(m)}})})}
-  const SOC=(a.social||[]).filter(x=>/^https:/.test(x.u)),IGU=(SOC.map(x=>igUser(x.u)).filter(Boolean)[0])||"";
+  const SOC=(a.social||[]).filter(x=>/^https:/.test(x.u)),IGU=(SOC.map(x=>igUser(x.u)).filter(Boolean)[0])||"",IGP=(a.igposts||[]).map(igPath).filter(Boolean);
   $("page").innerHTML=`
   <section class="collage" id="collage" aria-label="${esc(a.name)} 影像拼貼"></section>
   <section class="band gtext"><div class="wrap ghead"><div>
@@ -577,6 +578,7 @@ function artistPage(k){
     ${(a.facts||[]).length?`<div class="glass"><h3>基本資料</h3><dl class="facts">${a.facts.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl></div>`:""}
     ${IGU||(a.facts||[]).length?`</div>`:""}
   </div></section>
+  ${IGP.length&&EMBED?`<section class="band" style="padding-top:0"><div class="wrap"><h2 class="sec">Instagram 貼文</h2><div class="igposts">${IGP.map(x=>`<div class="igpost"><iframe src="https://www.instagram.com/${esc(x)}/embed/captioned" loading="lazy" allowtransparency="true" title="Instagram"></iframe></div>`).join("")}</div></div></section>`:""}
   ${zhSec(a.allMedia)}${linkSec(linkList(a.allMedia))}
   ${S.length?`<section class="band meta-only" style="padding-top:0"><div class="wrap"><h2 class="sec">資料來源</h2><ul class="src">${S.map(s=>`<li><a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("")}</ul></div></section>`:""}`;
   collage({id:"artist-"+k,name:a.name,sub:a.kind==="scene"?"SCENE":"ARTIST",lon:home.lon,lat:home.lat,country:a.base||gs[0].country,year:a.year||"",images:a.allImages,media:[...a.allMedia,...SOC.map(x=>({type:"link",url:x.u,title:x.t}))],
