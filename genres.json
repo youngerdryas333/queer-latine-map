@@ -550,7 +550,8 @@
     {
      "name": "Cholombianos",
      "tag": "resist",
-     "note": "cumbia 在墨西哥蒙特雷長出來的青少年場景，自稱 cholombianos，聽的是哥倫比亞 cumbia 和放慢的 cumbia rebajada。"
+     "note": "cumbia 在墨西哥蒙特雷長出來的青少年場景，自稱 cholombianos，聽的是哥倫比亞 cumbia 和放慢的 cumbia rebajada。",
+     "scene": true
     },
     {
      "name": "Tita Print",
@@ -565,7 +566,8 @@
     {
      "name": "Cumbiaton L.A.",
      "tag": "queer",
-     "note": "2017 年由 Zacil Pech（DJ Sizzle Fantastic）和 Normz La Oaxaqueña 在洛杉磯創辦的 cumbia 派對，是酷兒與拉丁裔社群的安全空間，後來辦到舊金山、西雅圖、紐約。同類的還有亞特蘭大的 La Choloteca（2016）和紐約皇后區的 Arrebato（2019）。"
+     "note": "2017 年由 Zacil Pech（DJ Sizzle Fantastic）和 Normz La Oaxaqueña 在洛杉磯創辦的 cumbia 派對，是酷兒與拉丁裔社群的安全空間，後來辦到舊金山、西雅圖、紐約。同類的還有亞特蘭大的 La Choloteca（2016）和紐約皇后區的 Arrebato（2019）。",
+     "scene": true
     }
    ],
    "resistance": "舞蹈本身就寫著性別協商：女性用燭火控制距離。到了布宜諾斯艾利斯，「cumbia feminista」把同一種節奏接上性別與性政治：Kumbia Queers、Miss Bolivia、Tita Print。cumbia villera 常把女人寫成身體，cumbia feminista 則改由女人自己來敘述，也唱出異性戀以外的關係（Novick，2022）。在美國，Cumbiaton L.A. 這類酷兒 cumbia 派對把舞池變成安全空間。",
@@ -1064,7 +1066,8 @@
     {
      "name": "Cholombianos",
      "tag": "resist",
-     "note": "蒙特雷街區的青少年場景（1990 年代末到 2000 年代），用哥倫比亞 cumbia、誇張的髮型和寬大衣服打造自己的認同；後來因為被警察看髮型盤查而消退。"
+     "note": "蒙特雷街區的青少年場景（1990 年代末到 2000 年代），用哥倫比亞 cumbia、誇張的髮型和寬大衣服打造自己的認同；後來因為被警察看髮型盤查而消退。",
+     "scene": true
     },
     {
      "name": "Celso Piña",
@@ -1671,12 +1674,14 @@
     {
      "name": "Grilleo",
      "tag": "queer",
-     "note": "麥德林的酷兒集體，2022 年 12 月起由 Alexa TMG 和 Anastasia Sánchez 創辦，跨性別者主導、以 femme 創作者為中心，放 guaracha、raptor house、bala。"
+     "note": "麥德林的酷兒集體，2022 年 12 月起由 Alexa TMG 和 Anastasia Sánchez 創辦，跨性別者主導、以 femme 創作者為中心，放 guaracha、raptor house、bala。",
+     "scene": true
     },
     {
      "name": "Putivuelta",
      "tag": "queer",
-     "note": "波哥大酷兒派對集體（2018 年起），在昂貴、看錢的 guaracha 夜店之外另開場子，和 House of Tupamaras 合作。"
+     "note": "波哥大酷兒派對集體（2018 年起），在昂貴、看錢的 guaracha 夜店之外另開場子，和 House of Tupamaras 合作。",
+     "scene": true
     },
     {
      "name": "Fumaratto",
@@ -1888,7 +1893,8 @@
     {
      "name": "Mami Slut",
      "tag": "queer",
-     "note": "墨西哥城的酷兒 perreo 派對，約 2015 年由 La Mendoza（travesti 身分的 vogue 表演者）和 DJ Travieza（Jovan Israel，常扮裝打碟）創辦，固定在 Bahía Bar。放 reggaeton、dembow、cumbia，不是同志派對常見的 house；口號是「desculonialización」，用拉丁節奏解放屁股。駐場 DJ Mataputos、Rosa Pistola，常排全女性陣容，女孩優先。"
+     "note": "墨西哥城的酷兒 perreo 派對，約 2015 年由 La Mendoza（travesti 身分的 vogue 表演者）和 DJ Travieza（Jovan Israel，常扮裝打碟）創辦，固定在 Bahía Bar。放 reggaeton、dembow、cumbia，不是同志派對常見的 house；口號是「desculonialización」，用拉丁節奏解放屁股。駐場 DJ Mataputos、Rosa Pistola，常排全女性陣容，女孩優先。",
+     "scene": true
     },
     {
      "name": "Ms Nina、Bad Gyal、La Goony Chonga、Isabella Lovestory",
@@ -2514,7 +2520,8 @@
     {
      "name": "Putivuelta、House of Tupamaras",
      "tag": "queer",
-     "note": "波哥大的派對與集體。CRRDR 說：「在波哥大，這個 Latincore、latin club、guaracha 場景是從酷兒派對開始的。」"
+     "note": "波哥大的派對與集體。CRRDR 說：「在波哥大，這個 Latincore、latin club、guaracha 場景是從酷兒派對開始的。」",
+     "scene": true
     },
     {
      "name": "Aleroj",

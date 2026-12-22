@@ -331,6 +331,7 @@ html.proj #devSec{display:none}
 .igcrop iframe{position:absolute;left:0;top:-55px;width:100%;height:calc(100% + 500px);border:0;pointer-events:none;background:#fff}
 .igno .igcrop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#eee5d3;text-align:center;padding:16px}
 .igno b{font-family:var(--an,inherit);font-size:26px}.igno small{opacity:.75}.igno i{font-style:normal;font-weight:700;background:#d1497c;color:#1a1714;padding:7px 12px}
+.vgh{margin:22px 0 8px;padding-top:12px;border-top:1px dashed rgba(238,229,211,.3);font-size:16px;letter-spacing:.1em;color:#e0bd57}.vgh:first-of-type{margin-top:4px}
 </style>
 </head>
 <body>
@@ -403,6 +404,8 @@ html.proj #devSec{display:none}
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script>
 {
+/* voices on a genre page are grouped so the talk can go one group at a time */
+const VGROUPS=[["女性音樂人",v=>!v.scene&&v.tag==="women"],["酷兒音樂人",v=>!v.scene&&v.tag==="queer"],["場景與派對",v=>!!v.scene],["其他人物",v=>!v.scene&&v.tag!=="women"&&v.tag!=="queer"]];
 const TAGS={queer:"酷兒場景",women:"女性音樂人",resist:"反抗與禁令",club:"全球 club 影響"};
 const HOME=[74,-9],START=[-74.3,4.6],AFR=[-12,8],esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const $=id=>document.getElementById(id);
@@ -548,7 +551,7 @@ function page(id){
       <div class="glass"><h3>與全球 club scene 的連結</h3><p>${esc(g.club)}</p></div>
       ${g.resistance?`<div class="glass"><h3>反抗父權與體制</h3><p>${esc(g.resistance)}</p></div>`:""}
     </div>
-    <div class="glass" style="align-self:start"><h3>酷兒與女性的聲音</h3>${g.voices&&g.voices.length?`<ul class="voice">${g.voices.map(v=>`<li><span class="dot d-${esc(v.tag)}"></span><div><b><a href="#artist-${esc(slug(v.name))}">${esc(v.name)}</a></b>${esc(v.note)}</div></li>`).join("")}</ul>`:`<p class="note">還沒有收錄，歡迎補上你知道的人。</p>`}</div>
+    <div class="glass" style="align-self:start"><h3>酷兒與女性的聲音</h3>${g.voices&&g.voices.length?VGROUPS.map(([h,f])=>{const L=g.voices.filter(f);return L.length?`<h4 class="vgh">${h}</h4><ul class="voice">${L.map(v=>`<li><span class="dot d-${esc(v.tag)}"></span><div><b><a href="#artist-${esc(slug(v.name))}">${esc(v.name)}</a></b>${esc(v.note)}</div></li>`).join("")}</ul>`:""}).join(""):`<p class="note">還沒有收錄，歡迎補上你知道的人。</p>`}</div>
   </div></section>
   ${albumSec(g.albums)}
   ${zhSec(g.media)}${linkSec(linkList(g.media))}
