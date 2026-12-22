@@ -447,7 +447,9 @@ function regionSVG(W,H,o){
   if(o.sel)s+=F.filter(f=>f.from===o.sel||f.to===o.sel).map(f=>{const d=pa({type:"LineString",coordinates:[pos(f.from),pos(f.to)]});return d?`<path d="${d}" fill="none" stroke="#d1497c" stroke-width="2.2" stroke-dasharray="6 5"/>`:""}).join("");
   const lab=(x,y,t,b)=>`<text x="${x+12}" y="${y+5}" font-size="${b?15:12}" font-weight="${b?900:700}" style="fill:#1a1714;stroke:#eee5d3;stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round">${esc(t)}</text>`;
   const m=pr([o.lon,o.lat]);
-  (o.ids||[]).forEach(id=>{const g=byId[id];if(!g||!g.year)return;const p=pr([g.lon,g.lat]);if(!inV(p))return;s+=`<g>${orb(p[0],p[1])}${Math.hypot(p[0]-m[0],p[1]-m[1])>46?lab(p[0],p[1],gname(g),0):""}</g>`});s+=drop(m[0],m[1])+(o.label?lab(m[0]+2,m[1],o.label,1):"");
+  (o.ids||[]).forEach(id=>{const g=byId[id];if(!g||!g.year)return;const p=pr([g.lon,g.lat]);if(!inV(p))return;s+=`<g>${orb(p[0],p[1])}${Math.hypot(p[0]-m[0],p[1]-m[1])>46?lab(p[0],p[1],gname(g),0):""}</g>`});
+  (o.pts||[]).forEach(q=>{const p=pr([q.lon,q.lat]);if(inV(p))s+=`<g>${orb(p[0],p[1])}${lab(p[0],p[1],q.label||"",1)}</g>`});
+  if(!o.nodrop)s+=drop(m[0],m[1])+(o.label?lab(m[0]+2,m[1],o.label,1):"");
   return s;
 }
 const svg=d3.select("#globe");
@@ -513,7 +515,7 @@ function openHTML(){return `<section class="band openslide"><div class="wrap">
   <svg class="oglobe" id="oglobe" viewBox="0 0 560 560" role="img" aria-label="地球轉到哥倫比亞與加勒比海"></svg></div></section>`}
 let talkIdx=-1,ART={};
 const short=t=>String(t||"").split(/[，（、：,(]/)[0].trim();
-const gname=o=>o.year?o.name.split("（")[0]:o.zh;
+const gname=o=>o.year||o.kind==="hub"?o.name.split("（")[0]:o.zh;
 const slug=n=>String(n).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")||encodeURIComponent(n);
 function goMap(lon,lat){rot=[-lon,-lat];location.hash="map"}
 function miniMap(o){return `<a class="omap" href="#map" data-lon="${o.lon}" data-lat="${o.lat}" aria-label="回到全球地圖"><svg viewBox="0 0 300 240" role="img" aria-label="${esc(o.aria||o.label)}">${regionSVG(300,240,o).replace(/id="/g,'id="t-').replace(/url\(#/g,"url(#t-")}</svg><span>← 回到全球地圖</span></a>`}
@@ -527,11 +529,11 @@ function relLinks(id){
   const out=F.filter(f=>f.from===id).map(f=>{const O=byId[f.to];return `<a href="#${O.year?esc(f.to):"map"}">發展出 ${esc(gname(O))} →<small>${esc(f.label)}</small></a>`});
   return into.concat(out).join("")}
 function page(id){
-  const g=byId[id],seq=talkIdx>=0?TALK:SEQ,k=seq.indexOf(id),pv=seq[k-1],nx=seq[k+1];
-  const href=x=>talkIdx>=0?`#talk-${seq.indexOf(x)+1}`:`#${x}`;
+  const g=byId[id],hub=g&&g.kind==="hub",seq=talkIdx>=0||hub?(hub?ROUTE:TALK):SEQ,k=seq.indexOf(id),pv=seq[k-1],nx=seq[k+1];
+  const href=x=>talkIdx>=0&&!hub?`#talk-${seq.indexOf(x)+1}`:`#${x}`;
   $("prev").href=pv?href(pv):"#map";$("prev").style.visibility=pv?"visible":"hidden";
   $("next").href=nx?href(nx):"#map";$("next").style.visibility=nx?"visible":"hidden";
-  $("pmid").textContent=talkIdx>=0?`講座模式 ${k+1} / ${seq.length}・← → 切換・Esc 離開`:`${k+1} / ${seq.length}・← → 切換`;
+  $("pmid").textContent=hub?`講座路線 ${k+1} / ${seq.length}・← → 切換`:talkIdx>=0?`講座模式 ${k+1} / ${seq.length}・← → 切換・Esc 離開`:`${k+1} / ${seq.length}・← → 切換`;
   if(id==="open"){$("page").innerHTML=openHTML();wireOvid($("page"));$("oglobe").innerHTML=globeSVG(560,560,{rot:[...HOME],zoom:1.05,pass:g=>true,start:true}).replace(/id="/g,'id="o-').replace(/url\(#/g,"url(#o-");return}
   if(id==="queer"){$("page").innerHTML=`<section class="band"><div class="wrap">${introHTML(true,QUEER)}</div></section>`;return}
   if(id==="naming"){$("page").innerHTML=`<section class="band"><div class="wrap">${introHTML(true)}</div></section>`;return}
@@ -540,18 +542,19 @@ function page(id){
   $("page").innerHTML=`
   <section class="collage" id="collage" aria-label="${esc(g.name)} 影像拼貼"></section>
   <section class="band gtext"><div class="wrap ghead"><div>
-    <p class="where">${esc(g.country)}・${esc(g.place)}</p>
+    <p class="where">${esc([g.country,g.place].filter(Boolean).join("・"))}</p>
     <div class="tags">${g.tags.map(t=>`<span class="tag t-${esc(t)}">${esc(TAGS[t]||t)}</span>`).join("")}</div>
     <div class="era">${esc(g.era)}</div>
     ${rel?`<div class="rel"><h3>相關曲風</h3><div class="links">${rel}</div></div>`:""}
-  </div>${miniMap({lon:g.lon,lat:g.lat,sel:g.id,ids:near,label:short(g.place),aria:g.name+" 的發源地"})}</div></section>
+    ${g.see&&g.see.length?`<div class="rel"><h3>${esc(g.seeTitle||"延伸")}</h3><div class="links">${g.see.map(x=>`<a href="${esc(/^#[\w-]+$/.test(x.href)?x.href:"#map")}">${esc(x.name)}</a>`).join("")}</div></div>`:""}
+  </div>${miniMap(hub?Object.assign({lon:g.lon,lat:g.lat,aria:g.name+" 的城市"},g.globe):{lon:g.lon,lat:g.lat,sel:g.id,ids:near,label:short(g.place),aria:g.name+" 的發源地"})}</div></section>
   <section class="band" style="padding-top:0"><div class="wrap cols">
     <div class="stackg">
-      <div class="glass"><h3>歷史與文化根源</h3><p>${esc(g.roots)}</p></div>
-      <div class="glass"><h3>與全球 club scene 的連結</h3><p>${esc(g.club)}</p></div>
-      ${g.resistance?`<div class="glass"><h3>反抗父權與體制</h3><p>${esc(g.resistance)}</p></div>`:""}
+      <div class="glass"><h3>${esc((g.heads||[])[0]||"歷史與文化根源")}</h3><p>${esc(g.roots)}</p></div>
+      <div class="glass"><h3>${esc((g.heads||[])[1]||"與全球 club scene 的連結")}</h3><p>${esc(g.club)}</p></div>
+      ${g.resistance?`<div class="glass"><h3>${esc((g.heads||[])[2]||"反抗父權與體制")}</h3><p>${esc(g.resistance)}</p></div>`:""}
     </div>
-    <div class="glass" style="align-self:start"><h3>酷兒與女性的聲音</h3>${g.voices&&g.voices.length?VGROUPS.map(([h,f])=>{const L=g.voices.filter(f);return L.length?`<h4 class="vgh">${h}</h4><ul class="voice">${L.map(v=>`<li><span class="dot d-${esc(v.tag)}"></span><div><b><a href="#artist-${esc(slug(v.name))}">${esc(v.name)}</a></b>${esc(v.note)}</div></li>`).join("")}</ul>`:""}).join(""):`<p class="note">還沒有收錄，歡迎補上你知道的人。</p>`}</div>
+    <div class="glass" style="align-self:start"><h3>${esc(g.voicesTitle||"酷兒與女性的聲音")}</h3>${g.voices&&g.voices.length?VGROUPS.map(([h,f])=>{const L=g.voices.filter(f);return L.length?`${g.voicesTitle?"":`<h4 class="vgh">${h}</h4>`}<ul class="voice">${L.map(v=>`<li><span class="dot d-${esc(v.tag)}"></span><div><b><a href="#artist-${esc(slug(v.name))}">${esc(v.name)}</a></b>${esc(v.note)}</div></li>`).join("")}</ul>`:""}).join(""):`<p class="note">還沒有收錄，歡迎補上你知道的人。</p>`}</div>
   </div></section>
   ${albumSec(g.albums)}
   ${zhSec(g.media)}${linkSec(linkList(g.media))}
@@ -625,7 +628,7 @@ function collage(g,base){
     else{n--;P.push({k:"stk lk",html:esc(m.title||PLAT[m.type]||"連結")+" ↗",ext:url,w:null})}});
   {const i=ROUTE.indexOf(g.id);if(i>=0&&i<ROUTE.length-1){const N=byId[ROUTE[i+1]];P.push({k:"stk nx",html:"下一站 "+esc(gname(N)),href:"#"+N.id,w:null})}}
   if(g.year!=="")P.push({k:"stk y",html:esc(g.year),w:null});
-  P.push({k:"stk pl",html:esc(g.country.split("／")[0]),w:null});
+  if(g.country)P.push({k:"stk pl",html:esc(g.country.split("／")[0]),w:null});
   (g.stickers||(g.voices||[]).map(v=>({name:v.name,href:"#artist-"+slug(v.name)}))).slice(0,4).forEach(v=>P.push({k:"stk v",html:esc(v.name),href:v.href,w:null}));
   /* slots: title near middle-left, globe right, others scattered on a jittered grid */
   const slots=mob?[[.04,.34],[.46,.02],[.02,.02],[.38,.56],[.04,.72],[.5,.78],[.6,.26],[.05,.53],[.55,.6],[.1,.9],[.6,.92],[.3,.45]]
@@ -785,7 +788,7 @@ function stopSubs(){clearInterval(subT);subT=null;if(subP){try{subP.destroy()}ca
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&closeLB()){e.preventDefault();e.stopImmediatePropagation()}},true);
 function route(){
   const h=location.hash.slice(1);let id=null;
-  if(/^talk-\d+$/.test(h)){talkIdx=Math.min(TALK.length,Math.max(1,+h.slice(5)))-1;id=TALK[talkIdx]}else{talkIdx=-1;if((byId[h]&&byId[h].year)||(h==="naming"&&INTRO)||(h==="queer"&&QUEER)||h==="open")id=h}
+  if(/^talk-\d+$/.test(h)){talkIdx=Math.min(TALK.length,Math.max(1,+h.slice(5)))-1;id=TALK[talkIdx]}else{talkIdx=-1;if((byId[h]&&(byId[h].year||byId[h].kind==="hub"))||(h==="naming"&&INTRO)||(h==="queer"&&QUEER)||h==="open")id=h}
   if(!id&&h.startsWith("artist-")&&ART[h.slice(7)]){document.body.classList.remove("talk");$("vMap").hidden=true;$("vPage").hidden=false;tip(null);artistPage(h.slice(7));scrollTo(0,0);return}
   document.body.classList.toggle("talk",talkIdx>=0);
   if(id){$("vMap").hidden=true;$("vPage").hidden=false;tip(null);page(id);scrollTo(0,0)}
@@ -800,9 +803,9 @@ document.addEventListener("keydown",e=>{if($("vPage").hidden||e.target.matches("
 
 Promise.all([fetch("genres.json").then(r=>r.json()),fetch("countries-110m.json").then(r=>r.json())]).then(([d,topo])=>{
   G=d.genres||[];F=d.flows||[];A=d.anchors||[];{const t=G.map(g=>g.name).join("  ✦  ")+"  ✦  ";const e=document.getElementById("tk");if(e)e.textContent=t+t;}
-  G.forEach(g=>byId[g.id]=g);A.forEach(a=>byId[a.id]=a);F=F.filter(f=>byId[f.from]&&byId[f.to]);
+  G.forEach(g=>byId[g.id]=g);A.forEach(a=>byId[a.id]=a);(d.hubs||[]).forEach(h=>{h.kind="hub";byId[h.id]=h});F=F.filter(f=>byId[f.from]&&byId[f.to]);
   ORDER=G.slice().sort((a,b)=>a.year-b.year);
-  G.forEach(g=>(g.voices||[]).forEach(v=>{const k=slug(v.name);(ART[k]=ART[k]||{name:v.name,apps:[]}).apps.push({g,note:v.note,tag:v.tag})}));
+  [...G,...(d.hubs||[])].forEach(g=>(g.voices||[]).forEach(v=>{const k=slug(v.name);(ART[k]=ART[k]||{name:v.name,apps:[]}).apps.push({g,note:v.note,tag:v.tag})}));
   Object.entries(d.artists||{}).forEach(([k,a])=>{if(ART[k])ART[k]=Object.assign({},a,{apps:ART[k].apps,name:a.name||ART[k].name})});
   INTRO=d.intro&&d.intro.cards?d.intro:null;OPENM=d.openMedia||[];$("openVid").innerHTML=openVids();wireOvid($("openVid"));QUEER=d.queer&&d.queer.cards?d.queer:null;
   ROUTE=(d.route||[]).filter(id=>byId[id]);

@@ -2533,18 +2533,6 @@
      "name": "CRRDR",
      "tag": "club",
      "note": "和 Aleroj、2AT 一起做 uwuaracha：guaracha 加上 hardcore、gabber 這類超快節奏。"
-    },
-    {
-     "name": "2CPerrea",
-     "tag": "queer",
-     "scene": true,
-     "note": "倫敦的酷兒拉丁派對，地下 perreo 之夜。"
-    },
-    {
-     "name": "Puticlub",
-     "tag": "queer",
-     "scene": true,
-     "note": "柏林的酷兒拉丁派對，DJ Isa GT 2019 年創辦。"
     }
    ],
    "resistance": "酷兒與跨性別友善的派對是這個場景的起點；也有人用它對抗「全球北方」的文化提取：CRRDR 說「以前 reggaeton 不酷，現在全球北方開始認可它」。標籤本身也有爭議：DJ Mag 說，只叫它「拉丁美洲音樂」，就像把東西歸成「非洲音樂」一樣誤導；Dazed 說「Latin club」把里約、卡拉卡斯、聖地牙哥的差異壓成一個標籤，還讓大型音樂節只要排滿「拉丁名額」就算交差（tokenism）。",
@@ -2568,14 +2556,6 @@
     {
      "t": "Dazed：Five artists speak on the future of Latin club",
      "u": "https://www.dazeddigital.com/music/article/69049/1/five-artists-speak-on-the-future-of-latin-club-electronic-music"
-    },
-    {
-     "t": "Dazed：When London’s queer Latinx community met Valencia’s horniest hyperpop party（2026）",
-     "u": "https://www.dazeddigital.com/fashion/article/71203/1/when-london-s-queer-latinx-community-met-valencia-s-horniest-hyperpop-party"
-    },
-    {
-     "t": "The Berliner：Berlin’s Latin sound wave（2024）",
-     "u": "https://www.the-berliner.com/music-clubs/berlin-reggaton-cumbia-guaracha-latin-sound-wave-parties-clubs-dancing/"
     }
    ],
    "media": [
@@ -2585,7 +2565,14 @@
      "title": "CRRDR｜Así se produce bala guaracha tribal en menos de un minuto",
      "note": "CRRDR 頻道"
     }
-   ]
+   ],
+   "see": [
+    {
+     "name": "酷兒拉丁派對 →",
+     "href": "#queer-latin-parties"
+    }
+   ],
+   "seeTitle": "下一站"
   },
   {
    "id": "vallenato",
@@ -4166,6 +4153,46 @@
      "u": "https://www.the-berliner.com/music-clubs/berlin-reggaton-cumbia-guaracha-latin-sound-wave-parties-clubs-dancing/"
     }
    ]
+  },
+  "latineo": {
+   "name": "Latineo",
+   "kind": "scene",
+   "from": "巴塞隆納",
+   "base": "巴塞隆納",
+   "countryEn": "Spain",
+   "lat": 41.39,
+   "lon": 2.17,
+   "tagline": "巴塞隆納的酷兒拉丁派對（2023 年起）",
+   "points": [
+    "Monserrat Ahumada、Colomba Molina、Felipe Montalba 創辦，三人都是智利移民",
+    "以 FLINTA* 為主",
+    "駐場 DJ：Monserrat Ahumada"
+   ],
+   "sources": [
+    {
+     "t": "Dazed：In photos: the queer Latinx joy of Barcelona’s Latineo（2024）",
+     "u": "https://www.dazeddigital.com/art-photography/article/62111/1/in-photos-the-queer-latinx-joy-of-barcelonas-latineo"
+    }
+   ]
+  },
+  "exilio": {
+   "name": "Exilio",
+   "kind": "scene",
+   "from": "倫敦",
+   "base": "倫敦",
+   "countryEn": "United Kingdom",
+   "lat": 51.51,
+   "lon": -0.13,
+   "tagline": "倫敦的酷兒拉丁派對（1996 年起）",
+   "points": [
+    "給酷兒拉丁裔和移民社群的派對"
+   ],
+   "sources": [
+    {
+     "t": "Exilio 官網",
+     "u": "https://www.exilio.co.uk/"
+    }
+   ]
   }
  },
  "queer": {
@@ -4240,6 +4267,115 @@
   "reggaeton",
   "neoperreo",
   "guaracha",
-  "latincore"
+  "latincore",
+  "queer-latin-parties"
+ ],
+ "hubs": [
+  {
+   "id": "queer-latin-parties",
+   "name": "酷兒拉丁派對",
+   "sub": "PARTIES",
+   "country": "",
+   "place": "巴塞隆納・柏林・倫敦",
+   "countryEn": "",
+   "lat": 47.5,
+   "lon": 6,
+   "year": "",
+   "era": "不是曲風，是移民社群在歐洲城市替自己開的舞池",
+   "tags": [
+    "queer"
+   ],
+   "heads": [
+    "不是曲風，是空間",
+    "音樂：什麼都混",
+    "安全，和自己人"
+   ],
+   "roots": "重點不是某一種曲風，而是中南美洲與加勒比海的移民和下一代，在歐洲城市開出自己的舞池。從 1996 年倫敦的 Exilio，到 2019 年後柏林、巴塞隆納、倫敦的新一代派對。",
+   "club": "reggaeton、perreo、salsa、guaracha 混著放，也接上更硬的電子、trance、hyperpop。2026 年倫敦的 2CPerrea 和瓦倫西亞的酷兒 rave Neowarras 在柏林合辦：一邊拉丁，一邊硬派電子。",
+   "resistance": "把安全寫進派對：Puticlub 對性別歧視、恐同、種族歧視零容忍；Latineo 以 FLINTA* 為主。",
+   "voicesTitle": "派對",
+   "voices": [
+    {
+     "name": "Latineo",
+     "tag": "queer",
+     "scene": true,
+     "note": "巴塞隆納，2023 年由三位智利移民創辦，以 FLINTA* 為主。"
+    },
+    {
+     "name": "Puticlub",
+     "tag": "queer",
+     "scene": true,
+     "note": "柏林，DJ Isa GT 2019 年創辦；駐場 DJ 有 Linapary。"
+    },
+    {
+     "name": "Exilio",
+     "tag": "queer",
+     "scene": true,
+     "note": "倫敦，1996 年起。"
+    },
+    {
+     "name": "2CPerrea",
+     "tag": "queer",
+     "scene": true,
+     "note": "倫敦的地下 perreo 之夜。"
+    }
+   ],
+   "seeTitle": "曲風頁裡的酷兒場景",
+   "see": [
+    {
+     "name": "Grilleo（麥德林・guaracha）",
+     "href": "#artist-grilleo"
+    },
+    {
+     "name": "Putivuelta（波哥大・guaracha）",
+     "href": "#artist-putivuelta"
+    },
+    {
+     "name": "Mami Slut（墨西哥城・neoperreo）",
+     "href": "#artist-mami-slut"
+    }
+   ],
+   "globe": {
+    "span": 24,
+    "nodrop": true,
+    "pts": [
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "巴塞隆納"
+     },
+     {
+      "lon": 13.4,
+      "lat": 52.52,
+      "label": "柏林"
+     },
+     {
+      "lon": -0.13,
+      "lat": 51.51,
+      "label": "倫敦"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "t": "Dazed：In photos: the queer Latinx joy of Barcelona’s Latineo（2024）",
+     "u": "https://www.dazeddigital.com/art-photography/article/62111/1/in-photos-the-queer-latinx-joy-of-barcelonas-latineo"
+    },
+    {
+     "t": "The Berliner：Berlin’s Latin sound wave（2024）",
+     "u": "https://www.the-berliner.com/music-clubs/berlin-reggaton-cumbia-guaracha-latin-sound-wave-parties-clubs-dancing/"
+    },
+    {
+     "t": "Exilio 官網",
+     "u": "https://www.exilio.co.uk/"
+    },
+    {
+     "t": "Dazed：When London’s queer Latinx community met Valencia’s horniest hyperpop party（2026）",
+     "u": "https://www.dazeddigital.com/fashion/article/71203/1/when-london-s-queer-latinx-community-met-valencia-s-horniest-hyperpop-party"
+    }
+   ],
+   "media": [],
+   "images": []
+  }
  ]
 }
