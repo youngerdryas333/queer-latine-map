@@ -2520,6 +2520,11 @@
      "name": "Aleroj",
      "tag": "queer",
      "note": "波哥大 DJ／製作人，和 CRRDR、2AT 把自己的音樂叫 uwuaracha（也有人叫 Latin Core）：guaracha 加 hardcore、gabber、drum and bass，混進迷因、動漫和網路文化。他說「我們擁有自己的根與身分，不再依賴全球北方」，也說 Putivuelta 酷兒、跨性別友善的派對讓 rave「不必只有黑白，也可以是粉紅、綠和藍」。"
+    },
+    {
+     "name": "CRRDR",
+     "tag": "club",
+     "note": "和 Aleroj、2AT 一起做 uwuaracha：guaracha 加上 hardcore、gabber 這類超快節奏。"
     }
    ],
    "resistance": "酷兒與跨性別友善的派對是這個場景的起點；也有人用它對抗「全球北方」的文化提取：CRRDR 說「以前 reggaeton 不酷，現在全球北方開始認可它」。標籤本身也有爭議：DJ Mag 說，只叫它「拉丁美洲音樂」，就像把東西歸成「非洲音樂」一樣誤導；Dazed 說「Latin club」把里約、卡拉卡斯、聖地牙哥的差異壓成一個標籤，還讓大型音樂節只要排滿「拉丁名額」就算交差（tokenism）。",
@@ -2545,7 +2550,14 @@
      "u": "https://www.dazeddigital.com/music/article/69049/1/five-artists-speak-on-the-future-of-latin-club-electronic-music"
     }
    ],
-   "media": []
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/shorts/QD_00lQcu6s",
+     "title": "CRRDR｜Así se produce bala guaracha tribal en menos de un minuto",
+     "note": "CRRDR 頻道"
+    }
+   ]
   },
   {
    "id": "vallenato",
@@ -4037,6 +4049,33 @@
     {
      "u": "https://www.instagram.com/p/C9BDYyvuusv/",
      "ar": "1"
+    }
+   ]
+  },
+  "grilleo": {
+   "name": "Grilleo",
+   "kind": "scene",
+   "base": "麥德林",
+   "countryEn": "Colombia",
+   "lat": 6.25,
+   "lon": -75.57,
+   "tagline": "跨性別者主導的酷兒派對集體（2022 年 12 月起）",
+   "points": [
+    "由 Alexa TMG 和 Anastasia Sánchez 創辦，把表演、時尚和地下聲音放在一起，替 femme、跨性別與酷兒社群開自己的空間。",
+    "放 guaracha、raptor house、bala，這些聲音常被一般夜店排除。",
+    "「不是給觀光客或精英的。」盛裝打扮也是政治：她們曾因為穿著被麥德林的夜店和街區拒絕入場。",
+    "2025 年和 Mina Galán 的 Club Stamina 第一次合辦，Dazed 稱之為「跨性別者主導的拉丁酷兒 rave」。"
+   ],
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/grilleoworld/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Dazed：Grilleo × Club Stamina（2025-04-23）",
+     "u": "https://www.dazeddigital.com/fashion/article/66632/1/grilleo-club-stamina-mina-galan-medellin-colombia-club-night-latin-street-style"
     }
    ]
   }
