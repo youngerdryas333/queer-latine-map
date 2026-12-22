@@ -2543,6 +2543,51 @@
      "name": "CRRDR",
      "tag": "club",
      "note": "和 Aleroj、2AT 一起做 uwuaracha：guaracha 加上 hardcore、gabber 這類超快節奏。"
+    },
+    {
+     "name": "2AT",
+     "tag": "club",
+     "note": "波哥大龐克場景出身，2022 年共同創辦廠牌與集體 MUAKK；和 Aleroj、CRRDR 一起把音樂叫 uwuaracha。"
+    },
+    {
+     "name": "Maria Manuela",
+     "tag": "women",
+     "note": "波哥大 DJ、製作人、服裝設計師，把巴西 funk、解構 club、dembow、guaracha 和西班牙語抒情歌、2000 年代流行天后取樣混在一起。"
+    },
+    {
+     "name": "Genosidra",
+     "tag": "club",
+     "note": "哥倫比亞製作人、聲音藝術家，往返波哥大和布宜諾斯艾利斯；Hiedrah Club de Baile 核心成員，用噪音的方式做舞曲。"
+    },
+    {
+     "name": "L'Miranda",
+     "tag": "club",
+     "note": "委內瑞拉出身、住在巴塞隆納的製作人與 DJ，創辦派對集體 Deprerreo；說「曲風的界線幾乎不存在」。"
+    },
+    {
+     "name": "Negraconda",
+     "tag": "women",
+     "note": "墨西哥城的 hard Latin club DJ、製作人，廠牌 Naca 成員，也是 vogue 舞團 Kiki House of Minerva 的 mother。"
+    },
+    {
+     "name": "rattlesnakke",
+     "tag": "club",
+     "note": "出現在 2025 年的 Latincore 合輯《Sueños En La Tormenta》：hardcore 大鼓混 dembow、reggaetón、guaracha、cumbia。"
+    },
+    {
+     "name": "Isablu",
+     "tag": "club",
+     "note": "MUAKK 合輯《XOXO》和《XOXO III》都有作品，也和 Aleroj 在波哥大 b2b。"
+    },
+    {
+     "name": "Brenda",
+     "tag": "club",
+     "note": "哥倫比亞製作人、DJ（Manuel Puerta Gomez），在麥德林廠牌 TraTraTrax 發行，〈Vento Rave〉是高壓的 Latin club。"
+    },
+    {
+     "name": "João Lágrima de Ouro",
+     "tag": "club",
+     "note": "巴西製作人，把 neoperreo、guaracha、tribal house、baile funk 混在一起。"
     }
    ],
    "resistance": "酷兒與跨性別友善的派對是這個場景的起點；也有人用它對抗「全球北方」的文化提取：CRRDR 說「以前 reggaeton 不酷，現在全球北方開始認可它」。標籤本身也有爭議：DJ Mag 說，只叫它「拉丁美洲音樂」，就像把東西歸成「非洲音樂」一樣誤導；Dazed 說「Latin club」把里約、卡拉卡斯、聖地牙哥的差異壓成一個標籤，還讓大型音樂節只要排滿「拉丁名額」就算交差（tokenism）。",
@@ -2566,6 +2611,14 @@
     {
      "t": "Dazed：Five artists speak on the future of Latin club",
      "u": "https://www.dazeddigital.com/music/article/69049/1/five-artists-speak-on-the-future-of-latin-club-electronic-music"
+    },
+    {
+     "t": "MUAKK：XOXO（2023）",
+     "u": "https://muakk.bandcamp.com/album/xoxo"
+    },
+    {
+     "t": "MUAKK：XOXO III（2025）",
+     "u": "https://muakk.bandcamp.com/album/xoxo-iii"
     }
    ],
    "media": [
@@ -4286,6 +4339,210 @@
      "u": "https://remezcla.com/features/music/latin-club-music-is-on-the-vanguard-of-the-global-dance-floor/"
     }
    ]
+  },
+  "2at": {
+   "base": "波哥大",
+   "countryEn": "Colombia",
+   "lat": 4.71,
+   "lon": -74.07,
+   "tagline": "MUAKK 共同創辦人",
+   "points": [
+    "波哥大龐克場景出身，也在樂團 Babelgam",
+    "2022 年共同創辦廠牌與集體 MUAKK，發行中南美洲各地又硬又快的鼓",
+    "專輯《Kremayera》把 post-punk、emo 和猛烈的 hardcore 混在一起",
+    "「我相信我們會把 Latin club 延伸到很多不同的曲風」"
+   ],
+   "sources": [
+    {
+     "t": "Dazed：Five artists speak on the future of Latin club（2025）",
+     "u": "https://www.dazeddigital.com/music/article/69049/1/five-artists-speak-on-the-future-of-latin-club-electronic-music"
+    },
+    {
+     "t": "Remezcla：Latin club music is on the vanguard（2024）",
+     "u": "https://remezcla.com/features/music/latin-club-music-is-on-the-vanguard-of-the-global-dance-floor/"
+    },
+    {
+     "t": "MUAKK：XOXO（2023）",
+     "u": "https://muakk.bandcamp.com/album/xoxo"
+    },
+    {
+     "t": "MUAKK：XOXO III（2025）",
+     "u": "https://muakk.bandcamp.com/album/xoxo-iii"
+    }
+   ],
+   "name": "2AT"
+  },
+  "maria-manuela": {
+   "base": "波哥大",
+   "countryEn": "Colombia",
+   "lat": 4.71,
+   "lon": -74.07,
+   "tagline": "DJ、製作人、服裝設計師",
+   "points": [
+    "生於波哥大",
+    "巴西 funk、解構 club、dembow、guaracha，混進西班牙語抒情歌和 50 到 80 年代的人聲",
+    "在幾乎都是男性的領域裡做音樂",
+    "MUAKK 合輯《XOXO》收錄〈Santuario〉"
+   ],
+   "sources": [
+    {
+     "t": "Refuge Worldwide：Maria Manuela",
+     "u": "https://refugeworldwide.com/artists/maria-manuela"
+    },
+    {
+     "t": "RA：Maria Manuela",
+     "u": "https://ra.co/dj/mariamanuela"
+    },
+    {
+     "t": "MUAKK：XOXO（2023）",
+     "u": "https://muakk.bandcamp.com/album/xoxo"
+    }
+   ],
+   "name": "Maria Manuela"
+  },
+  "genosidra": {
+   "base": "波哥大／布宜諾斯艾利斯",
+   "countryEn": "Colombia",
+   "lat": 4.71,
+   "lon": -74.07,
+   "tagline": "噪音、實驗和舞曲之間",
+   "points": [
+    "往返波哥大和布宜諾斯艾利斯",
+    "Hiedrah Club de Baile 集體核心成員，也在噪音組合 BlancoTeta",
+    "用非線性的方式做舞曲，帶著 pachanga 的噪音",
+    "MUAKK 合輯《XOXO》收錄〈TORO $$〉"
+   ],
+   "sources": [
+    {
+     "t": "CTM Festival 2025：Genosidra",
+     "u": "https://www.ctm-festival.de/festival-2025/programme/artists/g/genosidra"
+    },
+    {
+     "t": "MUAKK：XOXO（2023）",
+     "u": "https://muakk.bandcamp.com/album/xoxo"
+    }
+   ],
+   "name": "Genosidra"
+  },
+  "l-miranda": {
+   "from": "委內瑞拉",
+   "base": "巴塞隆納",
+   "countryEn": "Spain",
+   "lat": 41.39,
+   "lon": 2.17,
+   "tagline": "Deprerreo 創辦人",
+   "points": [
+    "委內瑞拉出身，住在巴塞隆納",
+    "和 Diamantero 一起辦派對集體 Deprerreo",
+    "「曲風的界線幾乎不存在」",
+    "MUAKK 合輯《XOXO》收錄〈Ando en la Versace〉"
+   ],
+   "sources": [
+    {
+     "t": "La Bonne Musique：In conversation with L’Miranda（2023）",
+     "u": "https://sponge-raspberry.squarespace.com/magazine/lmirandalabonnemusique"
+    },
+    {
+     "t": "MUAKK：XOXO（2023）",
+     "u": "https://muakk.bandcamp.com/album/xoxo"
+    }
+   ],
+   "name": "L'Miranda"
+  },
+  "negraconda": {
+   "base": "墨西哥城",
+   "countryEn": "Mexico",
+   "lat": 19.43,
+   "lon": -99.13,
+   "tagline": "hard Latin club",
+   "points": [
+    "墨西哥城",
+    "hard Latin club、breaks、hard techno、acid、dembow",
+    "廠牌 Naca 成員；Naca 歡迎跨性別創作者發表音樂",
+    "vogue 舞團 Kiki House of Minerva 的 mother",
+    "「音樂對我很重要，因為它救了我的命」",
+    "MUAKK 合輯《XOXO III》收錄〈BELLA.K.HORSE〉"
+   ],
+   "sources": [
+    {
+     "t": "Swine Daily：Premiere + interview: Negraconda（2024）",
+     "u": "https://swinedaily.com/premiere-interview-negraconda/"
+    },
+    {
+     "t": "MUAKK：XOXO III（2025）",
+     "u": "https://muakk.bandcamp.com/album/xoxo-iii"
+    }
+   ],
+   "name": "Negraconda"
+  },
+  "rattlesnakke": {
+   "tagline": "Latincore",
+   "points": [
+    "2025 年 Latincore 合輯《Sueños En La Tormenta》收錄〈Bruxando〉"
+   ],
+   "sources": [
+    {
+     "t": "Bandcamp：Sueños En La Tormenta（2025）",
+     "u": "https://rattlesnakke.bandcamp.com/album/sue-os-en-la-tormenta"
+    }
+   ],
+   "name": "rattlesnakke"
+  },
+  "isablu": {
+   "tagline": "MUAKK 合輯常客",
+   "points": [
+    "MUAKK 合輯《XOXO》收錄〈DALE AHÍ XOXO〉",
+    "《XOXO III》收錄〈TRALALA〉",
+    "2025 年 2 月在波哥大和 Aleroj b2b"
+   ],
+   "sources": [
+    {
+     "t": "MUAKK：XOXO（2023）",
+     "u": "https://muakk.bandcamp.com/album/xoxo"
+    },
+    {
+     "t": "MUAKK：XOXO III（2025）",
+     "u": "https://muakk.bandcamp.com/album/xoxo-iii"
+    }
+   ],
+   "name": "Isablu"
+  },
+  "brenda": {
+   "countryEn": "Colombia",
+   "lat": 4.71,
+   "lon": -74.07,
+   "tagline": "高壓 Latin club",
+   "points": [
+    "本名 Manuel Puerta Gomez",
+    "在 TraTraTrax、Nervous Records 發行",
+    "〈Vento Rave〉"
+   ],
+   "sources": [
+    {
+     "t": "RA：Brenda",
+     "u": "https://ra.co/dj/brendadj"
+    }
+   ],
+   "name": "Brenda"
+  },
+  "joao-lagrima-de-ouro": {
+   "base": "巴西 Alto Paraíso de Goiás",
+   "countryEn": "Brazil",
+   "lat": -14.13,
+   "lon": -47.51,
+   "tagline": "巴西的 Latin club",
+   "points": [
+    "巴西 Alto Paraíso de Goiás",
+    "neoperreo、guaracha、tribal house、baile funk、Latin bass",
+    "MUAKK 合輯《XOXO III》收錄〈AQUI TA QUENTE〉"
+   ],
+   "sources": [
+    {
+     "t": "MUAKK：XOXO III（2025）",
+     "u": "https://muakk.bandcamp.com/album/xoxo-iii"
+    }
+   ],
+   "name": "João Lágrima de Ouro"
   }
  },
  "queer": {
