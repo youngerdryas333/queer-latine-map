@@ -573,7 +573,7 @@ function artistPage(k){
   </div></section>
   ${zhSec(a.allMedia)}${linkSec(linkList(a.allMedia))}
   ${S.length?`<section class="band meta-only" style="padding-top:0"><div class="wrap"><h2 class="sec">資料來源</h2><ul class="src">${S.map(s=>`<li><a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("")}</ul></div></section>`:""}`;
-  collage({id:"artist-"+k,name:a.name,sub:a.kind==="scene"?"SCENE":"ARTIST",lon:home.lon,lat:home.lat,country:a.base||gs[0].country,year:a.year||"",images:a.allImages,media:a.allMedia,
+  collage({id:"artist-"+k,name:a.name,sub:a.kind==="scene"?"SCENE":"ARTIST",lon:home.lon,lat:home.lat,country:a.base||gs[0].country,year:a.year||"",images:a.allImages,media:[...a.allMedia,...SOC.map(x=>({type:"link",url:x.u,title:x.t}))],
     stickers:gs.map(g=>({name:gname(g),href:"#"+g.id})),globe:{selC:a.countryEn||gs[0].countryEn,ids:gs.map(g=>g.id)}},a.name);wireMini();
 }
 /* seeded random so each genre always gets the same spread */
