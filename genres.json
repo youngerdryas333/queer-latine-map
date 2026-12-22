@@ -1695,9 +1695,9 @@
      "note": "波哥大。"
     },
     {
-     "name": "Mina Galán",
-     "tag": "queer",
-     "note": "哥倫比亞，現居倫敦。"
+     "name": "Linapary",
+     "tag": "women",
+     "note": "哥倫比亞加勒比海岸出身、現居馬德里的 DJ、歌手、製作人，混 perreo、guaracha、tribal；柏林 Puticlub 駐場，也主理 perreo 和 guaracha 派對 FELINA。"
     },
     {
      "name": "Anny Sepúlveda",
@@ -4217,6 +4217,31 @@
     {
      "t": "National Arts Centre（渥太華）：SoundScape（2026）",
      "u": "https://nac-cna.ca/en/event/41842"
+    }
+   ]
+  },
+  "linapary": {
+   "name": "Linapary",
+   "from": "哥倫比亞加勒比海岸",
+   "base": "馬德里",
+   "countryEn": "Spain",
+   "lat": 40.42,
+   "lon": -3.7,
+   "tagline": "perreo、guaracha、tribal 的 DJ、歌手、製作人",
+   "points": [
+    "哥倫比亞加勒比海岸出身，現居馬德里",
+    "柏林酷兒拉丁派對 Puticlub 的駐場 DJ",
+    "主理在巴塞隆納、馬德里辦的 perreo 和 guaracha 派對 FELINA",
+    "歌詞講包容和女性力量"
+   ],
+   "sources": [
+    {
+     "t": "Refuge Worldwide：Linapary",
+     "u": "https://refugeworldwide.com/artists/linapary"
+    },
+    {
+     "t": "Nuits Sonores 2026：LinaPary",
+     "u": "https://nuits-sonores.com/?p=25860"
     }
    ]
   }
