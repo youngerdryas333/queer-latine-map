@@ -1653,11 +1653,6 @@
    "club": "2020 年代在中南美洲與西班牙的大型派對無所不在，Farruko〈Pepas〉讓 tribal／guaracha 的能量進入全球流行。",
    "voices": [
     {
-     "name": "Susan Díaz",
-     "tag": "women",
-     "note": "來自聖瑪爾塔的歌手，被 El Heraldo 稱為電子 guaracha 的先驅。她說兩種 guaracha 同名，「但不是同一個 guaracha」。"
-    },
-    {
      "name": "Marcela Reyes",
      "tag": "women",
      "note": "麥德林的電子 guaracha DJ，常被點名的代表人物之一。"
@@ -1692,7 +1687,7 @@
     {
      "name": "Puppy Sierna",
      "tag": "queer",
-     "note": "哥倫比亞 DJ、製作人，把 guaracha 混進 flamenco。"
+     "note": "波哥大出身、2020 年搬到麥德林的 guaracha 先驅，從同志酒吧放 reggaeton 起家。說自己想跨進異性戀場景時因為是 gay 被歧視，在同志場景裡又因為 guaracha「太花、太吵」被排擠。也把 guaracha 混進 flamenco。"
     },
     {
      "name": "Ynfynyt Scroll",
@@ -4191,6 +4186,32 @@
     {
      "t": "Exilio 官網",
      "u": "https://www.exilio.co.uk/"
+    }
+   ]
+  },
+  "puppy-sierna": {
+   "name": "Puppy Sierna",
+   "from": "波哥大",
+   "base": "麥德林",
+   "countryEn": "Colombia",
+   "lat": 6.25,
+   "lon": -75.57,
+   "tagline": "酷兒 guaracha 先驅",
+   "points": [
+    "波哥大出身，2020 年搬到麥德林",
+    "從波哥大的同志酒吧放 reggaeton 起家，2010 年代初轉向 tribal 和 Dutch house 的混合",
+    "說自己想跨進異性戀場景時，因為是 gay 被歧視",
+    "在同志場景裡，又因為 guaracha「太花、太吵、太鬧」被排擠",
+    "〈La Guarachita〉是波哥大場景的經典曲"
+   ],
+   "sources": [
+    {
+     "t": "HyperLocal：The Night Guaracha Found Its Crudeza（2026）",
+     "u": "https://hyper---local.com/magazine/the-night-guaracha-found-its-crudeza/"
+    },
+    {
+     "t": "WOMEX：Puppy Sierna",
+     "u": "https://womex-festival.com/artists/puppy-sierna/"
     }
    ]
   }
