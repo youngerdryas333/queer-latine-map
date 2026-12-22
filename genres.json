@@ -263,6 +263,21 @@
    "from": "reggaeton",
    "to": "rkt",
    "label": "Reggaeton 的小鼓疊上 cumbia"
+  },
+  {
+   "from": "reggaeton",
+   "to": "latincore",
+   "label": "加速、混進 techno 和 hardcore"
+  },
+  {
+   "from": "cumbia",
+   "to": "latincore",
+   "label": "cumbia 節奏被加速、切碎"
+  },
+  {
+   "from": "dembow",
+   "to": "latincore",
+   "label": "dembow 鼓點接上 techno"
   }
  ],
  "genres": [
