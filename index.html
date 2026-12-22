@@ -319,6 +319,7 @@ html.proj #devSec{display:none}
 .social{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}.social a{background:#eee5d3;color:#1a1714;font-weight:700;padding:6px 12px;text-decoration:none;box-shadow:3px 3px 0 #d1497c}.social a:hover{background:#d1497c;color:#eee5d3}
 .igv.igp{aspect-ratio:.95;background:#fff}.igv.igp iframe{top:0;height:100%}
 #lb.ig .lbin{width:min(540px,100%)}#lb.ig .lbv{aspect-ratio:auto;height:min(760px,calc(100vh - 8vw - 70px));background:#fff}#lb p a{color:var(--q)}
+.igbox h3 a{color:var(--q);font-size:.8em;margin-left:8px}.igbox iframe{display:block;width:100%;height:min(820px,90vh);border:0;background:#fff}
 </style>
 </head>
 <body>
@@ -556,7 +557,7 @@ function artistPage(k){
    a.allMedia=[...(a.media||[])];a.allImages=[...(a.images||[])];
    gs.forEach(g=>{(g.media||[]).forEach(m=>{if(re.test(nz(m.title))&&!seen.has(key(m))){seen.add(key(m));a.allMedia.push(m)}});
      (g.images||[]).forEach(m=>{if(re.test(nz(m.caption)+" "+nz(m.title))&&!seen.has(key(m))){seen.add(key(m));a.allImages.push(m)}})})}
-  const SOC=(a.social||[]).filter(x=>/^https:/.test(x.u));
+  const SOC=(a.social||[]).filter(x=>/^https:/.test(x.u)),IGU=(SOC.map(x=>igUser(x.u)).filter(Boolean)[0])||"";
   $("page").innerHTML=`
   <section class="collage" id="collage" aria-label="${esc(a.name)} 影像拼貼"></section>
   <section class="band gtext"><div class="wrap ghead"><div>
@@ -564,7 +565,6 @@ function artistPage(k){
     <p class="where">${esc([a.from&&("出身 "+a.from),a.base&&("據點 "+a.base)].filter(Boolean).join("・")||gs[0].country)}</p>
     <div class="tags">${tags.map(t=>`<span class="tag t-${esc(t)}">${esc(TAGS[t]||t)}</span>`).join("")}</div>
     ${a.tagline?`<div class="era">${esc(a.tagline)}</div>`:""}
-    ${SOC.length?`<div class="social">${SOC.map(x=>`<a href="${esc(x.u)}" target="_blank" rel="noopener"${igUser(x.u)?` data-ig="1"`:""}>${esc(x.t)} ↗</a>`).join("")}</div>`:""}
     <div class="rel"><h3>出現在這些曲風</h3><div class="links">${gs.map(g=>`<a href="#${esc(g.id)}">${esc(gname(g))} →<small>${esc(g.country)}</small></a>`).join("")}</div></div>
   </div>${miniMap({lon:home.lon,lat:home.lat,selC:a.countryEn||gs[0].countryEn,ids:gs.map(g=>g.id),label:a.base||"",aria:a.name+" 的據點"})}</div></section>
   <section class="band" style="padding-top:0"><div class="wrap cols">
@@ -572,12 +572,15 @@ function artistPage(k){
       ${(a.points||[]).length?`<div class="glass"><h3>重點</h3><ul class="points">${a.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:""}
       ${a.apps.map(x=>`<div class="glass"><h3>在 ${esc(gname(x.g))} 裡</h3><p>${esc(x.note)}</p></div>`).join("")}
     </div>
-    ${(a.facts||[]).length?`<div class="glass" style="align-self:start"><h3>基本資料</h3><dl class="facts">${a.facts.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl></div>`:""}
+    ${IGU||(a.facts||[]).length?`<div class="stackg" style="align-self:start">`:""}
+    ${IGU&&EMBED?`<div class="glass igbox"><h3>Instagram <a href="https://www.instagram.com/${esc(IGU)}/" target="_blank" rel="noopener">@${esc(IGU)} ↗</a></h3><iframe src="https://www.instagram.com/${esc(IGU)}/embed" loading="lazy" allowtransparency="true" title="Instagram @${esc(IGU)}"></iframe></div>`:""}
+    ${(a.facts||[]).length?`<div class="glass"><h3>基本資料</h3><dl class="facts">${a.facts.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl></div>`:""}
+    ${IGU||(a.facts||[]).length?`</div>`:""}
   </div></section>
   ${zhSec(a.allMedia)}${linkSec(linkList(a.allMedia))}
   ${S.length?`<section class="band meta-only" style="padding-top:0"><div class="wrap"><h2 class="sec">資料來源</h2><ul class="src">${S.map(s=>`<li><a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("")}</ul></div></section>`:""}`;
   collage({id:"artist-"+k,name:a.name,sub:a.kind==="scene"?"SCENE":"ARTIST",lon:home.lon,lat:home.lat,country:a.base||gs[0].country,year:a.year||"",images:a.allImages,media:[...a.allMedia,...SOC.map(x=>({type:"link",url:x.u,title:x.t}))],
-    stickers:gs.map(g=>({name:gname(g),href:"#"+g.id})),globe:{selC:a.countryEn||gs[0].countryEn,ids:gs.map(g=>g.id)}},a.name);wireMini();document.querySelectorAll(".social a[data-ig]").forEach(x=>x.onclick=e=>{if(openIG(x.href))e.preventDefault()});
+    stickers:gs.map(g=>({name:gname(g),href:"#"+g.id})),globe:{selC:a.countryEn||gs[0].countryEn,ids:gs.map(g=>g.id)}},a.name);wireMini();
 }
 /* seeded random so each genre always gets the same spread */
 function rng(str){let h=2166136261;for(const c of str)h=Math.imul(h^c.charCodeAt(0),16777619);return()=>{h^=h<<13;h^=h>>>17;h^=h<<5;return((h>>>0)%10000)/10000}}
