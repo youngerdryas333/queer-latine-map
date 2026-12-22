@@ -1195,6 +1195,11 @@
      "name": "Chocolate Remix",
      "tag": "queer",
      "note": "阿根廷 Tucumán 出身的 Romina Bernardo（Choco），2013 年開始做「reggaetón lésbico」，從酷兒與女性主義的角度把 reggaeton 拿回來；BBC 2017 年 100 位女性之一。"
+    },
+    {
+     "name": "Shimi La Malyka",
+     "tag": "women",
+     "note": "墨西哥城，dembow mexa；和 Rosa Pistola、Dj Chekesito 合作〈LA NENA〉（2024）。"
     }
    ],
    "resistance": "1995 年警察與國民兵以「猥褻」為由突襲聖胡安一帶 6 家唱片行，沒收數百卷 underground 卡帶與 CD。2002 年波多黎各參議院舉行聽證會想審查 reggaeton，批評 perreo「煽動性行為」；審查失敗，reggaeton 反而走紅。2019 年 7 月民眾逼退總督 Rosselló 時，perreo 變成抗議語言：酷兒群眾在主教座堂前跳 perreo、集體接吻。",
@@ -1958,6 +1963,11 @@
      "name": "Villano Antillano",
      "tag": "queer",
      "note": "2022 年 6 月與 Bizarrap 合作 Music Session Vol. 51，成為第一位進入 Spotify 全球 Top 50 的跨性別女性。"
+    },
+    {
+     "name": "Shimi La Malyka",
+     "tag": "women",
+     "note": "墨西哥城，dembow mexa；和 Rosa Pistola、Dj Chekesito 合作〈LA NENA〉（2024）。"
     }
    ],
    "resistance": "「Neoperreo 證明了文化形式可以從內部被改造。」（Neoperreo demonstrates how cultural forms can be transformed from within.）它把原本男性主導的 reggaeton 改造成女性與酷兒的安全空間；墨西哥城的地下 reggaeton 派對被形容為 LGBTIQA+ 社群的家。",
@@ -2101,6 +2111,18 @@
      "url": "https://www.youtube.com/watch?v=ztNaPqKnhMY",
      "title": "Meth Math - Perreando y Llorando",
      "note": "官方 MV"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=sUPxRUIi4c8",
+     "title": "Rosa Pistola presenta Shimi La Malyka ft Dj Chekesito｜LA NENA",
+     "note": "visualizer"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=wyCD_KK4T30",
+     "title": "Shimi La Malyka x Dj Cesar Mx｜Chaka Chulita",
+     "note": "Dembow Mexa"
     },
     {
      "type": "youtube",
@@ -3984,6 +4006,44 @@
      "u": "https://www.vice.com/en/article/mami-slut-will-decolunize-your-culo/"
     }
    ]
+  },
+  "shimi-la-malyka": {
+   "name": "Shimi La Malyka",
+   "base": "墨西哥城",
+   "countryEn": "Mexico",
+   "lat": 19.44,
+   "lon": -99.12,
+   "tagline": "墨西哥城的 dembow mexa 歌手。",
+   "points": [
+    "和 Rosa Pistola、Dj Chekesito 合作〈LA NENA〉（La Chekera REC，2024）。"
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=sUPxRUIi4c8",
+     "title": "Rosa Pistola presenta Shimi La Malyka ft Dj Chekesito｜LA NENA",
+     "note": "visualizer"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=wyCD_KK4T30",
+     "title": "Shimi La Malyka x Dj Cesar Mx｜Chaka Chulita",
+     "note": "Dembow Mexa"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=lCEv8vHX8Ic",
+     "title": "Shimi La Malyka｜BBY",
+     "note": "官方 MV"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Apple Music：LA NENA（La Chekera REC，2024）",
+     "u": "https://music.apple.com/us/album/la-nena-single/1738096674"
+    }
+   ],
+   "from": "墨西哥"
   }
  },
  "queer": {
