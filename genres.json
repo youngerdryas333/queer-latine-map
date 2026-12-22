@@ -2582,7 +2582,13 @@
      "href": "#queer-latin-parties"
     }
    ],
-   "seeTitle": "下一站"
+   "seeTitle": "下一站",
+   "cards": [
+    {
+     "h": "先從 uwuaracha 開始",
+     "p": "CRRDR、2AT、Aleroj 這樣叫自己的音樂：從 guaracha 出發，混進迷因、動漫和網路文化，再接上 hardcore、gabber、drum and bass 這類超快節奏。探索的是中南美洲身分和 rave 的交會。有人叫它 Latin Core，比較好賣，但名字有爭議。"
+    }
+   ]
   },
   {
    "id": "vallenato",
@@ -4257,6 +4263,27 @@
     {
      "t": "Nuits Sonores 2026：LinaPary",
      "u": "https://nuits-sonores.com/?p=25860"
+    }
+   ]
+  },
+  "aleroj": {
+   "name": "Aleroj",
+   "from": "波哥大",
+   "base": "波哥大",
+   "countryEn": "Colombia",
+   "lat": 4.71,
+   "lon": -74.07,
+   "tagline": "uwuaracha 的 DJ／製作人，廠牌 MUAKK 共同創辦人",
+   "points": [
+    "和 CRRDR、2AT 把自己的音樂叫 uwuaracha",
+    "把 merengue、reggaeton、聖誕歌 villancicos 扭曲疊到 140 BPM 以上的 techno",
+    "「rave 不必只有黑白，也可以是粉紅、綠和藍」",
+    "在充滿愛、包容、不那麼嚴肅的空間演出，給了很大的啟發"
+   ],
+   "sources": [
+    {
+     "t": "Remezcla：Latin club music is on the vanguard（2024）",
+     "u": "https://remezcla.com/features/music/latin-club-music-is-on-the-vanguard-of-the-global-dance-floor/"
     }
    ]
   }

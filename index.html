@@ -550,6 +550,7 @@ function page(id){
   </div>${miniMap(hub?Object.assign({lon:g.lon,lat:g.lat,aria:g.name+" 的城市"},g.globe):{lon:g.lon,lat:g.lat,sel:g.id,ids:near,label:short(g.place),aria:g.name+" 的發源地"})}</div></section>
   <section class="band" style="padding-top:0"><div class="wrap cols">
     <div class="stackg">
+      ${(g.cards||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p></div>`).join("")}
       <div class="glass"><h3>${esc((g.heads||[])[0]||"歷史與文化根源")}</h3><p>${esc(g.roots)}</p></div>
       <div class="glass"><h3>${esc((g.heads||[])[1]||"與全球 club scene 的連結")}</h3><p>${esc(g.club)}</p></div>
       ${g.resistance?`<div class="glass"><h3>${esc((g.heads||[])[2]||"反抗父權與體制")}</h3><p>${esc(g.resistance)}</p></div>`:""}
