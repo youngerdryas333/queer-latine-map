@@ -1695,6 +1695,12 @@
      "scene": true
     },
     {
+     "name": "Cartajena Ink",
+     "tag": "club",
+     "scene": true,
+     "note": "智利瓦爾帕萊索的廠牌，turbo guaracha、aleteo、circuit 混 Y2K 美學；guaracha 傳到哥倫比亞以外的例子。"
+    },
+    {
      "name": "Fumaratto",
      "tag": "club",
      "note": "被稱為「guaracha 之王」，2024 年的 Boiler Room 波哥大場讓 guaracha 進入國際電子場景。"
@@ -1825,6 +1831,13 @@
      "url": "https://bzzhound.bandcamp.com/track/tusi-tusi-short-d-ck-edit",
      "title": "Bzzhound, Clementaum, Linapary｜TUSI TUSI (ShOrT d*ck edit)",
      "note": "Bandcamp・2025"
+    },
+    {
+     "type": "bandcamp",
+     "track": "475841705",
+     "url": "https://cartajenaink.bandcamp.com/track/carta-diamante-cink010",
+     "title": "Rakim & Ken Wide｜Carta Diamante [CINK010]",
+     "note": "Cartajena Ink，瓦爾帕萊索"
     },
     {
      "type": "youtube",
@@ -4574,6 +4587,32 @@
     {
      "t": "Vetor Magazine：Vetor Interviews: Salomelody & Perla Preciosa（2026）",
      "u": "https://www.vetormagazine.com/post/vetor-interviews-salomelody-perla-preciosa"
+    }
+   ]
+  },
+  "cartajena-ink": {
+   "name": "Cartajena Ink",
+   "kind": "scene",
+   "base": "瓦爾帕萊索",
+   "countryEn": "Chile",
+   "lat": -33.05,
+   "lon": -71.62,
+   "tagline": "智利瓦爾帕萊索的 guaracha 廠牌",
+   "points": [
+    "瓦爾帕萊索的廠牌，目錄編號 CINK",
+    "標籤寫 turbo guaracha、aleteo、zapateo、circuit、trance、y2k",
+    "常出現的名字：Rakim & Ken Wide、DJ Roadrunner、Pelícano Turbo"
+   ],
+   "social": [
+    {
+     "t": "Bandcamp",
+     "u": "https://cartajenaink.bandcamp.com/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Bandcamp：Cartajena Ink",
+     "u": "https://cartajenaink.bandcamp.com/"
     }
    ]
   }
