@@ -406,7 +406,7 @@ html.proj #devSec{display:none}
 <script>
 {
 /* voices on a genre page are grouped so the talk can go one group at a time */
-const VGROUPS=[["女性音樂人",v=>!v.scene&&v.tag==="women"],["酷兒音樂人",v=>!v.scene&&v.tag==="queer"],["場景與派對",v=>!!v.scene],["其他人物",v=>!v.scene&&v.tag!=="women"&&v.tag!=="queer"]];
+const VGROUPS=[["女性音樂人",v=>!v.scene&&v.tag==="women"],["酷兒音樂人",v=>!v.scene&&v.tag==="queer"],["場景與派對",v=>!!v.scene&&!v.label],["廠牌",v=>!!v.label],["其他人物",v=>!v.scene&&!v.label&&v.tag!=="women"&&v.tag!=="queer"]];
 const TAGS={queer:"酷兒場景",women:"女性音樂人",resist:"反抗與禁令",club:"全球 club 影響"};
 const HOME=[74,-9],START=[-74.3,4.6],AFR=[-12,8],esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const $=id=>document.getElementById(id);
@@ -806,7 +806,7 @@ document.addEventListener("keydown",e=>{if($("vPage").hidden||e.target.matches("
   if(e.key==="ArrowLeft"&&$("prev").style.visibility!=="hidden")location.hash=$("prev").getAttribute("href");
   if(e.key==="Escape")location.hash="map"});
 
-Promise.all([fetch("genres.json").then(r=>r.json()),fetch("countries-110m.json").then(r=>r.json())]).then(([d,topo])=>{
+Promise.all([fetch("genres.json",{cache:"no-cache"}).then(r=>r.json()),fetch("countries-110m.json").then(r=>r.json())]).then(([d,topo])=>{
   G=d.genres||[];F=d.flows||[];A=d.anchors||[];{const t=G.map(g=>g.name).join("  ✦  ")+"  ✦  ";const e=document.getElementById("tk");if(e)e.textContent=t+t;}
   G.forEach(g=>byId[g.id]=g);A.forEach(a=>byId[a.id]=a);(d.hubs||[]).forEach(h=>{h.kind="hub";byId[h.id]=h});F=F.filter(f=>byId[f.from]&&byId[f.to]);
   ORDER=G.slice().sort((a,b)=>a.year-b.year);

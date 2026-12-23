@@ -1697,8 +1697,8 @@
     {
      "name": "Cartajena Ink",
      "tag": "club",
-     "scene": true,
-     "note": "智利瓦爾帕萊索的廠牌，turbo guaracha、aleteo、circuit 混 Y2K 美學；guaracha 傳到哥倫比亞以外的例子。"
+     "note": "智利瓦爾帕萊索的廠牌，turbo guaracha、aleteo、circuit 混 Y2K 美學；guaracha 傳到哥倫比亞以外的例子。",
+     "label": true
     },
     {
      "name": "Fumaratto",
