@@ -4922,12 +4922,12 @@
     },
     {
      "h": "哥倫比亞：picó",
-     "p": "巴蘭基亞、卡塔赫納的家族音響，畫著花俏名字。1970 年代貨船帶來奈及利亞、剛果唱片；picotero 刮掉唱片標籤不讓對手知道歌名，後來長出 champeta。",
+     "p": "巴蘭基亞、卡塔赫納的家族音響，畫著花俏名字；起源年代說法不一（1937 到 1950 年代初）。1970 年代貨船帶來非洲唱片，picotero 刮掉標籤藏歌名，後來長出 champeta。",
      "href": "#pico"
     },
     {
      "h": "巴西：aparelhagem",
-     "p": "貝倫的手工巨型音響兼 DJ 台，燈光、噴火，像太空船；放的是 tecnobrega。",
+     "p": "貝倫從 1940 年代的 sonoro 一路長成手工巨型音響兼 DJ 台，燈光、噴火，像太空船；放的是 brega、tecnobrega。",
      "href": "#aparelhagem"
     }
    ],
@@ -5313,29 +5313,73 @@
    "place": "巴蘭基亞・卡塔赫納",
    "lat": 10.96,
    "lon": -74.8,
-   "era": "哥倫比亞北部海岸的家族音響",
+   "era": "1930 年代末到 1950 年代之間在巴蘭基亞的街區出現（說法不一），1970 年代傳遍哥倫比亞加勒比海岸",
    "tags": [
     "club"
    ],
    "cards": [
     {
-     "h": "不是牙買加的翻版",
-     "p": "和牙買加 sound system 是表兄弟，但用自己的規則、自己的技術長大。"
+     "h": "名字來自 pick-up",
+     "p": "一說來自老唱機唱針上的「pick up」字樣，一說來自後來載音響的 pickup 卡車。"
+    },
+    {
+     "h": "第一台是哪年？說法不一",
+     "p": "巴蘭基亞的研究者說 1937–38 年 San Roque 區就有第一台；Mixmag 則寫 1950 年代初。可以確定的是：1960 年代熱潮，1970 年代全盛。"
     },
     {
      "h": "音響決定放什麼",
-     "p": "不是電台決定，是 picó 決定；它綁在街坊和邊陲，不是電台。"
+     "p": "不是電台，是 picó 決定街區聽什麼；和牙買加 sound system 是表兄弟，但各自長大。"
+    },
+    {
+     "h": "獨家曲 exclusivo",
+     "p": "非洲唱片刮掉標籤、改名，不讓對手知道。喀麥隆 Golden Sounds 的〈Zangaléwa〉在巴蘭基亞叫〈El Militar〉。"
+    },
+    {
+     "h": "鍵盤與 champeta",
+     "p": "1980 年代末起，有些 picó 現場用取樣器和鍵盤加效果；1990 年代 picó 推出 champeta criolla。"
     },
     {
      "h": "畫出來的身份",
-     "p": "每台 picó 都有自己的名字、顏色和圖案，照老闆的執迷畫上去，是民間藝術。"
+     "p": "每台 picó 都有自己的名字和手繪看板：猛獸、戰士、超級英雄，照老闆的執迷畫上去，是民間藝術。"
     }
    ],
-   "roots": "1970 年代貨船帶來奈及利亞、剛果唱片；picotero 刮掉唱片標籤不讓對手知道歌名，「獨家曲」決定一台 picó 的名聲。後來長出 champeta。",
-   "club": "同一台 picó 可以放 70 年代 salsa、非洲音樂、disco 和電子；今天的 selector 和製作人把 picó 的聲音帶到全球 club。",
-   "resistance": "大多數 picó 老闆不是有錢人；這種音樂常被說成「流氓和罪犯的音樂」，現在大家在爭取讓 picó 成為文化資產。",
+   "roots": "1940 年代出現更多小台，租給街坊派對；1950 年代變大；1960 年代進入大型舞會；1970 年代船員和商人帶來剛果、奈及利亞、喀麥隆唱片，非洲音樂成了 picó 的招牌。今天巴蘭基亞約有 6,000 台 picó 和小型 turbo。",
+   "club": "同一台 picó 可以放 salsa、非洲音樂、disco、reggaeton 和電子；Edna Martínez、Bclip 等 selector 把 picó 帶到歐洲 club，2018 年墨爾本做出 El Gran Mono 這台在哥倫比亞以外打造的 picó。",
+   "resistance": "大多數 picó 老闆不是有錢人；當局常把這個圈子和犯罪連在一起，2015 年卡塔赫納市議員甚至想禁止在公共場所跳 champeta。現在 picó 社群在爭取被當成文化資產。",
    "voicesTitle": "人物與音響",
-   "voices": [],
+   "voices": [
+    {
+     "name": "Edna Martínez",
+     "tag": "women",
+     "note": "來自哥倫比亞加勒比海岸、住柏林的 DJ，把 champeta 和卡塔赫納的 picó 文化帶到國際舞池。"
+    },
+    {
+     "name": "Rata Piano",
+     "tag": "club",
+     "note": "巴蘭基亞 picó 的鍵盤手，現場用 Casio SK-5 加效果。"
+    },
+    {
+     "name": "William Gutiérrez",
+     "tag": "club",
+     "note": "巴蘭基亞的 picó 畫家，人稱 William 大師。"
+    },
+    {
+     "name": "Monosóniko",
+     "tag": "club",
+     "note": "picotero：「vibe 對了，什麼曲風都放。」"
+    },
+    {
+     "name": "Bclip",
+     "tag": "club",
+     "note": "巴蘭基亞製作人，做受 picó 影響很深的另類音樂，在國外推廣 picó。"
+    },
+    {
+     "name": "El Rey de Rocha",
+     "tag": "club",
+     "scene": true,
+     "note": "卡塔赫納的 picó，1990 年代推出 champeta criolla。"
+    }
+   ],
    "seeTitle": "延伸",
    "see": [
     {
@@ -5364,8 +5408,24 @@
    },
    "sources": [
     {
+     "t": "Wikipedia（西語）：Picó",
+     "u": "https://es.wikipedia.org/wiki/Pic%C3%B3"
+    },
+    {
+     "t": "El Tiempo：La cultura picotera que tiene a Barranquilla bailando a un solo ritmo（2022）",
+     "u": "https://www.eltiempo.com/colombia/barranquilla/barranquilla-la-cultura-de-los-picos-y-su-historia-699682"
+    },
+    {
+     "t": "Mixmag：Picó sound systems: the beating heart of Colombian bass culture（2024）",
+     "u": "https://mixmag.net/feature/pico-sound-systems-colombian-bass-culture-going-global-champeta-urbana-guarapo"
+    },
+    {
      "t": "Bandcamp Daily：Picó sound system culture from the Colombian Caribbean（2025）",
      "u": "https://daily.bandcamp.com/features/pico-sound-system-culture-from-the-colombian-caribbean-feature"
+    },
+    {
+     "t": "Cafe OTO：DJ Edna Martinez",
+     "u": "https://www.cafeoto.co.uk/artists/dj-edna-martinez/"
     },
     {
      "t": "Boiler Room：Amplified Roots, Episode 3: Picós in Barranquilla",
@@ -5399,25 +5459,56 @@
    "place": "貝倫（Pará 州）",
    "lat": -1.46,
    "lon": -48.5,
-   "era": "亞馬遜河口的巨型音響兼 DJ 台",
+   "era": "1940 年代貝倫的「sonoros」，1970 年代起變成專辦 brega 派對的 aparelhagem",
    "tags": [
     "club"
    ],
    "cards": [
     {
-     "h": "從鐵嘴巴到鱷魚",
-     "p": "最早是鋁製喇叭 boca de ferro；器材一層層疊上架子，就叫 aparelhagem；今天最大的像鱷魚、像太空船，有燈光和 LED。"
+     "h": "從 sonoro 開始",
+     "p": "1940 年代末，懂電子的人手工組音響：真空管擴大機、78 轉唱機、和一支叫「boca de ferro」（鐵嘴巴）的號角喇叭。"
     },
     {
-     "h": "controlista",
-     "p": "DJ 叫 controlista，用卡帶放 jingle、用迴音效果，後來站到台前，變成 showman。"
+     "h": "疊起來就叫 aparelhagem",
+     "p": "器材越疊越高，名字也從 sonoro 變成 aparelhagem（設備）；1970 年代起成為專辦 brega 派對的公司。"
+    },
+    {
+     "h": "controlista 變 showman",
+     "p": "以前 controlista 在後面控音、locutor 拿麥克風；2000 年左右 Rubi 的「Nave do Som」讓 DJ 站到台前面對群眾。"
+    },
+    {
+     "h": "鱷魚、太空船",
+     "p": "Superpop、Rubi、Crocodilo、Tupinambá：每台都有自己的造型、燈光、煙火和身份。"
+    },
+    {
+     "h": "盜版造出 tecnobrega",
+     "p": "2000 年代盜版、手工 CD 和街頭小販，讓 tecnobrega 不靠唱片公司就紅遍 Pará。"
     }
    ],
-   "roots": "從街坊、傳統和街頭文化開始，1980 年代有些變成生意；放的是 brega、tecnobrega，現在叫 Rock Doido。",
-   "club": "盜版、手工 CD、隨身碟把音樂送出去：早上做好的歌，晚上就在 aparelhagem 上放。",
-   "resistance": "派對一直被看成邊緣、不安全；被殖民的心態讓很多本地人排斥自己的文化，北部也覺得被巴西音樂圈遺忘。",
+   "roots": "sonoro 原本替商家廣告，很快被拿去辦社區派對，取代請不起的樂隊；1950–60 年代放 bolero、mambo、merengue，1970 年代末長出 brega。",
+   "club": "從 brega、tecnobrega 到今天的 Rock Doido；隨身碟和網路讓早上做好的歌晚上就在 aparelhagem 上放。",
+   "resistance": "派對一直被看成邊緣、不安全；2022 年 Pará 州議會把 aparelhagem 列為州的無形文化遺產，2026 年貝倫市也把 Tupinambá、Crocodilo、Rubi 列為城市文化遺產。",
    "voicesTitle": "人物與音響",
-   "voices": [],
+   "voices": [
+    {
+     "name": "Rubi",
+     "tag": "club",
+     "scene": true,
+     "note": "貝倫早期的 aparelhagem；2000 年左右的「Nave do Som」讓 DJ 站到台前。"
+    },
+    {
+     "name": "Crocodilo",
+     "tag": "club",
+     "scene": true,
+     "note": "鱷魚造型的大型 aparelhagem，2026 年列為貝倫文化遺產。"
+    },
+    {
+     "name": "Tupinambá",
+     "tag": "club",
+     "scene": true,
+     "note": "貝倫的大型 aparelhagem，2026 年列為貝倫文化遺產。"
+    }
+   ],
    "seeTitle": "延伸",
    "see": [
     {
@@ -5440,6 +5531,22 @@
     ]
    },
    "sources": [
+    {
+     "t": "Costa：Festivities and urban space: music broadcasting and dance parties in 1950s Belém（Revista Brasileira de História, 2012）",
+     "u": "https://old.scielo.br/pdf/rbh/v32n63/en_18.pdf"
+    },
+    {
+     "t": "DOL：Desde 1945! Descubra como surgiram as aparelhagens no Pará（2024）",
+     "u": "https://dol.com.br/especiais/873687/desde-1945-descubra-como-surgiram-as-aparelhagens-no-para"
+    },
+    {
+     "t": "Diário do Pará：Aparelhagens agora são patrimônio cultural do Pará（2022）",
+     "u": "https://diariodopara.com.br/entretenimento/voce/aparelhagens-agora-sao-patrimonio-cultural-do-para/"
+    },
+    {
+     "t": "O Liberal：Tupinambá, Crocodilo e Rubi recebem título de patrimônio cultural（2026）",
+     "u": "https://www.oliberal.com/cultura/tupinamba-crocodilo-e-rubi-recebem-titulo-de-patrimonio-cultural-de-natureza-imaterial-em-belem-1.1101982"
+    },
     {
      "t": "VICE：Sound machines of the Amazon（2012）",
      "u": "https://develop.vice.com/nl/article/sound-machines-of-the-amazon/"
