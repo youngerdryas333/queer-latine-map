@@ -4935,6 +4935,40 @@
      "u": "https://www.timeoutmexico.mx/ciudad-de-mexico/musica/entrevista-dj-guapis"
     }
    ]
+  },
+  "arca": {
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=NL-tvd8jeBc",
+     "title": "Arca - Prada/Rakata",
+     "note": "官方 MV"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=AZKPd3k6O6A",
+     "title": "Arca - Mequetrefe",
+     "note": "官方 MV"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=gfGz4MTQ28I",
+     "title": "Arca - Nonbinary",
+     "note": "官方 MV"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=N6-svj5HK9o",
+     "title": "Arca - Time",
+     "note": "官方 MV"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=UWkANbUYWLI",
+     "title": "Arca｜Boiler Room: Caracas",
+     "note": "Boiler Room"
+    }
+   ]
   }
  },
  "queer": {
