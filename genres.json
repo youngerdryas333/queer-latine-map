@@ -3286,12 +3286,6 @@
      "name": "Lupita La Cigarrita",
      "tag": "women",
      "note": "本名 Guadalupe Tlacomulco Macías，「La Reina de la Música Tropical」。1978 年入行，是最早的女 sonidera 之一，在 Tepito 工作多年，2002 年自立門戶 Sonido Radio Voz。她說：「他們還沒把我們當成真正的 sonideras。」"
-    },
-    {
-     "name": "Musas Sonideras",
-     "tag": "women",
-     "note": "2017 年由 Marisol Mendoza 成立的女 sonideras 團體，起初約 30 人，現在墨西哥和美國有超過 100 位成員；她們也談到同工不同酬，主辦方懷疑女性撐不起場子。",
-     "scene": true
     }
    ],
    "resistance": "Sonidero 派對長期被貶成「噪音」和「naco」（瞧不起勞工階級的字眼），警察會關場、沒收器材；2024 年墨西哥城才把 sonideros 列為非物質文化遺產。這行也一直是男人的：Lupita La Cigarrita 1978 年入行，是最早的女 sonidera 之一，常被噓、被男同行排擠；2017 年 Marisol Mendoza 成立 Musas Sonideras，集結墨西哥和美國的女 sonideras。Rosa Pistola 說 cumbiatón「在美學、視覺和聲音上都和一切作對」。作家 Dahlia de la Cerda 提醒：浪漫化街頭男子氣概的風潮，也會讓女性付出安全代價。",
@@ -3319,12 +3313,6 @@
      "url": "https://www.youtube.com/watch?v=rveSTtFTTvk",
      "title": "DJ Sueño｜Boiler Room Mexico City: TITANES",
      "note": "Boiler Room"
-    },
-    {
-     "type": "youtube",
-     "url": "https://www.youtube.com/watch?v=ySZPWECZNhQ",
-     "title": "Musas Sonideras：Mujeres 'cumbiando' al mundo",
-     "note": "El Financiero Bloomberg"
     },
     {
      "type": "youtube",
@@ -5342,7 +5330,7 @@
      "name": "Musas Sonideras",
      "tag": "women",
      "scene": true,
-     "note": "墨西哥城，2017 年 Marisol Mendoza 成立的女性 sonidera 集體，成員遍及墨西哥和美國。"
+     "note": "墨西哥城，2017 年 Marisol Mendoza 成立的女性 sonidera 集體，起初約 30 人，現在墨西哥和美國有超過 100 位成員；她們也談到同工不同酬，主辦方懷疑女性撐不起場子。"
     },
     {
      "name": "Ely Pérez",
@@ -5412,6 +5400,12 @@
      "title": "Amplified Roots, Episode 2: Sonideros in CDMX",
      "note": "Boiler Room SYSTEM・中文字幕",
      "subs": "subs/mahb4eDyWUQ.zh.json"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ySZPWECZNhQ",
+     "title": "Musas Sonideras：Mujeres 'cumbiando' al mundo",
+     "note": "El Financiero Bloomberg"
     },
     {
      "type": "youtube",
