@@ -4279,6 +4279,12 @@
      "t": "Exilio 官網",
      "u": "https://www.exilio.co.uk/"
     }
+   ],
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/exiliolatinx/"
+    }
    ]
   },
   "puppy-sierna": {
@@ -4491,7 +4497,13 @@
      "u": "https://muakk.bandcamp.com/album/xoxo-iii"
     }
    ],
-   "name": "Negraconda"
+   "name": "Negraconda",
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/negraconda/"
+    }
+   ]
   },
   "rattlesnakke": {
    "tagline": "Latincore",

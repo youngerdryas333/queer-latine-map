@@ -576,6 +576,8 @@ function artistPage(k){
    gs.forEach(g=>{(g.media||[]).forEach(m=>{if(re.test(nz(m.title))&&!seen.has(key(m))){seen.add(key(m));a.allMedia.push(m)}});
      (g.images||[]).forEach(m=>{if(re.test(nz(m.caption)+" "+nz(m.title))&&!seen.has(key(m))){seen.add(key(m));a.allImages.push(m)}})})}
   const SOC=(a.social||[]).filter(x=>/^https:/.test(x.u)),IGU=(SOC.map(x=>igUser(x.u)).filter(Boolean)[0])||"",IGP=(a.igposts||[]).map(x=>typeof x==="string"?{u:x}:x).filter(x=>igPath(x.u)).map(x=>({p:igPath(x.u),embed:x.embed!==false,img:/^images\//.test(x.img||"")?x.img:"",ar:/^[\d.]+$/.test(String(x.ar||""))?String(x.ar):"1"}));
+  /* no picture or video of their own: their Instagram takes the ring's place (ching 2026-12-23) */
+  const NOVIS=!a.allImages.length&&!a.allMedia.some(m=>(m.type==="youtube"&&ytId(m.url||""))||m.type==="instagram"||m.type==="bandcamp"||m.type==="video"||/\.(mp4|webm|mov|m4v)(\?|$)/i.test(m.url||""));
   $("page").innerHTML=`
   <section class="collage" id="collage" aria-label="${esc(a.name)} 影像拼貼"></section>
   <section class="band gtext"><div class="wrap ghead"><div>
@@ -599,7 +601,7 @@ function artistPage(k){
         :x.img?`<a class="igfly" href="https://www.instagram.com/${esc(x.p)}/" target="_blank" rel="noopener" style="--w:${w}px;--rot:${rot}deg;--dy:${dy}px" title="在 Instagram 看"><span class="tape"></span><span class="igcrop" style="aspect-ratio:${x.img?x.ar:1}"><img src="${esc(x.img)}" alt="Instagram 貼文" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></span></a>`:`<a class="igfly igno" href="https://www.instagram.com/${esc(x.p)}/" target="_blank" rel="noopener" style="--w:${w}px;--rot:${rot}deg;--dy:${dy}px"><span class="tape"></span><span class="igcrop"><b>Instagram</b><small>這則貼文不能嵌入網頁</small><i>在 Instagram 看 ↗</i></span></a>`}).join("")}</div>`:""}</div></section>`:""}
   ${zhSec(a.allMedia)}${linkSec(linkList(a.allMedia))}
   ${S.length?`<section class="band meta-only" style="padding-top:0"><div class="wrap"><h2 class="sec">資料來源</h2><ul class="src">${S.map(s=>`<li><a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("")}</ul></div></section>`:""}`;
-  collage({id:"artist-"+k,name:a.name,sub:a.kind==="scene"?"SCENE":"ARTIST",lon:home.lon,lat:home.lat,country:a.base||gs[0].country,year:a.year||"",images:a.allImages,media:[...a.allMedia,...SOC.map(x=>({type:"link",url:x.u,title:x.t}))],
+  collage({id:"artist-"+k,name:a.name,sub:a.kind==="scene"?"SCENE":"ARTIST",lon:home.lon,lat:home.lat,country:a.base||gs[0].country,year:a.year||"",images:a.allImages,media:[...a.allMedia,...(NOVIS&&IGU?[{type:"igprofile",url:"https://www.instagram.com/"+IGU+"/",title:"@"+IGU}]:[]),...SOC.filter(x=>!(NOVIS&&igUser(x.u))).map(x=>({type:"link",url:x.u,title:x.t}))],
     stickers:gs.map(g=>({name:gname(g),href:"#"+g.id})),globe:{selC:a.countryEn||gs[0].countryEn,ids:gs.map(g=>g.id)}},a.name);wireMini();document.querySelectorAll(".igfly[data-igp]").forEach(b=>b.onclick=()=>openIGPost(b.dataset.igp));document.querySelectorAll(".igtag[data-igu]").forEach(x=>x.onclick=e=>{if(openIG(x.href))e.preventDefault()});
 }
 /* seeded random so each genre always gets the same spread */
@@ -624,7 +626,7 @@ function collage(g,base){
         :`<div class="vid${tall}" data-yt="${esc(id)}" data-url="${esc(url)}" data-t="${esc(m.title||"YouTube")}"${m.subs?` data-subs="${esc(m.subs)}"`:""}><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt=""></div>`)+cap("",m.note),w:tall?(mob?.42:.15):(mob?.7:.3)});
     else if(isVid(url,m.type))P.push({k:"win",title:m.title||file(n,"mp4"),html:ownVid(url,m.title||g.name)+cap("",m.note),w:mob?.7:.28});
     else if(m.type==="instagram"&&igPath(url)&&EMBED)P.push({k:"win",title:m.title||"Instagram",html:`<div class="igv"><iframe src="https://www.instagram.com/${igPath(url)}/embed" loading="lazy" allowtransparency="true" allow="autoplay; encrypted-media; picture-in-picture" title="${esc(m.title||"Instagram")}"></iframe></div>`+cap("",m.note),w:mob?.42:.15});
-    else if(m.type==="igprofile"&&igUser(url)&&EMBED)P.push({k:"win",title:m.title||"Instagram",html:`<div class="igv igp"><iframe src="https://www.instagram.com/${igUser(url)}/embed" loading="lazy" allowtransparency="true" title="${esc(m.title||"Instagram")}"></iframe></div>`+cap("",m.note),w:mob?.42:.15});
+    else if(m.type==="igprofile"&&igUser(url)&&EMBED)P.push({k:"win",title:m.title||"Instagram",html:`<div class="igv igp"><iframe src="https://www.instagram.com/${igUser(url)}/embed" loading="lazy" allowtransparency="true" title="${esc(m.title||"Instagram")}"></iframe></div>`+cap("",m.note),w:mob?.6:.24});
     else if(m.type==="bandcamp"&&/^\d+$/.test(String(m.track||""))&&EMBED)P.push({k:"win",title:m.title||"Bandcamp",html:`<div class="igv bcv"><iframe src="https://bandcamp.com/EmbeddedPlayer/track=${esc(String(m.track))}/size=large/bgcol=1a1714/linkcol=d1497c/minimal=true/transparent=true/" loading="lazy" seamless title="${esc(m.title||"Bandcamp")}"></iframe></div>`+cap("",m.note),w:mob?.42:.15});
     else{n--;P.push({k:"stk lk",html:esc(m.title||PLAT[m.type]||"連結")+" ↗",ext:url,w:null})}});
   {const i=ROUTE.indexOf(g.id);if(i>=0&&i<ROUTE.length-1){const N=byId[ROUTE[i+1]];P.push({k:"stk nx",html:"下一站 "+esc(gname(N)),href:"#"+N.id,w:null})}}
