@@ -2902,6 +2902,54 @@
      "url": "https://www.youtube.com/shorts/QD_00lQcu6s",
      "title": "CRRDR｜Así se produce bala guaracha tribal en menos de un minuto",
      "note": "CRRDR 頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=5oJrA4taHuU",
+     "title": "CRRDR - TRIBALCORE (Video Oficial)",
+     "note": "CRRDR 官方 MV"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=_JrTPkqB_68",
+     "title": "CRRDR & LINAPARY - BALA (Official Visualizer)",
+     "note": "官方 visualizer"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=sfHXoiLmThM",
+     "title": "Brenda B2B Maria Manuela | Boiler Room x Ballantine's True Music Studios: Bogotá",
+     "note": "Boiler Room 波哥大"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=mPvumgG18u4",
+     "title": "Aleroj DJ Set at Dublab Los Angeles ; June 2026",
+     "note": "dublab 洛杉磯 DJ set"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=YqGEJ7CAlCY",
+     "title": "NEGRACONDA — SIDE A | CLUB LATINXS VOL.1",
+     "note": "Club Latinxs DJ set"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=p1W2vPjz8OU",
+     "title": "SALOMELODY | LFO Bogota 063 | 2026",
+     "note": "LowFreq 波哥大 DJ set"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=v1E9egdaS2s",
+     "title": "2AT | HÖR - July 29 / 2025",
+     "note": "HÖR 柏林 DJ set"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=7gk5E0eitJs",
+     "title": "CRRDR PRESENTS : LATINCORE (DJ set) | Rinse France",
+     "note": "Rinse France DJ set"
     }
    ],
    "see": [
@@ -4669,6 +4717,14 @@
      "t": "Remezcla：Latin club music is on the vanguard（2024）",
      "u": "https://remezcla.com/features/music/latin-club-music-is-on-the-vanguard-of-the-global-dance-floor/"
     }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=4iKrurhxokQ",
+     "title": "Desculonización invites Aleroj @DramaRadioBar · May 3 2024",
+     "note": "Drama Radio DJ set"
+    }
    ]
   },
   "2at": {
@@ -4701,7 +4757,15 @@
      "u": "https://muakk.bandcamp.com/album/xoxo-iii"
     }
    ],
-   "name": "2AT"
+   "name": "2AT",
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=oRKkyl_IsWw",
+     "title": "2AT B2B Nixss | HÖR - June 11 / 2026",
+     "note": "HÖR 柏林 DJ set"
+    }
+   ]
   },
   "maria-manuela": {
    "base": "波哥大",
@@ -4729,7 +4793,15 @@
      "u": "https://muakk.bandcamp.com/album/xoxo"
     }
    ],
-   "name": "Maria Manuela"
+   "name": "Maria Manuela",
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=zMDnnwDumFE",
+     "title": "LAB - MARIA MANUELA (20-06-2025)",
+     "note": "VENENO DJ set"
+    }
+   ]
   },
   "genosidra": {
    "base": "波哥大／布宜諾斯艾利斯",
@@ -4809,6 +4881,14 @@
     {
      "t": "Instagram",
      "u": "https://www.instagram.com/negraconda/"
+    }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=PFtbJqsx-dQ",
+     "title": "Suculenta invites Negraconda @DramaRadioBar · Feb 01 2026",
+     "note": "Drama Radio DJ set"
     }
    ]
   },
@@ -4906,6 +4986,14 @@
     {
      "t": "Vetor Magazine：Vetor Interviews: Salomelody & Perla Preciosa（2026）",
      "u": "https://www.vetormagazine.com/post/vetor-interviews-salomelody-perla-preciosa"
+    }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=MhuQDnFzdaI",
+     "title": "Salomelody At Down There New York #36",
+     "note": "Down There 紐約 DJ set"
     }
    ]
   },
