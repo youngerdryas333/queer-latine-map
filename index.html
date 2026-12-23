@@ -571,6 +571,7 @@ function page(id){
     <div class="stackg">
       ${(g.cards||[]).map(c=>c.href&&/^#[\w-]+$/.test(c.href)?`<a class="glass cardlink" href="${esc(c.href)}"><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p><span class="cgo">點入 →</span></a>`:`<div class="glass"><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p></div>`).join("")}
       <div class="glass"><h3>${esc((g.heads||[])[0]||"歷史與文化根源")}</h3><p>${esc(g.roots)}</p></div>
+      ${(g.cards1||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p></div>`).join("")}
       <div class="glass"><h3>${esc((g.heads||[])[1]||"與全球 club scene 的連結")}</h3><p>${esc(g.club)}</p></div>
       ${(g.cards2||[]).map(c=>`<div class="glass${c.anim?" hasanim":""}"><h3>${esc(c.h)}</h3>${c.anim==="perro"?PERRO:""}<p>${esc(c.p)}</p></div>`).join("")}
       ${g.resistance?`<div class="glass"><h3>${esc((g.heads||[])[2]||"反抗父權與體制")}</h3><p>${esc(g.resistance)}</p></div>`:""}

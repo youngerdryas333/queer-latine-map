@@ -1416,12 +1416,6 @@
      "note": "2019，聖胡安，群眾拍攝"
     }
    ],
-   "cards": [
-    {
-     "h": "被消失的女聲",
-     "p": "2000 年代的 reggaeton 大歌裡，副歌、喊聲常是女生唱的，卻很少掛名：沒有「feat.」就拿不到版稅，只拿錄音費。〈Gasolina〉裡「dame más gasolina」是 Glory 唱的，歌紅遍全球，大家只記得 Daddy Yankee。"
-    }
-   ],
    "see": [
     {
      "name": "Neoperreo：新的 perreo →",
@@ -1433,15 +1427,17 @@
     {
      "h": "Perreo：跳得像 perro",
      "anim": "perro",
-     "p": "reggaeton 的舞叫 perreo，名字來自 perro（狗）：臀部前後擺動、貼著舞伴磨，像公狗一樣。它在 1990 年代波多黎各的 underground 場景長出來，跟著在國宅（caseríos）一帶流通的卡帶跳。很多 reggaeton 派對乾脆就叫 perreo（邁阿密的 El Perreo、墨西哥城的 Perreo Millennial）；2023 年西班牙皇家學院把 perreo 收進字典。"
-    },
-    {
-     "h": "誰在帶舞？",
-     "p": "可以 perrear sola（自己跳），也可以兩個人跳；兩人跳時，通常是前面的女生在主導，隨時可以走開。研究者把 perreo、twerk、牙買加的 whining 追溯到被奴役的非洲人帶來的舞，但也提醒：別全都叫 twerk，每個地方的舞有自己的身份。"
+     "p": "reggaeton 的舞叫 perreo，名字來自 perro（狗）：臀部前後擺動、貼著舞伴磨，像公狗一樣。很多 reggaeton 派對乾脆就叫 perreo（邁阿密的 El Perreo、墨西哥城的 Perreo Millennial）。2023 年西班牙皇家學院把 perreo 收進字典。"
     },
     {
      "h": "Sin perreo no hay revolución",
      "p": "Ivy Queen〈Quiero Bailar〉：答應跳舞不等於答應上床；Bad Bunny〈Yo Perreo Sola〉（2020）：女生想自己跳就自己跳。2019 年抗議時，酷兒和跨性別年輕人把 perreo 變成「perreo combativo」：沒有 perreo，就沒有革命。"
+    }
+   ],
+   "cards1": [
+    {
+     "h": "被消失的女聲",
+     "p": "2000 年代的 reggaeton 大歌裡，副歌、喊聲常是女生唱的，卻很少掛名：沒有「feat.」就拿不到版稅，只拿錄音費。〈Gasolina〉裡「dame más gasolina」是 Glory 唱的，歌紅遍全球，大家只記得 Daddy Yankee。"
     }
    ]
   },
