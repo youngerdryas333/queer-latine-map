@@ -2875,6 +2875,12 @@
      "tag": "club",
      "label": true,
      "note": "2020 年由 Nyksan、Verraco、DJ Lomalinda 創辦的哥倫比亞廠牌，把 reggaeton、dembow、raptor house 混進 techno 和 bass；Brenda 在這裡發行。"
+    },
+    {
+     "name": "GLOBALCORE",
+     "tag": "club",
+     "label": true,
+     "note": "CRRDR 在波哥大策畫的平台，2025 年出了同名合輯，橫跨美洲、亞洲、歐洲的 breakcore、hardcore、club。"
     }
    ],
    "resistance": "酷兒與跨性別友善的派對是這個場景的起點；也有人用它對抗「全球北方」的文化提取：CRRDR 說「以前 reggaeton 不酷，現在全球北方開始認可它」。標籤本身也有爭議：DJ Mag 說，只叫它「拉丁美洲音樂」，就像把東西歸成「非洲音樂」一樣誤導；Dazed 說「Latin club」把里約、卡拉卡斯、聖地牙哥的差異壓成一個標籤，還讓大型音樂節只要排滿「拉丁名額」就算交差（tokenism）。",
@@ -2906,6 +2912,10 @@
     {
      "t": "MUAKK：XOXO III（2025）",
      "u": "https://muakk.bandcamp.com/album/xoxo-iii"
+    },
+    {
+     "t": "Bandcamp：GLOBALCORE（2025）",
+     "u": "https://globalcore.bandcamp.com/album/globalcore"
     }
    ],
    "media": [
@@ -2975,6 +2985,11 @@
     {
      "h": "先從 uwuaracha 開始",
      "p": "CRRDR、2AT、Aleroj 這樣叫自己的音樂：從 guaracha 出發，混進迷因、動漫和網路文化，再接上 hardcore、gabber、drum and bass 這類超快節奏。探索的是中南美洲身分和 rave 的交會。有人叫它 Latin Core，比較好賣，但名字有爭議。"
+    },
+    {
+     "h": "或許該叫 Globalcore",
+     "p": "Latincore 沒有固定的架構，比較像 neoperreo：大家在網路上找到志同道合的人。CRRDR 策畫的 Latincore 平台就叫 GLOBALCORE，2025 年的合輯收了美洲、亞洲、歐洲的製作人，頁面上寫著「RIP LATINCORE」。",
+     "href": "#artist-globalcore"
     }
    ],
    "images": []
@@ -5448,6 +5463,34 @@
     {
      "t": "Bandcamp：TraTraTrax",
      "u": "https://tratratrax.bandcamp.com/"
+    }
+   ]
+  },
+  "globalcore": {
+   "name": "GLOBALCORE",
+   "kind": "label",
+   "from": "波哥大",
+   "base": "Bogotá",
+   "countryEn": "Colombia",
+   "lat": 4.71,
+   "lon": -74.07,
+   "tagline": "CRRDR 策畫的 Latincore 平台",
+   "points": [
+    "Bandcamp 上自稱「CRRDR 在波哥大策畫的 Latincore 平台」",
+    "2025-11-27 出了合輯《GLOBALCORE》，四十多首，收美洲、亞洲、歐洲的 breakcore、hardcore、club 和實驗",
+    "開場是 2AT 的〈Chukiseo No Futuro〉，也有 CRRDR、Bzzhound",
+    "頁面上的字是「RIP LATINCORE」"
+   ],
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/globalc0re/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Bandcamp：GLOBALCORE（2025）",
+     "u": "https://globalcore.bandcamp.com/album/globalcore"
     }
    ]
   }
