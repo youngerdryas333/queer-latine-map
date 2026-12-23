@@ -810,7 +810,14 @@
      "caption": "Kumbia Queers《God Save the Queers》（2010）",
      "link": "https://czcomfortzone.bandcamp.com/album/kumbia-queers-god-save-the-queers"
     }
-   ]
+   ],
+   "see": [
+    {
+     "name": "Sound system culture →",
+     "href": "#sound-system"
+    }
+   ],
+   "seeTitle": "延伸"
   },
   {
    "id": "salsa",
@@ -934,7 +941,14 @@
      "t": "FACT：Champeta is liberation",
      "u": "https://factmag.com/2016/08/21/champeta-colombia-sound-system-music-lucas-silva-palenque"
     }
-   ]
+   ],
+   "see": [
+    {
+     "name": "Sound system culture →",
+     "href": "#sound-system"
+    }
+   ],
+   "seeTitle": "延伸"
   },
   {
    "id": "punta-rock",
@@ -1163,7 +1177,14 @@
      "link": "https://www.dazeddigital.com/beauty/article/44708/1/cholombianos-slicked-hairstyles-mexico-subculture-stefan-ruiz",
      "ar": "3/2"
     }
-   ]
+   ],
+   "see": [
+    {
+     "name": "Sound system culture →",
+     "href": "#sound-system"
+    }
+   ],
+   "seeTitle": "延伸"
   },
   {
    "id": "reggaeton",
@@ -1607,7 +1628,14 @@
      "t": "Wikipedia：Pabllo Vittar",
      "u": "https://en.wikipedia.org/wiki/Pabllo_Vittar"
     }
-   ]
+   ],
+   "see": [
+    {
+     "name": "Sound system culture →",
+     "href": "#sound-system"
+    }
+   ],
+   "seeTitle": "延伸"
   },
   {
    "id": "dembow",
@@ -2418,7 +2446,14 @@
      "t": "Wikipedia：Marcia Griffiths",
      "u": "https://en.wikipedia.org/wiki/Marcia_Griffiths"
     }
-   ]
+   ],
+   "see": [
+    {
+     "name": "Sound system culture →",
+     "href": "#sound-system"
+    }
+   ],
+   "seeTitle": "延伸"
   },
   {
    "id": "dancehall",
@@ -2464,7 +2499,14 @@
      "t": "Wikipedia：Lady Saw",
      "u": "https://en.wikipedia.org/wiki/Lady_Saw"
     }
-   ]
+   ],
+   "see": [
+    {
+     "name": "Sound system culture →",
+     "href": "#sound-system"
+    }
+   ],
+   "seeTitle": "延伸"
   },
   {
    "id": "bubbling",
@@ -3166,7 +3208,14 @@
      "caption": "Cumbiaton Total（NTS，2023，Rosa Pistola 選輯）",
      "link": "https://n-t-s.bandcamp.com/album/cumbiaton-total"
     }
-   ]
+   ],
+   "see": [
+    {
+     "name": "Sound system culture →",
+     "href": "#sound-system"
+    }
+   ],
+   "seeTitle": "延伸"
   },
   {
    "id": "rkt",
@@ -4807,6 +4856,178 @@
     }
    ],
    "media": [],
+   "images": []
+  },
+  {
+   "id": "sound-system",
+   "name": "Sound system culture",
+   "sub": "SOUND SYSTEM",
+   "country": "",
+   "place": "京斯頓・墨西哥城・巴蘭基亞／卡塔赫納・貝倫",
+   "countryEn": "",
+   "lat": 8,
+   "lon": -72,
+   "year": "",
+   "era": "一套自己組的大音響，加上一個拿麥克風的人，就是整個街區的舞廳",
+   "tags": [
+    "women",
+    "club"
+   ],
+   "cards": [
+    {
+     "h": "牙買加：sound system",
+     "p": "1940 年代起在京斯頓街頭出現，1950 年代中取代現場樂隊。selector 挑歌、DJ 在麥克風上說唱；sound clash 對戰、只此一張的 dubplate。Coxsone Dodd、Duke Reid 後來開了 Studio One、Treasure Isle。"
+    },
+    {
+     "h": "墨西哥：sonidero",
+     "p": "1950 年代起在 Tepito、Iztapalapa、Peñón de los Baños 用自組音響放哥倫比亞 cumbia 和 salsa；Peñón 甚至被叫作「小哥倫比亞」。sonidero 在歌上喊 saludos：念出誰來了、問候遠方的家人。"
+    },
+    {
+     "h": "哥倫比亞：picó",
+     "p": "巴蘭基亞、卡塔赫納的家族音響，畫著花俏名字。1970 年代貨船帶來奈及利亞、剛果唱片；picotero 刮掉唱片標籤不讓對手知道歌名，後來長出 champeta。"
+    },
+    {
+     "h": "巴西：aparelhagem",
+     "p": "貝倫的手工巨型音響兼 DJ 台，燈光、噴火，像太空船；放的是 tecnobrega。"
+    }
+   ],
+   "heads": [
+    "喇叭就是社區",
+    "從街區傳到全球 club",
+    "誰拿麥克風"
+   ],
+   "roots": "請不起樂隊的街區，自己組音響開派對；音響常是家族事業，從祖父傳到孫子。曾被當成吵鬧、低俗（墨西哥叫 naco），派對常被警察關掉；墨西哥城後來把 sonidero 列為城市無形文化遺產。",
+   "club": "DJ Kool Herc 把牙買加 sound system 的做法帶到紐約布朗克斯，長出 hip hop；隨加勒比移民到英國。墨西哥 sonidero 把 cumbia 放慢、跟著移民去美國。",
+   "resistance": "sonidero 大約九成是男性，女性一成或更少。2017 年 Marisol Mendoza 成立 Musas Sonideras，從 30 人長到上百人；女性常被少付錢、不被邀請。",
+   "voicesTitle": "人物與音響",
+   "voices": [
+    {
+     "name": "Musas Sonideras",
+     "tag": "women",
+     "scene": true,
+     "note": "墨西哥城，2017 年 Marisol Mendoza 成立的女性 sonidera 集體，成員遍及墨西哥和美國。"
+    },
+    {
+     "name": "Ely Pérez",
+     "tag": "women",
+     "note": "墨西哥城 sonidera，「La Hija del Caballero」：「我爸從沒跟我說我得當 sonidera，是我自己找到的。」"
+    },
+    {
+     "name": "Sonido La Changa",
+     "tag": "club",
+     "scene": true,
+     "note": "墨西哥城的經典音響，Ramón Rojo Villa 說麥克風是「連結的工具」。"
+    },
+    {
+     "name": "Sonido Fascinación",
+     "tag": "club",
+     "scene": true,
+     "note": "1958 年起，來自 Peñón de los Baños（小哥倫比亞），家族三代傳承。"
+    },
+    {
+     "name": "Coxsone Dodd、Duke Reid",
+     "tag": "club",
+     "note": "京斯頓 1950 年代的 sound system 明星，後來開了 Studio One、Treasure Isle。"
+    }
+   ],
+   "seeTitle": "相關曲風",
+   "see": [
+    {
+     "name": "Reggae",
+     "href": "#reggae"
+    },
+    {
+     "name": "Dancehall",
+     "href": "#dancehall"
+    },
+    {
+     "name": "Cumbia",
+     "href": "#cumbia"
+    },
+    {
+     "name": "Cumbia rebajada",
+     "href": "#cumbia-rebajada"
+    },
+    {
+     "name": "Cumbiatón",
+     "href": "#cumbiaton"
+    },
+    {
+     "name": "Champeta",
+     "href": "#champeta"
+    },
+    {
+     "name": "Tecnobrega",
+     "href": "#tecnobrega"
+    }
+   ],
+   "globe": {
+    "span": 85,
+    "nodrop": true,
+    "pts": [
+     {
+      "lon": -76.79,
+      "lat": 18.0,
+      "label": "京斯頓"
+     },
+     {
+      "lon": -99.13,
+      "lat": 19.43,
+      "label": "墨西哥城"
+     },
+     {
+      "lon": -74.8,
+      "lat": 10.96,
+      "label": "巴蘭基亞"
+     },
+     {
+      "lon": -48.5,
+      "lat": -1.46,
+      "label": "貝倫"
+     }
+    ]
+   },
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=mahb4eDyWUQ",
+     "title": "Amplified Roots, Episode 2: Sonideros in CDMX",
+     "note": "Boiler Room SYSTEM・中文字幕",
+     "subs": "subs/mahb4eDyWUQ.zh.json"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/shorts/57NE2RIXRIw",
+     "title": "Are SONIDEROS In Mexico NACOS?",
+     "note": "YD"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia：Sound system (Jamaican)",
+     "u": "https://en.wikipedia.org/wiki/Sound_system_(Jamaican)"
+    },
+    {
+     "t": "Wikipedia：Sonidero",
+     "u": "https://en.wikipedia.org/wiki/Sonidero"
+    },
+    {
+     "t": "The World：Once marginalized, Mexico City’s sonidero parties draw crowds across social divides（2025）",
+     "u": "https://theworld.org/stories/2025/06/10/once-marginalized-mexico-citys-sonidero-parties-draw-crowds-across-social-divides"
+    },
+    {
+     "t": "Bandcamp Daily：Picó sound system culture from the Colombian Caribbean（2025）",
+     "u": "https://daily.bandcamp.com/features/pico-sound-system-culture-from-the-colombian-caribbean-feature"
+    },
+    {
+     "t": "VICE：Sound machines of the Amazon（2012）",
+     "u": "https://develop.vice.com/nl/article/sound-machines-of-the-amazon/"
+    },
+    {
+     "t": "Boiler Room：Amplified Roots, Episode 2: Sonideros in CDMX",
+     "u": "https://www.youtube.com/watch?v=mahb4eDyWUQ"
+    }
+   ],
    "images": []
   }
  ]

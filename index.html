@@ -530,11 +530,11 @@ function relLinks(id){
   const out=F.filter(f=>f.from===id).map(f=>{const O=byId[f.to];return `<a href="#${O.year?esc(f.to):"map"}">發展出 ${esc(gname(O))} →<small>${esc(f.label)}</small></a>`});
   return into.concat(out).join("")}
 function page(id){
-  const g=byId[id],hub=g&&g.kind==="hub",seq=talkIdx>=0||hub?(hub?ROUTE:TALK):SEQ,k=seq.indexOf(id),pv=seq[k-1],nx=seq[k+1];
+  const g=byId[id],hub=g&&g.kind==="hub",seq=talkIdx>=0||hub?(hub?(ROUTE.includes(id)?ROUTE:[id]):TALK):SEQ,k=seq.indexOf(id),pv=seq[k-1],nx=seq[k+1];
   const href=x=>talkIdx>=0&&!hub?`#talk-${seq.indexOf(x)+1}`:`#${x}`;
   $("prev").href=pv?href(pv):"#map";$("prev").style.visibility=pv?"visible":"hidden";
   $("next").href=nx?href(nx):"#map";$("next").style.visibility=nx?"visible":"hidden";
-  $("pmid").textContent=hub?`講座路線 ${k+1} / ${seq.length}・← → 切換`:talkIdx>=0?`講座模式 ${k+1} / ${seq.length}・← → 切換・Esc 離開`:`${k+1} / ${seq.length}・← → 切換`;
+  $("pmid").textContent=hub?(seq.length>1?`講座路線 ${k+1} / ${seq.length}・← → 切換`:"延伸主題"):talkIdx>=0?`講座模式 ${k+1} / ${seq.length}・← → 切換・Esc 離開`:`${k+1} / ${seq.length}・← → 切換`;
   if(id==="open"){$("page").innerHTML=openHTML();wireOvid($("page"));$("oglobe").innerHTML=globeSVG(560,560,{rot:[...HOME],zoom:1.05,pass:g=>true,start:true}).replace(/id="/g,'id="o-').replace(/url\(#/g,"url(#o-");return}
   if(id==="queer"){$("page").innerHTML=`<section class="band"><div class="wrap">${introHTML(true,QUEER)}</div></section>`;return}
   if(id==="naming"){$("page").innerHTML=`<section class="band"><div class="wrap">${introHTML(true)}</div></section>`;return}
