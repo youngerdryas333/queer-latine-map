@@ -2922,6 +2922,24 @@
     },
     {
      "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=4DRNuulUpw0",
+     "title": "MARCOS RODRIGUEZ - LA PLAYA (CRRDR LATINCORE VERSION)",
+     "note": "GLOBALCORE 頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/shorts/U3jjBgSMaOU",
+     "title": "Latin core at 160 BPM… it started as a joke (1/7)",
+     "note": "GLOBALCORE 頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=0_ImCvt1vtA",
+     "title": "CRRDR ft. PALTAMANGO - BESITO EN EL CUELLO 💀 (Visualizer)",
+     "note": "CRRDR 官方 visualizer"
+    },
+    {
+     "type": "youtube",
      "url": "https://www.youtube.com/watch?v=5oJrA4taHuU",
      "title": "CRRDR - TRIBALCORE (Video Oficial)",
      "note": "CRRDR 官方 MV"
@@ -5490,6 +5508,20 @@
     {
      "t": "Bandcamp：GLOBALCORE（2025）",
      "u": "https://globalcore.bandcamp.com/album/globalcore"
+    }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=4DRNuulUpw0",
+     "title": "MARCOS RODRIGUEZ - LA PLAYA (CRRDR LATINCORE VERSION)",
+     "note": "GLOBALCORE 頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/shorts/U3jjBgSMaOU",
+     "title": "Latin core at 160 BPM… it started as a joke (1/7)",
+     "note": "GLOBALCORE 頻道"
     }
    ]
   }
