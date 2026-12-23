@@ -2806,8 +2806,8 @@
     },
     {
      "name": "Aleroj",
-     "tag": "queer",
-     "note": "波哥大 DJ／製作人，和 CRRDR、2AT 把自己的音樂叫 uwuaracha（也有人叫 Latin Core）：guaracha 加 hardcore、gabber、drum and bass，混進迷因、動漫和網路文化。他說「我們擁有自己的根與身分，不再依賴全球北方」，也說 Putivuelta 酷兒、跨性別友善的派對讓 rave「不必只有黑白，也可以是粉紅、綠和藍」。"
+     "tag": "club",
+     "note": "波哥大 DJ／製作人，廠牌與集體 MUAKK 共同創辦人；和 CRRDR、2AT 把自己的音樂叫 uwuaracha（也有人叫 Latin Core）：guaracha 加 hardcore、gabber、drum and bass，混進迷因、動漫和網路文化。他說「我們擁有自己的根與身分，不再依賴全球北方」，也說 Putivuelta 酷兒、跨性別友善的派對讓 rave「不必只有黑白，也可以是粉紅、綠和藍」。"
     },
     {
      "name": "CRRDR",
@@ -2863,6 +2863,18 @@
      "name": "Salomelody",
      "tag": "queer",
      "note": "布卡拉曼加長大、住在馬德里的非二元 DJ、製作人，混 Latin club、巴西 funk、global bass、reggaetón；巴塞隆納酷兒集體 Ninfekta 成員，和 Perla Preciosa 自己製作、混音、母帶 EP《THEYTHEMBOW》。"
+    },
+    {
+     "name": "MUAKK",
+     "tag": "club",
+     "label": true,
+     "note": "波哥大的廠牌與集體，Aleroj、2AT 共同創辦；《XOXO》系列合輯收了很多 Latincore 新人的作品。"
+    },
+    {
+     "name": "TraTraTrax",
+     "tag": "club",
+     "label": true,
+     "note": "2020 年由 Nyksan、Verraco、DJ Lomalinda 創辦的哥倫比亞廠牌，把 reggaeton、dembow、raptor house 混進 techno 和 bass；Brenda 在這裡發行。"
     }
    ],
    "resistance": "酷兒與跨性別友善的派對是這個場景的起點；也有人用它對抗「全球北方」的文化提取：CRRDR 說「以前 reggaeton 不酷，現在全球北方開始認可它」。標籤本身也有爭議：DJ Mag 說，只叫它「拉丁美洲音樂」，就像把東西歸成「非洲音樂」一樣誤導；Dazed 說「Latin club」把里約、卡拉卡斯、聖地牙哥的差異壓成一個標籤，還讓大型音樂節只要排滿「拉丁名額」就算交差（tokenism）。",
@@ -4705,9 +4717,10 @@
    "countryEn": "Colombia",
    "lat": 4.71,
    "lon": -74.07,
-   "tagline": "uwuaracha 的 DJ／製作人，廠牌 MUAKK 共同創辦人",
+   "tagline": "uwuaracha 的 DJ／製作人，廠牌與集體 MUAKK 共同創辦人",
    "points": [
     "和 CRRDR、2AT 把自己的音樂叫 uwuaracha",
+    "在 Putivuelta 等波哥大酷兒派對演出，也和 Kem Roolhaas、Xara 組了 Perro Perro Collective",
     "把 merengue、reggaeton、聖誕歌 villancicos 扭曲疊到 140 BPM 以上的 techno",
     "「rave 不必只有黑白，也可以是粉紅、綠和藍」",
     "在充滿愛、包容、不那麼嚴肅的空間演出，給了很大的啟發"
@@ -4716,6 +4729,10 @@
     {
      "t": "Remezcla：Latin club music is on the vanguard（2024）",
      "u": "https://remezcla.com/features/music/latin-club-music-is-on-the-vanguard-of-the-global-dance-floor/"
+    },
+    {
+     "t": "Remezcla：Aleroj is mixing internet club culture & your parents' record collection（Richard Villegas，2025-01-24）",
+     "u": "https://remezcla.com/features/music/aleroj-is-mixing-internet-club-culture-your-parents-record-collection"
     }
    ],
    "media": [
@@ -5373,6 +5390,64 @@
      "url": "https://www.youtube.com/watch?v=DvG5bidmuuw",
      "title": "Sailorfag ft. Maire Wink - Perrear Llorando (VIDEO OFICIAL)",
      "note": "官方頻道 · Sailorfag Music"
+    }
+   ]
+  },
+  "muakk": {
+   "name": "MUAKK",
+   "kind": "label",
+   "from": "波哥大",
+   "base": "Bogotá",
+   "countryEn": "Colombia",
+   "lat": 4.71,
+   "lon": -74.07,
+   "tagline": "波哥大的 Latin club 廠牌與集體",
+   "points": [
+    "Aleroj、2AT 共同創辦",
+    "合輯《XOXO》（2023）、《XOXO III》（2025）收了很多 Latincore 新人的作品，例如 Isablu",
+    "發行中南美洲各地又硬又快的鼓"
+   ],
+   "sources": [
+    {
+     "t": "Remezcla：Latin club music is on the vanguard（2024）",
+     "u": "https://remezcla.com/features/music/latin-club-music-is-on-the-vanguard-of-the-global-dance-floor/"
+    },
+    {
+     "t": "Remezcla：Aleroj（2025）",
+     "u": "https://remezcla.com/features/music/aleroj-is-mixing-internet-club-culture-your-parents-record-collection"
+    },
+    {
+     "t": "MUAKK：XOXO（2023）",
+     "u": "https://muakk.bandcamp.com/album/xoxo"
+    },
+    {
+     "t": "MUAKK：XOXO III（2025）",
+     "u": "https://muakk.bandcamp.com/album/xoxo-iii"
+    }
+   ]
+  },
+  "tratratrax": {
+   "name": "TraTraTrax",
+   "kind": "label",
+   "from": "麥德林",
+   "base": "Medellín",
+   "countryEn": "Colombia",
+   "lat": 6.24,
+   "lon": -75.58,
+   "tagline": "哥倫比亞的 club 廠牌",
+   "points": [
+    "2020 年由 Nyksan、Verraco、DJ Lomalinda 創辦，根在麥德林和波哥大的地下場景",
+    "把 reggaeton、dembow、raptor house 這些節奏混進 techno、IDM 和 bass",
+    "Brenda 的〈Vento Rave〉在這裡發行"
+   ],
+   "sources": [
+    {
+     "t": "Crack Magazine：TraTraTrax（Rachel Grace Almeida，2023-11-02）",
+     "u": "https://crackmagazine.net/article/profiles/tra-tra-trax/"
+    },
+    {
+     "t": "Bandcamp：TraTraTrax",
+     "u": "https://tratratrax.bandcamp.com/"
     }
    ]
   }
