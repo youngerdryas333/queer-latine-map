@@ -4339,7 +4339,13 @@
      "u": "https://music.apple.com/us/album/la-nena-single/1738096674"
     }
    ],
-   "from": "墨西哥"
+   "from": "墨西哥",
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/shimilamalyka/"
+    }
+   ]
   },
   "piolinda-marcela": {
    "name": "Piolinda Marcela",
