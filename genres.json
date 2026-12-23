@@ -948,7 +948,16 @@
      "href": "#sound-system"
     }
    ],
-   "seeTitle": "延伸"
+   "seeTitle": "延伸",
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=v1lORLDt9pg",
+     "title": "Amplified Roots, Episode 3: Picós in Barranquilla",
+     "note": "Boiler Room SYSTEM・中文字幕",
+     "subs": "subs/v1lORLDt9pg.zh.json"
+    }
+   ]
   },
   {
    "id": "punta-rock",
@@ -5015,6 +5024,13 @@
      "url": "https://www.youtube.com/watch?v=yeN7x0pvAqg",
      "title": "Sonidera MX｜Boiler Room SYSTEM CDMX: Sonidero Special",
      "note": "Boiler Room，2024-11-14"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=v1lORLDt9pg",
+     "title": "Amplified Roots, Episode 3: Picós in Barranquilla",
+     "note": "Boiler Room SYSTEM・中文字幕",
+     "subs": "subs/v1lORLDt9pg.zh.json"
     },
     {
      "type": "youtube",
