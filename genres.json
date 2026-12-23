@@ -2133,6 +2133,11 @@
      "name": "Villano Antillano",
      "tag": "queer",
      "note": "2022 年 6 月與 Bizarrap 合作 Music Session Vol. 51，成為第一位進入 Spotify 全球 Top 50 的跨性別女性。"
+    },
+    {
+     "name": "DJ Guapis",
+     "tag": "queer",
+     "note": "墨西哥城的 DJ，一位「看得出來是跨性別」的女性（她自己的話）；2018 年辦了由跨性別社群經營、為跨性別社群而辦的派對 TRNSX，主打 techno、dubstep 加 perreo。"
     }
    ],
    "resistance": "「Neoperreo 證明了文化形式可以從內部被改造。」（Neoperreo demonstrates how cultural forms can be transformed from within.）它把原本男性主導的 reggaeton 改造成女性與酷兒的安全空間；墨西哥城的地下 reggaeton 派對被形容為 LGBTIQA+ 社群的家。",
@@ -2180,6 +2185,14 @@
     {
      "t": "Wikipedia：Jedet",
      "u": "https://en.wikipedia.org/wiki/Jedet"
+    },
+    {
+     "t": "Remezcla：DJ Guapis debuts TRNSX, a CDMX party founded for and by the trans community（2018）",
+     "u": "https://remezcla.com/features/music/dj-guapis-debuts-trnsx-a-cdmx-party-founded-for-and-by-the-trans-community/"
+    },
+    {
+     "t": "Time Out México：Entrevista con DJ Guapis（2023）",
+     "u": "https://www.timeoutmexico.mx/ciudad-de-mexico/musica/entrevista-dj-guapis"
     }
    ],
    "media": [
@@ -4882,6 +4895,44 @@
     {
      "t": "Instagram",
      "u": "https://www.instagram.com/anamachoalfa/"
+    }
+   ]
+  },
+  "dj-guapis": {
+   "name": "DJ Guapis",
+   "from": "墨西哥城",
+   "base": "墨西哥城",
+   "countryEn": "Mexico",
+   "lat": 19.43,
+   "lon": -99.13,
+   "tagline": "墨西哥城的跨性別 DJ，跨足 perreo、reggaetón 和實驗 club。",
+   "points": [
+    "本名 Havi Sánchez，也做數位藝術、雕塑和模特兒。",
+    "2018 年創辦 TRNSX：由跨性別社群經營、為跨性別社群而辦的派對，「不只是派對，是反思和情感的空間」。",
+    "她說自己身上有刺青、又「看得出來是跨性別」，這會影響別人怎麼看她。"
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=5UryrzLMMK8",
+     "title": "Guapis - PCB",
+     "note": "官方音訊"
+    }
+   ],
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/guapisxl/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Remezcla：DJ Guapis debuts TRNSX, a CDMX party founded for and by the trans community（2018）",
+     "u": "https://remezcla.com/features/music/dj-guapis-debuts-trnsx-a-cdmx-party-founded-for-and-by-the-trans-community/"
+    },
+    {
+     "t": "Time Out México：Entrevista con DJ Guapis（2023）",
+     "u": "https://www.timeoutmexico.mx/ciudad-de-mexico/musica/entrevista-dj-guapis"
     }
    ]
   }
