@@ -1261,7 +1261,7 @@
      "note": "墨西哥城，dembow mexa；和 Rosa Pistola、Dj Chekesito 合作〈LA NENA〉（2024）。"
     }
    ],
-   "resistance": "1995 年警察與國民兵以「猥褻」為由突襲聖胡安一帶 6 家唱片行，沒收數百卷 underground 卡帶與 CD。2002 年波多黎各參議院舉行聽證會想審查 reggaeton，批評 perreo「煽動性行為」；審查失敗，reggaeton 反而走紅。2019 年 7 月民眾逼退總督 Rosselló 時，perreo 變成抗議語言：酷兒群眾在主教座堂前跳 perreo、集體接吻。",
+   "resistance": "1995 年警察與國民兵以「猥褻」為由突襲聖胡安一帶 6 家唱片行，沒收數百卷 underground 卡帶與 CD。2002 年參議員 Velda González 帶頭，波多黎各參議院舉行聽證會想審查 reggaeton，批評 perreo「煽動性行為」；審查失敗，reggaeton 反而走紅。2019 年 7 月民眾逼退總督 Rosselló 時，perreo 變成抗議語言：酷兒群眾在主教座堂前跳 perreo、集體接吻。",
    "sources": [
     {
      "t": "NPR：Hasta 'Bajo reggaeton 檔案庫",
@@ -1318,6 +1318,18 @@
     {
      "t": "Mundo UR：Glorimar «Glou» Montalvo: la mujer que definió el reggaetón del 2000（2026）",
      "u": "https://mundour.com/2026/04/08/glorimar-glou-montalvo-la-mujer-que-definio-el-reggaeton-del-2000/"
+    },
+    {
+     "t": "Remezcla：Tu pum pum: a brief history of perreo（2018）",
+     "u": "https://remezcla.com/features/music/tu-pum-pum-perreo-history/"
+    },
+    {
+     "t": "The Latinx Project（NYU）：Reggaeton Feminista: Perreo as a Tool for Self-Empowerment",
+     "u": "https://www.latinxproject.nyu.edu/intervenxions/reggaeton-feminista-perreo-as-a-tool-for-self-empowerment"
+    },
+    {
+     "t": "Wikipedia：Perreo（Sandungueo）",
+     "u": "https://en.wikipedia.org/wiki/Perreo"
     }
    ],
    "media": [
@@ -1396,10 +1408,29 @@
    ],
    "cards": [
     {
+     "h": "Perreo：跟著 dembow 跳",
+     "p": "名字來自 perro（狗）：臀部前後擺動、貼著舞伴磨。也叫 sandungueo。可以一個人跳，也可以兩個人跳；兩人跳時，通常是前面的女生在主導，隨時可以走開。"
+    },
+    {
+     "h": "身體裡的非洲",
+     "p": "研究者把 perreo、twerk、牙買加的 whining 追溯到同一個源頭：被奴役的非洲人帶來的舞。從一開始就被報紙罵成「交配式扭動」。"
+    },
+    {
+     "h": "Sin perreo no hay revolución",
+     "p": "Ivy Queen〈Quiero Bailar〉：答應跳舞不等於答應上床；Bad Bunny〈Yo Perreo Sola〉（2020）：女生想自己跳就自己跳。2019 年抗議時，酷兒和跨性別年輕人把 perreo 變成「perreo combativo」：沒有 perreo，就沒有革命。"
+    },
+    {
      "h": "被消失的女聲",
      "p": "2000 年代的 reggaeton 大歌裡，副歌、喊聲常是女生唱的，卻很少掛名：沒有「feat.」就拿不到版稅，只拿錄音費。〈Gasolina〉裡「dame más gasolina」是 Glory 唱的，歌紅遍全球，大家只記得 Daddy Yankee。"
     }
-   ]
+   ],
+   "see": [
+    {
+     "name": "Neoperreo：新的 perreo →",
+     "href": "#neoperreo"
+    }
+   ],
+   "seeTitle": "延伸"
   },
   {
    "id": "changa-tuki",
