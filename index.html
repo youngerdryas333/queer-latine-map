@@ -350,6 +350,7 @@ html.proj #devSec{display:none}
 @keyframes phf{0%,100%{opacity:.25;translate:0 4px}50%{opacity:1;translate:0 -4px}}
 @keyframes pfz{0%,100%{transform:rotate(-4deg) scale(1)}50%{transform:rotate(3deg) scale(1.06)}}@keyframes pbeat{0%{opacity:1}25%,100%{opacity:.35}}
 @media(prefers-reduced-motion:reduce){.perro *{animation:none!important}}
+.igprof{max-width:540px;margin:14px auto 30px;background:#fff;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--q)}.igprof iframe{display:block;width:100%;height:min(640px,85vh);border:0}
 </style>
 </head>
 <body>
@@ -617,12 +618,12 @@ function artistPage(k){
     ${(a.facts||[]).length?`<div class="glass"><h3>基本資料</h3><dl class="facts">${a.facts.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl></div>`:""}
     ${(a.facts||[]).length?`</div>`:""}
   </div></section>
-  ${(IGP.length||IGU)&&EMBED?`<section class="band" style="padding-top:0"><div class="wrap"><h2 class="sec">Instagram ${IGU?`<a class="igtag" href="https://www.instagram.com/${esc(IGU)}/" data-igu="${esc(IGU)}" target="_blank" rel="noopener">@${esc(IGU)} ↗</a>`:""}</h2>${IGP.length?`<div class="igwall">${IGP.map((x,k)=>{const r=rng(x.p),rot=((r()-.5)*7).toFixed(1),w=Math.round(230+r()*90),dy=Math.round(r()*36);
+  ${(IGP.length||IGU)&&EMBED?`<section class="band" style="padding-top:0"><div class="wrap"><h2 class="sec">Instagram ${IGU?`<a class="igtag" href="https://www.instagram.com/${esc(IGU)}/" data-igu="${esc(IGU)}" target="_blank" rel="noopener">@${esc(IGU)} ↗</a>`:""}</h2>${IGU&&!NOVIS&&!IGP.length?`<div class="igprof"><iframe src="https://www.instagram.com/${esc(IGU)}/embed" loading="lazy" allowtransparency="true" title="@${esc(IGU)} Instagram"></iframe></div>`:""}${IGP.length?`<div class="igwall">${IGP.map((x,k)=>{const r=rng(x.p),rot=((r()-.5)*7).toFixed(1),w=Math.round(230+r()*90),dy=Math.round(r()*36);
       return x.embed?`<button type="button" class="igfly" data-igp="${esc(x.p)}" style="--w:${Math.round(w*(+x.ar>1.5?1.35:1))}px;--rot:${rot}deg;--dy:${dy}px" aria-label="打開這則 Instagram 貼文"><span class="tape"></span><span class="igcrop" style="aspect-ratio:${x.ar}"><iframe src="https://www.instagram.com/${esc(x.p)}/embed" loading="lazy" tabindex="-1" title="Instagram"></iframe></span></button>`
         :x.img?`<a class="igfly" href="https://www.instagram.com/${esc(x.p)}/" target="_blank" rel="noopener" style="--w:${w}px;--rot:${rot}deg;--dy:${dy}px" title="在 Instagram 看"><span class="tape"></span><span class="igcrop" style="aspect-ratio:${x.img?x.ar:1}"><img src="${esc(x.img)}" alt="Instagram 貼文" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></span></a>`:`<a class="igfly igno" href="https://www.instagram.com/${esc(x.p)}/" target="_blank" rel="noopener" style="--w:${w}px;--rot:${rot}deg;--dy:${dy}px"><span class="tape"></span><span class="igcrop"><b>Instagram</b><small>這則貼文不能嵌入網頁</small><i>在 Instagram 看 ↗</i></span></a>`}).join("")}</div>`:""}</div></section>`:""}
   ${zhSec(a.allMedia)}${linkSec(linkList(a.allMedia))}
   ${S.length?`<section class="band meta-only" style="padding-top:0"><div class="wrap"><h2 class="sec">資料來源</h2><ul class="src">${S.map(s=>`<li><a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("")}</ul></div></section>`:""}`;
-  collage({id:"artist-"+k,name:a.name,sub:a.kind==="label"?"LABEL":a.kind==="scene"?"SCENE":"ARTIST",lon:home.lon,lat:home.lat,country:a.base||gs[0].country,year:a.year||"",images:a.allImages,media:[...a.allMedia,...((NOVIS||a.igring)&&IGU?[{type:"igprofile",url:"https://www.instagram.com/"+IGU+"/",title:"@"+IGU}]:[]),...SOC.filter(x=>!((NOVIS||a.igring)&&igUser(x.u))).map(x=>({type:"link",url:x.u,title:x.t}))],
+  collage({id:"artist-"+k,name:a.name,sub:a.kind==="label"?"LABEL":a.kind==="scene"?"SCENE":"ARTIST",lon:home.lon,lat:home.lat,country:a.base||gs[0].country,year:a.year||"",images:a.allImages,media:[...a.allMedia,...(NOVIS&&IGU?[{type:"igprofile",url:"https://www.instagram.com/"+IGU+"/",title:"@"+IGU}]:[]),...SOC.filter(x=>!igUser(x.u)).map(x=>({type:"link",url:x.u,title:x.t}))],
     stickers:gs.map(g=>({name:gname(g),href:"#"+g.id})),globe:{selC:a.countryEn||gs[0].countryEn,ids:gs.map(g=>g.id)}},a.name);wireMini();document.querySelectorAll(".igfly[data-igp]").forEach(b=>b.onclick=()=>openIGPost(b.dataset.igp));document.querySelectorAll(".igtag[data-igu]").forEach(x=>x.onclick=e=>{if(openIG(x.href))e.preventDefault()});
 }
 /* seeded random so each genre always gets the same spread */
