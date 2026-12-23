@@ -827,7 +827,11 @@
      "href": "#sound-system"
     }
    ],
-   "seeTitle": "延伸"
+   "seeTitle": "延伸",
+   "compact": true,
+   "leads": {
+    "club": "Cumbia 可能是中南美洲與加勒比海傳播最廣的節奏，一路長出 chicha、sonidero、villera、cumbiatón。"
+   }
   },
   {
    "id": "salsa",
