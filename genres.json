@@ -944,20 +944,16 @@
    ],
    "see": [
     {
+     "name": "Picó →",
+     "href": "#pico"
+    },
+    {
      "name": "Sound system culture →",
      "href": "#sound-system"
     }
    ],
    "seeTitle": "延伸",
-   "media": [
-    {
-     "type": "youtube",
-     "url": "https://www.youtube.com/watch?v=v1lORLDt9pg",
-     "title": "Amplified Roots, Episode 3: Picós in Barranquilla",
-     "note": "Boiler Room SYSTEM・中文字幕",
-     "subs": "subs/v1lORLDt9pg.zh.json"
-    }
-   ]
+   "media": []
   },
   {
    "id": "punta-rock",
@@ -1188,6 +1184,10 @@
     }
    ],
    "see": [
+    {
+     "name": "Sonidero →",
+     "href": "#sonidero"
+    },
     {
      "name": "Sound system culture →",
      "href": "#sound-system"
@@ -1639,6 +1639,10 @@
     }
    ],
    "see": [
+    {
+     "name": "Aparelhagem →",
+     "href": "#aparelhagem"
+    },
     {
      "name": "Sound system culture →",
      "href": "#sound-system"
@@ -2473,6 +2477,10 @@
    ],
    "see": [
     {
+     "name": "Jamaican sound system →",
+     "href": "#ss-jamaica"
+    },
+    {
      "name": "Sound system culture →",
      "href": "#sound-system"
     }
@@ -2525,6 +2533,10 @@
     }
    ],
    "see": [
+    {
+     "name": "Jamaican sound system →",
+     "href": "#ss-jamaica"
+    },
     {
      "name": "Sound system culture →",
      "href": "#sound-system"
@@ -4900,19 +4912,23 @@
    "cards": [
     {
      "h": "牙買加：sound system",
-     "p": "1940 年代起在京斯頓街頭出現，1950 年代中取代現場樂隊。selector 挑歌、DJ 在麥克風上說唱；sound clash 對戰、只此一張的 dubplate。Coxsone Dodd、Duke Reid 後來開了 Studio One、Treasure Isle。"
+     "p": "1940 年代起在京斯頓街頭出現，1950 年代中取代現場樂隊。selector 挑歌、DJ 在麥克風上說唱；sound clash 對戰、只此一張的 dubplate。Coxsone Dodd、Duke Reid 後來開了 Studio One、Treasure Isle。",
+     "href": "#ss-jamaica"
     },
     {
      "h": "墨西哥：sonidero",
-     "p": "1950 年代起在 Tepito、Iztapalapa、Peñón de los Baños 用自組音響放哥倫比亞 cumbia 和 salsa；Peñón 甚至被叫作「小哥倫比亞」。sonidero 在歌上喊 saludos：念出誰來了、問候遠方的家人。"
+     "p": "1950 年代起在 Tepito、Iztapalapa、Peñón de los Baños 用自組音響放哥倫比亞 cumbia 和 salsa；Peñón 甚至被叫作「小哥倫比亞」。sonidero 在歌上喊 saludos：念出誰來了、問候遠方的家人。",
+     "href": "#sonidero"
     },
     {
      "h": "哥倫比亞：picó",
-     "p": "巴蘭基亞、卡塔赫納的家族音響，畫著花俏名字。1970 年代貨船帶來奈及利亞、剛果唱片；picotero 刮掉唱片標籤不讓對手知道歌名，後來長出 champeta。"
+     "p": "巴蘭基亞、卡塔赫納的家族音響，畫著花俏名字。1970 年代貨船帶來奈及利亞、剛果唱片；picotero 刮掉唱片標籤不讓對手知道歌名，後來長出 champeta。",
+     "href": "#pico"
     },
     {
      "h": "巴西：aparelhagem",
-     "p": "貝倫的手工巨型音響兼 DJ 台，燈光、噴火，像太空船；放的是 tecnobrega。"
+     "p": "貝倫的手工巨型音響兼 DJ 台，燈光、噴火，像太空船；放的是 tecnobrega。",
+     "href": "#aparelhagem"
     }
    ],
    "heads": [
@@ -4932,30 +4948,29 @@
      "note": "墨西哥城，2017 年 Marisol Mendoza 成立的女性 sonidera 集體，成員遍及墨西哥和美國。"
     },
     {
-     "name": "Ely Pérez",
-     "tag": "women",
-     "note": "墨西哥城 sonidera，「La Hija del Caballero」：「我爸從沒跟我說我得當 sonidera，是我自己找到的。」"
-    },
-    {
-     "name": "Sonido La Changa",
-     "tag": "club",
-     "scene": true,
-     "note": "墨西哥城的經典音響，Ramón Rojo Villa 說麥克風是「連結的工具」。"
-    },
-    {
-     "name": "Sonido Fascinación",
-     "tag": "club",
-     "scene": true,
-     "note": "1958 年起，來自 Peñón de los Baños（小哥倫比亞），家族三代傳承。"
-    },
-    {
      "name": "Coxsone Dodd、Duke Reid",
      "tag": "club",
      "note": "京斯頓 1950 年代的 sound system 明星，後來開了 Studio One、Treasure Isle。"
     }
    ],
-   "seeTitle": "相關曲風",
+   "seeTitle": "各地音響文化・相關曲風",
    "see": [
+    {
+     "name": "牙買加 sound system →",
+     "href": "#ss-jamaica"
+    },
+    {
+     "name": "Sonidero →",
+     "href": "#sonidero"
+    },
+    {
+     "name": "Picó →",
+     "href": "#pico"
+    },
+    {
+     "name": "Aparelhagem →",
+     "href": "#aparelhagem"
+    },
     {
      "name": "Reggae",
      "href": "#reggae"
@@ -5014,6 +5029,13 @@
    "media": [
     {
      "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=OAUel6zD7P0",
+     "title": "Amplified Roots, Episode 1: Tecnobrega in Belém",
+     "note": "Boiler Room SYSTEM・中文字幕",
+     "subs": "subs/OAUel6zD7P0.zh.json"
+    },
+    {
+     "type": "youtube",
      "url": "https://www.youtube.com/watch?v=mahb4eDyWUQ",
      "title": "Amplified Roots, Episode 2: Sonideros in CDMX",
      "note": "Boiler Room SYSTEM・中文字幕",
@@ -5021,40 +5043,10 @@
     },
     {
      "type": "youtube",
-     "url": "https://www.youtube.com/watch?v=yeN7x0pvAqg",
-     "title": "Sonidera MX｜Boiler Room SYSTEM CDMX: Sonidero Special",
-     "note": "Boiler Room，2024-11-14"
-    },
-    {
-     "type": "youtube",
      "url": "https://www.youtube.com/watch?v=v1lORLDt9pg",
      "title": "Amplified Roots, Episode 3: Picós in Barranquilla",
      "note": "Boiler Room SYSTEM・中文字幕",
      "subs": "subs/v1lORLDt9pg.zh.json"
-    },
-    {
-     "type": "youtube",
-     "url": "https://www.youtube.com/shorts/57NE2RIXRIw",
-     "title": "Are SONIDEROS In Mexico NACOS?",
-     "note": "YD"
-    },
-    {
-     "type": "youtube",
-     "url": "https://www.youtube.com/watch?v=yNDoGEg_lpc",
-     "title": "La Chulada en el Ex Balneario Olímpico｜Aniversario Siboney",
-     "note": "Sonidero Latino TV"
-    },
-    {
-     "type": "youtube",
-     "url": "https://www.youtube.com/shorts/QqM_IsklZaE",
-     "title": "Así bailan los mexicanos la cumbia sonidera",
-     "note": "Sami el viajero"
-    },
-    {
-     "type": "youtube",
-     "url": "https://www.youtube.com/shorts/4tmbh2iSDn0",
-     "title": "Cultura sonidera｜Atlatlahucan, Morelos",
-     "note": "STAFF SONIDERO TV"
     }
    ],
    "sources": [
@@ -5084,6 +5076,388 @@
     }
    ],
    "images": []
+  },
+  {
+   "kind": "hub",
+   "country": "",
+   "countryEn": "",
+   "year": "",
+   "images": [],
+   "sub": "SOUND SYSTEM",
+   "heads": [
+    "歷史與文化根源",
+    "與全球 club scene 的連結",
+    "誰拿麥克風"
+   ],
+   "id": "ss-jamaica",
+   "name": "Jamaican sound system",
+   "place": "京斯頓",
+   "lat": 18.0,
+   "lon": -76.79,
+   "era": "1940 年代起，京斯頓街頭",
+   "tags": [
+    "club"
+   ],
+   "cards": [
+    {
+     "h": "selector 與 DJ",
+     "p": "selector 挑歌，DJ 在麥克風上說唱、炒熱場子。"
+    },
+    {
+     "h": "sound clash",
+     "p": "兩套音響對戰，比誰的歌和 dubplate 更狠。"
+    }
+   ],
+   "roots": "1940 年代起在京斯頓街頭出現，1950 年代中取代現場樂隊。只此一張的 dubplate 是各家的秘密武器。",
+   "club": "Coxsone Dodd、Duke Reid 後來開了 Studio One、Treasure Isle 唱片公司；DJ Kool Herc 把這套做法帶到紐約布朗克斯，長出 hip hop；也隨加勒比移民到英國。",
+   "resistance": "",
+   "voicesTitle": "人物與音響",
+   "voices": [
+    {
+     "name": "Coxsone Dodd、Duke Reid",
+     "tag": "club",
+     "note": "京斯頓 1950 年代的 sound system 明星，後來開了 Studio One、Treasure Isle。"
+    }
+   ],
+   "seeTitle": "延伸",
+   "see": [
+    {
+     "name": "← Sound system culture",
+     "href": "#sound-system"
+    },
+    {
+     "name": "Reggae",
+     "href": "#reggae"
+    },
+    {
+     "name": "Dancehall",
+     "href": "#dancehall"
+    }
+   ],
+   "globe": {
+    "span": 30,
+    "pts": [
+     {
+      "lon": -76.79,
+      "lat": 18.0,
+      "label": "京斯頓"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "t": "Wikipedia：Sound system (Jamaican)",
+     "u": "https://en.wikipedia.org/wiki/Sound_system_(Jamaican)"
+    }
+   ],
+   "media": []
+  },
+  {
+   "kind": "hub",
+   "country": "",
+   "countryEn": "",
+   "year": "",
+   "images": [],
+   "sub": "SOUND SYSTEM",
+   "heads": [
+    "歷史與文化根源",
+    "與全球 club scene 的連結",
+    "誰拿麥克風"
+   ],
+   "id": "sonidero",
+   "name": "Sonidero",
+   "place": "墨西哥城",
+   "lat": 19.43,
+   "lon": -99.13,
+   "era": "1950 年代起，墨西哥城的 Tepito、Iztapalapa、Peñón de los Baños",
+   "tags": [
+    "women",
+    "club"
+   ],
+   "cards": [
+    {
+     "h": "小哥倫比亞",
+     "p": "用自組音響放哥倫比亞 cumbia 和 salsa；Peñón de los Baños 甚至被叫作「小哥倫比亞」。"
+    },
+    {
+     "h": "saludos",
+     "p": "sonidero 在歌上喊 saludos：念出誰來了、問候遠方的家人。"
+    }
+   ],
+   "roots": "請不起樂隊的街區，自己組音響開派對；音響常是家族事業，從祖父傳到孫子。曾被當成吵鬧、低俗（墨西哥叫 naco），派對常被警察關掉；墨西哥城後來把 sonidero 列為城市無形文化遺產。",
+   "club": "sonidero 把 cumbia 放慢，跟著移民去美國；墨西哥城後來把 sonidero 列為城市無形文化遺產。",
+   "resistance": "sonidero 大約九成是男性，女性一成或更少。2017 年 Marisol Mendoza 成立 Musas Sonideras，從 30 人長到上百人；女性常被少付錢、不被邀請。",
+   "voicesTitle": "人物與音響",
+   "voices": [
+    {
+     "name": "Musas Sonideras",
+     "tag": "women",
+     "scene": true,
+     "note": "墨西哥城，2017 年 Marisol Mendoza 成立的女性 sonidera 集體，成員遍及墨西哥和美國。"
+    },
+    {
+     "name": "Ely Pérez",
+     "tag": "women",
+     "note": "墨西哥城 sonidera，「La Hija del Caballero」：「我爸從沒跟我說我得當 sonidera，是我自己找到的。」"
+    },
+    {
+     "name": "Sonido La Changa",
+     "tag": "club",
+     "scene": true,
+     "note": "墨西哥城的經典音響，Ramón Rojo Villa 說麥克風是「連結的工具」。"
+    },
+    {
+     "name": "Sonido Fascinación",
+     "tag": "club",
+     "scene": true,
+     "note": "1958 年起，來自 Peñón de los Baños（小哥倫比亞），家族三代傳承。"
+    }
+   ],
+   "seeTitle": "延伸",
+   "see": [
+    {
+     "name": "← Sound system culture",
+     "href": "#sound-system"
+    },
+    {
+     "name": "Cumbia",
+     "href": "#cumbia"
+    },
+    {
+     "name": "Cumbia rebajada",
+     "href": "#cumbia-rebajada"
+    },
+    {
+     "name": "Cumbiatón",
+     "href": "#cumbiaton"
+    }
+   ],
+   "globe": {
+    "span": 30,
+    "pts": [
+     {
+      "lon": -99.13,
+      "lat": 19.43,
+      "label": "墨西哥城"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "t": "Wikipedia：Sonidero",
+     "u": "https://en.wikipedia.org/wiki/Sonidero"
+    },
+    {
+     "t": "The World：Once marginalized, Mexico City’s sonidero parties draw crowds across social divides（2025）",
+     "u": "https://theworld.org/stories/2025/06/10/once-marginalized-mexico-citys-sonidero-parties-draw-crowds-across-social-divides"
+    },
+    {
+     "t": "Boiler Room：Amplified Roots, Episode 2: Sonideros in CDMX",
+     "u": "https://www.youtube.com/watch?v=mahb4eDyWUQ"
+    }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=mahb4eDyWUQ",
+     "title": "Amplified Roots, Episode 2: Sonideros in CDMX",
+     "note": "Boiler Room SYSTEM・中文字幕",
+     "subs": "subs/mahb4eDyWUQ.zh.json"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=yeN7x0pvAqg",
+     "title": "Sonidera MX｜Boiler Room SYSTEM CDMX: Sonidero Special",
+     "note": "Boiler Room，2024-11-14"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/shorts/57NE2RIXRIw",
+     "title": "Are SONIDEROS In Mexico NACOS?",
+     "note": "YD"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=yNDoGEg_lpc",
+     "title": "La Chulada en el Ex Balneario Olímpico｜Aniversario Siboney",
+     "note": "Sonidero Latino TV"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/shorts/QqM_IsklZaE",
+     "title": "Así bailan los mexicanos la cumbia sonidera",
+     "note": "Sami el viajero"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/shorts/4tmbh2iSDn0",
+     "title": "Cultura sonidera｜Atlatlahucan, Morelos",
+     "note": "STAFF SONIDERO TV"
+    }
+   ]
+  },
+  {
+   "kind": "hub",
+   "country": "",
+   "countryEn": "",
+   "year": "",
+   "images": [],
+   "sub": "SOUND SYSTEM",
+   "heads": [
+    "歷史與文化根源",
+    "與全球 club scene 的連結",
+    "被污名化"
+   ],
+   "id": "pico",
+   "name": "Picó",
+   "place": "巴蘭基亞・卡塔赫納",
+   "lat": 10.96,
+   "lon": -74.8,
+   "era": "哥倫比亞北部海岸的家族音響",
+   "tags": [
+    "club"
+   ],
+   "cards": [
+    {
+     "h": "不是牙買加的翻版",
+     "p": "和牙買加 sound system 是表兄弟，但用自己的規則、自己的技術長大。"
+    },
+    {
+     "h": "音響決定放什麼",
+     "p": "不是電台決定，是 picó 決定；它綁在街坊和邊陲，不是電台。"
+    },
+    {
+     "h": "畫出來的身份",
+     "p": "每台 picó 都有自己的名字、顏色和圖案，照老闆的執迷畫上去，是民間藝術。"
+    }
+   ],
+   "roots": "1970 年代貨船帶來奈及利亞、剛果唱片；picotero 刮掉唱片標籤不讓對手知道歌名，「獨家曲」決定一台 picó 的名聲。後來長出 champeta。",
+   "club": "同一台 picó 可以放 70 年代 salsa、非洲音樂、disco 和電子；今天的 selector 和製作人把 picó 的聲音帶到全球 club。",
+   "resistance": "大多數 picó 老闆不是有錢人；這種音樂常被說成「流氓和罪犯的音樂」，現在大家在爭取讓 picó 成為文化資產。",
+   "voicesTitle": "人物與音響",
+   "voices": [],
+   "seeTitle": "延伸",
+   "see": [
+    {
+     "name": "← Sound system culture",
+     "href": "#sound-system"
+    },
+    {
+     "name": "Champeta",
+     "href": "#champeta"
+    }
+   ],
+   "globe": {
+    "span": 30,
+    "pts": [
+     {
+      "lon": -74.8,
+      "lat": 10.96,
+      "label": "巴蘭基亞"
+     },
+     {
+      "lon": -75.51,
+      "lat": 10.39,
+      "label": "卡塔赫納"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "t": "Bandcamp Daily：Picó sound system culture from the Colombian Caribbean（2025）",
+     "u": "https://daily.bandcamp.com/features/pico-sound-system-culture-from-the-colombian-caribbean-feature"
+    },
+    {
+     "t": "Boiler Room：Amplified Roots, Episode 3: Picós in Barranquilla",
+     "u": "https://www.youtube.com/watch?v=v1lORLDt9pg"
+    }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=v1lORLDt9pg",
+     "title": "Amplified Roots, Episode 3: Picós in Barranquilla",
+     "note": "Boiler Room SYSTEM・中文字幕",
+     "subs": "subs/v1lORLDt9pg.zh.json"
+    }
+   ]
+  },
+  {
+   "kind": "hub",
+   "country": "",
+   "countryEn": "",
+   "year": "",
+   "images": [],
+   "sub": "SOUND SYSTEM",
+   "heads": [
+    "歷史與文化根源",
+    "與全球 club scene 的連結",
+    "被看成邊緣"
+   ],
+   "id": "aparelhagem",
+   "name": "Aparelhagem",
+   "place": "貝倫（Pará 州）",
+   "lat": -1.46,
+   "lon": -48.5,
+   "era": "亞馬遜河口的巨型音響兼 DJ 台",
+   "tags": [
+    "club"
+   ],
+   "cards": [
+    {
+     "h": "從鐵嘴巴到鱷魚",
+     "p": "最早是鋁製喇叭 boca de ferro；器材一層層疊上架子，就叫 aparelhagem；今天最大的像鱷魚、像太空船，有燈光和 LED。"
+    },
+    {
+     "h": "controlista",
+     "p": "DJ 叫 controlista，用卡帶放 jingle、用迴音效果，後來站到台前，變成 showman。"
+    }
+   ],
+   "roots": "從街坊、傳統和街頭文化開始，1980 年代有些變成生意；放的是 brega、tecnobrega，現在叫 Rock Doido。",
+   "club": "盜版、手工 CD、隨身碟把音樂送出去：早上做好的歌，晚上就在 aparelhagem 上放。",
+   "resistance": "派對一直被看成邊緣、不安全；被殖民的心態讓很多本地人排斥自己的文化，北部也覺得被巴西音樂圈遺忘。",
+   "voicesTitle": "人物與音響",
+   "voices": [],
+   "seeTitle": "延伸",
+   "see": [
+    {
+     "name": "← Sound system culture",
+     "href": "#sound-system"
+    },
+    {
+     "name": "Tecnobrega",
+     "href": "#tecnobrega"
+    }
+   ],
+   "globe": {
+    "span": 30,
+    "pts": [
+     {
+      "lon": -48.5,
+      "lat": -1.46,
+      "label": "貝倫"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "t": "VICE：Sound machines of the Amazon（2012）",
+     "u": "https://develop.vice.com/nl/article/sound-machines-of-the-amazon/"
+    },
+    {
+     "t": "Boiler Room：Amplified Roots, Episode 1: Tecnobrega in Belém",
+     "u": "https://www.youtube.com/watch?v=OAUel6zD7P0"
+    }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=OAUel6zD7P0",
+     "title": "Amplified Roots, Episode 1: Tecnobrega in Belém",
+     "note": "Boiler Room SYSTEM・中文字幕",
+     "subs": "subs/OAUel6zD7P0.zh.json"
+    }
+   ]
   }
  ]
 }

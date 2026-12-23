@@ -333,6 +333,7 @@ html.proj #devSec{display:none}
 .igno b{font-family:var(--an,inherit);font-size:26px}.igno small{opacity:.75}.igno i{font-style:normal;font-weight:700;background:#d1497c;color:#1a1714;padding:7px 12px}
 .vgh{margin:22px 0 8px;padding-top:12px;border-top:1px dashed rgba(238,229,211,.3);font-size:16px;letter-spacing:.1em;color:#e0bd57}.vgh:first-of-type{margin-top:4px}
 .igv.shv{display:block;aspect-ratio:1604/1572;background:#fff}.igv.shv img{width:100%;height:100%;object-fit:cover;display:block}
+.cardlink{display:block;color:inherit;text-decoration:none;cursor:pointer;transition:transform .15s}.cardlink:hover{transform:translate(-2px,-2px)}.cardlink .cgo{display:inline-block;margin-top:10px;background:var(--q);color:#eee5d3;font-weight:700;padding:3px 10px;font-size:14px}
 </style>
 </head>
 <body>
@@ -551,7 +552,7 @@ function page(id){
   </div>${miniMap(hub?Object.assign({lon:g.lon,lat:g.lat,aria:g.name+" 的城市"},g.globe):{lon:g.lon,lat:g.lat,sel:g.id,ids:near,label:short(g.place),aria:g.name+" 的發源地"})}</div></section>
   <section class="band" style="padding-top:0"><div class="wrap cols">
     <div class="stackg">
-      ${(g.cards||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p></div>`).join("")}
+      ${(g.cards||[]).map(c=>c.href&&/^#[\w-]+$/.test(c.href)?`<a class="glass cardlink" href="${esc(c.href)}"><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p><span class="cgo">點入 →</span></a>`:`<div class="glass"><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p></div>`).join("")}
       <div class="glass"><h3>${esc((g.heads||[])[0]||"歷史與文化根源")}</h3><p>${esc(g.roots)}</p></div>
       <div class="glass"><h3>${esc((g.heads||[])[1]||"與全球 club scene 的連結")}</h3><p>${esc(g.club)}</p></div>
       ${g.resistance?`<div class="glass"><h3>${esc((g.heads||[])[2]||"反抗父權與體制")}</h3><p>${esc(g.resistance)}</p></div>`:""}
