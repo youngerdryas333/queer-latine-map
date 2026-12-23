@@ -3577,6 +3577,12 @@
      "caption": "Guaracha Vs Cumbiaton（La Chekera REC，2024）",
      "link": "https://lachekerarec.bandcamp.com/album/guaracha-vs-cumbiaton"
     }
+   ],
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/djrosapistola/"
+    }
    ]
   },
   "chocolate-remix": {
@@ -3653,6 +3659,12 @@
     {
      "t": "BBC Mundo（via T13）：Chocolate Remix 與她的 reggaetón lésbico",
      "u": "https://www.t13.cl/noticia/bbc/chocolate-remix-la-artista-argentina-que-reta-a-los-reggaetoneros-machos-con-su-sexual-reggaeton-lesbico"
+    }
+   ],
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/chocolateremix/"
     }
    ]
   },
@@ -4854,6 +4866,22 @@
      "src": "images/cartajena-ink/cink-covers.jpg",
      "url": "https://cartajenaink.bandcamp.com/",
      "title": "Cartajena Ink｜Bandcamp"
+    }
+   ]
+  },
+  "villano-antillano": {
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/villanoantillano/"
+    }
+   ]
+  },
+  "ana-macho": {
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/anamachoalfa/"
     }
    ]
   }
