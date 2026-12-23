@@ -432,7 +432,7 @@ details.more summary::-webkit-details-marker{display:none}details.more[open] sum
 /* voices on a genre page are grouped so the talk can go one group at a time */
 /* compact genre pages (ching 12/23): one big line per card, rest behind 看更多; people as name chips */
 function lead(t){t=String(t||"");let d=0;for(let i=0;i<t.length;i++){const c=t[i];if(c==="「"||c==="《"||c==="（")d++;else if(c==="」"||c==="》"||c==="）")d=Math.max(0,d-1);else if(!d&&(c==="。"||c==="；")&&i>6&&i<t.length-1)return[t.slice(0,i+1),t.slice(i+1).trim()]}return[t,""]}
-function cardP(g,p,k){if(!g.compact)return`<p>${esc(p)}</p>`;const o=k&&g.leads&&g.leads[k];const[a,r]=o?[o,p]:lead(p);return`<p class="lead">${esc(a)}</p>${r?`<details class="more"><summary>看更多</summary><p>${esc(r)}</p></details>`:""}`}
+function cardP(g,p,k,cl){if(!g.compact)return`<p>${esc(p)}</p>`;const o=cl||(k&&g.leads&&g.leads[k]);let[a,r]=o?[o,p]:lead(p);a=a.replace(/；$/,"。");return`<p class="lead">${esc(a)}</p>${r?`<details class="more"><summary>看更多</summary><p>${esc(r)}</p></details>`:""}`}
 const VGROUPS=[["女性音樂人",v=>!v.scene&&v.tag==="women"],["酷兒音樂人",v=>!v.scene&&v.tag==="queer"],["場景與派對",v=>!!v.scene&&!v.label],["廠牌",v=>!!v.label],["其他人物",v=>!v.scene&&!v.label&&v.tag!=="women"&&v.tag!=="queer"]];
 const TAGS={queer:"酷兒場景",women:"女性音樂人",resist:"反抗與禁令",club:"全球 club 影響"};
 const HOME=[74,-9],START=[-74.3,4.6],AFR=[-12,8],esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
@@ -579,11 +579,11 @@ function page(id){
   </div>${miniMap(hub?Object.assign({lon:g.lon,lat:g.lat,aria:g.name+" 的城市"},g.globe):{lon:g.lon,lat:g.lat,sel:g.id,ids:near,label:short(g.place),aria:g.name+" 的發源地"})}</div></section>
   <section class="band" style="padding-top:0"><div class="wrap cols">
     <div class="stackg">
-      ${(g.cards||[]).map(c=>c.href&&/^#[\w-]+$/.test(c.href)?`<a class="glass cardlink" href="${esc(c.href)}"><h3>${esc(c.h)}</h3>${cardP(g,c.p)}<span class="cgo">點入 →</span></a>`:`<div class="glass"><h3>${esc(c.h)}</h3>${cardP(g,c.p)}</div>`).join("")}
+      ${(g.cards||[]).map(c=>c.href&&/^#[\w-]+$/.test(c.href)?`<a class="glass cardlink" href="${esc(c.href)}"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}<span class="cgo">點入 →</span></a>`:`<div class="glass"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}</div>`).join("")}
       <div class="glass"><h3>${esc((g.heads||[])[0]||"歷史與文化根源")}</h3>${cardP(g,g.roots,"roots")}</div>
-      ${(g.cards1||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3>${cardP(g,c.p)}</div>`).join("")}
+      ${(g.cards1||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}</div>`).join("")}
       <div class="glass"><h3>${esc((g.heads||[])[1]||"與全球 club scene 的連結")}</h3>${cardP(g,g.club,"club")}</div>
-      ${(g.cards2||[]).map(c=>`<div class="glass${c.anim?" hasanim":""}"><h3>${esc(c.h)}</h3>${c.anim==="perro"?PERRO:""}${cardP(g,c.p)}</div>`).join("")}
+      ${(g.cards2||[]).map(c=>`<div class="glass${c.anim?" hasanim":""}"><h3>${esc(c.h)}</h3>${c.anim==="perro"?PERRO:""}${cardP(g,c.p,null,c.lead)}</div>`).join("")}
       ${g.resistance?`<div class="glass"><h3>${esc((g.heads||[])[2]||"反抗父權與體制")}</h3>${cardP(g,g.resistance,"resistance")}</div>`:""}
     </div>
     <div class="glass" style="align-self:start"><h3>${esc(g.voicesTitle||"酷兒與女性的聲音")}</h3>${g.voices&&g.voices.length?VGROUPS.map(([h,f])=>{const L=g.voices.filter(f);return L.length?`${g.voicesTitle?"":`<h4 class="vgh">${h}</h4>`}${g.compact?`<div class="vchips">${L.map(v=>`<a class="vchip" href="#artist-${esc(slug(v.name))}"><span class="dot d-${esc(v.tag)}"></span>${esc(v.name)}</a>`).join("")}</div>`:`<ul class="voice">${L.map(v=>`<li><span class="dot d-${esc(v.tag)}"></span><div><b><a href="#artist-${esc(slug(v.name))}">${esc(v.name)}</a></b>${esc(v.note)}</div></li>`).join("")}</ul>`}`:""}).join(""):`<p class="note">還沒有收錄，歡迎補上你知道的人。</p>`}</div>

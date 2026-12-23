@@ -317,7 +317,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "merengue",
@@ -361,7 +362,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "son",
@@ -399,7 +401,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "tango",
@@ -453,7 +456,11 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "leads": {
+    "club": "Gotan Project 把探戈接上電子節拍，「electrotango」從此進入全球舞池。"
+   },
+   "compact": true
   },
   {
    "id": "samba",
@@ -487,7 +494,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "cumbia",
@@ -865,7 +873,11 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "leads": {
+    "club": "1997 年 Masters at Work 的 Nuyorican Soul 把 salsa 和 house 縫在一起，是 Latin house 的關鍵時刻。"
+   },
+   "compact": true
   },
   {
    "id": "bachata",
@@ -913,7 +925,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "chicha",
@@ -945,7 +958,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "champeta",
@@ -984,7 +998,8 @@
    ],
    "seeTitle": "延伸",
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "punta-rock",
@@ -1021,7 +1036,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "reggae-espanol",
@@ -1048,7 +1064,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "funk-carioca",
@@ -1120,7 +1137,11 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "leads": {
+    "club": "Diplo、M.I.A. 把 baile funk 帶向全球；如今它的鼓型是 club 音樂最常被借用的節奏之一。"
+   },
+   "compact": true
   },
   {
    "id": "cumbia-rebajada",
@@ -1235,7 +1256,8 @@
      "href": "#sound-system"
     }
    ],
-   "seeTitle": "延伸"
+   "seeTitle": "延伸",
+   "compact": true
   },
   {
    "id": "reggaeton",
@@ -1481,7 +1503,8 @@
      "p": "2000 年代許多 reggaeton 熱門歌曲的副歌和喊聲是女生唱的，她們卻很少掛名；沒有「feat.」，往往只領錄音費，拿不到版稅。〈Gasolina〉裡的「dame más gasolina」就是 Glory 唱的，歌紅遍全球，大家卻只記得 Daddy Yankee。"
     }
    ],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "changa-tuki",
@@ -1543,7 +1566,8 @@
      "subs": "subs/FHINWmRKksg.zh.json"
     }
    ],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "cumbia-villera",
@@ -1663,7 +1687,12 @@
      "link": "https://datgarcia.bandcamp.com/album/maleducada"
     }
    ],
-   "media": []
+   "media": [],
+   "leads": {
+    "roots": "1990 年代末經濟崩潰，cumbia 被唱成貧民區的日常。",
+    "club": "2008 年 ZZK Records 成立，合輯替 digital cumbia 命名，讓它成為 global bass 的重要支流。"
+   },
+   "compact": true
   },
   {
    "id": "nortec",
@@ -1690,7 +1719,11 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "leads": {
+    "club": "Nortec Collective 證明邊境的地方音樂可以直接進入國際電子圈。"
+   },
+   "compact": true
   },
   {
    "id": "tribal",
@@ -1717,7 +1750,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "tecnobrega",
@@ -1790,7 +1824,8 @@
      "note": "Seu Soares"
     }
    ],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "dembow",
@@ -1830,7 +1865,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "guaracha",
@@ -2039,7 +2075,12 @@
     }
    ],
    "resistance": "Guaracha 一直背著階級污名：2021 年網路把它寫成「montañero y guiso」（土包子、俗氣）聽眾的音樂，Marcela Reyes 公開反駁：「如果這樣，那我就是 montañera。」場景也長期和 after party、毒品綁在一起，女性被貼上「bandidas」的標籤。波哥大的 guaracha 夜店貴、看錢，FLINTA* 常在門口被擋；酷兒集體 Putivuelta（2018 年起）和 House of Tupamaras 另開自己的場子，麥德林的跨性別者主導集體 Grilleo（2022 年起）也把 guaracha、raptor、bala 放進酷兒空間。",
-   "images": []
+   "images": [],
+   "leads": {
+    "roots": "麥德林 DJ 把加勒比 cumbia 的小號、鼓和手風琴放進電子舞曲。",
+    "resistance": "Guaracha 一直背著階級污名；FLINTA* 常在門口被擋，酷兒集體只好另開自己的場子。"
+   },
+   "compact": true
   },
   {
    "id": "andean-electronic",
@@ -2066,7 +2107,11 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "leads": {
+    "club": "Nicola Cruz 把厄瓜多節奏帶進國際俱樂部，安地斯音色成了全球舞池常見的聲音。"
+   },
+   "compact": true
   },
   {
    "id": "neoperreo",
@@ -2414,7 +2459,11 @@
      "link": "https://open.spotify.com/album/4RqrcoDAQKqlQagdGNQxje"
     }
    ],
-   "images": []
+   "images": [],
+   "leads": {
+    "resistance": "Neoperreo 把男性主導的 reggaeton 改造成女性與酷兒的安全空間。"
+   },
+   "compact": true
   },
   {
    "id": "brega-funk",
@@ -2448,7 +2497,11 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "leads": {
+    "club": "2018 年〈Envolvimento〉衝上 Spotify 全球 Viral 榜第一。"
+   },
+   "compact": true
   },
   {
    "id": "bouyon",
@@ -2486,7 +2539,11 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "leads": {
+    "roots": "名字來自克里奧語的一道燉湯，把多米尼克的各種克里奧音樂燉在一起。"
+   },
+   "compact": true
   },
   {
    "id": "kuduro",
@@ -2525,7 +2582,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "batida",
@@ -2564,7 +2622,11 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "leads": {
+    "roots": "Batida 就是「節拍」，約 140 BPM，像是 kuduro 的純器樂版。"
+   },
+   "compact": true
   },
   {
    "id": "gqom",
@@ -2618,7 +2680,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "reggae",
@@ -2668,7 +2731,8 @@
    ],
    "seeTitle": "延伸",
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "dancehall",
@@ -2727,7 +2791,8 @@
    ],
    "seeTitle": "延伸",
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "bubbling",
@@ -2770,7 +2835,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "latincore",
@@ -3001,7 +3067,8 @@
    "cards": [
     {
      "h": "先從 uwuaracha 開始",
-     "p": "CRRDR、2AT、Aleroj 這樣叫自己的音樂：從 guaracha 出發，混進迷因、動漫和網路文化，再接上 hardcore、gabber、drum and bass 這類超快節奏。探索的是中南美洲身分和 rave 的交會。有人叫它 Latin Core，比較好賣，但名字有爭議。"
+     "p": "CRRDR、2AT、Aleroj 這樣叫自己的音樂：從 guaracha 出發，混進迷因、動漫和網路文化，再接上 hardcore、gabber、drum and bass 這類超快節奏。探索的是中南美洲身分和 rave 的交會。有人叫它 Latin Core，比較好賣，但名字有爭議。",
+     "lead": "CRRDR、2AT、Aleroj 這樣叫自己的音樂：guaracha 加上迷因、動漫和超快的節奏。"
     },
     {
      "h": "或許該叫 Globalcore",
@@ -3013,7 +3080,11 @@
      "p": "媒體和音樂節愛用的說法。Dazed 批評它把里約、卡拉卡斯、聖地牙哥的差異壓成一個標籤，還讓大型音樂節只要排滿「拉丁名額」就算交差（tokenism）。跟開場講的「拉丁音樂」一樣，是產業給的名字。"
     }
    ],
-   "images": []
+   "images": [],
+   "leads": {
+    "roots": "把 guaracha、dembow、reggaeton、cumbia 加速到 140 BPM 以上，混進 techno 和 hardcore。"
+   },
+   "compact": true
   },
   {
    "id": "vallenato",
@@ -3050,7 +3121,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "bullerengue",
@@ -3103,7 +3175,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "currulao",
@@ -3147,7 +3220,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "salsa-calena",
@@ -3194,7 +3268,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "cumbia-amazonica",
@@ -3238,7 +3313,11 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "leads": {
+    "club": "Los Mirlos 被許多人直接叫做「迷幻 cumbia」，1970、80 年代在墨西哥也很紅。"
+   },
+   "compact": true
   },
   {
    "id": "guaracha-cubana",
@@ -3275,7 +3354,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "bolero",
@@ -3312,7 +3392,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "corrido",
@@ -3351,7 +3432,11 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "leads": {
+    "club": "Natanael Cano 帶起 corridos tumbados，2023 年後 Peso Pluma 等人讓它席捲全球串流。"
+   },
+   "compact": true
   },
   {
    "id": "forro",
@@ -3385,7 +3470,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "guarania",
@@ -3416,7 +3502,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "cumbiaton",
@@ -3555,7 +3642,12 @@
      "href": "#sound-system"
     }
    ],
-   "seeTitle": "延伸"
+   "seeTitle": "延伸",
+   "leads": {
+    "roots": "Reggaetón 的 dembow 疊上 cumbia 的康加鼓，速度比 reggaetón 快。",
+    "club": "Rosa Pistola 等 DJ 把 cumbiatón 帶到 Primavera Sound、Glastonbury、fabric。"
+   },
+   "compact": true
   },
   {
    "id": "rkt",
@@ -3619,7 +3711,12 @@
      "u": "https://www.laizquierdadiario.com/El-RKT-entre-el-estigma-y-los-millones-de-reproducciones"
     }
    ],
-   "images": []
+   "images": [],
+   "leads": {
+    "roots": "舞廳 DJ 把 cumbia villera 和 reggaeton 混在一起，remix 檔名前加上「RKT」，名字就這樣留下來。",
+    "club": "從郊區的「barrio 音樂」長成阿根廷最熱的舞池聲音。"
+   },
+   "compact": true
   }
  ],
  "artists": {
@@ -5711,7 +5808,8 @@
     }
    ],
    "media": [],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "id": "sound-system",
@@ -5899,7 +5997,8 @@
      "u": "https://www.youtube.com/watch?v=mahb4eDyWUQ"
     }
    ],
-   "images": []
+   "images": [],
+   "compact": true
   },
   {
    "kind": "hub",
@@ -5979,7 +6078,8 @@
      "u": "https://en.wikipedia.org/wiki/Sound_system_(Jamaican)"
     }
    ],
-   "media": []
+   "media": [],
+   "compact": true
   },
   {
    "kind": "hub",
@@ -6129,7 +6229,8 @@
      "title": "Cultura sonidera｜Atlatlahucan, Morelos",
      "note": "STAFF SONIDERO TV"
     }
-   ]
+   ],
+   "compact": true
   },
   {
    "kind": "hub",
@@ -6275,7 +6376,8 @@
      "note": "Boiler Room SYSTEM・中文字幕",
      "subs": "subs/v1lORLDt9pg.zh.json"
     }
-   ]
+   ],
+   "compact": true
   },
   {
    "kind": "hub",
@@ -6399,7 +6501,8 @@
      "note": "Boiler Room SYSTEM・中文字幕",
      "subs": "subs/OAUel6zD7P0.zh.json"
     }
-   ]
+   ],
+   "compact": true
   }
  ]
 }
