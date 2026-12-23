@@ -1221,6 +1221,16 @@
      "note": "「Reggaeton 女王」。2003 年〈Quiero Bailar〉唱出：答應跳舞不等於答應上床，被視為第一首女性主義 reggaeton 頌歌。"
     },
     {
+     "name": "Glory",
+     "tag": "women",
+     "note": "Glorimar Montalvo，「La Gata Gangster」。〈Gasolina〉裡「dame más gasolina」、Don Omar〈Dale Don Dale〉的女聲都是她；歌名上常常看不到她的名字。"
+    },
+    {
+     "name": "Jenny La Sexy Voz",
+     "tag": "women",
+     "note": "Wisin y Yandel〈Rakata〉等 80 多首歌的女聲，大多沒掛名：「這些歌付了我錢，但我從沒拿到版稅。」"
+    },
+    {
      "name": "Villano Antillano",
      "tag": "queer",
      "note": "2022 年 6 月與 Bizarrap 合作 Music Session Vol. 51，成為第一位進入 Spotify 全球 Top 50 的跨性別女性。"
@@ -1292,9 +1302,31 @@
     {
      "t": "Agencia Presentes：Reggaetón lésbico feminista, Chocolate Remix（2017）",
      "u": "https://agenciapresentes.org/en/2017/03/30/reggaeton-lesbico-feminista-las-vueltas-al-genero-chocolate-remix/"
+    },
+    {
+     "t": "Remezcla：Jenny La Sexy Voz, the uncredited voice of reggaeton（2016）",
+     "u": "https://remezcla.com/features/music/jenny-la-sexy-voz-profile/"
+    },
+    {
+     "t": "Wikipedia：Gasolina",
+     "u": "https://en.wikipedia.org/wiki/Gasolina"
+    },
+    {
+     "t": "Wikipedia：Glory (singer)",
+     "u": "https://en.wikipedia.org/wiki/Glory_(singer)"
+    },
+    {
+     "t": "Mundo UR：Glorimar «Glou» Montalvo: la mujer que definió el reggaetón del 2000（2026）",
+     "u": "https://mundour.com/2026/04/08/glorimar-glou-montalvo-la-mujer-que-definio-el-reggaeton-del-2000/"
     }
    ],
    "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=CCF1_jI8Prk",
+     "title": "Daddy Yankee - Gasolina (Video Oficial)",
+     "note": "女聲：Glory"
+    },
     {
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=VQqwea8ZSbk",
@@ -1360,6 +1392,12 @@
      "url": "https://www.youtube.com/watch?v=5yR5P_kH8qw",
      "title": "Perreo Combativo 抗議現場",
      "note": "2019，聖胡安，群眾拍攝"
+    }
+   ],
+   "cards": [
+    {
+     "h": "被消失的女聲",
+     "p": "2000 年代的 reggaeton 大歌裡，副歌、喊聲常是女生唱的，卻很少掛名：沒有「feat.」就拿不到版稅，只拿錄音費。〈Gasolina〉裡「dame más gasolina」是 Glory 唱的，歌紅遍全球，大家只記得 Daddy Yankee。"
     }
    ]
   },
