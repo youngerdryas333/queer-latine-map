@@ -612,7 +612,7 @@ function artistPage(k){
   <section class="band" style="padding-top:0"><div class="wrap cols">
     <div class="stackg">
       ${(a.points||[]).length?`<div class="glass"><h3>重點</h3><ul class="points">${a.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:""}
-      ${a.apps.map(x=>`<div class="glass"><h3>在 ${esc(gname(x.g))} 裡</h3><p>${esc(x.note)}</p></div>`).join("")}
+      ${a.apps.map(x=>`<div class="glass"><h3>${esc(gname(x.g))}</h3><p>${esc(x.note)}</p></div>`).join("")}
     </div>
     ${(a.facts||[]).length?`<div class="stackg" style="align-self:start">`:""}
     ${(a.facts||[]).length?`<div class="glass"><h3>基本資料</h3><dl class="facts">${a.facts.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl></div>`:""}
