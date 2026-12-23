@@ -1635,7 +1635,16 @@
      "href": "#sound-system"
     }
    ],
-   "seeTitle": "延伸"
+   "seeTitle": "延伸",
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=OAUel6zD7P0",
+     "title": "Amplified Roots, Episode 1: Tecnobrega in Belém",
+     "note": "Boiler Room SYSTEM・中文字幕",
+     "subs": "subs/OAUel6zD7P0.zh.json"
+    }
+   ]
   },
   {
    "id": "dembow",
