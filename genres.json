@@ -882,9 +882,19 @@
    "club": "1965 年美國移民法後大量多明尼加人移居紐約，Aventura 把 bachata 結合 hip-hop；西班牙發展出 bachata sensual，全球都有 bachata 舞會。2019 年列入 UNESCO 非物質文化遺產。",
    "voices": [
     {
-     "name": "Andre Veloz、Judy Santos、Leslie Grace",
+     "name": "Andre Veloz",
      "tag": "women",
-     "note": "在傳統上由男性主導的樂種裡建立事業的女性歌手。"
+     "note": "多明尼加 bachata 歌手，在男性主導的樂種裡建立事業。"
+    },
+    {
+     "name": "Judy Santos",
+     "tag": "women",
+     "note": "紐約的多明尼加裔 bachata 歌手。"
+    },
+    {
+     "name": "Leslie Grace",
+     "tag": "women",
+     "note": "紐約的多明尼加裔歌手，以 bachata 起家。"
     }
    ],
    "resistance": "長年被城市中產視為「妓院與貧窮黑人的音樂」；1980 年代樂手改稱 música de amargue（苦澀之歌）來爭取尊重。階級、種族、性的污名疊在一起。",
@@ -1057,9 +1067,14 @@
    "club": "2001 年合輯《Favela Chic》、2004 年 Diplo 的 mixtape、M.I.A. 2005 年〈Bucky Done Gun〉把 baile funk 推向全球；如今 funk 的鼓型是全球 club 音樂最常被借用的節奏之一。",
    "voices": [
     {
-     "name": "Tati Quebra Barraco、Deize Tigrona",
+     "name": "Tati Quebra Barraco",
      "tag": "women",
-     "note": "2000 年代初的女性 MC，用露骨歌詞翻轉 funk 中的性別權力。"
+     "note": "里約熱內盧的 funk MC，2000 年代初用露骨歌詞翻轉 funk 裡的性別權力。"
+    },
+    {
+     "name": "Deize Tigrona",
+     "tag": "women",
+     "note": "里約熱內盧的 funk MC，2000 年代初的代表女聲之一。"
     },
     {
      "name": "MC Carol",
@@ -2085,9 +2100,24 @@
      "scene": true
     },
     {
-     "name": "Ms Nina、Bad Gyal、La Goony Chonga、Isabella Lovestory",
+     "name": "Ms Nina",
      "tag": "women",
-     "note": "以女性視角重寫 perreo 的性與慾望。"
+     "note": "阿根廷出身、住在馬德里。"
+    },
+    {
+     "name": "Bad Gyal",
+     "tag": "women",
+     "note": "西班牙加泰隆尼亞，用加泰隆尼亞語和西語唱 dancehall 和 reggaeton。"
+    },
+    {
+     "name": "La Goony Chonga",
+     "tag": "women",
+     "note": "邁阿密的饒舌歌手，以女性視角重寫 perreo 的性與慾望。"
+    },
+    {
+     "name": "Isabella Lovestory",
+     "tag": "women",
+     "note": "宏都拉斯出身，把 reggaeton 和復古流行混成自己的 perreo。"
     },
     {
      "name": "Arca",
@@ -2552,9 +2582,19 @@
    "club": "義大利人 Nane Kolè 的 Gqom Oh! 唱片把先驅們帶到歐洲；DJ Lag 參與碧昂絲《The Lion King: The Gift》，gqom 也出現在 Kendrick Lamar《Black Panther》原聲帶與 BTS〈Idol〉。2021 年南非音樂獎設立 gqom 獎項。",
    "voices": [
     {
-     "name": "Babes Wodumo、Busiswa、Moonchild Sanelly",
+     "name": "Babes Wodumo",
      "tag": "women",
-     "note": "把 gqom 帶進主流的女歌手；Babes Wodumo 曾獲 BET 獎提名。"
+     "note": "德班的 gqom 歌手，把 gqom 帶進主流，曾獲 BET 獎提名。"
+    },
+    {
+     "name": "Busiswa",
+     "tag": "women",
+     "note": "南非歌手。"
+    },
+    {
+     "name": "Moonchild Sanelly",
+     "tag": "women",
+     "note": "南非歌手。"
     },
     {
      "name": "FAKA",
@@ -2758,9 +2798,15 @@
      "note": "DJ 與錄音工程師，Sisya 共同創辦人。"
     },
     {
-     "name": "Putivuelta、House of Tupamaras",
+     "name": "Putivuelta",
      "tag": "queer",
-     "note": "波哥大的派對與集體。CRRDR 說：「在波哥大，這個 Latincore、latin club、guaracha 場景是從酷兒派對開始的。」",
+     "note": "波哥大的酷兒派對。CRRDR 說：「在波哥大，這個 Latincore、latin club、guaracha 場景是從酷兒派對開始的。」",
+     "scene": true
+    },
+    {
+     "name": "House of Tupamaras",
+     "tag": "queer",
+     "note": "波哥大的集體。",
      "scene": true
     },
     {
@@ -2939,9 +2985,19 @@
      "note": "來自 San Cayetano 的歌者，2021 年以《Ancestras》獲拉丁葛萊美最佳民謠專輯，之前也兩度入圍（2002、2010）。"
     },
     {
-     "name": "Graciela Salgado、Etelvina Maldonado、Ceferina Banquez 等",
+     "name": "Graciela Salgado",
      "tag": "women",
-     "note": "一代代年長女性歌者，是這個傳統主要的保存者。"
+     "note": "哥倫比亞加勒比海岸的 bullerengue 歌者，年長女性是這個傳統主要的保存者。"
+    },
+    {
+     "name": "Etelvina Maldonado",
+     "tag": "women",
+     "note": "哥倫比亞加勒比海岸的 bullerengue 歌者。"
+    },
+    {
+     "name": "Ceferina Banquez",
+     "tag": "women",
+     "note": "哥倫比亞加勒比海岸的 bullerengue 歌者。"
     }
    ],
    "resistance": "誕生在逃離奴役者建立的自由聚落；而把它一代代傳下來的，是年長的女性。",
@@ -3148,9 +3204,14 @@
    "club": "20 世紀初傳到墨西哥，約 1915 年靠電台走紅，Agustín Lara 是代表作曲家；1930 年代 Trío Matamoros 讓 bolero-son 出名，1940、50 年代 Trío Los Panchos 走紅；哈瓦那作曲家則發展出取名自英文「feeling」的 filin。",
    "voices": [
     {
-     "name": "Olga Guillot、Elena Burke",
+     "name": "Olga Guillot",
      "tag": "women",
-     "note": "在電台和夜總會把 bolero 唱紅的女歌手。"
+     "note": "古巴歌手，在電台和夜總會把 bolero 唱紅。"
+    },
+    {
+     "name": "Elena Burke",
+     "tag": "women",
+     "note": "古巴歌手，在電台和夜總會把 bolero 唱紅。"
     }
    ],
    "sources": [
@@ -4888,6 +4949,20 @@
      "t": "Instagram",
      "u": "https://www.instagram.com/villanoantillano/"
     }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ucrL1uIxWHU",
+     "title": "Villano Antillano - Pájara (Video Oficial)",
+     "note": "官方頻道 · Villano Antillano"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=O_-jc0ldybA",
+     "title": "Villano Antillano - Clonazepamela (Video Oficial)",
+     "note": "官方頻道 · Villano Antillano"
+    }
    ]
   },
   "ana-macho": {
@@ -4895,6 +4970,20 @@
     {
      "t": "Instagram",
      "u": "https://www.instagram.com/anamachoalfa/"
+    }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=KspNg-IZwPM",
+     "title": "Ana Macho - El Reggaetón Mató Al Bolero (Video Oficial)",
+     "note": "官方頻道 · Ana Macho"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=TiOpWZtNQns",
+     "title": "Ana Macho - Pero Gané (Video Oficial)",
+     "note": "官方頻道 · Ana Macho"
     }
    ]
   },
@@ -4917,6 +5006,12 @@
      "url": "https://www.youtube.com/watch?v=5UryrzLMMK8",
      "title": "Guapis - PCB",
      "note": "官方音訊"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=OvegugxFNiE",
+     "title": "Guapis - CUNTROL",
+     "note": "官方頻道 · Guapis"
     }
    ],
    "social": [
@@ -4967,6 +5062,234 @@
      "url": "https://www.youtube.com/watch?v=UWkANbUYWLI",
      "title": "Arca｜Boiler Room: Caracas",
      "note": "Boiler Room"
+    }
+   ]
+  },
+  "tomasa-del-real": {
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=aXu4UHqS1mU",
+     "title": "TOMASA DEL REAL X DELTATRON - DIENTES DE ORO",
+     "note": "官方頻道 · Tomasa del Real"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=bwnBWUtRhZA",
+     "title": "TOMASA DEL REAL X NAIS WILLIAMS - CHANNEL",
+     "note": "官方頻道 · Tomasa del Real"
+    }
+   ]
+  },
+  "dj-lizz": {
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=vbgPN3sv1Eg",
+     "title": "LIZZ - CHACAL (OFFICIAL VIDEO)",
+     "note": "官方頻道 · LIZZ aka DJ LIZZ"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=F9S6YFRLIag",
+     "title": "LIZZ, Tomasa del Real, Sugaarrbbaby, Main Costa ★ LA CHISMOTEKA",
+     "note": "官方頻道 · LIZZ aka DJ LIZZ"
+    }
+   ]
+  },
+  "ms-nina": {
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=AJMq7LqBXJg",
+     "title": "Ms Nina - Pilates (Video Oficial)",
+     "note": "官方頻道 · MsNinaVEVO"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ATMV2pp-xTA",
+     "title": "Ms Nina - SI QUIERES (Official Video)",
+     "note": "官方頻道 · Ms Nina"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=IwRjfB-W0_E",
+     "title": "Isabella Lovestory & Ms Nina - Gateo (Official Video)",
+     "note": "官方頻道 · Isabella Lovestory"
+    }
+   ]
+  },
+  "bad-gyal": {
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=tztPNljCfEY",
+     "title": "Bad Gyal - Da Me (Official Video)",
+     "note": "官方頻道 · BadGyalVEVO"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=WXzl4QM638s",
+     "title": "Bad Gyal - Un Coro y Ya :) (Official Video)",
+     "note": "官方頻道 · BadGyalVEVO"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=FJDLUBHITiU",
+     "title": "Bad Gyal - Perdió Este Culo (Official Video)",
+     "note": "官方頻道 · BadGyalVEVO"
+    }
+   ]
+  },
+  "la-goony-chonga": {
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=4nGB9806Z4g",
+     "title": "La Goony Chonga - Buena y Guapa ( Official Music Video)",
+     "note": "官方頻道 · La Goony"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3bqECqT5imM",
+     "title": "La Goony - Gordichii",
+     "note": "官方頻道 · LaGoonyVEVO"
+    }
+   ]
+  },
+  "isabella-lovestory": {
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=cU0328feQag",
+     "title": "Isabella Lovestory - Fashion Freak (Official Music Video)",
+     "note": "官方頻道 · Isabella Lovestory"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=2hPbnn8yKsc",
+     "title": "Isabella Lovestory - Vanity (Official Music Video)",
+     "note": "官方頻道 · Isabella Lovestory"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=IwRjfB-W0_E",
+     "title": "Isabella Lovestory & Ms Nina - Gateo (Official Video)",
+     "note": "官方頻道 · Isabella Lovestory"
+    }
+   ]
+  },
+  "la-favi": {
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=o9C31xPWJuE",
+     "title": "La Favi ft Ms Nina- No Eres Bueno",
+     "note": "官方頻道 · La Favi"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=z-m3lU4gwWA",
+     "title": "La Favi x Tomasa del Real x Ms Nina- Lluvia",
+     "note": "官方頻道 · La Favi"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=A_oMIQOlHx8",
+     "title": "La Favi- Wachu Did",
+     "note": "官方頻道 · La Favi"
+    }
+   ]
+  },
+  "la-zowi": {
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=UCWBrnK_kms",
+     "title": "La Zowi - It’s so hard (Official Video)",
+     "note": "官方頻道 · La Zowi"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=zQIyxOesfcg",
+     "title": "La Zowi - THOR (Official Video)",
+     "note": "官方頻道 · La Zowi"
+    }
+   ]
+  },
+  "bea-pelea": {
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=A8JMbhAs1ng",
+     "title": "BEA PELEA - Cuando Estamos Juntas (Video Oficial)",
+     "note": "官方頻道 · BEA PELEA"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=lX8HApMEA_M",
+     "title": "Bea Pelea, La Zowi, Ms Nina - Oye Mami (Videoclip Oficial)",
+     "note": "官方頻道 · BEA PELEA"
+    }
+   ]
+  },
+  "meth-math": {
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=fd7-Vrgap9U",
+     "title": "Meth Math - El Vals De La Piedra (Official Video)",
+     "note": "官方頻道 · Meth Math"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=GCUSdy_5OGA",
+     "title": "Meth Math - Muro de los Lamentos (Official Video)",
+     "note": "官方頻道 · Meth Math"
+    }
+   ]
+  },
+  "jedet": {
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=JnVD5SvHg4U",
+     "title": "JEDET - LA PATRONA (Video Oficial)",
+     "note": "官方頻道 · JEDET"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=VM62nVQfnYI",
+     "title": "JEDET - EN EL CLUB (Official Video)",
+     "note": "官方頻道 · JEDET"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=zfo_G-LKeJo",
+     "title": "JEDET, VILLANO ANTILLANO - SEX TAPE (Videoclip Oficial)",
+     "note": "官方頻道 · JEDET"
+    }
+   ]
+  },
+  "sailorfag": {
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=gsS4y0L1FWg",
+     "title": "Sailorfag - Amiga Date Cuenta (Video Oficial)",
+     "note": "官方頻道 · Sailorfag Music"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=07e3ShCLcVs",
+     "title": "Sailorfag - Inventadas y Modernas (Video Oficial)",
+     "note": "官方頻道 · Sailorfag Music"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=DvG5bidmuuw",
+     "title": "Sailorfag ft. Maire Wink - Perrear Llorando (VIDEO OFICIAL)",
+     "note": "官方頻道 · Sailorfag Music"
     }
    ]
   }
@@ -5208,9 +5531,14 @@
      "note": "墨西哥城，2017 年 Marisol Mendoza 成立的女性 sonidera 集體，成員遍及墨西哥和美國。"
     },
     {
-     "name": "Coxsone Dodd、Duke Reid",
+     "name": "Coxsone Dodd",
      "tag": "club",
-     "note": "京斯頓 1950 年代的 sound system 明星，後來開了 Studio One、Treasure Isle。"
+     "note": "京斯頓 1950 年代的 sound system 明星，後來開了 Studio One。"
+    },
+    {
+     "name": "Duke Reid",
+     "tag": "club",
+     "note": "京斯頓 1950 年代的 sound system 明星，後來開了 Treasure Isle。"
     }
    ],
    "seeTitle": "各地音響文化・相關曲風",
@@ -5374,9 +5702,14 @@
    "voicesTitle": "人物與音響",
    "voices": [
     {
-     "name": "Coxsone Dodd、Duke Reid",
+     "name": "Coxsone Dodd",
      "tag": "club",
-     "note": "京斯頓 1950 年代的 sound system 明星，後來開了 Studio One、Treasure Isle。"
+     "note": "京斯頓 1950 年代的 sound system 明星，後來開了 Studio One。"
+    },
+    {
+     "name": "Duke Reid",
+     "tag": "club",
+     "note": "京斯頓 1950 年代的 sound system 明星，後來開了 Treasure Isle。"
     }
    ],
    "seeTitle": "延伸",
