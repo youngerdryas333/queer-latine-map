@@ -2770,7 +2770,7 @@
   },
   {
    "id": "latincore",
-   "name": "Latincore（Latin club）",
+   "name": "Latincore（uwuaracha／Globalcore）",
    "zh": "拉丁核",
    "country": "哥倫比亞",
    "countryEn": "Colombia",
@@ -2878,7 +2878,7 @@
      "note": "CRRDR 在波哥大策畫的平台，2025 年出了同名合輯，橫跨美洲、亞洲、歐洲的 breakcore、hardcore、club。"
     }
    ],
-   "resistance": "酷兒與跨性別友善的派對是這個場景的起點；也有人用它對抗「全球北方」的文化提取：CRRDR 說「以前 reggaeton 不酷，現在全球北方開始認可它」。標籤本身也有爭議：DJ Mag 說，只叫它「拉丁美洲音樂」，就像把東西歸成「非洲音樂」一樣誤導；Dazed 說「Latin club」把里約、卡拉卡斯、聖地牙哥的差異壓成一個標籤，還讓大型音樂節只要排滿「拉丁名額」就算交差（tokenism）。",
+   "resistance": "酷兒與跨性別友善的派對是這個場景的起點；也有人用它對抗「全球北方」的文化提取：CRRDR 說「以前 reggaeton 不酷，現在全球北方開始認可它」。標籤本身也有爭議：DJ Mag 說，只叫它「拉丁美洲音樂」，就像把東西歸成「非洲音樂」一樣誤導。",
    "sources": [
     {
      "t": "Beatportal：Latinx Music is Not a Trend",
@@ -2985,6 +2985,10 @@
      "h": "或許該叫 Globalcore",
      "p": "Latincore 沒有固定的架構，比較像 neoperreo：大家在網路上找到志同道合的人。CRRDR 策畫的 Latincore 平台就叫 GLOBALCORE，2025 年的合輯收了美洲、亞洲、歐洲的製作人，頁面上寫著「RIP LATINCORE」。",
      "href": "#artist-globalcore"
+    },
+    {
+     "h": "Latin club：更大的標籤",
+     "p": "媒體和音樂節愛用的說法。Dazed 批評它把里約、卡拉卡斯、聖地牙哥的差異壓成一個標籤，還讓大型音樂節只要排滿「拉丁名額」就算交差（tokenism）。跟開場講的「拉丁音樂」一樣，是產業給的名字。"
     }
    ],
    "images": []
