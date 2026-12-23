@@ -4604,7 +4604,7 @@
   },
   "cartajena-ink": {
    "name": "Cartajena Ink",
-   "kind": "scene",
+   "kind": "label",
    "base": "瓦爾帕萊索",
    "countryEn": "Chile",
    "lat": -33.05,

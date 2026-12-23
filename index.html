@@ -567,7 +567,7 @@ function page(id){
 }
 function artistPage(k){
   const a=ART[k],gs=a.apps.map(x=>x.g),home=a.lat!=null?{lon:a.lon,lat:a.lat}:{lon:gs[0].lon,lat:gs[0].lat};
-  $("prev").style.visibility="hidden";$("next").style.visibility="hidden";$("pmid").textContent=a.kind==="scene"?"場景":"藝人";
+  $("prev").style.visibility="hidden";$("next").style.visibility="hidden";$("pmid").textContent=a.kind==="label"?"廠牌":a.kind==="scene"?"場景":"藝人";
   const tags=[...new Set(a.apps.map(x=>x.tag).filter(Boolean))];
   const S=a.sources||[];
   /* everything of theirs that sits on a genre page also shows here (matched by name in the title / caption) */
@@ -602,7 +602,7 @@ function artistPage(k){
         :x.img?`<a class="igfly" href="https://www.instagram.com/${esc(x.p)}/" target="_blank" rel="noopener" style="--w:${w}px;--rot:${rot}deg;--dy:${dy}px" title="在 Instagram 看"><span class="tape"></span><span class="igcrop" style="aspect-ratio:${x.img?x.ar:1}"><img src="${esc(x.img)}" alt="Instagram 貼文" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></span></a>`:`<a class="igfly igno" href="https://www.instagram.com/${esc(x.p)}/" target="_blank" rel="noopener" style="--w:${w}px;--rot:${rot}deg;--dy:${dy}px"><span class="tape"></span><span class="igcrop"><b>Instagram</b><small>這則貼文不能嵌入網頁</small><i>在 Instagram 看 ↗</i></span></a>`}).join("")}</div>`:""}</div></section>`:""}
   ${zhSec(a.allMedia)}${linkSec(linkList(a.allMedia))}
   ${S.length?`<section class="band meta-only" style="padding-top:0"><div class="wrap"><h2 class="sec">資料來源</h2><ul class="src">${S.map(s=>`<li><a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("")}</ul></div></section>`:""}`;
-  collage({id:"artist-"+k,name:a.name,sub:a.kind==="scene"?"SCENE":"ARTIST",lon:home.lon,lat:home.lat,country:a.base||gs[0].country,year:a.year||"",images:a.allImages,media:[...a.allMedia,...(NOVIS&&IGU?[{type:"igprofile",url:"https://www.instagram.com/"+IGU+"/",title:"@"+IGU}]:[]),...SOC.filter(x=>!(NOVIS&&igUser(x.u))).map(x=>({type:"link",url:x.u,title:x.t}))],
+  collage({id:"artist-"+k,name:a.name,sub:a.kind==="label"?"LABEL":a.kind==="scene"?"SCENE":"ARTIST",lon:home.lon,lat:home.lat,country:a.base||gs[0].country,year:a.year||"",images:a.allImages,media:[...a.allMedia,...(NOVIS&&IGU?[{type:"igprofile",url:"https://www.instagram.com/"+IGU+"/",title:"@"+IGU}]:[]),...SOC.filter(x=>!(NOVIS&&igUser(x.u))).map(x=>({type:"link",url:x.u,title:x.t}))],
     stickers:gs.map(g=>({name:gname(g),href:"#"+g.id})),globe:{selC:a.countryEn||gs[0].countryEn,ids:gs.map(g=>g.id)}},a.name);wireMini();document.querySelectorAll(".igfly[data-igp]").forEach(b=>b.onclick=()=>openIGPost(b.dataset.igp));document.querySelectorAll(".igtag[data-igu]").forEach(x=>x.onclick=e=>{if(openIG(x.href))e.preventDefault()});
 }
 /* seeded random so each genre always gets the same spread */
@@ -672,7 +672,7 @@ function collage(g,base){
        /* 3D ring: every video stands on one tilted circle, facing out; the ring turns so one video comes to the front.
           Back ones turn round (still readable), get smaller and darker. Idle: slow drift; hover stops it */
        const wr=document.createElement("div");wr.className="swrap sv ring3w";const wW=W-24;Object.assign(wr.style,{left:"12px",top:top+"px",width:wW+"px",height:vh+"px"});box.appendChild(wr);
-       const fh=Math.max(100,vh*(nv+np<=4?.7:.54)-capH);vids.forEach(el=>{el.style.width=Math.round(fh*asp(el))+"px"});
+       const fh=Math.max(100,vh*(nv+np===1?.94:nv+np<=4?.7:.54)-capH);vids.forEach(el=>{el.style.width=Math.round(fh*asp(el))+"px"});
        /* album covers ride the same ring as small bare squares, spread between the videos */
        const cs=Math.round(Math.max(70,fh*(nv?.5:.8)));cards.forEach(c=>{c.classList.remove("inrow");c.classList.add("vstage","rcov");c.style.width=c.style.height=cs+"px"});
        const items=[];{const nc=cards.length;let ci=0;vids.forEach((v,i)=>{items.push(v);const upto=Math.round((i+1)*nc/nv);while(ci<upto)items.push(cards[ci++])});while(ci<nc)items.push(cards[ci++])}
