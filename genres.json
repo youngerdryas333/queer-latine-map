@@ -3090,12 +3090,12 @@
     },
     {
      "name": "rattlesnakke",
-     "tag": "club",
+     "tag": "women",
      "note": "出現在 2025 年的 Latincore 合輯《Sueños En La Tormenta》：hardcore 大鼓混 dembow、reggaetón、guaracha、cumbia。"
     },
     {
      "name": "Isablu",
-     "tag": "club",
+     "tag": "women",
      "note": "MUAKK 合輯《XOXO》和《XOXO III》都有作品，也和 Aleroj 在波哥大 b2b。"
     },
     {
@@ -5239,26 +5239,67 @@
    ]
   },
   "rattlesnakke": {
-   "tagline": "Latincore",
+   "tagline": "布宜諾斯艾利斯的 DJ、製作人、歌手",
    "points": [
-    "2025 年 Latincore 合輯《Sueños En La Tormenta》收錄〈Bruxando〉"
+    "DJ、製作人、歌手，也做現場演出",
+    "把電子與都會舞曲混進家鄉一帶的聲音，從實驗 club、hip hop 做到 RKT",
+    "2025 年 Latincore 合輯《Sueños En La Tormenta》收錄〈Bruxando〉",
+    "和荷蘭 bubbling 製作人 De Schuurman 合作〈IMPACTO〉，也和 Aleroj、Linapary 合作過"
    ],
    "sources": [
+    {
+     "t": "Bandcamp：rattlesnakke",
+     "u": "https://rattlesnakke.bandcamp.com/"
+    },
+    {
+     "t": "Resident Advisor：Rattlesnakke 簡介",
+     "u": "https://ra.co/dj/rattlesnakke/biography"
+    },
     {
      "t": "Bandcamp：Sueños En La Tormenta（2025）",
      "u": "https://rattlesnakke.bandcamp.com/album/sue-os-en-la-tormenta"
     }
    ],
-   "name": "rattlesnakke"
+   "name": "rattlesnakke",
+   "from": "布宜諾斯艾利斯",
+   "base": "布宜諾斯艾利斯",
+   "countryEn": "Argentina",
+   "lat": -34.6,
+   "lon": -58.38,
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=EvfLfdL8UOg",
+     "title": "RATTLESNAKKE - ACELERÁ",
+     "note": "官方頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=wHyEEwNOP6Y",
+     "title": "Rattlesnakke (DJ set) | Rinse France",
+     "note": "Rinse France"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=VKBqSI-XojY",
+     "title": "IMPACTO (feat. De Schuurman)",
+     "note": "音檔"
+    }
+   ]
   },
   "isablu": {
-   "tagline": "MUAKK 合輯常客",
+   "tagline": "哥倫比亞的 DJ，MUAKK 合輯常客",
    "points": [
+    "放 guaracha、Latin club、juke、ghettotech",
     "MUAKK 合輯《XOXO》收錄〈DALE AHÍ XOXO〉",
     "《XOXO III》收錄〈TRALALA〉",
     "2025 年 2 月在波哥大和 Aleroj b2b"
    ],
    "sources": [
+    {
+     "t": "Resident Advisor：Isablu",
+     "u": "https://ra.co/dj/isablu"
+    },
     {
      "t": "MUAKK：XOXO（2023）",
      "u": "https://muakk.bandcamp.com/album/xoxo"
@@ -5268,7 +5309,32 @@
      "u": "https://muakk.bandcamp.com/album/xoxo-iii"
     }
    ],
-   "name": "Isablu"
+   "name": "Isablu",
+   "from": "哥倫比亞",
+   "base": "哥倫比亞",
+   "countryEn": "Colombia",
+   "lat": 4.71,
+   "lon": -74.07,
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=zCBrk2GbzHE",
+     "title": "Isablu Dublab 2026 - Hard latina house energy in Los Angeles",
+     "note": "官方頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=JC-bLAFXoPI",
+     "title": "Isablu 2026 Marseille - Radio MERV",
+     "note": "官方頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=AliPR6L-6AI",
+     "title": "Viciosa w/ Aleroj & Isablu @ Kiosk Radio",
+     "note": "Kiosk Radio"
+    }
+   ]
   },
   "brenda": {
    "countryEn": "Colombia",
