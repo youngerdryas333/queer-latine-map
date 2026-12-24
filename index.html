@@ -345,6 +345,7 @@ details.more{margin-top:8px}details.more summary{cursor:pointer;font-size:13px;o
 details.more summary::-webkit-details-marker{display:none}details.more[open] summary{margin-bottom:6px}details.more p{font-size:15px;opacity:.9}
 .vchips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}
 .vchip{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;background:var(--cr,#eee5d3);color:#1a1714;font-weight:700;font-size:16px;text-decoration:none;box-shadow:3px 3px 0 #d1497c}
+.vchip .vcity{font-size:.72em;font-weight:500;opacity:.7}
 .vchip:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 #d1497c}.vchip .dot{margin:0}
 /* ===== projection readability, normal mode (ching 12/24) ===== */
 :root{--mute:#d3cbbb}
@@ -630,7 +631,7 @@ function page(id){
       ${g.resistance?`<div class="glass"><h3>${esc((g.heads||[])[2]||"反抗父權與體制")}</h3>${cardP(g,g.resistance,"resistance")}</div>`:""}
       ${(g.cardsEnd||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}</div>`).join("")}
     </div>
-    <div class="glass" style="align-self:start"><h3>${esc(g.voicesTitle||"酷兒與女性的聲音")}</h3>${g.voices&&g.voices.length?VGROUPS.map(([h,f])=>{const L=g.voices.filter(f);return L.length?`${g.voicesTitle?"":`<h4 class="vgh">${h}</h4>`}${g.compact?`<div class="vchips">${L.map(v=>`<a class="vchip" href="#artist-${esc(slug(v.name))}"><span class="dot d-${esc(v.tag)}"></span>${esc(v.name)}</a>`).join("")}</div>`:`<ul class="voice">${L.map(v=>`<li><span class="dot d-${esc(v.tag)}"></span><div><b><a href="#artist-${esc(slug(v.name))}">${esc(v.name)}</a></b>${esc(v.note)}</div></li>`).join("")}</ul>`}`:""}).join(""):`<p class="note">還沒有收錄，歡迎補上你知道的人。</p>`}</div>
+    <div class="glass" style="align-self:start"><h3>${esc(g.voicesTitle||"酷兒與女性的聲音")}</h3>${g.voices&&g.voices.length?(g.labelsFirst?[VGROUPS[3],...VGROUPS.filter((_,i)=>i!==3)]:VGROUPS).map(([h,f])=>{const L=g.voices.filter(f);return L.length?`${g.voicesTitle?"":`<h4 class="vgh">${h}</h4>`}${g.compact?`<div class="vchips">${L.map(v=>`<a class="vchip" href="#artist-${esc(slug(v.name))}"><span class="dot d-${esc(v.tag)}"></span>${esc(v.name)}${v.city?`<small class="vcity">${esc(v.city)}</small>`:""}</a>`).join("")}</div>`:`<ul class="voice">${L.map(v=>`<li><span class="dot d-${esc(v.tag)}"></span><div><b><a href="#artist-${esc(slug(v.name))}">${esc(v.name)}</a></b>${esc(v.note)}</div></li>`).join("")}</ul>`}`:""}).join(""):`<p class="note">還沒有收錄，歡迎補上你知道的人。</p>`}</div>
   </div></section>
   ${albumSec(g.albums)}
   ${zhSec(g.media)}${linkSec(linkList(g.media))}
