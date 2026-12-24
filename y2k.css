@@ -1,0 +1,61 @@
+/* Y2K／網路迷因皮膚（y2k.js），只在 body.y2k 時生效。配色沿用網站：墨黑、奶油、玫瑰粉、芥末黃、灰藍綠 */
+body.y2k{--y-rose:#f08ab0;--y-mus:#e0bd57;--y-teal:#9fc3c9;--y-cream:#eee5d3}
+/* 星空 */
+.y2k-sky{position:fixed;inset:0;pointer-events:none;z-index:0}
+.y2k-sky i{position:absolute;width:3px;height:3px;background:var(--y-cream);border-radius:50%;opacity:.35;animation:y2ktw 4s ease-in-out infinite}
+.y2k-sky i.big{width:0;height:0;background:none}
+.y2k-sky i.big::before{content:"✦";position:absolute;left:-6px;top:-9px;font-size:13px;color:var(--y-mus)}
+@keyframes y2ktw{0%,100%{opacity:.18}50%{opacity:.8}}
+body.y2k #vPage,body.y2k #page{position:relative;z-index:1}
+body.y2k #page{background:radial-gradient(1200px 600px at 20% 0%,rgba(209,73,124,.10),transparent 70%),radial-gradient(900px 500px at 100% 30%,rgba(125,158,166,.10),transparent 70%)}
+/* 跑馬燈 */
+.y2k-mq{position:fixed;left:0;right:0;top:66px;z-index:40;height:26px;overflow:hidden;background:var(--y-rose);color:#1a1714;border-bottom:2px solid #1a1714;border-top:2px solid #1a1714;font:700 14px/22px var(--tc,"Taipei Sans TC",sans-serif);white-space:nowrap;pointer-events:none}
+.y2k-mq-in{display:inline-flex;animation:y2kmq 38s linear infinite}
+.y2k-mq-in span{padding-right:0}
+@keyframes y2kmq{to{transform:translateX(-50%)}}
+body.y2k .collage{margin-top:26px}
+/* NEW! 爆炸貼紙、顏文字 */
+.y2k-new{position:absolute;z-index:60;width:86px;height:86px;display:grid;place-items:center;font:900 20px/1 var(--an,Impact,sans-serif);color:#1a1714;background:var(--y-mus);clip-path:polygon(50% 0,61% 18%,82% 8%,80% 30%,100% 36%,85% 52%,98% 70%,76% 72%,74% 94%,56% 82%,42% 100%,34% 80%,12% 90%,16% 68%,0 58%,14% 44%,2% 24%,24% 24%,26% 4%,42% 16%);transform:rotate(12deg);animation:y2kwob 2.4s ease-in-out infinite;pointer-events:none}
+@keyframes y2kwob{0%,100%{transform:rotate(12deg) scale(1)}50%{transform:rotate(4deg) scale(1.06)}}
+.y2k-kao{position:absolute;z-index:60;font:700 22px/1 ui-monospace,Menlo,monospace;color:var(--y-rose);text-shadow:2px 2px 0 #1a1714;pointer-events:none}
+/* 彈出視窗：不擋點擊 */
+.y2k-pop{position:absolute;z-index:55;top:44px;width:220px;background:var(--y-cream);color:#1a1714;border:2px solid #1a1714;box-shadow:5px 5px 0 var(--y-rose);pointer-events:none;opacity:0;transform:translateY(8px) scale(.96);transition:opacity .35s,transform .35s}
+.y2k-pop.l{left:28px}.y2k-pop.r{right:28px}
+.y2k-pop.on{opacity:1;transform:none}
+.y2k-pop-bar{display:flex;justify-content:space-between;align-items:center;padding:3px 8px;background:linear-gradient(90deg,#d1497c,#7d9ea6);color:#fff;font:700 13px/18px ui-monospace,Menlo,monospace;border-bottom:2px solid #1a1714}
+.y2k-pop-bar span{letter-spacing:3px}
+.y2k-pop-body{display:flex;gap:10px;align-items:flex-start;padding:10px 12px 4px}
+.y2k-pop-ic{flex:0 0 30px;height:30px;display:grid;place-items:center;background:var(--y-mus);border:2px solid #1a1714;border-radius:50%;font:900 16px/1 sans-serif}
+.y2k-pop-body p{margin:0;font-size:16px;line-height:1.45;font-weight:700}
+.y2k-pop-btns{display:flex;gap:8px;justify-content:flex-end;padding:6px 12px 10px}
+.y2k-pop-btns span{min-width:56px;text-align:center;padding:2px 8px;border:2px solid #1a1714;box-shadow:2px 2px 0 #1a1714;background:#fff;font:700 13px/18px ui-monospace,Menlo,monospace}
+/* 文字卡的視窗標題列：粉→灰藍漸層，像舊作業系統 */
+body.y2k #page .glass::before{background:linear-gradient(90deg,#d1497c,#a8798f 45%,#7d9ea6)}
+body.y2k #page .glass::after{color:#fff}
+body.y2k #page .glass h3::before{content:"★ ";color:var(--y-mus)}
+/* 廠牌 → 88×31 按鈕（投影用放大到 132×46） */
+.y2k-hint{font-size:12px;color:var(--y-teal);letter-spacing:0;font-weight:500}
+.vchips.y2k-88{gap:10px}
+.vchips.y2k-88 .vchip{width:132px;height:46px;padding:0 6px;justify-content:center;flex-direction:column;gap:0;border:2px solid #1a1714;box-shadow:3px 3px 0 #1a1714;font:900 14px/1.05 ui-monospace,Menlo,monospace;letter-spacing:.02em;text-align:center;image-rendering:pixelated;position:relative;overflow:hidden}
+.vchips.y2k-88 .vchip .dot{display:none}
+.vchips.y2k-88 .vchip .vcity{font:700 11px/1.2 var(--tc,"Taipei Sans TC",sans-serif);opacity:.85}
+.vchips.y2k-88 .vchip.b0{background:linear-gradient(180deg,#f6b6cf,#d1497c);color:#1a1714}
+.vchips.y2k-88 .vchip.b1{background:linear-gradient(180deg,#f1dc96,#e0bd57);color:#1a1714}
+.vchips.y2k-88 .vchip.b2{background:linear-gradient(180deg,#cfe3e6,#7d9ea6);color:#1a1714}
+.vchips.y2k-88 .vchip.b3{background:linear-gradient(180deg,#3a3330,#1a1714);color:var(--y-cream);box-shadow:3px 3px 0 var(--y-rose)}
+.vchips.y2k-88 .vchip::after{content:"";position:absolute;left:0;right:0;top:0;height:45%;background:rgba(255,255,255,.22);pointer-events:none}
+.vchips.y2k-88 .vchip:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--y-rose)}
+/* 頁尾：施工中 + 假計數器 */
+.y2k-foot{padding-top:0}
+.y2k-uc{display:flex;align-items:center;gap:14px;border:2px solid #1a1714;background:repeating-linear-gradient(-45deg,#e0bd57 0 16px,#1a1714 16px 32px);padding:8px}
+.y2k-uc span{background:#1a1714;color:var(--y-mus);font:900 18px/1 var(--tc,"Taipei Sans TC",sans-serif);padding:8px 12px;border:2px solid var(--y-mus)}
+.y2k-uc b{flex:1;background:var(--y-cream);color:#1a1714;padding:8px 12px;font-size:17px;border:2px solid #1a1714}
+.y2k-row{display:flex;flex-wrap:wrap;gap:18px;align-items:center;margin-top:16px}
+.y2k-count{display:flex;align-items:center;gap:10px;color:var(--y-cream)}
+.y2k-count b{font:700 26px/1 ui-monospace,Menlo,monospace;letter-spacing:.12em;background:#000;color:#7cf07c;padding:6px 10px;border:2px inset #777}
+.y2k-best{color:var(--y-teal);font-size:15px}
+/* 游標星星 */
+.y2k-spark{position:fixed;z-index:9999;pointer-events:none;font-style:normal;font-size:14px;transform:translate(-50%,-50%);animation:y2ksp .7s ease-out forwards}
+@keyframes y2ksp{to{opacity:0;transform:translate(-50%,10px) scale(.4)}}
+@media(prefers-reduced-motion:reduce){.y2k-sky i,.y2k-mq-in,.y2k-new{animation:none}.y2k-pop{transition:none}}
+@media(max-width:700px){.y2k-pop,.y2k-new{display:none}.y2k-mq{top:58px}}

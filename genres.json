@@ -3316,7 +3316,66 @@
    "tia": [
     "latincore"
    ],
-   "labelsFirst": true
+   "labelsFirst": true,
+   "skin": "y2k",
+   "skinPreview": true,
+   "y2k": {
+    "marquee": [
+     "歡迎光臨 LATINCORE",
+     "uwuaracha",
+     "RIP LATINCORE",
+     "guaracha＋迷因＋超快的鼓",
+     "跟著廠牌聽",
+     "uwu",
+     "140 BPM 以上",
+     "或許該叫 Globalcore"
+    ],
+    "kaomoji": [
+     "\\(・ω・)/ ✧"
+    ],
+    "popups": [
+     {
+      "t": "latincore.exe",
+      "i": "!",
+      "m": "Latincore 沒有固定的聲音。",
+      "b": [
+       "我知道",
+       "uwu"
+      ]
+     },
+     {
+      "t": "RIP_LATINCORE.txt",
+      "i": "✝",
+      "m": "RIP LATINCORE",
+      "b": [
+       "OK"
+      ]
+     },
+     {
+      "t": "bpm_check.exe",
+      "i": "?",
+      "m": "要加速到 140 BPM 以上嗎？",
+      "b": [
+       "是",
+       "是"
+      ]
+     },
+     {
+      "t": "globalcore.exe",
+      "i": "✦",
+      "m": "或許該叫 Globalcore？",
+      "b": [
+       "也許",
+       "OK"
+      ]
+     }
+    ],
+    "footer": {
+     "uc": "這一頁永遠在施工中，就像 Latincore 本身",
+     "count": "0000uwu",
+     "best": "最佳瀏覽方式：開到最大聲 ✦ 1024×768"
+    }
+   }
   },
   {
    "id": "vallenato",
