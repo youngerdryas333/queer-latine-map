@@ -839,6 +839,10 @@
    "compact": true,
    "leads": {
     "club": "Cumbia 可能是中南美洲與加勒比海傳播最廣的節奏，一路長出 chicha、sonidero、villera、cumbiatón。"
+   },
+   "tia": {
+    "roots": "cumbia",
+    "club": "wepa"
    }
   },
   {
@@ -1497,8 +1501,8 @@
    "cards2": [
     {
      "h": "Perreo：跳得像 perro",
-     "anim": "perro",
-     "p": "reggaeton 的舞叫 perreo，名字來自 perro（狗）：臀部前後擺動、貼著舞伴磨，像公狗一樣。很多 reggaeton 派對乾脆就叫 perreo（邁阿密的 El Perreo、墨西哥城的 Perreo Millennial）。2023 年西班牙皇家學院把 perreo 收進字典。"
+     "p": "reggaeton 的舞叫 perreo，名字來自 perro（狗）：臀部前後擺動、貼著舞伴磨，像公狗一樣。很多 reggaeton 派對乾脆就叫 perreo（邁阿密的 El Perreo、墨西哥城的 Perreo Millennial）。2023 年西班牙皇家學院把 perreo 收進字典。",
+     "tia": "reggaeton"
     },
     {
      "h": "Sin perreo no hay revolución",
@@ -2093,7 +2097,10 @@
     "roots": "麥德林 DJ 把加勒比 cumbia 的小號、鼓和手風琴放進電子舞曲。",
     "resistance": "Guaracha 一直背著階級污名；FLINTA* 常在門口被擋，酷兒集體只好另開自己的場子。"
    },
-   "compact": true
+   "compact": true,
+   "tia": {
+    "roots": "guaracha"
+   }
   },
   {
    "id": "andean-electronic",
@@ -2476,7 +2483,10 @@
    "leads": {
     "resistance": "Neoperreo 把男性主導的 reggaeton 改造成女性與酷兒的安全空間。"
    },
-   "compact": true
+   "compact": true,
+   "tia": {
+    "roots": "neoperreo"
+   }
   },
   {
    "id": "brega-funk",
@@ -2644,7 +2654,10 @@
      "h": "戰火中的舞",
      "p": "Kuduro 在安哥拉內戰（1975–2002）中長出來。有些舞步模仿戰爭傷者走路的樣子，受傷的身體也在舞池裡。"
     }
-   ]
+   ],
+   "tia": {
+    "roots": "kuduro"
+   }
   },
   {
    "id": "batida",
@@ -2942,7 +2955,10 @@
     }
    ],
    "images": [],
-   "compact": true
+   "compact": true,
+   "tia": {
+    "roots": "bubbling"
+   }
   },
   {
    "id": "latincore",
@@ -3174,7 +3190,8 @@
     {
      "h": "先從 uwuaracha 開始",
      "p": "CRRDR、2AT、Aleroj 這樣叫自己的音樂：從 guaracha 出發，混進迷因、動漫和網路文化，再接上 hardcore、gabber、drum and bass 這類超快節奏。探索的是中南美洲身分和 rave 的交會。有人叫它 Latin Core，比較好賣，但名字有爭議。",
-     "lead": "CRRDR、2AT、Aleroj 這樣叫自己的音樂：guaracha 加上迷因、動漫和超快的節奏。"
+     "lead": "CRRDR、2AT、Aleroj 這樣叫自己的音樂：guaracha 加上迷因、動漫和超快的節奏。",
+     "tia": "latincore"
     },
     {
      "h": "或許該叫 Globalcore",
@@ -3753,7 +3770,10 @@
     "roots": "Reggaetón 的 dembow 疊上 cumbia 的康加鼓，速度比 reggaetón 快。",
     "club": "Rosa Pistola 等 DJ 把 cumbiatón 帶到 Primavera Sound、Glastonbury、fabric。"
    },
-   "compact": true
+   "compact": true,
+   "tia": {
+    "roots": "cumbiaton"
+   }
   },
   {
    "id": "rkt",
@@ -5963,7 +5983,8 @@
     {
      "h": "先從中南美洲開始",
      "p": "波哥大的 Putivuelta（2018 年起）、麥德林由跨性別者主導的 Grilleo、墨西哥城的 Mami Slut（約 2015 年起），都在自己的城市替酷兒開出 perreo 和 guaracha 的舞池。",
-     "lead": "波哥大、麥德林、墨西哥城的酷兒，先在自己的城市開出舞池。"
+     "lead": "波哥大、麥德林、墨西哥城的酷兒，先在自己的城市開出舞池。",
+     "tia": "party"
     }
    ],
    "cardsEnd": [
@@ -6272,7 +6293,8 @@
     },
     {
      "h": "saludos",
-     "p": "sonidero 在歌上喊 saludos：念出誰來了、問候遠方的家人。"
+     "p": "sonidero 在歌上喊 saludos：念出誰來了、問候遠方的家人。",
+     "tia": "sonidero"
     }
    ],
    "roots": "請不起樂隊的街區，自己組音響開派對；音響常是家族事業，從祖父傳到孫子。曾被當成吵鬧、低俗（墨西哥叫 naco），派對常被警察關掉。",
