@@ -376,6 +376,10 @@ details.more p{font-size:17px}
 .pc .cp{font-size:15px}
 .pc .gocap{font-size:15px}
 .pc.stk.nx{font-size:18px}
+.mlegend{position:absolute;left:14px;top:14px;display:flex;flex-direction:column;gap:6px;background:rgba(26,23,20,.82);padding:10px 12px;border:2px solid var(--ink);font-size:15px;font-weight:700;color:var(--ink);pointer-events:none;z-index:2}
+.mlegend span{display:flex;align-items:center;gap:8px}.mlegend i{display:inline-block;flex:none}
+.lg-c{width:16px;height:12px;background:#e9b3c3;border:1px solid #2b2621}.lg-r{width:22px;height:4px;background:#d1497c}.lg-x{width:22px;height:0;border-top:2px dashed #f08ab0;opacity:.8}
+#globe text.rlab{paint-order:stroke;stroke:#140c17;stroke-width:4.5px;stroke-linejoin:round}
 </style>
 </head>
 <body>
@@ -394,7 +398,6 @@ details.more p{font-size:17px}
 <section class="band" id="mapSec"><div class="wrap">
   <div class="bar">
     <div class="ctrl" id="filters" role="group" aria-label="主題篩選"></div>
-    <a class="chip talk" href="#talk-1" id="talkBtn">講座模式（備用）</a>
   </div>
   <div class="fig" id="fig">
     <div class="load" id="load">地圖載入中…</div>
@@ -406,6 +409,7 @@ details.more p{font-size:17px}
       <button class="btn" id="home">哥倫比亞</button>
       <button class="btn" id="africa">非洲</button>
     </div>
+    <div class="mlegend" aria-hidden="true"><span><i class="lg-c"></i>粉紅＝有收錄曲風的國家</span><span><i class="lg-r"></i>講座路線</span><span><i class="lg-x"></i>加場</span></div>
     <div class="hint">點光點進入頁面・拖曳旋轉・滾輪或雙指縮放</div>
   </div>
   <div class="time">
@@ -454,7 +458,7 @@ function lead(t){t=String(t||"");let d=0;for(let i=0;i<t.length;i++){const c=t[i
 function cardP(g,p,k,cl){if(!g.compact)return`<p>${esc(p)}</p>`;const o=cl||(k&&g.leads&&g.leads[k]);let[a,r]=o?[o,p]:lead(p);a=a.replace(/；$/,"。");return`<p class="lead">${esc(a)}</p>${r?`<details class="more"><summary>看更多</summary><p>${esc(r)}</p></details>`:""}`}
 const VGROUPS=[["女性音樂人",v=>!v.scene&&v.tag==="women"],["酷兒音樂人",v=>!v.scene&&v.tag==="queer"],["場景與派對",v=>!!v.scene&&!v.label],["廠牌",v=>!!v.label],["其他人物",v=>!v.scene&&!v.label&&v.tag!=="women"&&v.tag!=="queer"]];
 const TAGS={queer:"酷兒場景",women:"女性音樂人",resist:"反抗與禁令",club:"全球 club 影響"};
-const HOME=[74,-9],START=[-74.3,4.6],AFR=[-12,8],esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const HOME=[58,-8],START=[-74.3,4.6],AFR=[-5,-14],esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const $=id=>document.getElementById(id);
 const EMBED=(()=>{try{return window.self===window.top}catch(e){return false}})();
 const TEMPLATE={id:"my-genre",name:"Genre name",zh:"中文名稱",country:"國家",countryEn:"Colombia",place:"城市／街區",lat:4.71,lon:-74.07,year:2020,era:"年代描述",tags:["queer","women","resist","club"],roots:"歷史與文化根源",club:"與全球 club scene 的連結",voices:[{name:"音樂人名字",tag:"women",note:"說明"}],resistance:"反抗父權／體制的部分",media:[{type:"youtube",url:"https://www.youtube.com/watch?v=影片ID",title:"影片標題",note:"一句說明"},{type:"instagram",url:"https://www.instagram.com/p/貼文ID/",title:"貼文"},{type:"spotify",url:"https://open.spotify.com/track/歌曲ID",title:"歌曲"}],sources:[{t:"來源標題",u:"https://..."}]};
@@ -462,7 +466,7 @@ $("tpl").textContent=JSON.stringify(TEMPLATE,null,2);
 $("modeNote").textContent=EMBED?"現在是獨立網站模式：影片和貼文會直接在小格裡播放。":"現在是 Claude 頁面預覽：影片與貼文顯示成連結卡，點了會開新分頁。放上獨立網站後會直接在小格裡播放。";
 $("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("tpl").textContent);$("copy").textContent="已複製"}catch(e){$("copy").textContent="請手動選取複製"}setTimeout(()=>$("copy").textContent="複製樣板",1800)};
 
-let ROUTE=[],EXTRA=[],INTRO=null,QUEER=null,OPENM=[],SEQ=[],G=[],F=[],A=[],TALK=[],byId={},world,filt="all",maxY=2025,rot=[...HOME],zoom=1.7,hover=null,ORDER=[];
+let ROUTE=[],EXTRA=[],INTRO=null,QUEER=null,OPENM=[],SEQ=[],G=[],F=[],A=[],TALK=[],byId={},world,filt="all",maxY=2025,rot=[...HOME],zoom=1.3,hover=null,ORDER=[];
 const proj=d3.geoOrthographic().clipAngle(90).precision(.6),path=d3.geoPath(proj),grat=d3.geoGraticule10();
 const pass=g=>g.year<=maxY&&(filt==="all"||g.tags.includes(filt));
 const pos=id=>{const o=byId[id];return o?[o.lon,o.lat]:null};
@@ -470,6 +474,20 @@ const DEFS=`<defs><radialGradient id="sea" cx="38%" cy="30%" r="75%"><stop offse
 const drop=(x,y)=>`<circle cx="${x}" cy="${y}" r="30" fill="url(#pglow)"/><path d="M${x},${y-24}C${x+3},${y-15} ${x+10},${y-8} ${x+10},${y}A10,10 0 1 1 ${x-10},${y}C${x-10},${y-8} ${x-3},${y-15} ${x},${y-24}Z" fill="url(#drop)" stroke="#fff" stroke-opacity=".7"/><circle cx="${x-3.5}" cy="${y-2}" r="2.4" fill="#fff" opacity=".85"/>`;
 const orb=(x,y)=>`<circle cx="${x}" cy="${y}" r="17" fill="url(#glow)"/><circle cx="${x}" cy="${y}" r="7" fill="url(#orb)" stroke="#2b2621" stroke-width="1.3"/>`;
 
+const TW=(t,f)=>[...String(t)].reduce((w,c)=>w+(c.charCodeAt(0)>255?f:f*.6),0);
+/* push apart pins closer than d px (deterministic, same result every frame) */
+function spreadPts(P,d){for(let it=0;it<80;it++){let m=false;for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const a=P[i],b=P[j];let dx=b.x-a.x,dy=b.y-a.y,r=Math.hypot(dx,dy);if(r<d){if(r<.01){const t=(i*2.399+j*1.7)%6.283;dx=Math.cos(t);dy=Math.sin(t);r=1}const k=(d-r)/2/r;a.x-=dx*k;a.y-=dy*k;b.x+=dx*k;b.y+=dy*k;m=true}}if(!m)break}}
+/* route names: numbered for the main route, smaller "+" for the encore; placed where they hit no other label or pin */
+function routeLabels(Q,P,obst,W,H){const out=[],boxes=[...(obst||[])],tw=TW;
+  const hit=(b)=>b.x<4||b.y<4||b.x+b.w>W-4||b.y+b.h>H-4||boxes.some(o=>b.x<o.x+o.w&&b.x+b.w>o.x&&b.y<o.y+o.h&&b.y+b.h>o.y)||P.some(p=>p.x>b.x-8&&p.x<b.x+b.w+8&&p.y>b.y-8&&p.y<b.y+b.h+8);
+  Q.forEach(q=>{const i=ROUTE.indexOf(q.g.id),main=i>=0,f=main?14:11.5,name=gname(q.g),num=main?String(i+1):"+",w=tw(num+" "+name,f)+4,h=f+4;
+    const C=[[12,-h/2],[-12-w,-h/2],[-w/2,-14-h],[-w/2,12],[10,-12-h],[-10-w,-12-h],[10,10],[-10-w,10],[20,-h/2],[-20-w,-h/2],[-w/2,-24-h],[-w/2,22]];
+    for(const r of [34,50,66])for(let a=0;a<8;a++){const t=a*Math.PI/4,cx=Math.cos(t)*r,cy=Math.sin(t)*r;C.push([cx>=0?cx:cx-w,cy-h/2])}
+    let best=null;for(const[dx,dy]of C){const b={x:q.x+dx,y:q.y+dy,w,h};if(!hit(b)){best=b;break}}
+    if(!best)best={x:q.x+12,y:q.y-h/2,w,h};boxes.push(best);
+    {const lx=Math.max(best.x,Math.min(q.x,best.x+best.w)),ly=Math.max(best.y,Math.min(q.y,best.y+best.h));if(Math.hypot(lx-q.x,ly-q.y)>16)out.push(`<line x1="${q.x}" y1="${q.y}" x2="${lx}" y2="${ly}" stroke="${main?"#f08ab0":"#f3d7e2"}" stroke-width="1.4" pointer-events="none"/>`)}
+    out.push(`<text class="rlab" x="${best.x+2}" y="${best.y+h-4}" font-size="${f}" font-weight="900" fill="${main?"#eee5d3":"#f3d7e2"}" opacity="${main?1:.85}" pointer-events="none"><tspan fill="${main?"#f08ab0":"#f3d7e2"}">${num}</tspan> ${esc(name)}</text>`)});
+  return out.join("")}
 function globeSVG(W,H,o){
   proj.translate([W/2,H/2]).scale(Math.min(W,H)/2*.92*o.zoom).rotate(o.rot);
   const R=proj.scale(),[cx,cy]=proj.translate(),center=proj.invert([W/2,H/2]),vis=p=>d3.geoDistance(p,center)<Math.PI/2-.02;
@@ -477,11 +495,25 @@ function globeSVG(W,H,o){
   let s=DEFS+`<circle cx="${cx}" cy="${cy}" r="${R*1.08}" fill="url(#halo)"/><path d="${path({type:"Sphere"})}" fill="url(#sea)" stroke="#eee5d3" stroke-opacity="1" stroke-width="2.5"/><path d="${path(grat)}" fill="none" stroke="#2b2621" stroke-opacity=".12"/>`;
   s+=world.features.map(f=>{const n=f.properties.name;return `<path d="${path(f)||""}" fill="${n===selC?"#d1497c":hot.has(n)?"#e9b3c3":"#eee5d3"}" stroke="#2b2621" stroke-width=".7"/>`}).join("");
   const fl=F.filter(f=>{const a=byId[f.from],b=byId[f.to];return(!a.year||o.pass(a))&&(!b.year||o.pass(b))&&(!o.only||f.from===o.sel||f.to===o.sel)});
-  s+=fl.map(f=>{const on=o.sel&&(f.from===o.sel||f.to===o.sel),d=path({type:"LineString",coordinates:[pos(f.from),pos(f.to)]});return d?`<path class="flow" d="${d}" stroke="${on?"#d1497c":"#2b2621"}" stroke-opacity="${on?1:.6}"/>`:""}).join("");
+  s+=fl.map(f=>{const on=o.sel&&(f.from===o.sel||f.to===o.sel),d=path({type:"LineString",coordinates:[pos(f.from),pos(f.to)]});return d?`<path class="flow" d="${d}" stroke="${on?"#d1497c":"#2b2621"}" stroke-opacity="${on?1:o.route?.28:.6}"/>`:""}).join("");
   if(!o.only)s+=A.filter(a=>vis([a.lon,a.lat])).map(a=>{const[x,y]=proj([a.lon,a.lat]);return `<rect x="${x-4}" y="${y-4}" width="8" height="8" fill="none" stroke="#eee5d3" stroke-width="1.8" transform="rotate(45 ${x} ${y})"/><text x="${x+9}" y="${y+4}" font-size="13" fill="#eee5d3">${esc(a.zh)}</text>`}).join("");
   if(o.start&&vis(START)){const[x,y]=proj(START),r=Math.max(26,R*.075);s+=`<g class="start" pointer-events="none"><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#d1497c" stroke-width="2.5" stroke-dasharray="5 5"/><text x="${x-r-8}" y="${y+5}" text-anchor="end" font-size="15" font-weight="900" fill="#eee5d3">START・哥倫比亞</text></g>`}
   const pins=G.filter(g=>g.year<=maxY&&vis([g.lon,g.lat])&&(!o.only||g.id===o.sel||(o.ids||[]).includes(g.id)));
-  s+=pins.map(g=>{const[x,y]=proj([g.lon,g.lat]),on=g.id===o.sel||g.id===o.hover;return `<g class="pin" data-id="${esc(g.id)}" style="cursor:pointer" opacity="${o.pass(g)?1:.25}">${on?drop(x,y):orb(x,y)}<circle cx="${x}" cy="${y}" r="22" fill="transparent"/></g>`}).join("");
+  /* ching 12/24: pins that sit on top of each other are pushed apart, with a thin line back to the real place */
+  const RTE=o.route?[...ROUTE,...EXTRA]:[],hubs=RTE.map(id=>byId[id]).filter(h=>h&&h.kind==="hub"&&vis([h.lon,h.lat]));
+  const P=[...pins.map(g=>({g,hub:false})),...hubs.map(g=>({g,hub:true}))].map(q=>{const[x,y]=proj([q.g.lon,q.g.lat]);return Object.assign(q,{x,y,ox:x,oy:y})});
+  if(o.spread)spreadPts(P,o.spread);
+  const at={};P.forEach(q=>at[q.g.id]=q);
+  if(o.route){const line=(ids,st)=>{const c=ids.map(id=>byId[id]).filter(Boolean).map(g=>[g.lon,g.lat]);const d=c.length>1?path({type:"LineString",coordinates:c}):"";return d?`<path d="${d}" fill="none" ${st} stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>`:""};
+    s+=line(ROUTE,'stroke="#1a1714" stroke-opacity=".55" stroke-width="7"')+line(ROUTE,'stroke="#d1497c" stroke-width="4"');
+    if(EXTRA.length)s+=line([ROUTE[ROUTE.length-1],...EXTRA],'stroke="#f08ab0" stroke-opacity=".6" stroke-width="2.2" stroke-dasharray="4 6"')}
+  s+=P.filter(q=>Math.hypot(q.x-q.ox,q.y-q.oy)>3).map(q=>`<g pointer-events="none"><line x1="${q.ox}" y1="${q.oy}" x2="${q.x}" y2="${q.y}" stroke="#eee5d3" stroke-width="1.2" stroke-opacity=".85"/><circle cx="${q.ox}" cy="${q.oy}" r="2.2" fill="#eee5d3"/></g>`).join("");
+  const hr=o.spread?Math.max(9,o.spread/2):22;
+  s+=P.map(q=>{const{g,x,y}=q,on=g.id===o.sel||g.id===o.hover;if(q.hub)return `<g class="pin hubpin" data-id="${esc(g.id)}" data-x="${x}" data-y="${y}" style="cursor:pointer"><rect x="${x-6}" y="${y-6}" width="12" height="12" fill="#d1497c" stroke="#eee5d3" stroke-width="2" transform="rotate(45 ${x} ${y})"/><circle cx="${x}" cy="${y}" r="${hr}" fill="transparent"/></g>`;
+    return `<g class="pin" data-id="${esc(g.id)}" data-x="${x}" data-y="${y}" style="cursor:pointer" opacity="${o.pass(g)?1:.25}">${on?drop(x,y):orb(x,y)}<circle cx="${x}" cy="${y}" r="${hr}" fill="transparent"/></g>`}).join("");
+  if(o.route){const ob=A.filter(a=>vis([a.lon,a.lat])).map(a=>{const[x,y]=proj([a.lon,a.lat]);return{x:x-6,y:y-10,w:TW(a.zh,13)+16,h:16}});
+    if(vis(START)){const[x,y]=proj(START),r=Math.max(26,R*.075),w=TW("START・哥倫比亞",15);ob.push({x:x-r-8-w,y:y-10,w,h:18})}
+    s+=routeLabels(RTE.map(id=>at[id]).filter(Boolean),P,ob,W,H)}
   s+=`<ellipse cx="${cx-R*.32}" cy="${cy-R*.52}" rx="${R*.34}" ry="${R*.12}" transform="rotate(-28 ${cx-R*.32} ${cy-R*.52})" fill="#fff" opacity=".18" pointer-events="none"/>`;
   return s;
 }
@@ -500,15 +532,15 @@ function regionSVG(W,H,o){
   return s;
 }
 const svg=d3.select("#globe");
-function draw(){const el=svg.node(),W=el.clientWidth,H=el.clientHeight;if(!W||!world)return;el.innerHTML=globeSVG(W,H,{rot,zoom,pass,hover,start:true})}
+function draw(){const el=svg.node(),W=el.clientWidth,H=el.clientHeight;if(!W||!world)return;el.innerHTML=globeSVG(W,H,{rot,zoom,pass,hover,start:true,route:true,spread:18})}
 const ro=new ResizeObserver(draw);ro.observe($("fig"));
 
-function tip(id,x,y){const t=$("tip");if(!id){t.hidden=true;return}const g=byId[id];t.innerHTML=`<b>${esc(g.name.split("（")[0])}</b>${esc(g.country)}<br><small>點擊進入</small>`;t.style.left=x+"px";t.style.top=y+"px";t.hidden=false}
+function tip(id,x,y){const t=$("tip");if(!id){t.hidden=true;return}const g=byId[id];t.innerHTML=`<b>${esc(g.name.split("（")[0])}</b>${esc(g.country||(g.kind==="hub"?"講座路線":""))}<br><small>點擊進入</small>`;t.style.left=x+"px";t.style.top=y+"px";t.hidden=false}
 let down=null;
 const pinAt=(x,y)=>{const el=document.elementFromPoint(x,y);return el&&el.closest?el.closest(".pin"):null};
 svg.node().addEventListener("pointerdown",e=>{down={x:e.clientX,y:e.clientY,pin:pinAt(e.clientX,e.clientY)}},true);
 addEventListener("pointerup",e=>{if(!down)return;const m=Math.hypot(e.clientX-down.x,e.clientY-down.y),p=down.pin;down=null;if(p&&m<10)location.hash=p.dataset.id},true);
-svg.on("mousemove",e=>{const p=e.target.closest(".pin"),id=p?p.dataset.id:null;if(id){proj.rotate(rot);const g=byId[id],[x,y]=proj([g.lon,g.lat]);tip(id,x,y)}else tip(null);if(id!==hover){hover=id;draw()}});
+svg.on("mousemove",e=>{const p=e.target.closest(".pin"),id=p?p.dataset.id:null;if(id){tip(id,+p.dataset.x,+p.dataset.y)}else tip(null);if(id!==hover){hover=id;draw()}});
 svg.on("mouseleave",()=>{tip(null);if(hover){hover=null;draw()}});
 let last=null;
 const zb=d3.zoom().scaleExtent([.9,7]).clickDistance(10).tapDistance(10).on("start",()=>last=null).on("zoom",e=>{
@@ -518,7 +550,7 @@ svg.call(zb).on("dblclick.zoom",null);svg.call(zb.scaleTo,zoom);
 const spin=(to,k)=>{svg.transition().duration(300).call(zb.scaleTo,k);const it=d3.interpolate(rot,to);d3.transition().duration(800).tween("h",()=>t=>{rot=it(t);draw()})};
 $("zin").onclick=()=>svg.transition().duration(300).call(zb.scaleBy,1.5);
 $("zout").onclick=()=>svg.transition().duration(300).call(zb.scaleBy,1/1.5);
-$("home").onclick=()=>spin([...HOME],1.7);$("africa").onclick=()=>spin([...AFR],1.3);
+$("home").onclick=()=>spin([...HOME],1.3);$("africa").onclick=()=>spin([...AFR],1.3);
 const yr=$("yr");yr.oninput=()=>{maxY=+yr.value;$("yrv").textContent=maxY;list();draw()};
 let timer=null;
 $("play").onclick=()=>{if(timer){clearInterval(timer);timer=null;$("play").textContent="播放年代";return}
@@ -852,7 +884,7 @@ function route(){
   else{$("vPage").hidden=true;$("vMap").hidden=false;if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});requestAnimationFrame(draw)}
 }
 addEventListener("hashchange",route);
-$("talkBtn").addEventListener("click",()=>{try{const p=document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();if(p&&p.catch)p.catch(()=>{})}catch(e){}});
+false&&$("talkBtn").addEventListener("click",()=>{try{const p=document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();if(p&&p.catch)p.catch(()=>{})}catch(e){}});
 document.addEventListener("keydown",e=>{if($("vPage").hidden||e.target.matches("input,textarea"))return;
   if(e.key==="ArrowRight"&&$("next").style.visibility!=="hidden")location.hash=$("next").getAttribute("href");
   if(e.key==="ArrowLeft"&&$("prev").style.visibility!=="hidden")location.hash=$("prev").getAttribute("href");
