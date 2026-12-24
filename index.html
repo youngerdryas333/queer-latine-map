@@ -604,6 +604,7 @@ function page(id){
       <div class="glass"><h3>${esc((g.heads||[])[1]||"與全球 club scene 的連結")}</h3>${cardP(g,g.club,"club")}</div>
       ${(g.cards2||[]).map(c=>`<div class="glass${c.anim?" hasanim":""}"><h3>${esc(c.h)}</h3>${c.anim==="perro"?PERRO:""}${cardP(g,c.p,null,c.lead)}</div>`).join("")}
       ${g.resistance?`<div class="glass"><h3>${esc((g.heads||[])[2]||"反抗父權與體制")}</h3>${cardP(g,g.resistance,"resistance")}</div>`:""}
+      ${(g.cardsEnd||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}</div>`).join("")}
     </div>
     <div class="glass" style="align-self:start"><h3>${esc(g.voicesTitle||"酷兒與女性的聲音")}</h3>${g.voices&&g.voices.length?VGROUPS.map(([h,f])=>{const L=g.voices.filter(f);return L.length?`${g.voicesTitle?"":`<h4 class="vgh">${h}</h4>`}${g.compact?`<div class="vchips">${L.map(v=>`<a class="vchip" href="#artist-${esc(slug(v.name))}"><span class="dot d-${esc(v.tag)}"></span>${esc(v.name)}</a>`).join("")}</div>`:`<ul class="voice">${L.map(v=>`<li><span class="dot d-${esc(v.tag)}"></span><div><b><a href="#artist-${esc(slug(v.name))}">${esc(v.name)}</a></b>${esc(v.note)}</div></li>`).join("")}</ul>`}`:""}).join(""):`<p class="note">還沒有收錄，歡迎補上你知道的人。</p>`}</div>
   </div></section>

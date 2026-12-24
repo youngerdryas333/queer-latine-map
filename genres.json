@@ -1397,6 +1397,14 @@
     {
      "t": "Remezcla：Did Daddy Yankee really coin the name ‘reggaeton’?（2026）",
      "u": "https://remezcla.com/music/did-daddy-yankee-really-coin-the-name-reggaeton/"
+    },
+    {
+     "t": "Raquel Z. Rivera：Policing Morality: Underground Rap in Puerto Rico（Against the Current，1996）",
+     "u": "https://www.marxists.org/history/etol/newspape/atc/2425.html"
+    },
+    {
+     "t": "Frances Negrón-Muntaner、Raquel Z. Rivera：Reggaeton Nation（NACLA，2007）",
+     "u": "https://upsidedownworld.org/archives/caribbean/reggaeton-nation/"
     }
    ],
    "media": [
@@ -1495,6 +1503,11 @@
     {
      "h": "Sin perreo no hay revolución",
      "p": "Ivy Queen〈Quiero Bailar〉：答應跳舞不等於答應上床；Bad Bunny〈Yo Perreo Sola〉（2020）：女生想自己跳就自己跳。2019 年抗議時，酷兒和跨性別年輕人把 perreo 變成「perreo combativo」：沒有 perreo，就沒有革命。"
+    },
+    {
+     "h": "被針對的是誰的音樂",
+     "lead": "Underground 在國宅 caseríos 裡長大，批評者把它連到島上最窮、最黑的人。",
+     "p": "Underground 一開始是波多黎各城市窮人做給自己聽的音樂，在 barrios 和國宅 caseríos 裡成形，根是黑人文化。批評者把它和島上「最窮、最黑」的人連在一起；研究者 Raquel Z. Rivera 說 1995 年的突襲背後是階級的歇斯底里。同一時期，教育部也禁了 underground 和寬褲。"
     }
    ],
    "cards1": [
@@ -3614,7 +3627,7 @@
     "women",
     "club"
    ],
-   "roots": "Reggaetón 的 dembow 疊上 cumbia 的康加鼓與 sonidero 文化，速度約 100–115 BPM，比 reggaetón（80–95 BPM）快，常混入街頭和市集錄音。2000 年代中後期，墨西哥城的 DJ Pablito Mix 和朋友 Mega 開始把熱帶聲音疊進 reggaetón 節奏，在墨西哥城和墨西哥州的派對上傳開。背後是 sonidero 傳統：1950 年代起，街區用自製大音響辦派對，DJ 在麥克風上替整家人喊名致意；和蒙特雷放出 cumbia rebajada 的 sonidero 是同一套文化。",
+   "roots": "Reggaetón 的 dembow 疊上 cumbia 的康加鼓，速度約 100–115 BPM，比 reggaetón（80–95 BPM）快，常混入街頭和市集錄音。2000 年代中後期，墨西哥城的 DJ Pablito Mix 和朋友 Mega 開始把熱帶聲音疊進 reggaetón 節奏，在墨西哥城和墨西哥州的派對上傳開。背後是 sonidero 的街區派對文化。",
    "club": "Rosa Pistola、DJ Sueño、DJ Krizis 的 Perreo Pesado 把 cumbiatón 帶到 Primavera Sound、Glastonbury、fabric；2023 年 NTS 出版合輯《Cumbiaton Total》並拍紀錄短片。",
    "voices": [
     {
@@ -3631,14 +3644,9 @@
      "name": "DJ Sueño",
      "tag": "club",
      "note": "和 Rosa Pistola、DJ Krizis 組成 Perreo Pesado，之後和 Rosa Pistola 創立廠牌 La Chekera；把 cumbiatón、guaracha、RKT 混在一起。"
-    },
-    {
-     "name": "Lupita La Cigarrita",
-     "tag": "women",
-     "note": "本名 Guadalupe Tlacomulco Macías，「La Reina de la Música Tropical」。1978 年入行，是最早的女 sonidera 之一，在 Tepito 工作多年，2002 年自立門戶 Sonido Radio Voz。她說：「他們還沒把我們當成真正的 sonideras。」"
     }
    ],
-   "resistance": "Sonidero 派對長期被貶成「噪音」和「naco」（瞧不起勞工階級的字眼），警察會關場、沒收器材；2024 年墨西哥城才把 sonideros 列為非物質文化遺產。這行也一直是男人的：Lupita La Cigarrita 1978 年入行，是最早的女 sonidera 之一，常被噓、被男同行排擠；2017 年 Marisol Mendoza 成立 Musas Sonideras，集結墨西哥和美國的女 sonideras。Rosa Pistola 說 cumbiatón「在美學、視覺和聲音上都和一切作對」。作家 Dahlia de la Cerda 提醒：浪漫化街頭男子氣概的風潮，也會讓女性付出安全代價。",
+   "resistance": "Rosa Pistola 說 cumbiatón「在美學、視覺和聲音上都和一切作對」。作家 Dahlia de la Cerda 提醒：浪漫化街頭男子氣概的風潮，也會讓女性付出安全代價。",
    "media": [
     {
      "type": "youtube",
@@ -3731,6 +3739,10 @@
     }
    ],
    "see": [
+    {
+     "name": "Sonidero",
+     "href": "#sonidero"
+    },
     {
      "name": "Sound system culture →",
      "href": "#sound-system"
@@ -5829,21 +5841,21 @@
    "name": "酷兒拉丁派對",
    "sub": "PARTIES",
    "country": "",
-   "place": "巴塞隆納・柏林・倫敦",
+   "place": "波哥大・麥德林・墨西哥城・巴塞隆納・柏林・倫敦",
    "countryEn": "",
    "lat": 47.5,
    "lon": 6,
    "year": "",
-   "era": "不是曲風，是移民社群在歐洲城市替自己開的舞池",
+   "era": "不是曲風，是酷兒和移民替自己開的舞池：先在波哥大、麥德林、墨西哥城，再到歐洲城市",
    "tags": [
     "queer"
    ],
    "heads": [
-    "不是曲風，是空間",
+    "再到歐洲",
     "音樂：什麼都混",
     "安全，和自己人"
    ],
-   "roots": "重點不是某一種曲風，而是中南美洲與加勒比海的移民和下一代，在歐洲城市開出自己的舞池。從 1996 年倫敦的 Exilio，到 2019 年後柏林、巴塞隆納、倫敦的新一代派對。",
+   "roots": "移民和他們的下一代，也把這樣的舞池帶到歐洲城市：從 1996 年倫敦的 Exilio，到 2019 年後柏林、巴塞隆納、倫敦的新一代派對。",
    "club": "reggaeton、perreo、salsa、guaracha 混著放，也接上更硬的電子、trance、hyperpop。2026 年倫敦的 2CPerrea 和瓦倫西亞的酷兒 rave Neowarras 在柏林合辦：一邊拉丁，一邊硬派電子。",
    "resistance": "把安全寫進派對：Puticlub 對性別歧視、恐同、種族歧視零容忍；Latineo 以 FLINTA* 為主。",
    "voicesTitle": "派對",
@@ -5873,25 +5885,42 @@
      "note": "倫敦的地下 perreo 之夜。"
     }
    ],
-   "seeTitle": "曲風頁裡的酷兒場景",
+   "seeTitle": "中南美洲的酷兒派對",
    "see": [
     {
-     "name": "Grilleo（麥德林・guaracha）",
-     "href": "#artist-grilleo"
-    },
-    {
-     "name": "Putivuelta（波哥大・guaracha）",
+     "name": "Putivuelta（波哥大）",
      "href": "#artist-putivuelta"
     },
     {
-     "name": "Mami Slut（墨西哥城・neoperreo）",
+     "name": "Grilleo（麥德林）",
+     "href": "#artist-grilleo"
+    },
+    {
+     "name": "Mami Slut（墨西哥城）",
      "href": "#artist-mami-slut"
     }
    ],
    "globe": {
-    "span": 24,
+    "span": 145,
     "nodrop": true,
+    "lon": -35,
+    "lat": 30,
     "pts": [
+     {
+      "lon": -74.07,
+      "lat": 4.71,
+      "label": "波哥大・麥德林"
+     },
+     {
+      "lon": -75.58,
+      "lat": 6.24,
+      "label": ""
+     },
+     {
+      "lon": -99.13,
+      "lat": 19.43,
+      "label": "墨西哥城"
+     },
      {
       "lon": 2.17,
       "lat": 41.39,
@@ -5929,7 +5958,20 @@
    ],
    "media": [],
    "images": [],
-   "compact": true
+   "compact": true,
+   "cards": [
+    {
+     "h": "先從中南美洲開始",
+     "p": "波哥大的 Putivuelta（2018 年起）、麥德林由跨性別者主導的 Grilleo、墨西哥城的 Mami Slut（約 2015 年起），都在自己的城市替酷兒開出 perreo 和 guaracha 的舞池。",
+     "lead": "波哥大、麥德林、墨西哥城的酷兒，先在自己的城市開出舞池。"
+    }
+   ],
+   "cardsEnd": [
+    {
+     "h": "又是誰的拉丁？",
+     "p": "回到開場的問題：這些舞池用什麼名字、放誰的音樂、誰站在門口決定誰能進來？"
+    }
+   ]
   },
   {
    "id": "sound-system",
@@ -6243,6 +6285,11 @@
      "tag": "women",
      "scene": true,
      "note": "墨西哥城，2017 年 Marisol Mendoza 成立的女性 sonidera 集體，起初約 30 人，現在墨西哥和美國有超過 100 位成員；她們也談到同工不同酬，主辦方懷疑女性撐不起場子。"
+    },
+    {
+     "name": "Lupita La Cigarrita",
+     "tag": "women",
+     "note": "本名 Guadalupe Tlacomulco Macías，「La Reina de la Música Tropical」。1978 年入行，是最早的女 sonidera 之一，常被噓、被男同行排擠；在 Tepito 工作多年，2002 年自立門戶 Sonido Radio Voz。她說：「他們還沒把我們當成真正的 sonideras。」"
     },
     {
      "name": "Ely Pérez",
