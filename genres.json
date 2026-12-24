@@ -1784,7 +1784,38 @@
      "u": "https://en.wikipedia.org/wiki/Mexican_pointy_boots"
     }
    ],
-   "media": [],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=veQkt4tS0Tc",
+     "title": "Mexican Pointy Boots | VICE",
+     "note": "VICE 短紀錄片"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=LRYNWfJzfVE",
+     "title": "3BallMTY - Inténtalo ft. El Bebeto, América Sierra",
+     "note": "官方 MV"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=IC0xAwIfX44",
+     "title": "Tribal Pointy Boots Mesquit Rodeo",
+     "note": "Matehuala 現場"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=9Nk9Of8XGtg",
+     "title": "3ballMTY | Boiler Room SYSTEM: Mexico City",
+     "note": "Boiler Room"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=10OrKhZxa58",
+     "title": "Mexican Pointy Boots Documentary",
+     "note": "個人上傳"
+    }
+   ],
    "images": [],
    "compact": true,
    "back": "guaracha",
