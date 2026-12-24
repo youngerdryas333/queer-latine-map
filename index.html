@@ -710,7 +710,9 @@ function collage(g,base){
     else{n--;if(g.stickers)P.push({k:"stk lk",html:esc(m.title||PLAT[m.type]||"連結")+" ↗",ext:url,w:null})}});
   {const i=ROUTE.indexOf(g.id),j=EXTRA.indexOf(g.id);if(i>=0&&i<ROUTE.length-1){const N=byId[ROUTE[i+1]];P.push({k:"stk nx",html:"下一站 "+esc(gname(N)),href:"#"+N.id,w:null})}
    else if(i>=0&&i===ROUTE.length-1&&EXTRA.length){const N=byId[EXTRA[0]];P.push({k:"stk nx",html:"延伸加場 "+esc(gname(N)),href:"#"+N.id,w:null})}
-   else if(j>=0&&j<EXTRA.length-1){const N=byId[EXTRA[j+1]];P.push({k:"stk nx",html:"下一站 "+esc(gname(N)),href:"#"+N.id,w:null})}}
+   else if(j>=0&&j<EXTRA.length-1){const N=byId[EXTRA[j+1]];P.push({k:"stk nx",html:"下一站 "+esc(gname(N)),href:"#"+N.id,w:null})}
+   (g.ext||[]).forEach(e=>{const N=byId[e];if(N)P.push({k:"stk nx",html:"延伸 "+esc(gname(N)),href:"#"+N.id,w:null})});
+   if(g.back&&byId[g.back])P.push({k:"stk nx",html:"回到 "+esc(gname(byId[g.back])),href:"#"+g.back,w:null})}
   if(g.year!=="")P.push({k:"stk y",html:esc(g.year),w:null});
   if(g.country&&g.stickers)P.push({k:"stk pl",html:esc(g.country.split("／")[0]),w:null});
   (g.stickers||[]).slice(0,4).forEach(v=>P.push({k:"stk v",html:esc(v.name),href:v.href,w:null}));
