@@ -462,7 +462,7 @@ $("tpl").textContent=JSON.stringify(TEMPLATE,null,2);
 $("modeNote").textContent=EMBED?"現在是獨立網站模式：影片和貼文會直接在小格裡播放。":"現在是 Claude 頁面預覽：影片與貼文顯示成連結卡，點了會開新分頁。放上獨立網站後會直接在小格裡播放。";
 $("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("tpl").textContent);$("copy").textContent="已複製"}catch(e){$("copy").textContent="請手動選取複製"}setTimeout(()=>$("copy").textContent="複製樣板",1800)};
 
-let ROUTE=[],INTRO=null,QUEER=null,OPENM=[],SEQ=[],G=[],F=[],A=[],TALK=[],byId={},world,filt="all",maxY=2025,rot=[...HOME],zoom=1.7,hover=null,ORDER=[];
+let ROUTE=[],EXTRA=[],INTRO=null,QUEER=null,OPENM=[],SEQ=[],G=[],F=[],A=[],TALK=[],byId={},world,filt="all",maxY=2025,rot=[...HOME],zoom=1.7,hover=null,ORDER=[];
 const proj=d3.geoOrthographic().clipAngle(90).precision(.6),path=d3.geoPath(proj),grat=d3.geoGraticule10();
 const pass=g=>g.year<=maxY&&(filt==="all"||g.tags.includes(filt));
 const pos=id=>{const o=byId[id];return o?[o.lon,o.lat]:null};
@@ -680,7 +680,9 @@ function collage(g,base){
     else if(m.type==="shot"&&/^images\//.test(m.src||""))P.push({k:"win",title:m.title||"",html:`<a class="igv shv" href="${esc(url)}" target="_blank" rel="noopener" title="${esc(m.title||"")}"><img src="${esc(m.src)}" alt="${esc(m.title||"")}" loading="lazy"></a>`+cap("",m.note),w:mob?.8:.4});
     else if(m.type==="bandcamp"&&/^\d+$/.test(String(m.track||""))&&EMBED)P.push({k:"win",title:m.title||"Bandcamp",html:`<div class="igv bcv"><iframe src="https://bandcamp.com/EmbeddedPlayer/track=${esc(String(m.track))}/size=large/bgcol=1a1714/linkcol=d1497c/minimal=true/transparent=true/" loading="lazy" seamless title="${esc(m.title||"Bandcamp")}"></iframe></div>`+cap("",m.note),w:mob?.42:.15});
     else{n--;if(g.stickers)P.push({k:"stk lk",html:esc(m.title||PLAT[m.type]||"連結")+" ↗",ext:url,w:null})}});
-  {const i=ROUTE.indexOf(g.id);if(i>=0&&i<ROUTE.length-1){const N=byId[ROUTE[i+1]];P.push({k:"stk nx",html:"下一站 "+esc(gname(N)),href:"#"+N.id,w:null})}}
+  {const i=ROUTE.indexOf(g.id),j=EXTRA.indexOf(g.id);if(i>=0&&i<ROUTE.length-1){const N=byId[ROUTE[i+1]];P.push({k:"stk nx",html:"下一站 "+esc(gname(N)),href:"#"+N.id,w:null})}
+   else if(i>=0&&i===ROUTE.length-1&&EXTRA.length){const N=byId[EXTRA[0]];P.push({k:"stk nx",html:"延伸加場 "+esc(gname(N)),href:"#"+N.id,w:null})}
+   else if(j>=0&&j<EXTRA.length-1){const N=byId[EXTRA[j+1]];P.push({k:"stk nx",html:"下一站 "+esc(gname(N)),href:"#"+N.id,w:null})}}
   if(g.year!=="")P.push({k:"stk y",html:esc(g.year),w:null});
   if(g.country&&g.stickers)P.push({k:"stk pl",html:esc(g.country.split("／")[0]),w:null});
   (g.stickers||[]).slice(0,4).forEach(v=>P.push({k:"stk v",html:esc(v.name),href:v.href,w:null}));
@@ -862,7 +864,7 @@ Promise.all([fetch("genres.json",{cache:"no-cache"}).then(r=>r.json()),fetch("co
   [...G,...(d.hubs||[])].forEach(g=>(g.voices||[]).forEach(v=>{const k=slug(v.name);(ART[k]=ART[k]||{name:v.name,apps:[]}).apps.push({g,note:v.note,tag:v.tag})}));
   Object.entries(d.artists||{}).forEach(([k,a])=>{if(ART[k])ART[k]=Object.assign({},a,{apps:ART[k].apps,name:a.name||ART[k].name})});
   INTRO=d.intro&&d.intro.cards?d.intro:null;OPENM=d.openMedia||[];$("openVid").innerHTML=openVids();wireOvid($("openVid"));QUEER=d.queer&&d.queer.cards?d.queer:null;
-  ROUTE=(d.route||[]).filter(id=>byId[id]);
+  ROUTE=(d.route||[]).filter(id=>byId[id]);EXTRA=(d.routeExtra||[]).filter(id=>byId[id]);
   TALK=(d.talk||[]).filter(id=>byId[id]&&byId[id].year);if(!TALK.length)TALK=ORDER.map(g=>g.id);
   SEQ=ORDER.map(g=>g.id);if(QUEER){TALK.unshift("queer");SEQ.unshift("queer");$("queerBox").innerHTML=introHTML(false,QUEER);$("queerSec").hidden=false}if(INTRO){TALK.unshift("naming");SEQ.unshift("naming");$("namingBox").innerHTML=introHTML(false);$("namingSec").hidden=false}TALK.unshift("open");SEQ.unshift("open");
   world=topojson.feature(topo,topo.objects.countries);

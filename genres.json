@@ -6505,5 +6505,11 @@
    ],
    "compact": true
   }
+ ],
+ "routeExtra": [
+  "dancehall",
+  "bubbling",
+  "kuduro",
+  "batida"
  ]
 }
