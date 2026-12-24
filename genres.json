@@ -3129,7 +3129,31 @@
      "name": "GLOBALCORE",
      "tag": "club",
      "label": true,
-     "note": "CRRDR 在波哥大策畫的平台，2025 年出了同名合輯，橫跨美洲、亞洲、歐洲的 breakcore、hardcore、club。"
+     "note": "CRRDR 在波哥大策畫的平台，2025 年出了同名合輯，橫跨美洲、亞洲、歐洲的 breakcore、hardcore、club。也發了《#LATINCORESTARTERPACK》。"
+    },
+    {
+     "name": "TRAMPA",
+     "tag": "club",
+     "label": true,
+     "note": "CRRDR 和 Dybbukks 在波哥大策畫的 Latin club 廠牌。"
+    },
+    {
+     "name": "AnGeLZ",
+     "tag": "club",
+     "label": true,
+     "note": "義大利的 Bandcamp 廠牌，發行《PERREOTEK V》等。"
+    },
+    {
+     "name": "NOFUTURE",
+     "tag": "club",
+     "label": true,
+     "note": "柏林的網路電台、廠牌和 raver 社群，2020 年成立。"
+    },
+    {
+     "name": "po$$$ole",
+     "tag": "club",
+     "label": true,
+     "note": "墨西哥普埃布拉的廠牌，發行 tribal 味很重的《TRIBALÍSTICA》。"
     }
    ],
    "resistance": "酷兒與跨性別友善的派對是這個場景的起點；也有人用它對抗「全球北方」的文化提取：CRRDR 說「以前 reggaeton 不酷，現在全球北方開始認可它」。標籤本身也有爭議：DJ Mag 說，只叫它「拉丁美洲音樂」，就像把東西歸成「非洲音樂」一樣誤導。",
@@ -5859,9 +5883,14 @@
     "Bandcamp 上自稱「CRRDR 在波哥大策畫的 Latincore 平台」",
     "2025-11-27 出了合輯《GLOBALCORE》，四十多首，收美洲、亞洲、歐洲的 breakcore、hardcore、club 和實驗",
     "開場是 2AT 的〈Chukiseo No Futuro〉，也有 CRRDR、Bzzhound",
-    "頁面上的字是「RIP LATINCORE」"
+    "頁面上的字是「RIP LATINCORE」",
+    "2025 年合輯《#LATINCORESTARTERPACK》用 CRRDR 和 BZZHOUND 的取樣包做成，收了 Linapary、salomelody 等中南美洲地下新人"
    ],
    "social": [
+    {
+     "t": "Bandcamp",
+     "u": "https://globalcore.bandcamp.com/"
+    },
     {
      "t": "Instagram",
      "u": "https://www.instagram.com/globalc0re/"
@@ -5871,6 +5900,10 @@
     {
      "t": "Bandcamp：GLOBALCORE（2025）",
      "u": "https://globalcore.bandcamp.com/album/globalcore"
+    },
+    {
+     "t": "Bandcamp：#LATINCORESTARTERPACK（2025）",
+     "u": "https://globalcore.bandcamp.com/album/latincorestarterpack"
     }
    ],
    "media": [
@@ -5885,6 +5918,13 @@
      "url": "https://www.youtube.com/shorts/U3jjBgSMaOU",
      "title": "Latin core at 160 BPM… it started as a joke (1/7)",
      "note": "GLOBALCORE 頻道"
+    },
+    {
+     "type": "bandcamp",
+     "album": "1967986895",
+     "url": "https://globalcore.bandcamp.com/album/latincorestarterpack",
+     "title": "Various Artists｜#LATINCORESTARTERPACK",
+     "note": "GLOBALCORE・2025"
     }
    ]
   },
@@ -5911,6 +5951,158 @@
      "url": "https://www.youtube.com/watch?v=9ggirUh6Jmo",
      "title": "Lady Saw - No Less Than A Woman",
      "note": "VP Records 官方"
+    }
+   ]
+  },
+  "trampa": {
+   "name": "TRAMPA",
+   "kind": "label",
+   "from": "波哥大",
+   "base": "Bogotá",
+   "countryEn": "Colombia",
+   "lat": 4.71,
+   "lon": -74.07,
+   "tagline": "波哥大的 Latin club 廠牌",
+   "points": [
+    "CRRDR 和 Dybbukks 策畫",
+    "發行中南美洲和其他地方的新人，橫跨 latin bass、dreambow、tribal、hard trance 和前衛 club",
+    "ELLA 的混音帶《TU LATINA MAMI》把 guaracha、perreo、circuit、reggaeton、rave 混在一起，獻給拉丁女性身分和 club 文化"
+   ],
+   "social": [
+    {
+     "t": "Bandcamp",
+     "u": "https://traaampaaa.bandcamp.com/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Bandcamp：TRAMPA",
+     "u": "https://traaampaaa.bandcamp.com/music"
+    },
+    {
+     "t": "Bandcamp：ELLA《TU LATINA MAMI》（2026）",
+     "u": "https://traaampaaa.bandcamp.com/album/tu-latina-mami"
+    }
+   ],
+   "media": [
+    {
+     "type": "bandcamp",
+     "album": "1154489220",
+     "url": "https://traaampaaa.bandcamp.com/album/tu-latina-mami",
+     "title": "ELLA｜TU LATINA MAMI",
+     "note": "TRAMPA・2026"
+    }
+   ]
+  },
+  "angelz": {
+   "name": "AnGeLZ",
+   "kind": "label",
+   "from": "義大利",
+   "base": "義大利",
+   "countryEn": "Italy",
+   "lat": 41.9,
+   "lon": 12.5,
+   "tagline": "義大利的 Bandcamp 廠牌",
+   "points": [
+    "Bandcamp 上的介紹只有一句「be ur aNgEl ♪」",
+    "發行過《IIIBAL TRIBAL TRAX》《CRINGEMAXXING》《PERREOTEK V》等",
+    "《DISCURSO MÁGICO》有 DJ Babatr 參與"
+   ],
+   "social": [
+    {
+     "t": "Bandcamp",
+     "u": "https://angelsrecs.bandcamp.com/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Bandcamp：AnGeLZ",
+     "u": "https://angelsrecs.bandcamp.com/music"
+    }
+   ],
+   "media": [
+    {
+     "type": "bandcamp",
+     "album": "2954858106",
+     "url": "https://angelsrecs.bandcamp.com/album/perreotek-v",
+     "title": "PERREOTEK V",
+     "note": "AnGeLZ・2025"
+    }
+   ]
+  },
+  "nofuture": {
+   "name": "NOFUTURE",
+   "kind": "label",
+   "from": "柏林",
+   "base": "Berlin",
+   "countryEn": "Germany",
+   "lat": 52.52,
+   "lon": 13.4,
+   "tagline": "柏林的網路電台、廠牌和 raver 社群",
+   "points": [
+    "2020 年成立，在柏林也在網路上",
+    "策畫 club 和實驗節奏",
+    "發行過 DJ Juanny《CENICERO DE ORO》：用 Elektron 機器做 dembow 和 dancehall，三首都用自己的人聲"
+   ],
+   "social": [
+    {
+     "t": "Bandcamp",
+     "u": "https://nofutureberlin.bandcamp.com/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Bandcamp：NOFUTURE",
+     "u": "https://nofutureberlin.bandcamp.com/music"
+    },
+    {
+     "t": "Bandcamp：DJ Juanny《CENICERO DE ORO》（2026）",
+     "u": "https://nofutureberlin.bandcamp.com/album/cenicero-de-oro"
+    }
+   ],
+   "media": [
+    {
+     "type": "bandcamp",
+     "album": "2818871431",
+     "url": "https://nofutureberlin.bandcamp.com/album/cenicero-de-oro",
+     "title": "DJ JUANNY｜CENICERO DE ORO",
+     "note": "NOFUTURE・2026"
+    }
+   ]
+  },
+  "po-ole": {
+   "name": "po$$$ole",
+   "kind": "label",
+   "from": "普埃布拉",
+   "base": "Puebla",
+   "countryEn": "Mexico",
+   "lat": 19.04,
+   "lon": -98.21,
+   "tagline": "墨西哥普埃布拉的廠牌",
+   "points": [
+    "Bandcamp 上只寫「mexican label」",
+    "有合輯系列《URBEX》",
+    "DJ これからの緊急災害（WACHITACHINA）的《TRIBALÍSTICA》收〈EVIL TRIBAL DANC3〉等五首"
+   ],
+   "social": [
+    {
+     "t": "Bandcamp",
+     "u": "https://posssole.bandcamp.com/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Bandcamp：po$$$ole",
+     "u": "https://posssole.bandcamp.com/music"
+    }
+   ],
+   "media": [
+    {
+     "type": "bandcamp",
+     "album": "2231826092",
+     "url": "https://posssole.bandcamp.com/album/tribal-stica",
+     "title": "DJ これからの緊急災害｜TRIBALÍSTICA",
+     "note": "po$$$ole・2025"
     }
    ]
   }
