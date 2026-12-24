@@ -379,7 +379,7 @@ details.more p{font-size:17px}
 .mlegend{position:absolute;left:14px;top:14px;display:flex;flex-direction:column;gap:6px;background:rgba(26,23,20,.82);padding:10px 12px;border:2px solid var(--ink);font-size:15px;font-weight:700;color:var(--ink);pointer-events:none;z-index:2}
 .mlegend span{display:flex;align-items:center;gap:8px}.mlegend i{display:inline-block;flex:none}
 .lg-c{width:16px;height:12px;background:#e9b3c3;border:1px solid #2b2621}.lg-r{width:22px;height:4px;background:#d1497c}.lg-x{width:22px;height:0;border-top:2px dashed #f08ab0;opacity:.8}
-#globe text.rlab{paint-order:stroke;stroke:#140c17;stroke-width:4.5px;stroke-linejoin:round}
+#globe text.rlab{paint-order:stroke;stroke:#140c17;stroke-width:3.5px;stroke-linejoin:round}
 </style>
 </head>
 <body>
@@ -409,7 +409,7 @@ details.more p{font-size:17px}
       <button class="btn" id="home">哥倫比亞</button>
       <button class="btn" id="africa">非洲</button>
     </div>
-    <div class="mlegend" aria-hidden="true"><span><i class="lg-c"></i>粉紅＝有收錄曲風的國家</span><span><i class="lg-r"></i>講座路線</span><span><i class="lg-x"></i>加場</span></div>
+    <div class="mlegend" aria-hidden="true"><span><i class="lg-c"></i>粉紅＝有收錄曲風的國家</span></div>
     <div class="hint">點光點進入頁面・拖曳旋轉・滾輪或雙指縮放</div>
   </div>
   <div class="time">
@@ -480,13 +480,13 @@ function spreadPts(P,d){for(let it=0;it<80;it++){let m=false;for(let i=0;i<P.len
 /* route names: numbered for the main route, smaller "+" for the encore; placed where they hit no other label or pin */
 function routeLabels(Q,P,obst,W,H){const out=[],boxes=[...(obst||[])],tw=TW;
   const hit=(b)=>b.x<4||b.y<4||b.x+b.w>W-4||b.y+b.h>H-4||boxes.some(o=>b.x<o.x+o.w&&b.x+b.w>o.x&&b.y<o.y+o.h&&b.y+b.h>o.y)||P.some(p=>p.x>b.x-8&&p.x<b.x+b.w+8&&p.y>b.y-8&&p.y<b.y+b.h+8);
-  Q.forEach(q=>{const i=ROUTE.indexOf(q.g.id),main=i>=0,f=main?14:11.5,name=gname(q.g),num=main?String(i+1):"+",w=tw(num+" "+name,f)+4,h=f+4;
+  Q.forEach(q=>{const main=true,f=12,name=gname(q.g),w=tw(name,f)+4,h=f+4;
     const C=[[12,-h/2],[-12-w,-h/2],[-w/2,-14-h],[-w/2,12],[10,-12-h],[-10-w,-12-h],[10,10],[-10-w,10],[20,-h/2],[-20-w,-h/2],[-w/2,-24-h],[-w/2,22]];
     for(const r of [34,50,66])for(let a=0;a<8;a++){const t=a*Math.PI/4,cx=Math.cos(t)*r,cy=Math.sin(t)*r;C.push([cx>=0?cx:cx-w,cy-h/2])}
     let best=null;for(const[dx,dy]of C){const b={x:q.x+dx,y:q.y+dy,w,h};if(!hit(b)){best=b;break}}
     if(!best)best={x:q.x+12,y:q.y-h/2,w,h};boxes.push(best);
-    {const lx=Math.max(best.x,Math.min(q.x,best.x+best.w)),ly=Math.max(best.y,Math.min(q.y,best.y+best.h));if(Math.hypot(lx-q.x,ly-q.y)>16)out.push(`<line x1="${q.x}" y1="${q.y}" x2="${lx}" y2="${ly}" stroke="${main?"#f08ab0":"#f3d7e2"}" stroke-width="1.4" pointer-events="none"/>`)}
-    out.push(`<text class="rlab" x="${best.x+2}" y="${best.y+h-4}" font-size="${f}" font-weight="900" fill="${main?"#eee5d3":"#f3d7e2"}" opacity="${main?1:.85}" pointer-events="none"><tspan fill="${main?"#f08ab0":"#f3d7e2"}">${num}</tspan> ${esc(name)}</text>`)});
+    {const lx=Math.max(best.x,Math.min(q.x,best.x+best.w)),ly=Math.max(best.y,Math.min(q.y,best.y+best.h));if(Math.hypot(lx-q.x,ly-q.y)>16)out.push(`<line x1="${q.x}" y1="${q.y}" x2="${lx}" y2="${ly}" stroke="#eee5d3" stroke-opacity=".7" stroke-width="1.2" pointer-events="none"/>`)}
+    out.push(`<text class="rlab" x="${best.x+2}" y="${best.y+h-4}" font-size="${f}" font-weight="700" fill="#eee5d3" pointer-events="none">${esc(name)}</text>`)});
   return out.join("")}
 function globeSVG(W,H,o){
   proj.translate([W/2,H/2]).scale(Math.min(W,H)/2*.92*o.zoom).rotate(o.rot);
@@ -504,9 +504,6 @@ function globeSVG(W,H,o){
   const P=[...pins.map(g=>({g,hub:false})),...hubs.map(g=>({g,hub:true}))].map(q=>{const[x,y]=proj([q.g.lon,q.g.lat]);return Object.assign(q,{x,y,ox:x,oy:y})});
   if(o.spread)spreadPts(P,o.spread);
   const at={};P.forEach(q=>at[q.g.id]=q);
-  if(o.route){const line=(ids,st)=>{const c=ids.map(id=>byId[id]).filter(Boolean).map(g=>[g.lon,g.lat]);const d=c.length>1?path({type:"LineString",coordinates:c}):"";return d?`<path d="${d}" fill="none" ${st} stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>`:""};
-    s+=line(ROUTE,'stroke="#1a1714" stroke-opacity=".55" stroke-width="7"')+line(ROUTE,'stroke="#d1497c" stroke-width="4"');
-    if(EXTRA.length)s+=line([ROUTE[ROUTE.length-1],...EXTRA],'stroke="#f08ab0" stroke-opacity=".6" stroke-width="2.2" stroke-dasharray="4 6"')}
   s+=P.filter(q=>Math.hypot(q.x-q.ox,q.y-q.oy)>3).map(q=>`<g pointer-events="none"><line x1="${q.ox}" y1="${q.oy}" x2="${q.x}" y2="${q.y}" stroke="#eee5d3" stroke-width="1.2" stroke-opacity=".85"/><circle cx="${q.ox}" cy="${q.oy}" r="2.2" fill="#eee5d3"/></g>`).join("");
   const hr=o.spread?Math.max(9,o.spread/2):22;
   s+=P.map(q=>{const{g,x,y}=q,on=g.id===o.sel||g.id===o.hover;if(q.hub)return `<g class="pin hubpin" data-id="${esc(g.id)}" data-x="${x}" data-y="${y}" style="cursor:pointer"><rect x="${x-6}" y="${y-6}" width="12" height="12" fill="#d1497c" stroke="#eee5d3" stroke-width="2" transform="rotate(45 ${x} ${y})"/><circle cx="${x}" cy="${y}" r="${hr}" fill="transparent"/></g>`;
