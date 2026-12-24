@@ -335,8 +335,10 @@ html.proj #devSec{display:none}
 .igv.shv{display:block;aspect-ratio:1604/1572;background:#fff}.igv.shv img{width:100%;height:100%;object-fit:cover;display:block}
 .cardlink{display:block;color:inherit;text-decoration:none;cursor:pointer;transition:transform .15s}.cardlink:hover{transform:translate(-2px,-2px)}.cardlink .cgo{display:inline-block;margin-top:10px;background:var(--q);color:#eee5d3;font-weight:700;padding:3px 10px;font-size:14px}
 /* 跳舞的 tía 圖（tia-dance.js）：靠右放在文字卡裡，中文翻譯放圖下 */
-.hastia{display:flow-root}.tiafig{float:right;width:clamp(190px,15.5vw,270px);margin:0 4px 2px 20px}.tiafig .tia{border:2px solid #eee5d3;box-shadow:5px 5px 0 #d1497c}.tiafig figcaption{text-wrap:balance;margin-top:12px;font-size:14px;line-height:1.45;color:var(--mute)}
-@media(max-width:600px){.tiafig{float:none;width:min(100%,280px);margin:0 auto 16px}}
+.pc.tias{box-shadow:none;display:flex;gap:18px;align-items:flex-start}.tiafig{flex:1 1 0;min-width:0;margin:0}.tiafig .tia{border:2px solid #eee5d3;box-shadow:5px 5px 0 #d1497c}.tiafig figcaption{text-wrap:balance;margin-top:10px;font-size:14px;line-height:1.4;color:var(--ink)}
+.tiarow{display:flex;gap:18px;justify-content:center;padding:28px 20px 0}.tiarow .tiafig{max-width:260px}
+/* the back bar stays above everything in the collage (ring videos, stickers) */
+.collage{isolation:isolate}.pbar{z-index:120}
 .igprof{max-width:540px;margin:14px auto 30px;background:#fff;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--q)}.igprof iframe{display:block;width:100%;height:min(640px,85vh);border:0}
 .lead{font-size:20px;line-height:1.5;margin:0}
 details.more{margin-top:8px}details.more summary{cursor:pointer;font-size:13px;opacity:.7;list-style:none;display:inline-block;border:1px solid currentColor;padding:2px 10px}
@@ -592,13 +594,12 @@ function relLinks(id){
   const into=F.filter(f=>f.to===id).map(f=>{const O=byId[f.from];return `<a href="#${O.year?esc(f.from):"map"}">← 源自 ${esc(gname(O))}<small>${esc(f.label)}</small></a>`});
   const out=F.filter(f=>f.from===id).map(f=>{const O=byId[f.to];return `<a href="#${O.year?esc(f.to):"map"}">發展出 ${esc(gname(O))} →<small>${esc(f.label)}</small></a>`});
   return into.concat(out).join("")}
-/* 跳舞的 tía 圖：genres.json 的 "tia"（曲風層放 {roots,club,resistance}，卡片層放名稱） */
+/* 跳舞的 tía 圖：genres.json 曲風的 "tia":[名稱,…]，放在第一個畫面、取代小地圖 */
 let TIAS=[];
 const TIA=n=>typeof tiaDance==="function"&&tiaDance.has(n);
 const tiaFig=n=>TIA(n)?`<figure class="tiafig"><div data-tia="${esc(n)}"></div><figcaption></figcaption></figure>`:"";
-const tiaCls=n=>TIA(n)?" hastia":"";
 function dropTia(){TIAS.forEach(a=>a.destroy());TIAS=[]}
-function wireTia(){document.querySelectorAll("#page [data-tia]").forEach(e=>{const a=tiaDance(e,e.dataset.tia);e.nextElementSibling.textContent=a.caption;TIAS.push(a)})}
+function wireTia(){dropTia();document.querySelectorAll("#page [data-tia]").forEach(e=>{const a=tiaDance(e,e.dataset.tia);e.nextElementSibling.textContent=a.caption;TIAS.push(a)})}
 function page(id){
   const g=byId[id],hub=g&&g.kind==="hub",seq=talkIdx>=0||hub?(hub?(ROUTE.includes(id)?ROUTE:[id]):TALK):SEQ,k=seq.indexOf(id),pv=seq[k-1],nx=seq[k+1];
   const href=x=>talkIdx>=0&&!hub?`#talk-${seq.indexOf(x)+1}`:`#${x}`;
@@ -609,7 +610,7 @@ function page(id){
   if(id==="queer"){$("page").innerHTML=`<section class="band"><div class="wrap">${introHTML(true,QUEER)}</div></section>`;return}
   if(id==="naming"){$("page").innerHTML=`<section class="band"><div class="wrap">${introHTML(true)}</div></section>`;return}
   const rel=relLinks(id),near=F.filter(f=>f.from===id||f.to===id).map(f=>f.from===id?f.to:f.from);
-  const base=g.name.split("（")[0],TI=g.tia||{};
+  const base=g.name.split("（")[0];
   $("page").innerHTML=`
   <section class="collage" id="collage" aria-label="${esc(g.name)} 影像拼貼"></section>
   <section class="band gtext"><div class="wrap ghead"><div>
@@ -621,11 +622,11 @@ function page(id){
   </div>${miniMap(hub?Object.assign({lon:g.lon,lat:g.lat,aria:g.name+" 的城市"},g.globe):{lon:g.lon,lat:g.lat,sel:g.id,ids:near,label:short(g.place),aria:g.name+" 的發源地"})}</div></section>
   <section class="band" style="padding-top:0"><div class="wrap cols">
     <div class="stackg">
-      ${(g.cards||[]).map(c=>c.href&&/^#[\w-]+$/.test(c.href)?`<a class="glass cardlink" href="${esc(c.href)}"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}<span class="cgo">點入 →</span></a>`:`<div class="glass${tiaCls(c.tia)}">${tiaFig(c.tia)}<h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}</div>`).join("")}
-      <div class="glass${tiaCls(TI.roots)}">${tiaFig(TI.roots)}<h3>${esc((g.heads||[])[0]||"歷史與文化根源")}</h3>${cardP(g,g.roots,"roots")}</div>
+      ${(g.cards||[]).map(c=>c.href&&/^#[\w-]+$/.test(c.href)?`<a class="glass cardlink" href="${esc(c.href)}"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}<span class="cgo">點入 →</span></a>`:`<div class="glass"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}</div>`).join("")}
+      <div class="glass"><h3>${esc((g.heads||[])[0]||"歷史與文化根源")}</h3>${cardP(g,g.roots,"roots")}</div>
       ${(g.cards1||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}</div>`).join("")}
-      <div class="glass${tiaCls(TI.club)}">${tiaFig(TI.club)}<h3>${esc((g.heads||[])[1]||"與全球 club scene 的連結")}</h3>${cardP(g,g.club,"club")}</div>
-      ${(g.cards2||[]).map(c=>`<div class="glass${tiaCls(c.tia)}">${tiaFig(c.tia)}<h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}</div>`).join("")}
+      <div class="glass"><h3>${esc((g.heads||[])[1]||"與全球 club scene 的連結")}</h3>${cardP(g,g.club,"club")}</div>
+      ${(g.cards2||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}</div>`).join("")}
       ${g.resistance?`<div class="glass"><h3>${esc((g.heads||[])[2]||"反抗父權與體制")}</h3>${cardP(g,g.resistance,"resistance")}</div>`:""}
       ${(g.cardsEnd||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}</div>`).join("")}
     </div>
@@ -636,7 +637,7 @@ function page(id){
   <section class="band meta-only" style="padding-top:0"><div class="wrap two">
     <div><h2 class="sec">資料來源</h2><ul class="src">${(g.sources||[]).map(s=>`<li><a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("")}</ul></div>
   </div></section>`;
-  collage(g,base);wireMini();wireTia();
+  collage(g,base);wireMini();
 }
 function artistPage(k){
   const a=ART[k],gs=a.apps.map(x=>x.g),home=a.lat!=null?{lon:a.lon,lat:a.lat}:{lon:gs[0].lon,lat:gs[0].lat};
@@ -686,7 +687,10 @@ function collage(g,base){
   const box=$("collage"),R=rng(g.id),mob=innerWidth<700,W=box.clientWidth,H=box.clientHeight,file=(i,ext)=>`${g.id.replace(/^artist-/,"")}_${String(i).padStart(2,"0")}.${ext}`;
   const P=[];
   P.push({k:"title",html:`<h2 style="font-size:min(clamp(64px,11vw,170px),${Math.max(40,Math.floor(W*(mob?.9:.6)/(base.length*.46)))}px)">${esc(base)}</h2>${(g.sub||(g.name.split("（")[1]||"").replace("）",""))?`<p>${esc(g.sub||g.name.split("（")[1].replace("）",""))}</p>`:""}`,w:null});
-  P.push({k:"globe",html:`<svg viewBox="0 0 360 270" role="img" aria-label="${esc(g.country)} 的位置">${regionSVG(360,270,Object.assign({lon:g.lon,lat:g.lat,label:g.globe?g.country:short(g.place)},g.globe||{sel:g.id,ids:F.filter(f=>f.from===g.id||f.to===g.id).map(f=>f.from===g.id?f.to:f.from)})).replace(/id="/g,'id="m-').replace(/url\(#/g,"url(#m-")}</svg><span class="gocap">點地圖回全球地圖</span>`,w:mob?.5:.2});
+  const tiaAll=(Array.isArray(g.tia)?g.tia:[]).filter(TIA),tias=innerWidth<1000?[]:tiaAll;/* narrow screens: under the collage instead */
+  document.querySelectorAll("#page .tiarow").forEach(e=>e.remove());if(tiaAll.length&&!tias.length)box.insertAdjacentHTML("afterend",`<div class="tiarow">${tiaAll.map(tiaFig).join("")}</div>`);
+  if(tias.length)P.push({k:"tias",html:tias.map(tiaFig).join(""),w:.2});
+  else P.push({k:"globe",html:`<svg viewBox="0 0 360 270" role="img" aria-label="${esc(g.country)} 的位置">${regionSVG(360,270,Object.assign({lon:g.lon,lat:g.lat,label:g.globe?g.country:short(g.place)},g.globe||{sel:g.id,ids:F.filter(f=>f.from===g.id||f.to===g.id).map(f=>f.from===g.id?f.to:f.from)})).replace(/id="/g,'id="m-').replace(/url\(#/g,"url(#m-")}</svg><span class="gocap">點地圖回全球地圖</span>`,w:mob?.5:.2});
   let n=0;
   const cap=(a,b)=>a||b?`<div class="cp">${a?`<b>${esc(a)}</b> `:""}${b?esc(b):""}</div>`:"";
   const isVid=(u,t)=>t==="video"||/\.(mp4|webm|mov|m4v)(\?|$)/i.test(u||"");
@@ -714,18 +718,19 @@ function collage(g,base){
   const slots=mob?[[.04,.34],[.46,.02],[.02,.02],[.38,.56],[.04,.72],[.5,.78],[.6,.26],[.05,.53],[.55,.6],[.1,.9],[.6,.92],[.3,.45]]
                  :[[.05,.36],[.70,.06],[.03,.04],[.30,.03],[.52,.42],[.76,.56],[.27,.66],[.02,.72],[.55,.84],[.47,.12],[.84,.40],[.20,.30],[.64,.30]];
   let z=10;
-  box.innerHTML=P.map((p,i)=>{const [sx,sy]=slots[i%slots.length],jx=(R()-.5)*(mob?.06:.05),jy=(R()-.5)*.05,rot=p.k==="title"?-2:(R()-.5)*(p.k.startsWith("stk")?7:6);
+  box.innerHTML=P.map((p,i)=>{const [sx,sy]=slots[i%slots.length],jx=(R()-.5)*(mob?.06:.05),jy=(R()-.5)*.05,rot=p.k==="title"?-2:p.k==="tias"?0:(R()-.5)*(p.k.startsWith("stk")?7:6);
     const w=p.w?`width:${Math.round(p.w*W)}px;`:"";
     const inner=p.k==="win"?`<div class="bar"><span>${esc(p.title)}</span><i>_ □ ×</i></div>${p.html}`:p.html;
     return `<div class="pc ${p.k}"${p.href?` data-href="${esc(p.href)}"`:""}${p.ext?` data-ext="${esc(p.ext)}"`:""} style="left:${Math.round((sx+jx)*W)}px;top:${Math.round((sy+jy)*H)}px;${w}transform:rotate(${rot.toFixed(1)}deg);z-index:${p.k==="title"?50:z++}">${inner}</div>`}).join("")+`<div class="scrollcue">往下讀 ↓</div>`;
+  if(tiaAll.length)wireTia();
   /* keep pieces inside the box */
   box.querySelectorAll(".pc").forEach(el=>{const r=el.offsetWidth,h=el.offsetHeight;el.style.left=Math.max(4,Math.min(parseFloat(el.style.left),W-r-8))+"px";el.style.top=Math.max(4,Math.min(parseFloat(el.style.top),H-h-30))+"px"});
   /* title gets its own band at the bottom-left; images and the map are laid out on a loose grid above it, never under the title */
   {const t=box.querySelector(".pc.title"),tw=t.offsetWidth,th=t.offsetHeight,tl=mob?12:Math.round(W*.03),tt=H-th-(mob?44:48);t.style.left=tl+"px";t.style.top=tt+"px";
-   const map=box.querySelector(".pc.globe"),side=W-(tl+tw+24)-12,useSide=map&&!mob&&side>=220;
-   const els=[...box.querySelectorAll(".pc.win"+(useSide?"":",.pc.globe"))],n=els.length,many=n>3;
+   const map=box.querySelector(".pc.globe,.pc.tias"),side=W-(tl+tw+24)-12,useSide=map&&!mob&&side>=220;
+   const ringAt=[],els=[...box.querySelectorAll(".pc.win"+(useSide?"":",.pc.globe,.pc.tias"))],n=els.length,many=n>3;
    /* many pictures: a smaller map pinned bottom-right, pictures get the full width above it */
-   if(useSide){const mw=Math.min(side,W*.2);map.style.width=mw+"px";map.style.left=(W-mw-16)+"px";map.style.top=Math.max(8,H-map.offsetHeight-56)+"px"}
+   if(useSide){const mw=Math.min(side,W*.2);map.style.width=mw+"px";map.style.left=(W-mw-16)+"px";map.style.top=Math.max(8,H-(tias.length?mw*.75+45:map.offsetHeight)-56)+"px"}
    /* desktop: videos on a turning 3D ring (3+) or a row; album covers as bare pictures in a side-scrolling row below */
    const vids=els.filter(e=>e.querySelector(".vid,.igv")),pics=els.filter(e=>!e.querySelector(".vid,.igv"));
    if(n&&useSide){const top=8,bot=tt-14,ml=parseFloat(map.style.left),mt=parseFloat(map.style.top),nv=vids.length,np=pics.length;
@@ -783,7 +788,11 @@ function collage(g,base){
        /* fit the ring into its band for EVERY turn (each item gets its own height and size, so measure with each one in front); shrink if it is too tall */
        {const W0=wr.getBoundingClientRect(),r0=rot,span=()=>{let a=1e9,b=-1e9;(ni>1?items:[items[0]]).forEach((_,k)=>{if(ni>1)rot=full?-ang[k]:rot;draw();items.forEach(e=>{const r=e.getBoundingClientRect();a=Math.min(a,r.top-W0.top);b=Math.max(b,r.bottom-W0.top)})});rot=r0;return [a,b]};
          let [a,b]=span();const room=vh-24;if(b-a>room){S3=Math.max(.6,room/(b-a));[a,b]=span()}
-         stage.style.top=(parseFloat(stage.style.top)+(vh-20-(a+b))/2)+"px";draw()}
+         stage.style.top=(parseFloat(stage.style.top)+(vh-20-(a+b))/2)+"px";
+         /* where the ring reaches on any turn, so the dancing animals can use the free corner under it */
+         if(tias.length){const B0=box.getBoundingClientRect(),turns=[];if(full)for(let q=0;q<360;q+=5)turns.push(q);else for(let q=0;q<=8;q++)turns.push(-(ang[0]+(ang[ni-1]-ang[0])*q/8));
+           turns.forEach(q=>{rot=q;draw();items.forEach(e=>{const r=e.getBoundingClientRect();ringAt.push([r.left-B0.left,r.right-B0.left,r.bottom-B0.top])})});rot=r0}
+         draw()}
        if(ni>1){raf=requestAnimationFrame(tick);const stop=new MutationObserver(()=>{if(!wr.isConnected){cancelAnimationFrame(raf);stop.disconnect()}});stop.observe(box.parentNode||document.body,{childList:true,subtree:true});
          wr.onmouseenter=()=>{hover=true};wr.onmouseleave=()=>{hover=false;if(!busy&&full)goTo(cur)};
          arrows(wr,d=>goTo((cur+d+ni)%ni));
@@ -806,9 +815,14 @@ function collage(g,base){
      const done=useSide?[rc(map)]:[];els.forEach(el=>{let a=rc(el);if(done.some(o=>ov(a,o))){const w=a.r-a.l,h=a.b-a.t;
        for(let k=0;k<300;k++){const x=4+R()*Math.max(1,GW-w),y=top+R()*Math.max(1,bot-h-top),c={l:x,t:y,r:x+w,b:y+h};if(!done.some(o=>ov(c,o))){el.style.left=x+"px";el.style.top=y+"px";a=c;break}}}
        done.push(a)})}
+   /* dancing animals: bottom-right, as big as fits beside the title and under the ring, clear of the fixed 全螢幕 button */
+   if(tias.length&&useSide){const m=tias.length,bar=document.querySelector(".pbar"),low=(bar?bar.offsetHeight:0)+H>innerHeight-64,rt=low?104:Math.round(W*.04),tr=tl+tw+24;
+     for(const room of [190,0]){let ok=false;for(let w=Math.round(W*(ringAt.length?.17:.2));w>=130&&!ok;w-=4){const tot=m*w+(m-1)*18,l=W-rt-tot;map.style.width=tot+"px";const y=H-18-map.offsetHeight;
+         map.style.left=l+"px";map.style.top=y+"px";ok=l>=tr+room&&y>=10&&!ringAt.some(a=>a[1]>l-10&&a[0]<l+tot+10&&a[2]>y-12)}
+       if(ok)break}}
    /* stickers go only in empty space: never on top of a video, image, the map or the title */
    const B=box.getBoundingClientRect(),rect=el=>{const r=el.getBoundingClientRect();return {l:r.left-B.left,t:r.top-B.top,r:r.right-B.left,b:r.bottom-B.top}};
-   const taken=[...box.querySelectorAll(".pc.win:not(.inrow):not(.inring),.pc.globe,.pc.title,.swrap")].map(rect),hit=(a,m)=>taken.some(o=>a.l<o.r+m&&a.r>o.l-m&&a.t<o.b+m&&a.b>o.t-m);
+   const taken=[...box.querySelectorAll(".pc.win:not(.inrow):not(.inring),.pc.globe,.pc.tias,.pc.title,.swrap")].map(rect),hit=(a,m)=>taken.some(o=>a.l<o.r+m&&a.r>o.l-m&&a.t<o.b+m&&a.b>o.t-m);
    /* ordered pages: stickers sit straight in a tidy block: outside links first, then place + people on a new line.
       First beside the cover row (left of the map), then under the covers right of the title */
    if(useSide){const t=box.querySelector(".pc.title"),ml=parseFloat(map.style.left),sp=box.querySelector(".swrap.sp"),sv=box.querySelector(".swrap.sv"),tr=parseFloat(t.style.left)+t.offsetWidth+28;
