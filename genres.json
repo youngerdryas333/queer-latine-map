@@ -1760,7 +1760,14 @@
    ],
    "roots": "Techno、electro house 加上 cumbia、technobanda、非裔古巴節奏，常用康加鼓、güira、笛聲。蒙特雷的 3Ball MTY 讓它成為主流，舞者穿著誇張的尖頭靴。",
    "club": "從墨西哥擴散到美國墨裔社群，也傳到哥倫比亞，是 guaracha 的源頭之一。",
-   "voices": [],
+   "voices": [
+    {
+     "name": "po$$$ole",
+     "tag": "club",
+     "label": true,
+     "note": "墨西哥普埃布拉的廠牌，發行 tribal 味很重的《TRIBALÍSTICA》。"
+    }
+   ],
    "resistance": "",
    "sources": [
     {
