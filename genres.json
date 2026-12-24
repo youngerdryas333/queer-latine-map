@@ -2581,7 +2581,27 @@
      "u": "https://en.wikipedia.org/wiki/Titica"
     }
    ],
-   "media": [],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=H7d5fBdvsUs",
+     "title": "BEST OF BATTLES",
+     "note": "oskuduristas",
+     "start": 60
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=MaJgzo_ZXD4",
+     "title": "In Angola, Kuduro dance lives on the streets of Luanda",
+     "note": "AfroConex"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/shorts/jSwXVVQ1AVg",
+     "title": "2020 African dance Kuduro",
+     "note": "AfroKanza・Uíge, Angola"
+    }
+   ],
    "images": [],
    "compact": true
   },
