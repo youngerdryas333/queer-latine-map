@@ -357,6 +357,25 @@ details.more summary::-webkit-details-marker{display:none}details.more[open] sum
 .vchips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}
 .vchip{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;background:var(--cr,#eee5d3);color:#1a1714;font-weight:700;font-size:16px;text-decoration:none;box-shadow:3px 3px 0 #d1497c}
 .vchip:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 #d1497c}.vchip .dot{margin:0}
+/* ===== projection readability, normal mode (ching 12/24) ===== */
+:root{--mute:#d3cbbb}
+.stackg .glass h3,.cols>.glass>h3,.rel h3{font-size:18px;color:#f08ab0;letter-spacing:.04em}
+.lead{font-size:22px}
+details.more summary{font-size:15px;opacity:.9}
+details.more p{font-size:17px}
+.where{font-size:17px}
+.era{font-size:18px}
+.tag{font-size:15px}
+.vgh{font-size:18px}
+.vchip{font-size:18px}
+.links a,.ghead .rel a{font-size:17px}
+.links a small{font-size:14px;opacity:.9}
+.src{font-size:16px}
+.note{font-size:15px}
+.pbar .mid{font-size:16px}
+.pc .cp{font-size:15px}
+.pc .gocap{font-size:15px}
+.pc.stk.nx{font-size:18px}
 </style>
 </head>
 <body>
@@ -660,11 +679,11 @@ function collage(g,base){
     else if(m.type==="igprofile"&&igUser(url)&&EMBED)P.push({k:"win",title:m.title||"Instagram",html:`<div class="igv igp"><iframe src="https://www.instagram.com/${igUser(url)}/embed" loading="lazy" allowtransparency="true" title="${esc(m.title||"Instagram")}"></iframe></div>`+cap("",m.note),w:mob?.6:.24});
     else if(m.type==="shot"&&/^images\//.test(m.src||""))P.push({k:"win",title:m.title||"",html:`<a class="igv shv" href="${esc(url)}" target="_blank" rel="noopener" title="${esc(m.title||"")}"><img src="${esc(m.src)}" alt="${esc(m.title||"")}" loading="lazy"></a>`+cap("",m.note),w:mob?.8:.4});
     else if(m.type==="bandcamp"&&/^\d+$/.test(String(m.track||""))&&EMBED)P.push({k:"win",title:m.title||"Bandcamp",html:`<div class="igv bcv"><iframe src="https://bandcamp.com/EmbeddedPlayer/track=${esc(String(m.track))}/size=large/bgcol=1a1714/linkcol=d1497c/minimal=true/transparent=true/" loading="lazy" seamless title="${esc(m.title||"Bandcamp")}"></iframe></div>`+cap("",m.note),w:mob?.42:.15});
-    else{n--;P.push({k:"stk lk",html:esc(m.title||PLAT[m.type]||"連結")+" ↗",ext:url,w:null})}});
+    else{n--;if(g.stickers)P.push({k:"stk lk",html:esc(m.title||PLAT[m.type]||"連結")+" ↗",ext:url,w:null})}});
   {const i=ROUTE.indexOf(g.id);if(i>=0&&i<ROUTE.length-1){const N=byId[ROUTE[i+1]];P.push({k:"stk nx",html:"下一站 "+esc(gname(N)),href:"#"+N.id,w:null})}}
   if(g.year!=="")P.push({k:"stk y",html:esc(g.year),w:null});
-  if(g.country)P.push({k:"stk pl",html:esc(g.country.split("／")[0]),w:null});
-  (g.stickers||(g.voices||[]).map(v=>({name:v.name,href:"#artist-"+slug(v.name)}))).slice(0,4).forEach(v=>P.push({k:"stk v",html:esc(v.name),href:v.href,w:null}));
+  if(g.country&&g.stickers)P.push({k:"stk pl",html:esc(g.country.split("／")[0]),w:null});
+  (g.stickers||[]).slice(0,4).forEach(v=>P.push({k:"stk v",html:esc(v.name),href:v.href,w:null}));
   /* slots: title near middle-left, globe right, others scattered on a jittered grid */
   const slots=mob?[[.04,.34],[.46,.02],[.02,.02],[.38,.56],[.04,.72],[.5,.78],[.6,.26],[.05,.53],[.55,.6],[.1,.9],[.6,.92],[.3,.45]]
                  :[[.05,.36],[.70,.06],[.03,.04],[.30,.03],[.52,.42],[.76,.56],[.27,.66],[.02,.72],[.55,.84],[.47,.12],[.84,.40],[.20,.30],[.64,.30]];
@@ -853,15 +872,14 @@ Promise.all([fetch("genres.json",{cache:"no-cache"}).then(r=>r.json()),fetch("co
 }).catch(err=>{$("load").textContent="資料載入失敗："+err.message});
 }
 </script>
-<div id="projBar" role="group" aria-label="投影設定"><button type="button" id="projBtn" aria-pressed="false" title="放大字體（P）">投影放大</button><button type="button" id="fsBtn" title="全螢幕（F）">全螢幕</button></div>
+<div id="projBar" role="group" aria-label="投影設定"><button type="button" id="fsBtn" title="全螢幕（F）">全螢幕</button></div>
 <div id="lb" hidden role="dialog" aria-modal="true" aria-label="影片播放"><div class="lbin"><button type="button" aria-label="關閉">×</button><div class="lbv"></div><div class="lbcap" hidden aria-live="polite"></div><p></p></div></div>
-<script>(()=>{const H=document.documentElement,pb=document.getElementById("projBtn"),fb=document.getElementById("fsBtn");
-const setP=on=>{H.classList.toggle("proj",on);pb.setAttribute("aria-pressed",on);try{localStorage.setItem("proj",on?"1":"")}catch(e){};window.dispatchEvent(new Event("resize"))};
-try{if(localStorage.getItem("proj"))setP(true)}catch(e){}
+<script>(()=>{const H=document.documentElement,fb=document.getElementById("fsBtn");
+H.classList.remove("proj");try{localStorage.removeItem("proj")}catch(e){};
 const fs=()=>{if(document.fullscreenElement)document.exitFullscreen();else if(H.requestFullscreen)H.requestFullscreen().catch(()=>{})};
-pb.onclick=()=>setP(!H.classList.contains("proj"));fb.onclick=fs;
+fb.onclick=fs;
 document.addEventListener("fullscreenchange",()=>fb.textContent=document.fullscreenElement?"離開全螢幕":"全螢幕");
-document.addEventListener("keydown",e=>{if(e.target.closest&&e.target.closest("input,textarea,select")||e.metaKey||e.ctrlKey||e.altKey)return;if(e.key==="p"||e.key==="P")setP(!H.classList.contains("proj"));if(e.key==="f"||e.key==="F")fs()});
+document.addEventListener("keydown",e=>{if(e.target.closest&&e.target.closest("input,textarea,select")||e.metaKey||e.ctrlKey||e.altKey)return;if(e.key==="f"||e.key==="F")fs()});
 document.querySelectorAll(".jump [data-go]").forEach(b=>b.onclick=()=>document.getElementById(b.dataset.go).scrollIntoView({behavior:"smooth"}));})()</script>
 <script>document.getElementById("lb").addEventListener("click",e=>{if(e.target.id==="lb"||e.target.closest("#lb button"))closeLB()})</script>
 </body>
