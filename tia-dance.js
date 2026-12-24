@@ -1,5 +1,5 @@
 /* 會跳舞的 tía 圖：像素動物 + 迷你音箱螢幕。無外部檔案。
-   用法：tiaDance(元素, 'cumbia' | 'wepa' | 'sonidero' | 'cumbiaton' | 'reggaeton' | 'neoperreo' | 'guaracha' | 'latincore' | 'party' | 'bubbling' | 'kuduro', {mono:false})
+   用法：tiaDance(元素, 'cumbia' | 'wepa' | 'sonidero' | 'cumbiaton' | 'reggaeton' | 'neoperreo' | 'guaracha' | 'latincore' | 'party' | 'bubbling' | 'kuduro' | 'tribal', {mono:false})
    回傳 {caption, play(), pause(), setMono(bool), destroy()} */
 const tiaDance = (() => {
   const W = 88, H = 80, S = 4, GROUND = 69, TAU = Math.PI * 2;
@@ -321,7 +321,7 @@ const tiaDance = (() => {
     const leg = i => {
       const g = i ? 1 : -1, [fx, fy, a = 0] = o.feet[i], h = [hx + g * 4, hy], k = ik(h[0], h[1], fx, fy - 3, o.thigh || 10, o.shin || 10, o.knee ? o.knee[i] : -g);
       p.part(() => { p.cap(...h, ...k, R + .6, R, o.pants); p.cap(...k, fx, fy - 4, R, R - (o.flare ? -.4 : .9), o.pants); if (o.legs) o.legs(k, fx, fy, i); });
-      p.push(fx + g * 1.5, fy - 1.6, a); p.part(() => { p.cap(-2.5, 0, 3, 0, 2.7, 2.7, o.shoe); p.rect(-6, 1.4, 12, 1.4, o.sole); }); p.pop();
+      p.push(fx + g * 1.5, fy - 1.6, a); p.part(() => { p.cap(-2.5, 0, 3, 0, 2.7, 2.7, o.shoe); p.rect(-6, 1.4, 12, 1.4, o.sole); }); if (o.boot) o.boot(i); p.pop();
     };
     const arm = i => {
       const g = i ? 1 : -1, [x, y] = o.hands[i], a = at(g * (o.shoulder || 6.5), -th + 2), k = ik(...a, x, y, 9, 9, o.elbow ? o.elbow[i] : g);
@@ -521,6 +521,66 @@ const tiaDance = (() => {
     if (!p.party && squat) [[-1, 12], [1, 73]].forEach(([s, x]) => { p.rect(x + pop, 50, 3, 1, INK); p.rect(x + pop, 54, 3, 1, INK); });
   }
 
+  /* ---------- Tribal guarachero：犰狳。參考 VICE 2011 的舞團：雙膝併攏左右扭、鞋尖跟著甩 →
+     摘下帽子揮舞、輪流抬腳 → 帽子拋起來，用尖頭靴的鞋尖接住再彈回頭上 → 轉一圈 ---------- */
+  const ARMA = '#b58f6c', DARMA = '#8a6749', LARMA = '#dcc09a', DENIM = '#43526f';
+  const curl = (s, m) => [m * (4 + 21 * sin(s * 1.75)), -21 * (1 - cos(s * 2.05)) * .8];   // 靴尖的弧線，m = 朝哪邊、伸多長
+  function cowboyHat(p, x, y, a) {
+    p.push(x, y, a);
+    p.part(() => { p.cap(-12, -1.5, 0, 1, 1.4, 1.8, WHITE); p.cap(12, -1.5, 0, 1, 1.4, 1.8, WHITE); p.poly([[-7, 1], [-6, -7], [-2, -8], [0, -6], [2, -8], [6, -7], [7, 1]], WHITE); });
+    p.cur = p.out; p.rect(-6, -2, 13, 2, ROSE); p.rect(0, -6, 1, 3, CREAM); p.pop();
+  }
+  function tribal(p, b) {
+    const t = b % 8, k = floor(b), v = b - k, n = k % 2, g = n ? 1 : -1, twist = t < 4, spin = t >= 7;
+    const q = twist ? lerp(-g, g, ease(v * 2)) : 0, up = sin(clamp(v * 1.15) * PI), bounce = v < .5 ? 1 : 0;
+    const hx = twist ? -q * 3 : spin ? 0 : g * -2, hy = (twist ? -17 : -20) + bounce;
+    const lift = t >= 4 && t < 6 ? n : t >= 6 && t < 7 ? 1 : -1, high = t >= 6 ? sin(clamp((t - 6) * 1.05) * PI) : up;
+    const feet = [0, 1].map(i => { const s = i ? 1 : -1; return i === lift ? [s * lerp(6, 13, high), -11 * high, -s * .3 * high] : [s * (twist ? 4 : 5) + hx * .2, 0, 0]; });
+    const m = i => { const s = i ? 1 : -1; return twist ? clamp(s * .62 + q * .42, -1, 1) : s * .95; };
+    const tipAt = i => { const s = i ? 1 : -1, [fx, fy, a] = feet[i], [x, y] = curl(1, m(i)); return [fx + s * 1.5 + x * cos(a) - y * sin(a), fy - 1.6 + x * sin(a) + y * cos(a)]; };
+    p.push(44 - (t >= 5 && t < 7.5 ? 5 * sin((t - 5) / 2.5 * PI) : 0), GROUND, 0, spin ? spinX(t - 7, 1) : 1, 1);
+    // 尾巴和背上的殼
+    p.part(() => { p.cap(hx + 4, hy + 2, hx + 15, hy + 5, 2.6, 2, DARMA); p.cap(hx + 15, hy + 5, hx + 22, hy + 1 - q * 2, 2, .8, DARMA); });
+    p.part(() => p.ell(hx, hy - 8, 12.5, 13.5, ARMA));
+    p.cur = p.out; for (let i = -2; i < 3; i++) { const e = 12 * Math.sqrt(1 - (i * 4 / 13.5) ** 2); p.rect(hx - e, hy - 8 + i * 4, e * 2, 1, DARMA); }
+    const wave = b * PI * 2, hand = [hx + 17 + cos(wave) * 4, hy - 25 + sin(wave) * 5];
+    const belt = [[hx - 5, hy], [hx + 5, hy]];
+    const hands = twist || spin ? belt : t < 5.7 ? [belt[0], hand] : [belt[0], [hx + 17, hy - 24]];
+    const nk = biped(p, {
+      hip: [hx, hy], lean: twist ? q * .1 : g * .05, feet, front: lift === 0 ? 0 : 1, legR: 3.4, pants: DENIM, shirt: ROSE, skin: ARMA, shoe: RED, sole: INK, sleeve: 1.7, belt: INK, torso: 13,
+      knee: twist ? (q > 0 ? [-1, -1] : [1, 1]) : [1, -1], elbow: [1, hands === belt ? -1 : 1], hands,
+      body: () => { p.poly([[-7, -13], [7, -13], [4, -8], [0, -10], [-4, -8]], CREAM); p.rect(0, -8, 1, 11, CREAM); p.rect(-4, -5, 2, 1, MUST); p.rect(4, -5, 2, 1, MUST); p.rect(-2, 3, 5, 4, MUST); p.rect(0, 4, 1, 2, INK); },
+      boot: i => {
+        const c = m(i), N = 9;
+        p.part(() => { for (let j = 0; j < N; j++) { const a = curl(j / N, c), z = curl((j + 1) / N, c); p.cap(...a, ...z, lerp(2.6, 1, j / N), lerp(2.6, 1, (j + 1) / N), RED); } });
+        p.cur = p.out; for (let j = 1; j < 6; j++) { const a = curl(j / 5.3, c); p.rect(a[0] - .5, a[1] - .5, 1.4, 1.4, (floor(b * 4) + j) % 3 ? MUST : WHITE); }   // 靴子上的 LED
+      }
+    });
+    // 頭
+    const ha = twist ? -q * .08 : g * .05, hd = [nk[0], nk[1] - 6];
+    p.push(...hd, ha);
+    p.part(() => { p.cap(-6, -5, -11, -13, 2.6, 2.4, ARMA); p.cap(6, -5, 11, -13, 2.6, 2.4, ARMA); });
+    p.cur = p.out; p.cap(-7, -7, -10, -12, 1, 1, PINK); p.cap(7, -7, 10, -12, 1, 1, PINK);
+    p.part(() => { p.ell(0, -2, 8.5, 7.5, ARMA); p.cap(0, 1, 0, 8, 5.4, 3, LARMA); });
+    p.cur = p.out; p.rect(-5, -7, 11, 1, DARMA); p.rect(-6, -5, 13, 1, DARMA); p.rect(-1, 9, 3, 2, INK); p.rect(-2, 6, 5, 1, DARMA);
+    const wink = b % 4 > 3.7 ? ['...', 'xxx', '...'] : ['xxx', 'xwx', 'xxx'];
+    p.map(-5, 0, wink, { x: INK, w: WHITE }); p.map(5, 0, wink, { x: INK, w: WHITE }); p.rect(-8, 3, 3, 1, PINK); p.rect(6, 3, 3, 1, PINK);
+    p.pop();
+    // 帽子：頭上 → 手裡 → 飛到鞋尖 → 彈回頭上
+    const on = [hd[0], hd[1] - 9], tip = tipAt(1), toss = [hx + 17, hy - 29];
+    let hat, a = ha;
+    if (t < 4 || t >= 7) hat = on;
+    else if (t < 4.25) hat = [lerp(on[0], hand[0], (t - 4) * 4), lerp(on[1], hand[1] - 3, (t - 4) * 4)];
+    else if (t < 5.7) { hat = [hand[0], hand[1] - 3]; a = sin(wave) * .5; }
+    else if (t < 6.35) { const u = (t - 5.7) / .65; hat = [lerp(toss[0], tip[0], u), lerp(toss[1], tip[1] - 2, u) - sin(u * PI) * 10]; a = u * TAU; }
+    else if (t < 6.6) hat = [tip[0], tip[1] - 2];
+    else { const u = (t - 6.6) / .4; hat = [lerp(tip[0], on[0], u), lerp(tip[1] - 2, on[1], u) - sin(u * PI) * 9]; a = -u * TAU; }
+    cowboyHat(p, ...hat, a);
+    p.pop();
+    if (!p.party && t >= 6.35 && t < 6.6) p.map(82, 24, ['x.x', '...', 'x.x'], { x: ROSE });
+    if (!p.party && twist && bounce) [-1, 1].forEach(s => { p.rect(44 + s * 13 - 1, GROUND + 2, 3, 1, INK); });
+  }
+
   /* ---------- 酷兒拉丁派對：全部動物一起跳（螢幕解析度加倍） ---------- */
   function party(p, b) {
     p.party = true;
@@ -576,6 +636,12 @@ const tiaDance = (() => {
       for (let j = -13; j <= 13; j++) for (let i = -13; i <= 13; i++) if (i * i + j * j < 170) r(66 + i, 20 + j, 1, 1, 1);
       for (const [x, h] of [[2, 11], [15, 15], [27, 10], [41, 13], [56, 9], [68, 14], [79, 11]]) { r(x, 58 - h, 11, h, 1); r(x - 1, 57 - h, 13, 1, 2); r(x + 4, 58 - h + 4, 3, 3, 2); }
     },
+    tribal(r) {                                   // 沙漠裡的牛仔競技場
+      for (let j = -9; j <= 9; j++) for (let i = -9; i <= 9; i++) if (i * i + j * j < 82) r(16 + i, 17 + j, 1, 1, 1);
+      for (let x = 0; x < W; x++) { const h = floor(9 + sin(x / 11 + 2) * 5 + sin(x / 5) * 1.5); r(x, 58 - h, 1, h, 1); }
+      for (const [x, h] of [[5, 24], [77, 30]]) { r(x, 58 - h, 5, h, 2); r(x - 5, 58 - h + 7, 3, 8, 2); r(x - 5, 58 - h + 13, 6, 3, 2); r(x + 7, 58 - h + 4, 3, 8, 2); r(x + 4, 58 - h + 10, 6, 3, 2); }
+      for (let x = 18; x < 74; x += 9) r(x, 48, 2, 10, 2); r(18, 50, 56, 1, 2); r(18, 54, 56, 1, 2);
+    },
     guaracha(r) {
       for (let j = -17; j <= 0; j++) for (let i = -17; i <= 17; i++) if (i * i + j * j < 290 && (j < -11 || j % 3)) r(44 + i, 46 + j, 1, 1, 2);
       for (let x = 0; x < W; x++) { const h = floor(10 + sin(x / 9 + 1) * 5 + sin(x / 4) * 2 + abs(x - 44) / 7); r(x, 58 - h, 1, h, 1); }
@@ -593,6 +659,7 @@ const tiaDance = (() => {
   const VINYL = ['...ddddd....', '..dcddddd...', '.dcdddddcd..', 'ddddmmmdddd.', 'dddmmmmmddd.', 'dddmmwmmddd.', 'dddmmmmmddd.', 'ddddmmmdddd.', '.dcdddddcd..', '..dddddcd...', '...ddddd....', '............'];
   const MIC = ['....ccc.....', '...cdcdc....', '...dcdcd....', '...cdcdc....', '....ccc.....', '....ddd.....', '....drd.....', '....ddd.....', '....ddd.....', '....ddd.....', '....ddd.....', '.....d......'];
   const PHONE = ['.ddddddd....', '.dwwwwwd....', '.dwrwrwd....', '.drrrrrd....', '.drrrrrd....', '.dwrrrwd....', '.dwwrwwd....', '.dwwwwwd....', '.dccwccd....', '.dwwwwwd....', '.dddwddd....', '.ddddddd....'];
+  const BOOT = ['.........dd.', '..........rd', '..........rd', 'ddddd.....rd', 'drrrd....drd', 'dwrwd....drd', 'drwrd...drd.', 'drrrdddddrd.', 'drmrmrmrrd..', 'drrrrrrrd...', 'dddddddd....', 'ddd.........'];
   const DANCES = {
     cumbia: {
       draw: cumbia, bpm: 90, sub: 8, still: 2.5, title: '¡Feliz cumbia!', bless: 'Que Dios ilumine tu camino', caption: 'Cumbia 快樂！願上帝照亮你的路',
@@ -661,6 +728,12 @@ const tiaDance = (() => {
       alt: '長角的像素大黑馬羚高抬膝、寬蹲、頓點甩臀，跳 kuduro',
       bg: ['#852b28', '#9b3a34'], box: [MUST, DMUST, '#f0d486'], prop: CUP,
       rows: [[3, 6, 10, 14], [0, 4, 8, 12]], kick: [0, 4, 8, 12]
+    },
+    tribal: {
+      draw: tribal, bpm: 130, sub: 8, still: 1.5, title: '¡Feliz tribal!', bless: 'Que Dios guíe tus pasos', caption: 'Tribal 快樂！願上帝指引你的舞步',
+      alt: '像素犰狳穿著超長尖頭靴和牛仔襯衫，併攏膝蓋左右扭，把帽子拋起來用鞋尖接住',
+      bg: ['#4b6a5a', '#5b7d6b'], box: [ORANGE, '#a4531f', '#f0a878'], prop: BOOT,
+      rows: [[0, 3, 6, 8, 11, 14], [0, 4, 8, 12]], kick: [0, 4, 8, 12]
     }
   };
 
