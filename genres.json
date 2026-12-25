@@ -6292,6 +6292,97 @@
   },
   "tupinamba": {
    "kind": "scene"
+  },
+  "gilda": {
+   "base": "布宜諾斯艾利斯",
+   "from": "布宜諾斯艾利斯 Villa Devoto",
+   "countryEn": "Argentina",
+   "lat": -34.6,
+   "lon": -58.51,
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=BU9DCZZM9GY",
+     "title": "Gilda - No Me Arrepiento De Este Amor",
+     "note": "Gilda 官方頻道・官方 MV"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=VEwol1ly7Gk",
+     "title": "Gilda - Fuiste",
+     "note": "Gilda 官方頻道・官方 MV（修復版）"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=EBOxcqE3l_4",
+     "title": "Gilda - Paisaje",
+     "note": "Gilda 官方頻道・官方 MV（修復版）"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=khsBCLM28e8",
+     "title": "Gilda - No Es Mi Despedida",
+     "note": "Gilda 官方頻道・官方 MV（修復版）"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=dJ05370Wwsw",
+     "title": "Gilda - Corazón Herido（監獄現場）",
+     "note": "Gilda 官方頻道・現場"
+    }
+   ]
+  },
+  "sara-hebe": {
+   "base": "阿根廷",
+   "from": "阿根廷 Chubut 省 Trelew",
+   "countryEn": "Argentina",
+   "lat": -43.25,
+   "lon": -65.3,
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=nBbi-0W99Ps",
+     "title": "Sara Hebe - Full Performance (Live on KEXP)",
+     "note": "KEXP・現場"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3HTFcWmaEn0",
+     "title": "Sara Hebe - El Marginal",
+     "note": "Sara Hebe 官方頻道・歌詞影片"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=eASDCCcMhqQ",
+     "title": "Sara Hebe - Otra vez (cruzar)",
+     "note": "Sara Hebe 官方頻道・官方 MV"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Heu6yHUTMXk",
+     "title": "Sara Hebe - Pucha (ft. Ramiro Jota)",
+     "note": "Sara Hebe 官方頻道・官方 MV"
+    }
+   ]
+  },
+  "miss-bolivia": {
+   "base": "阿根廷",
+   "countryEn": "Argentina",
+   "lat": -34.6,
+   "lon": -58.38
+  },
+  "sudor-marika": {
+   "base": "阿根廷",
+   "countryEn": "Argentina",
+   "lat": -34.6,
+   "lon": -64.0
+  },
+  "lido-pimienta": {
+   "base": "多倫多",
+   "from": "哥倫比亞巴蘭基亞",
+   "countryEn": "Canada",
+   "lat": 43.65,
+   "lon": -79.38
   }
  },
  "queer": {
