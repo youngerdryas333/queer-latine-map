@@ -30,11 +30,6 @@
       s.style.animationDelay=(-rnd()*6).toFixed(2)+"s";s.style.animationDuration=(3+rnd()*3).toFixed(2)+"s";
       if(rnd()<.18)s.className="big";sky.appendChild(s)}
 
-    /* 跑馬燈：頁面最上方（導覽列下） */
-    const words=g.y2k&&g.y2k.marquee||[];
-    const mq=add(el("div","y2k-mq",`<div class="y2k-mq-in"><span>${words.map(esc).join("　✦　")}　✦　</span><span aria-hidden="true">${words.map(esc).join("　✦　")}　✦　</span></div>`));
-    mq.setAttribute("role","note");
-
     /* 標題旁：NEW! 爆炸貼紙 + 顏文字 */
     const col=document.getElementById("collage");
     

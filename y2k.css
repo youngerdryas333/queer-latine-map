@@ -13,7 +13,6 @@ body.y2k #page{background:radial-gradient(1200px 600px at 20% 0%,rgba(209,73,124
 .y2k-mq-in{display:inline-flex;animation:y2kmq 38s linear infinite}
 .y2k-mq-in span{padding-right:0}
 @keyframes y2kmq{to{transform:translateX(-50%)}}
-body.y2k .collage{margin-top:26px}
 /* NEW! 爆炸貼紙、顏文字 */
 .y2k-new{position:absolute;z-index:60;width:86px;height:86px;display:grid;place-items:center;font:900 20px/1 var(--an,Impact,sans-serif);color:#1a1714;background:var(--y-mus);clip-path:polygon(50% 0,61% 18%,82% 8%,80% 30%,100% 36%,85% 52%,98% 70%,76% 72%,74% 94%,56% 82%,42% 100%,34% 80%,12% 90%,16% 68%,0 58%,14% 44%,2% 24%,24% 24%,26% 4%,42% 16%);transform:rotate(12deg);animation:y2kwob 2.4s ease-in-out infinite;pointer-events:none}
 @keyframes y2kwob{0%,100%{transform:rotate(12deg) scale(1)}50%{transform:rotate(4deg) scale(1.06)}}

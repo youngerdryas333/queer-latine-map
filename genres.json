@@ -3299,8 +3299,8 @@
     },
     {
      "h": "跟著廠牌聽",
-     "p": "Latincore 沒有固定的聲音，大家跟的是廠牌和合輯。MUAKK 的《XOXO》、GLOBALCORE 的《#LATINCORESTARTERPACK》這類合輯，一張就收了很多新人（後者有二十一組），聽眾從合輯一路認識新的名字。廠牌散在波哥大、麥德林、柏林、普埃布拉，下面的「廠牌」就是這張網。",
-     "lead": "Latincore 沒有固定的聲音，大家跟的是廠牌和合輯。"
+     "p": "在 Latincore，大家跟的是廠牌和合輯。MUAKK 的《XOXO》、GLOBALCORE 的《#LATINCORESTARTERPACK》這類合輯，一張就收了很多新人（後者有二十一組），聽眾從合輯一路認識新的名字。廠牌散在波哥大、麥德林、柏林、普埃布拉，下面的「廠牌」就是這張網。",
+     "lead": "在 Latincore，大家跟的是廠牌和合輯。"
     },
     {
      "h": "Latin club：更大的標籤",
@@ -3318,28 +3318,17 @@
    ],
    "labelsFirst": true,
    "skin": "y2k",
-   "skinPreview": true,
    "y2k": {
-    "marquee": [
-     "歡迎光臨 LATINCORE",
-     "uwuaracha",
-     "RIP LATINCORE",
-     "guaracha＋迷因＋超快的鼓",
-     "跟著廠牌聽",
-     "uwu",
-     "140 BPM 以上",
-     "或許該叫 Globalcore"
-    ],
     "kaomoji": [
      "\\(・ω・)/ ✧"
     ],
     "popups": [
      {
-      "t": "latincore.exe",
-      "i": "!",
-      "m": "Latincore 沒有固定的聲音。",
+      "t": "labels.exe",
+      "i": "✦",
+      "m": "跟著廠牌聽，從合輯認識新的人。",
       "b": [
-       "我知道",
+       "好",
        "uwu"
       ]
      },
