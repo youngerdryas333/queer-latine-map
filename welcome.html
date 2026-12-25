@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¡Bienvenides! 酷兒拉丁搖</title>
+<style>
+@font-face{font-family:"Taipei Sans TC";font-weight:400;font-display:swap;src:url(fonts/TaipeiSansTC-Regular.woff2) format("woff2")}
+@font-face{font-family:"Taipei Sans TC";font-weight:700 900;font-display:swap;src:url(fonts/TaipeiSansTC-Bold.woff2) format("woff2")}
+:root{--ink:#1a1714;--cream:#eee5d3;--rose:#d1497c;--drose:#9c2f5a;--pink:#efa3bd;--mus:#e0bd57;--blue:#7d9ea6;--white:#fffaf0;
+  --tc:"Taipei Sans TC","PingFang TC","Noto Sans TC",sans-serif;--S:min(39vh,34vw)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--ink);color:var(--cream);font-family:var(--tc)}
+body{cursor:pointer;user-select:none}
+/* 長輩圖的放射光芒，慢慢轉 */
+.rays{position:fixed;left:50%;top:50%;width:260vmax;height:260vmax;margin:-130vmax 0 0 -130vmax;
+  background:repeating-conic-gradient(from 0deg,#2a1d22 0 7.5deg,#3b1f2c 7.5deg 15deg);animation:spin 90s linear infinite;opacity:.9}
+.glow{position:fixed;inset:0;background:radial-gradient(closest-side at 50% 52%,rgba(209,73,124,.38),transparent 75%),radial-gradient(60vmax 40vmax at 50% 110%,rgba(224,189,87,.18),transparent 70%)}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* 星空、飄落的玫瑰愛心、滑鼠閃粉 */
+.fx{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.st{position:absolute;color:var(--white);animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.15;transform:scale(.5) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+.fall{position:absolute;top:-8vh;animation:fall linear infinite;will-change:transform}
+@keyframes fall{to{transform:translate(var(--dx),116vh) rotate(var(--r))}}
+.spark{position:fixed;pointer-events:none;color:var(--mus);font-size:18px;animation:sp .9s ease-out forwards;z-index:50}
+@keyframes sp{to{opacity:0;transform:translate(var(--x),var(--y)) scale(.3) rotate(140deg)}}
+/* 中間的賀卡：迷你音箱外框，跟曲風頁跳舞動物同一套 */
+.stage{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.2vh;z-index:5}
+.word{position:relative;z-index:2;font:900 clamp(34px,7.4vh,76px)/1 "Arial Black","Taipei Sans TC",sans-serif;letter-spacing:.01em;transform:rotate(-3deg);
+  color:transparent;background:linear-gradient(180deg,#ffd1e0 12%,var(--rose) 50%,#b43365 52%,var(--mus) 90%);-webkit-background-clip:text;background-clip:text;
+  -webkit-text-stroke:2px var(--drose);filter:drop-shadow(0 0 0 var(--white)) drop-shadow(3px 0 0 var(--white)) drop-shadow(-3px 0 0 var(--white)) drop-shadow(0 3px 0 var(--white)) drop-shadow(0 -3px 0 var(--white)) drop-shadow(5px 6px 0 var(--ink));
+  animation:bob 2.2s ease-in-out infinite}
+.word.b{font-size:clamp(20px,3.6vh,36px);transform:rotate(1.5deg);animation-delay:-1.1s}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -6px}}
+.box{position:relative;padding:calc(var(--S)*.05) calc(var(--S)*.05) 0;border-radius:22px;background:linear-gradient(135deg,var(--pink),var(--rose) 40%,var(--rose));
+  border:4px solid var(--ink);box-shadow:10px 10px 0 var(--ink),0 0 60px rgba(239,163,189,.35)}
+.box::before{content:"";position:absolute;left:28%;right:28%;top:calc(var(--S)*-.11);height:calc(var(--S)*.13);border:12px solid var(--ink);border-bottom:0;border-radius:18px 18px 0 0}
+.screen{position:relative;width:var(--S);height:var(--S);border:calc(var(--S)*.03) solid var(--ink);border-radius:12px;overflow:hidden;background:#000}
+.screen img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.screen::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.22) 45%,transparent 55%);background-size:300% 100%;animation:shine 5s ease-in-out infinite;mix-blend-mode:screen}
+@keyframes shine{0%,60%{background-position:120% 0}100%{background-position:-120% 0}}
+.spk{display:flex;align-items:center;justify-content:space-between;padding:calc(var(--S)*.035) calc(var(--S)*.08) calc(var(--S)*.04)}
+.cone{width:calc(var(--S)*.2);height:calc(var(--S)*.2);border-radius:50%;background:radial-gradient(circle,var(--mus) 0 16%,#2a2520 17% 48%,#3a332d 49% 72%,var(--ink) 73% 84%,var(--drose) 85%);animation:thump .5s ease-in-out infinite}
+@keyframes thump{0%,100%{transform:scale(1)}12%{transform:scale(1.09)}}
+.grill{display:grid;gap:6px;justify-items:center}.grill i{display:block;width:calc(var(--S)*.13);height:6px;border-radius:3px;background:var(--drose)}
+.led{width:11px;height:11px;border-radius:50%;background:var(--mus);border:2px solid var(--drose);animation:led 1s steps(1) infinite}
+@keyframes led{50%{background:var(--ink)}}
+/* 像素玫瑰和愛心貼在外框上 */
+.deco{position:absolute;font-size:calc(var(--S)*.13);filter:drop-shadow(3px 3px 0 var(--ink));animation:wig 1.6s ease-in-out infinite}
+@keyframes wig{0%,100%{rotate:-8deg}50%{rotate:8deg}}
+/* 中文：都放在圖外 */
+.zh{max-width:min(92vw,760px);text-align:center;font-size:clamp(15px,2.3vh,22px);line-height:1.45;font-weight:700;color:var(--white);text-shadow:2px 2px 0 var(--ink)}
+.zh small{display:block;font-weight:400;font-size:.78em;color:#e8dccb;margin-top:.2em}
+.zh a{color:var(--pink);text-decoration:none;border-bottom:1px dashed var(--pink)}
+.go{margin-top:.6vh;padding:.5em 1.3em;font:900 clamp(15px,2.3vh,21px)/1 var(--tc);color:var(--ink);background:var(--mus);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--rose);animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:5px 5px 0 var(--rose),0 0 0 8px rgba(224,189,87,.25)}}
+/* 兩邊跳舞的動物卡片 */
+.side{position:fixed;bottom:5vh;display:flex;flex-direction:column;gap:3vh;z-index:4;width:min(11vw,17vh)}
+.side.l{left:3vw}.side.r{right:3vw}
+.side figure{margin:0;transform:rotate(var(--rt));animation:bob 2.6s ease-in-out infinite}
+.side figure:nth-child(2){animation-delay:-1.3s}
+.side .t{border:2px solid var(--cream);box-shadow:6px 6px 0 var(--rose)}
+.side figcaption{margin-top:6px;font-size:clamp(11px,1.5vh,14px);line-height:1.35;color:var(--cream);text-shadow:1px 1px 0 var(--ink);text-align:center}
+/* Y2K：爆炸貼紙、顏文字、彈出視窗 */
+.burst{position:fixed;z-index:6;display:grid;place-items:center;text-align:center;font:900 clamp(16px,2.6vh,24px)/1 "Arial Black",Impact,sans-serif;color:var(--ink);background:var(--mus);
+  clip-path:polygon(50% 0,61% 18%,82% 8%,80% 30%,100% 36%,85% 52%,98% 70%,76% 72%,74% 94%,56% 82%,42% 100%,34% 80%,12% 90%,16% 68%,0 58%,14% 44%,2% 24%,24% 24%,26% 4%,42% 16%);animation:wob 2.4s ease-in-out infinite}
+@keyframes wob{0%,100%{transform:rotate(12deg) scale(1)}50%{transform:rotate(2deg) scale(1.08)}}
+.kao{position:fixed;z-index:6;font:700 clamp(16px,2.6vh,24px)/1 ui-monospace,Menlo,monospace;color:var(--pink);text-shadow:2px 2px 0 var(--ink);animation:bob 3s ease-in-out infinite}
+.pop{position:fixed;z-index:7;width:min(250px,19vw);background:var(--cream);color:var(--ink);border:2px solid var(--ink);box-shadow:5px 5px 0 var(--rose);opacity:0;transform:translateY(10px) scale(.96);transition:opacity .4s,transform .4s;pointer-events:none}
+.pop.sl{left:2.5vw;top:5vh}.pop.sr{right:2.5vw;top:5vh}.pop.on{opacity:1;transform:none}
+.pop .bar{display:flex;justify-content:space-between;padding:3px 8px;background:linear-gradient(90deg,var(--rose),var(--blue));color:#fff;font:700 12px/18px ui-monospace,Menlo,monospace;border-bottom:2px solid var(--ink)}
+.pop .bd{display:flex;gap:10px;padding:10px 12px 4px}.pop .ic{flex:0 0 28px;height:28px;display:grid;place-items:center;background:var(--mus);border:2px solid var(--ink);border-radius:50%;font:900 15px/1 sans-serif}
+.pop p{margin:0;font-size:14px;line-height:1.4;font-weight:700}.pop p small{display:block;font-weight:400;font-size:12px;margin-top:3px;color:#5a4e44}
+.pop .bt{display:flex;justify-content:flex-end;gap:8px;padding:6px 12px 10px}.pop .bt span{min-width:50px;text-align:center;padding:1px 8px;border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);background:#fff;font:700 12px/18px ui-monospace,Menlo,monospace}
+.foot{position:fixed;left:0;right:0;bottom:1.2vh;z-index:6;text-align:center;font:700 12px/1 ui-monospace,Menlo,monospace;color:#bfb2a2;letter-spacing:.08em}
+.foot b{display:inline-block;padding:3px 6px;margin:0 4px;background:#000;color:#7cff8a;border:1px solid #555;letter-spacing:.2em}
+@media (max-width:900px){.side,.pop,.burst,.kao,.foot{display:none}.word{font-size:clamp(28px,10vw,60px)}:root{--S:min(38vh,74vw)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.fall{display:none}.pop.p0{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="rays"></div><div class="glow"></div>
+<div class="fx" id="fx"></div>
+
+<aside class="side l"><figure style="--rt:-6deg"><div class="t" data-tia="neoperreo"></div><figcaption></figcaption></figure><figure style="--rt:4deg"><div class="t" data-tia="cumbia"></div><figcaption></figcaption></figure></aside>
+<aside class="side r"><figure style="--rt:5deg"><div class="t" data-tia="latincore"></div><figcaption></figcaption></figure><figure style="--rt:-4deg"><div class="t" data-tia="party"></div><figcaption></figcaption></figure></aside>
+
+<main class="stage">
+  <div class="word">¡Bienvenides!</div>
+  <div class="box" style="margin-top:calc(var(--S)*.1)">
+    <div class="screen"><img src="images/welcome/feliz-lesbiandad.jpg" alt="Sailor Uranus and Sailor Neptune embracing on a beach at sunset beside a pink rose, with the text Feliz lesbiandad &amp; un próspero año lleno de amor entre mujeres"></div>
+    <div class="spk"><div class="cone"></div><div class="grill"><i></i><i></i><i></i><span class="led"></span></div><div class="cone"></div></div>
+    <span class="deco" style="left:-6%;bottom:-5%">🌹</span><span class="deco" style="right:-6%;bottom:-4%;animation-delay:-.8s">💖</span><span class="deco" style="right:-7%;top:6%;font-size:calc(var(--S)*.1);animation-delay:-.4s">✨</span>
+  </div>
+  <div class="word b">Bendiciones para todes</div>
+  <p class="zh">女同快樂，祝你新的一年興旺，滿滿都是女人之間的愛
+    <small>「Feliz lesbiandad」改自西語的聖誕快樂「Feliz Navidad」｜圖：<a href="https://www.instagram.com/laconstelaciondelallama/" target="_blank" rel="noopener" data-stay>@laconstelaciondelallama</a><br>歡迎大家！祝福每一個人（todes 是不分性別的「大家」）</small></p>
+  <div class="go">點一下，進入地圖 →</div>
+</main>
+
+<div class="burst" style="left:calc(50% + var(--S)*.62);top:13vh;width:clamp(80px,12vh,120px);height:clamp(80px,12vh,120px)">¡2027!</div>
+<div class="kao" style="right:calc(50% + var(--S)*.68);top:42vh">(づ｡◕‿‿◕｡)づ</div>
+<div class="kao" style="left:calc(50% + var(--S)*.7);top:52vh;animation-delay:-1.5s">♡(｡- ω -)</div>
+
+<div class="pop p0 sl"><div class="bar">Mensaje nuevo<span>_ □ ×</span></div><div class="bd"><div class="ic">💌</div><p>Tu tía te mandó 1 imagen<small>你阿姨傳來一張圖</small></p></div><div class="bt"><span>Ver</span></div></div>
+<div class="pop sr"><div class="bar">¡Atención!<span>_ □ ×</span></div><div class="bd"><div class="ic">!</div><p>Reenvía a 20 amigas o no tendrás novia en 2027<small>轉傳給 20 個姊妹，不然 2027 年交不到女朋友</small></p></div><div class="bt"><span>Sí</span><span>Sí</span></div></div>
+<div class="pop sl"><div class="bar">Windows Tía<span>_ □ ×</span></div><div class="bd"><div class="ic">✿</div><p>Buenos días, ¿ya dormiste?<small>早安，你睡了沒？</small></p></div><div class="bt"><span>OK</span></div></div>
+<div class="pop p0 sr"><div class="bar">Perreo.exe<span>_ □ ×</span></div><div class="bd"><div class="ic">♪</div><p>Instalando perreo… 99%<small>正在安裝 perreo……99%</small></p></div><div class="bt"><span>Cancelar</span></div></div>
+
+<div class="foot">♥ 酷兒拉丁搖 ♥ 12.27 ♥ visitante nº <b id="cnt">002027</b> ♥ página en construcción ♥</div>
+
+<script src="tia-dance.js"></script>
+<script>
+(() => {
+  const RM = matchMedia("(prefers-reduced-motion: reduce)").matches, fx = document.getElementById("fx");
+  const go = () => { location.href = "index.html#map"; };
+  addEventListener("click", e => { if (!e.target.closest("[data-stay]")) go(); });
+  addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " " || e.key === "ArrowRight") go(); });
+  /* 跳舞動物 */
+  if (typeof tiaDance === "function") document.querySelectorAll("[data-tia]").forEach(el => { const a = tiaDance(el, el.dataset.tia); el.nextElementSibling.textContent = a.caption; });
+  /* 星星 */
+  let seed = 7; const R = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 70; i++) { const s = document.createElement("i"); s.className = "st"; s.textContent = R() < .25 ? "✦" : "·"; s.style.cssText = `left:${R() * 100}%;top:${R() * 100}%;font-size:${R() < .25 ? 10 + R() * 14 : 14 + R() * 10}px;animation-delay:${-R() * 3}s;animation-duration:${2 + R() * 3}s`; fx.appendChild(s); }
+  /* 飄落的玫瑰、愛心、閃亮 */
+  if (!RM) { const G = ["🌹", "💖", "✨", "💕", "🌸", "⭐", "💋"]; for (let i = 0; i < 26; i++) { const f = document.createElement("span"); f.className = "fall"; f.textContent = G[i % G.length]; const d = 9 + R() * 10; f.style.cssText = `left:${R() * 100}%;font-size:${16 + R() * 18}px;animation-duration:${d}s;animation-delay:${-R() * d}s;--dx:${(R() - .5) * 18}vw;--r:${(R() - .5) * 720}deg;opacity:${.55 + R() * .4}`; fx.appendChild(f); } }
+  /* 彈出視窗輪流出現 */
+  const pops = [...document.querySelectorAll(".pop")];
+  if (!RM) { let k = 0; const step = () => { const L = pops.filter(p => p.classList.contains("sl")), Rr = pops.filter(p => p.classList.contains("sr")); pops.forEach(p => p.classList.remove("on")); L[k % L.length].classList.add("on"); Rr[k % Rr.length].classList.add("on"); k++; }; step(); setInterval(step, 3200); }
+  /* 計數器假裝在跳 */
+  const cnt = document.getElementById("cnt"); let n = 2027; if (!RM) setInterval(() => { n += 1 + (R() * 3 | 0); cnt.textContent = String(n).padStart(6, "0"); }, 1700);
+  /* 滑鼠閃粉 */
+  if (!RM) { let last = 0; addEventListener("pointermove", e => { const t = performance.now(); if (t - last < 40) return; last = t; const s = document.createElement("span"); s.className = "spark"; s.textContent = R() < .5 ? "✦" : "♥"; s.style.cssText = `left:${e.clientX - 8}px;top:${e.clientY - 10}px;--x:${(R() - .5) * 50}px;--y:${20 + R() * 40}px;color:${R() < .5 ? "#e0bd57" : "#efa3bd"}`; document.body.appendChild(s); setTimeout(() => s.remove(), 900); }, { passive: true }); }
+})();
+</script>
+</body>
+</html>
