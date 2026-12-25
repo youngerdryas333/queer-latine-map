@@ -3104,12 +3104,6 @@
      "scene": true
     },
     {
-     "name": "House of Tupamaras",
-     "tag": "queer",
-     "note": "波哥大的集體。",
-     "scene": true
-    },
-    {
      "name": "Aleroj",
      "tag": "club",
      "note": "波哥大 DJ／製作人，廠牌與集體 MUAKK 共同創辦人；和 CRRDR、2AT 把自己的音樂叫 uwuaracha（也有人叫 Latin Core）：guaracha 加 hardcore、gabber、drum and bass，混進迷因、動漫和網路文化。他說「我們擁有自己的根與身分，不再依賴全球北方」，也說 Putivuelta 酷兒、跨性別友善的派對讓 rave「不必只有黑白，也可以是粉紅、綠和藍」。"
@@ -6203,6 +6197,32 @@
      "u": "https://traaampaaa.bandcamp.com/music"
     }
    ]
+  },
+  "house-of-tupamaras": {
+   "name": "House of Tupamaras",
+   "kind": "scene",
+   "from": "波哥大",
+   "base": "Bogotá",
+   "countryEn": "Colombia",
+   "lat": 4.71,
+   "lon": -74.07,
+   "tagline": "波哥大的酷兒組織／舞團",
+   "points": [
+    "波哥大的酷兒組織，也是舞團",
+    "和酷兒派對集體 Putivuelta 合作，在昂貴、看錢的 guaracha 夜店之外另開場子"
+   ],
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/houseoftupamaras/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Beatportal：Latinx Music is Not a Trend",
+     "u": "https://www.beatportal.com/articles/700694-latinx-music-is-not-a-trend"
+    }
+   ]
   }
  },
  "queer": {
@@ -6336,6 +6356,10 @@
     {
      "name": "Putivuelta（波哥大）",
      "href": "#artist-putivuelta"
+    },
+    {
+     "name": "House of Tupamaras（波哥大）",
+     "href": "#artist-house-of-tupamaras"
     },
     {
      "name": "Grilleo（麥德林）",
