@@ -779,16 +779,16 @@ function collage(g,base){
        Object.assign(stage.style,{top:(vh*.5-RR*Math.sin(-TILT*Math.PI/180)*.35)+"px"});
        let rot=ni>1&&full?-ang[0]:0,goal=rot,cur=0,hover=false,last=performance.now(),raf=0,busy=0;
        const norm=d=>((d%360)+540)%360-180;
-       const ZM=items.map(()=>1);let hovK=-1;items.forEach((el,k)=>{el.addEventListener("pointerenter",()=>{hovK=k});el.addEventListener("pointerleave",()=>{if(hovK===k)hovK=-1})});
+       const ZM=items.map(()=>1);let pick=false;
        let S3=1;const draw=()=>{stage.style.transform=`scale(${S3}) translateZ(${-RR}px) rotateX(${TILT}deg) rotateY(${rot}deg)`;let best=0,bd=999;
          items.forEach((el,k)=>{const rel=norm(ang[k]+rot),back=Math.abs(rel)>90,c=Math.cos(rel*Math.PI/180);if(Math.abs(rel)<bd){bd=Math.abs(rel);best=k}
-           const j=jit[k];const zt=k===hovK&&k===cur&&el.classList.contains("on")&&!matchMedia("(prefers-reduced-motion: reduce)").matches?1.32:1;ZM[k]+=(zt-ZM[k])*.18;if(Math.abs(zt-ZM[k])<.002)ZM[k]=zt;const zz=ZM[k],lift=(zz-1)*el.offsetHeight*j.sc/2;
+           const j=jit[k];const zt=(pick||sndWant)&&k===cur&&el.classList.contains("on")&&!matchMedia("(prefers-reduced-motion: reduce)").matches?1.32:1;ZM[k]+=(zt-ZM[k])*.18;if(Math.abs(zt-ZM[k])<.002)ZM[k]=zt;const zz=ZM[k],lift=(zz-1)*el.offsetHeight*j.sc/2;
            el.style.transform=`translate(-50%,-50%) rotateY(${ang[k]}deg) translateZ(${RR+j.dz+(zz-1)*60}px)${back?" rotateY(180deg)":""} translateY(${j.dy-lift}px) rotateZ(${back?-j.rz:j.rz*(2-zz)}deg) scale(${j.sc*zz})`;
            el.style.filter=`brightness(${(.38+.62*(c+1)/2).toFixed(3)}) saturate(${(.6+.4*(c+1)/2).toFixed(3)})`;el.style.zIndex=Math.round(50+c*40+(zz>1.001?20:0))});
          if(sndOn>=0&&sndOn!==best)setSnd(sndOn,false);if(sndWant&&sndOn!==best&&bd<12&&items[best].querySelector(".snd"))setSnd(best,true);cur=best;items.forEach((el,k)=>el.classList.toggle("on",k===cur&&bd<(full?Math.min(20,180/ni):35)))};
        const tick=t=>{const dt=Math.min(64,t-last);last=t;
          if(busy){const d=goal-rot;rot+=d*Math.min(1,dt/140);if(Math.abs(d)<.05){rot=goal;busy=0}}
-         else if(!hover&&ni>2&&full&&!wr.dataset.drag&&!sndWant){rot-=dt*.004;goal=rot}
+         else if(!hover&&ni>2&&full&&!wr.dataset.drag&&!sndWant&&!pick){rot-=dt*.004;goal=rot}
          draw();raf=requestAnimationFrame(tick)};
        const goTo=k=>{goal=rot+norm(-ang[k]-rot);busy=1};
        /* fit the ring into its band for EVERY turn (each item gets its own height and size, so measure with each one in front); shrink if it is too tall */
@@ -801,11 +801,11 @@ function collage(g,base){
          draw()}
        if(ni>1){raf=requestAnimationFrame(tick);const stop=new MutationObserver(()=>{if(!wr.isConnected){cancelAnimationFrame(raf);stop.disconnect()}});stop.observe(box.parentNode||document.body,{childList:true,subtree:true});
          wr.onmouseenter=()=>{hover=true};wr.onmouseleave=()=>{hover=false;if(!busy&&full)goTo(cur)};
-         arrows(wr,d=>goTo((cur+d+ni)%ni));
+         arrows(wr,d=>{pick=true;goTo((cur+d+ni)%ni)});
          let sx=null,r0=0,moved=0;stage.onpointerdown=e=>{sx=e.clientX;r0=rot;moved=0};
-         window.addEventListener("pointermove",e=>{if(sx===null)return;const dx=e.clientX-sx;if(Math.abs(dx)>6){moved=1;wr.dataset.drag=1;busy=0;rot=r0+dx*.25;goal=rot}});
+         window.addEventListener("pointermove",e=>{if(sx===null)return;const dx=e.clientX-sx;if(Math.abs(dx)>6){moved=1;pick=false;wr.dataset.drag=1;busy=0;rot=r0+dx*.25;goal=rot}});
          window.addEventListener("pointerup",()=>{if(sx===null)return;sx=null;if(moved){delete wr.dataset.drag;goTo(cur);stage.dataset.dragged=1;setTimeout(()=>delete stage.dataset.dragged,0)}});
-         stage.addEventListener("click",e=>{if(stage.dataset.dragged){e.preventDefault();e.stopPropagation();return}const c=e.target.closest(".inring");if(!c||c.classList.contains("on"))return;e.preventDefault();e.stopPropagation();goTo(+c.dataset.k)},true)}}
+         stage.addEventListener("click",e=>{if(stage.dataset.dragged){e.preventDefault();e.stopPropagation();return}const c=e.target.closest(".inring");if(!c||c.classList.contains("on"))return;e.preventDefault();e.stopPropagation();(pick=true,goTo(+c.dataset.k))},true)}}
      if(np&&!nv&&np<3){/* covers only: a neat grid of bare pictures, left of the map */
        const aw=ml-20-12;let G=110,per=np;for(let c=1;c<=np;c++){const r=Math.ceil(np/c),sz=Math.min((aw+26)/c-26,(bot-top)/r-26);if(sz>G){G=sz;per=c}}G=Math.min(G,210);
        const wr=document.createElement("div");wr.className="swrap sp gridw";box.appendChild(wr);Object.assign(wr.style,{left:"12px",top:top+"px",width:(per*(G+26))+"px",height:(Math.ceil(np/per)*(G+26))+"px"});
