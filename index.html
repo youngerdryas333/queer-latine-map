@@ -244,6 +244,7 @@ h1 span{color:var(--q);font-weight:900;font-size:clamp(20px,2.4vw,30px);letter-s
 .ovid img{width:200px;aspect-ratio:16/9;object-fit:cover;display:block}
 .ovid .play{position:absolute;left:8px;top:8px;width:200px;aspect-ratio:16/9;display:grid;place-items:center;font-size:34px;color:var(--ink);text-shadow:0 2px 8px #000}
 .ovid b{font-size:18px;line-height:1.3;color:var(--ink)}.ovid small{display:block;margin-top:4px;font-weight:400;color:var(--mute);font-size:14px}
+.ofix{max-width:34em;margin-top:16px;padding:10px 14px;border-left:4px solid var(--q);background:rgba(238,229,211,.06)}.ofix b{display:block;font-size:14px;color:var(--q);letter-spacing:.05em}.ofix p{margin:4px 0 0;font-size:16px;line-height:1.55;color:var(--ink)}.ofix small{display:block;margin-top:6px;font-size:13px;color:var(--mute)}
 .ovid:hover,.ovid:focus-visible{box-shadow:6px 6px 0 var(--q);outline:none}
 @media(max-width:600px){.ovid{grid-template-columns:130px 1fr}.ovid img,.ovid .play{width:130px}.ovid b{font-size:15px}}
 .jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
@@ -578,7 +579,7 @@ function tile(m){
 function introHTML(big,n=INTRO){return `${big?`<p class="where">開場</p>`:""}<h2 class="${big?"":"sec"}" ${big?'style="font-family:Taipei Sans TC,sans-serif;font-variation-settings:normal;font-size:clamp(32px,4.6vw,60px);line-height:1.15"':""}>${esc(n.title)}</h2><p class="lead">${esc(n.lead)}</p>
   <div class="ncards">${(n.cards||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p></div>`).join("")}</div>
   ${(n.sources||[]).length?`<p class="note meta-only">資料來源：${n.sources.map(s=>`<a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join("、")}</p>`:""}`}
-const openVids=()=>OPENM.map(m=>{const id=ytId(m.url||"");return id?`<div class="ovid vid" data-yt="${esc(id)}" data-url="${esc(m.url)}" data-t="${esc(m.title||"YouTube")}"${m.subs?` data-subs="${esc(m.subs)}"`:""} role="button" tabindex="0" aria-label="播放：${esc(m.title||"")}"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt=""><span class="play">▶</span><b>${esc(m.title||"")}<small>${esc(m.note||"")}</small></b></div>`:""}).join("");
+const openVids=()=>OPENM.map(m=>{const id=ytId(m.url||"");return id?`<div class="ovid vid" data-yt="${esc(id)}" data-url="${esc(m.url)}" data-t="${esc(m.title||"YouTube")}"${m.subs?` data-subs="${esc(m.subs)}"`:""} role="button" tabindex="0" aria-label="播放：${esc(m.title||"")}"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt=""><span class="play">▶</span><b>${esc(m.title||"")}<small>${esc(m.note||"")}</small></b></div>${m.fix&&m.fix.p?`<div class="ofix"><b>影片小更正</b><p>${esc(m.fix.p)}</p>${m.fix.src?`<small>${esc(m.fix.src)}</small>`:""}</div>`:""}`:""}).join("");
 function wireOvid(r){r.querySelectorAll(".ovid").forEach(v=>{const go=()=>EMBED?openLB(v):window.open(v.dataset.url,"_blank","noopener");v.onclick=go;v.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}}})}
 function openHTML(){return `<section class="band openslide"><div class="wrap">
   <div class="otext"><p class="where">開場</p><h2>${esc($("openTitle").firstChild.textContent)}</h2><p class="osub">${esc($("openSub").textContent)}</p>${$("openBody").innerHTML}${openVids()}</div>
