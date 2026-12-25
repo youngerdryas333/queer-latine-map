@@ -715,7 +715,7 @@ function collage(g,base){
    else if(j>=0&&j<EXTRA.length-1){const N=byId[EXTRA[j+1]];P.push({k:"stk nx",html:"下一站 "+esc(gname(N)),href:"#"+N.id,w:null})}
    (g.ext||[]).forEach(e=>{const N=byId[e];if(N)P.push({k:"stk nx",html:"延伸 "+esc(gname(N)),href:"#"+N.id,w:null})});
    if(g.back&&byId[g.back])P.push({k:"stk nx",html:"回到 "+esc(gname(byId[g.back])),href:"#"+g.back,w:null})}
-  if(g.year!=="")P.push({k:"stk y",html:esc(g.year),w:null});
+  if(g.year!=="")P.push({k:"stk y",html:esc(g.yearLabel||g.year),w:null});
   if(g.country&&g.stickers)P.push({k:"stk pl",html:esc(g.country.split("／")[0]),w:null});
   (g.stickers||[]).slice(0,4).forEach(v=>P.push({k:"stk v",html:esc(v.name),href:v.href,w:null}));
   /* slots: title near middle-left, globe right, others scattered on a jittered grid */
@@ -779,10 +779,12 @@ function collage(g,base){
        Object.assign(stage.style,{top:(vh*.5-RR*Math.sin(-TILT*Math.PI/180)*.35)+"px"});
        let rot=ni>1&&full?-ang[0]:0,goal=rot,cur=0,hover=false,last=performance.now(),raf=0,busy=0;
        const norm=d=>((d%360)+540)%360-180;
+       const ZM=items.map(()=>1);let hovK=-1;items.forEach((el,k)=>{el.addEventListener("pointerenter",()=>{hovK=k});el.addEventListener("pointerleave",()=>{if(hovK===k)hovK=-1})});
        let S3=1;const draw=()=>{stage.style.transform=`scale(${S3}) translateZ(${-RR}px) rotateX(${TILT}deg) rotateY(${rot}deg)`;let best=0,bd=999;
          items.forEach((el,k)=>{const rel=norm(ang[k]+rot),back=Math.abs(rel)>90,c=Math.cos(rel*Math.PI/180);if(Math.abs(rel)<bd){bd=Math.abs(rel);best=k}
-           const j=jit[k];el.style.transform=`translate(-50%,-50%) rotateY(${ang[k]}deg) translateZ(${RR+j.dz}px)${back?" rotateY(180deg)":""} translateY(${j.dy}px) rotateZ(${back?-j.rz:j.rz}deg) scale(${j.sc})`;
-           el.style.filter=`brightness(${(.38+.62*(c+1)/2).toFixed(3)}) saturate(${(.6+.4*(c+1)/2).toFixed(3)})`;el.style.zIndex=Math.round(50+c*40)});
+           const j=jit[k];const zt=k===hovK&&k===cur&&el.classList.contains("on")&&!matchMedia("(prefers-reduced-motion: reduce)").matches?1.32:1;ZM[k]+=(zt-ZM[k])*.18;if(Math.abs(zt-ZM[k])<.002)ZM[k]=zt;const zz=ZM[k],lift=(zz-1)*el.offsetHeight*j.sc/2;
+           el.style.transform=`translate(-50%,-50%) rotateY(${ang[k]}deg) translateZ(${RR+j.dz+(zz-1)*60}px)${back?" rotateY(180deg)":""} translateY(${j.dy-lift}px) rotateZ(${back?-j.rz:j.rz*(2-zz)}deg) scale(${j.sc*zz})`;
+           el.style.filter=`brightness(${(.38+.62*(c+1)/2).toFixed(3)}) saturate(${(.6+.4*(c+1)/2).toFixed(3)})`;el.style.zIndex=Math.round(50+c*40+(zz>1.001?20:0))});
          if(sndOn>=0&&sndOn!==best)setSnd(sndOn,false);if(sndWant&&sndOn!==best&&bd<12&&items[best].querySelector(".snd"))setSnd(best,true);cur=best;items.forEach((el,k)=>el.classList.toggle("on",k===cur&&bd<(full?Math.min(20,180/ni):35)))};
        const tick=t=>{const dt=Math.min(64,t-last);last=t;
          if(busy){const d=goal-rot;rot+=d*Math.min(1,dt/140);if(Math.abs(d)<.05){rot=goal;busy=0}}
