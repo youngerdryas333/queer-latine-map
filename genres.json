@@ -6391,16 +6391,27 @@
    "lon": -99.06,
    "tagline": "墨西哥城的 sonidera，又名 Sonidera MX、Sonidera Mixpower",
    "points": [
-    "墨西哥城 Iztapalapa 出身",
-    "DJ、電台主持人、唱片廠牌主理人",
-    "做 sonidera 超過 15 年，也研究、推廣熱帶音樂",
-    "2024 年在 Boiler Room 墨西哥城 sonidero 專場演出（Sonidera MX）",
+    "墨西哥城 Iztapalapa 的 Los Ángeles 街區長大，10 歲開始聽 cumbia",
+    "先在電台主持熱帶音樂節目，從那裡開始用黑膠放類比 cumbia",
+    "DJ、電台主持人、唱片廠牌主理人，做 sonidera 超過 15 年",
+    "開了 Musicolor 工作坊，教黑膠保存、類比器材和音樂分析",
+    "2024 年 11 月 Boiler Room 墨西哥城 sonidero 專場，同場有 Sonido La Changa、Amantes del Futuro、Turbo Sonidero",
+    "演出過 Bahidorá、哈瓦那黑膠節、波哥大 BIME，墨西哥城的 Lunario 和憲法廣場（Zócalo）",
+    "2025 年到倫敦、布里斯托、慕尼黑演出",
     "和歌手 Eugenia León 合作〈Gota Fría〉"
    ],
    "sources": [
     {
      "t": "Refuge Worldwide：Sonidera Mixpower（Joyce Musicolor）",
      "u": "https://refugeworldwide.com/artists/sonidera-mixpower"
+    },
+    {
+     "t": "Resident Advisor：La Chonga & Movimientos presents SONIDERA MX（倫敦，2025）",
+     "u": "https://ra.co/events/2173095"
+    },
+    {
+     "t": "Periódico Correo：Ella es Joyce, sonidera de la CDMX（2024-01-10）",
+     "u": "https://periodicocorreo.com.mx/leon/2024/jan/10/ella-es-joyce-sonidera-de-la-cdmx-que-piso-leon-para-prender-la-noche-al-ritmo-de-la-cumbia-89628.html"
     },
     {
      "t": "Worldwide FM：Selección Mexicana: JOYCE MX POWERCUMBIERO（2021）",
@@ -6431,6 +6442,12 @@
      "url": "https://www.youtube.com/watch?v=x8mCgFKyQL8",
      "title": "Sonidera MX（DJ set）・Fiebre Sabrosa",
      "note": "Ritmos Mulatos"
+    }
+   ],
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/sonidera_mxpowercumbiero/"
     }
    ]
   }
