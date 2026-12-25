@@ -49,6 +49,11 @@ body{cursor:pointer;user-select:none}
 /* 像素玫瑰和愛心貼在外框上 */
 .deco{position:absolute;font-size:calc(var(--S)*.13);filter:drop-shadow(3px 3px 0 var(--ink));animation:wig 1.6s ease-in-out infinite}
 @keyframes wig{0%,100%{rotate:-8deg}50%{rotate:8deg}}
+/* 中文大標放在西文旁邊 */
+.row{display:flex;align-items:center;gap:clamp(12px,2vw,28px);z-index:2}
+.zhw{font:900 clamp(28px,6vh,62px)/1 var(--tc);color:var(--cream);text-shadow:4px 4px 0 var(--rose),7px 7px 0 var(--ink);transform:rotate(2deg);animation:bob 2.2s ease-in-out infinite;animation-delay:-.6s;white-space:nowrap}
+.zhw.s{font-size:clamp(15px,2.4vh,24px);text-shadow:2px 2px 0 var(--rose),4px 4px 0 var(--ink);transform:rotate(-1deg)}
+.zh .en{font-family:"Arial Rounded MT Bold","Trebuchet MS",sans-serif;font-size:1.05em}
 /* 中文：都放在圖外 */
 .zh{max-width:min(92vw,760px);text-align:center;font-size:clamp(15px,2.3vh,22px);line-height:1.45;font-weight:700;color:var(--white);text-shadow:2px 2px 0 var(--ink)}
 .zh small{display:block;font-weight:400;font-size:.78em;color:#e8dccb;margin-top:.2em}
@@ -75,7 +80,7 @@ body{cursor:pointer;user-select:none}
 .pop .bt{display:flex;justify-content:flex-end;gap:8px;padding:6px 12px 10px}.pop .bt span{min-width:50px;text-align:center;padding:1px 8px;border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);background:#fff;font:700 12px/18px ui-monospace,Menlo,monospace}
 .foot{position:fixed;left:0;right:0;bottom:1.2vh;z-index:6;text-align:center;font:700 12px/1 ui-monospace,Menlo,monospace;color:#bfb2a2;letter-spacing:.08em}
 .foot b{display:inline-block;padding:3px 6px;margin:0 4px;background:#000;color:#7cff8a;border:1px solid #555;letter-spacing:.2em}
-@media (max-width:900px){.side,.pop,.burst,.kao,.foot{display:none}.word{font-size:clamp(28px,10vw,60px)}:root{--S:min(38vh,74vw)}}
+@media (max-width:900px){.side,.pop,.burst,.kao,.foot{display:none}.row{flex-direction:column;gap:6px}.zhw{font-size:clamp(22px,7vw,40px)}.word{font-size:clamp(28px,10vw,60px)}:root{--S:min(38vh,74vw)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.fall{display:none}.pop.p0{opacity:1;transform:none}}
 </style>
 </head>
@@ -87,15 +92,15 @@ body{cursor:pointer;user-select:none}
 <aside class="side r"><figure style="--rt:5deg"><div class="t" data-tia="latincore"></div><figcaption></figcaption></figure><figure style="--rt:-4deg"><div class="t" data-tia="party"></div><figcaption></figcaption></figure></aside>
 
 <main class="stage">
-  <div class="word">¡Bienvenides!</div>
-  <div class="box" style="margin-top:calc(var(--S)*.1)">
+  <div class="row"><div class="word">¡Bienvenides!</div><div class="zhw">歡迎大家！</div></div>
+  <div class="box" style="margin-top:calc(var(--S)*.08)">
     <div class="screen"><img src="images/welcome/feliz-lesbiandad.jpg" alt="Sailor Uranus and Sailor Neptune embracing on a beach at sunset beside a pink rose, with the text Feliz lesbiandad &amp; un próspero año lleno de amor entre mujeres"></div>
     <div class="spk"><div class="cone"></div><div class="grill"><i></i><i></i><i></i><span class="led"></span></div><div class="cone"></div></div>
     <span class="deco" style="left:-6%;bottom:-5%">🌹</span><span class="deco" style="right:-6%;bottom:-4%;animation-delay:-.8s">💖</span><span class="deco" style="right:-7%;top:6%;font-size:calc(var(--S)*.1);animation-delay:-.4s">✨</span>
   </div>
-  <div class="word b">Bendiciones para todes</div>
-  <p class="zh">女同快樂，祝你新的一年興旺，滿滿都是女人之間的愛
-    <small>「Feliz lesbiandad」改自西語的聖誕快樂「Feliz Navidad」｜圖：<a href="https://www.instagram.com/laconstelaciondelallama/" target="_blank" rel="noopener" data-stay>@laconstelaciondelallama</a><br>歡迎大家！祝福每一個人（todes 是不分性別的「大家」）</small></p>
+  <div class="row"><div class="word b">Bendiciones para todes</div><div class="zhw s">祝福每一個人</div></div>
+  <p class="zh"><span class="en">Happy lesbianism &amp; a prosperous year full of love between women</span>
+    <small>女同志快樂！新的一年，女女相愛，好運滿滿<br>「Feliz lesbiandad」改自「Feliz Navidad」｜圖：<a href="https://www.instagram.com/laconstelaciondelallama/" target="_blank" rel="noopener" data-stay>@laconstelaciondelallama</a></small></p>
   <div class="go">點一下，進入地圖 →</div>
 </main>
 
@@ -114,11 +119,11 @@ body{cursor:pointer;user-select:none}
 <script>
 (() => {
   const RM = matchMedia("(prefers-reduced-motion: reduce)").matches, fx = document.getElementById("fx");
-  const go = () => { location.href = "index.html#map"; };
+  const go = () => { try { sessionStorage.setItem("welcomed", "1"); } catch (e) {} location.href = "index.html#map"; };
   addEventListener("click", e => { if (!e.target.closest("[data-stay]")) go(); });
   addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " " || e.key === "ArrowRight") go(); });
   /* 跳舞動物 */
-  if (typeof tiaDance === "function") document.querySelectorAll("[data-tia]").forEach(el => { const a = tiaDance(el, el.dataset.tia); el.nextElementSibling.textContent = a.caption; });
+  if (typeof tiaDance === "function") document.querySelectorAll("[data-tia]").forEach(el => { const a = tiaDance(el, el.dataset.tia); el.nextElementSibling.textContent = a.caption.replace(/（todes[^）]*）/, ""); });
   /* 星星 */
   let seed = 7; const R = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   for (let i = 0; i < 70; i++) { const s = document.createElement("i"); s.className = "st"; s.textContent = R() < .25 ? "✦" : "·"; s.style.cssText = `left:${R() * 100}%;top:${R() * 100}%;font-size:${R() < .25 ? 10 + R() * 14 : 14 + R() * 10}px;animation-delay:${-R() * 3}s;animation-duration:${2 + R() * 3}s`; fx.appendChild(s); }
