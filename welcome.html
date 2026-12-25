@@ -62,7 +62,7 @@ body{cursor:pointer;user-select:none}
 .go{margin-top:.6vh;padding:.5em 1.3em;font:900 clamp(15px,2.3vh,21px)/1 var(--tc);color:var(--ink);background:var(--mus);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--rose);animation:pulse 1.4s ease-in-out infinite}
 @keyframes pulse{50%{box-shadow:5px 5px 0 var(--rose),0 0 0 8px rgba(224,189,87,.25)}}
 /* 兩邊跳舞的動物卡片 */
-.side{position:fixed;bottom:5vh;display:flex;flex-direction:column;gap:3vh;z-index:4;width:min(11vw,15vh)}
+.side{position:fixed;bottom:5vh;display:flex;flex-direction:column;gap:3vh;z-index:4;width:min(11vw,17vh)}.side.l{bottom:calc(5vh + 84px)}
 .side.l{left:3vw}.side.r{right:3vw}
 .side figure{margin:0;transform:rotate(var(--rt));animation:bob 2.6s ease-in-out infinite}
 .side figure:nth-child(2){animation-delay:-1.3s}
@@ -80,26 +80,12 @@ body{cursor:pointer;user-select:none}
 .pop p{margin:0;font-size:14px;line-height:1.4;font-weight:700}.pop p small{display:block;font-weight:400;font-size:12px;margin-top:3px;color:#5a4e44}
 .pop .bt{display:flex;justify-content:flex-end;gap:8px;padding:6px 12px 10px}.pop .bt span{min-width:50px;text-align:center;padding:1px 8px;border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);background:#fff;font:700 12px/18px ui-monospace,Menlo,monospace}
 /* 角落的 Y2K 小播放器：Bandcamp 官方嵌入 */
-.player{position:fixed;left:2.5vw;top:5vh;z-index:8;width:min(280px,20vw);background:var(--cream);border:2px solid var(--ink);box-shadow:5px 5px 0 var(--rose);cursor:default}
+.player{position:fixed;left:2.5vw;bottom:5vh;z-index:8;width:min(280px,20vw);background:var(--cream);border:2px solid var(--ink);box-shadow:5px 5px 0 var(--rose);cursor:default}
 .player .bar{display:flex;justify-content:space-between;padding:3px 8px;background:linear-gradient(90deg,var(--rose),var(--blue));color:#fff;font:700 12px/18px ui-monospace,Menlo,monospace;border-bottom:2px solid var(--ink)}
-.player .pin{display:flex;align-items:center;gap:10px;padding:8px 10px;background:#000;color:#7cff8a;font:700 13px/1.2 ui-monospace,Menlo,monospace;border-bottom:2px solid var(--ink)}
-.player .nm small{display:block;font:400 11px/1.3 var(--tc);color:#bfe8c4}
-.eq{display:flex;gap:2px;align-items:flex-end;height:22px}.eq i{width:4px;background:#7cff8a;animation:eq .9s ease-in-out infinite}
-.eq i:nth-child(1){height:40%}.eq i:nth-child(2){height:90%;animation-delay:-.3s}.eq i:nth-child(3){height:60%;animation-delay:-.6s}.eq i:nth-child(4){height:100%;animation-delay:-.15s}.eq i:nth-child(5){height:50%;animation-delay:-.45s}
-@keyframes eq{50%{transform:scaleY(.3)}}.eq i{transform-origin:bottom}
 .player iframe{display:block;border:0;width:100%;height:42px;background:var(--ink)}
 .foot{position:fixed;left:0;right:0;bottom:1.2vh;z-index:6;text-align:center;font:700 12px/1 ui-monospace,Menlo,monospace;color:#bfb2a2;letter-spacing:.08em}
 .foot b{display:inline-block;padding:3px 6px;margin:0 4px;background:#000;color:#7cff8a;border:1px solid #555;letter-spacing:.2em}
-@media (max-width:900px){.side,.pop,.burst,.kao,/* 角落的 Y2K 小播放器：Bandcamp 官方嵌入 */
-.player{position:fixed;left:2.5vw;top:5vh;z-index:8;width:min(280px,20vw);background:var(--cream);border:2px solid var(--ink);box-shadow:5px 5px 0 var(--rose);cursor:default}
-.player .bar{display:flex;justify-content:space-between;padding:3px 8px;background:linear-gradient(90deg,var(--rose),var(--blue));color:#fff;font:700 12px/18px ui-monospace,Menlo,monospace;border-bottom:2px solid var(--ink)}
-.player .pin{display:flex;align-items:center;gap:10px;padding:8px 10px;background:#000;color:#7cff8a;font:700 13px/1.2 ui-monospace,Menlo,monospace;border-bottom:2px solid var(--ink)}
-.player .nm small{display:block;font:400 11px/1.3 var(--tc);color:#bfe8c4}
-.eq{display:flex;gap:2px;align-items:flex-end;height:22px}.eq i{width:4px;background:#7cff8a;animation:eq .9s ease-in-out infinite}
-.eq i:nth-child(1){height:40%}.eq i:nth-child(2){height:90%;animation-delay:-.3s}.eq i:nth-child(3){height:60%;animation-delay:-.6s}.eq i:nth-child(4){height:100%;animation-delay:-.15s}.eq i:nth-child(5){height:50%;animation-delay:-.45s}
-@keyframes eq{50%{transform:scaleY(.3)}}.eq i{transform-origin:bottom}
-.player iframe{display:block;border:0;width:100%;height:42px;background:var(--ink)}
-.foot{display:none}.word{font-size:clamp(28px,10vw,60px)}:root{--S:min(38vh,74vw)}}
+@media (max-width:900px){.side,.pop,.burst,.kao,.foot{display:none}.word{font-size:clamp(28px,10vw,60px)}:root{--S:min(38vh,74vw)}.player{left:50%;bottom:6px;width:260px;transform:translateX(-50%)}.player .bar{display:none}.stage{padding-bottom:52px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.fall{display:none}.pop.p0{opacity:1;transform:none}}
 </style>
 </head>
@@ -127,9 +113,9 @@ body{cursor:pointer;user-select:none}
 <div class="kao" style="right:calc(50% + var(--S)*.68);top:42vh">(づ｡◕‿‿◕｡)づ</div>
 <div class="kao" style="left:calc(50% + var(--S)*.7);top:52vh;animation-delay:-1.5s">♡(｡- ω -)</div>
 
-<div class="pop p0 sr"><div class="bar">Mensaje nuevo<span>_ □ ×</span></div><div class="bd"><div class="ic">💌</div><p>Tu tía te mandó 1 imagen<small>你阿姨傳來一張圖</small></p></div><div class="bt"><span>Ver</span></div></div>
+<div class="pop p0 sl"><div class="bar">Mensaje nuevo<span>_ □ ×</span></div><div class="bd"><div class="ic">💌</div><p>Tu tía te mandó 1 imagen<small>你阿姨傳來一張圖</small></p></div><div class="bt"><span>Ver</span></div></div>
 <div class="pop sr"><div class="bar">¡Atención!<span>_ □ ×</span></div><div class="bd"><div class="ic">!</div><p>Reenvía a 20 amigas o no tendrás novia en 2027<small>轉傳給 20 個姊妹，不然 2027 年交不到女朋友</small></p></div><div class="bt"><span>Sí</span><span>Sí</span></div></div>
-<div class="pop sr"><div class="bar">Windows Tía<span>_ □ ×</span></div><div class="bd"><div class="ic">✿</div><p>Buenos días, ¿ya dormiste?<small>早安，你睡了沒？</small></p></div><div class="bt"><span>OK</span></div></div>
+<div class="pop sl"><div class="bar">Windows Tía<span>_ □ ×</span></div><div class="bd"><div class="ic">✿</div><p>Buenos días, ¿ya dormiste?<small>早安，你睡了沒？</small></p></div><div class="bt"><span>OK</span></div></div>
 <div class="pop p0 sr"><div class="bar">Perreo.exe<span>_ □ ×</span></div><div class="bd"><div class="ic">♪</div><p>Instalando perreo… 99%<small>正在安裝 perreo……99%</small></p></div><div class="bt"><span>Cancelar</span></div></div>
 
 <div class="player" data-stay><div class="bar">♪ Player<span>_ □ ×</span></div>
@@ -152,7 +138,7 @@ body{cursor:pointer;user-select:none}
   if (!RM) { const G = ["🌹", "💖", "✨", "💕", "🌸", "⭐", "💋"]; for (let i = 0; i < 26; i++) { const f = document.createElement("span"); f.className = "fall"; f.textContent = G[i % G.length]; const d = 9 + R() * 10; f.style.cssText = `left:${R() * 100}%;font-size:${16 + R() * 18}px;animation-duration:${d}s;animation-delay:${-R() * d}s;--dx:${(R() - .5) * 18}vw;--r:${(R() - .5) * 720}deg;opacity:${.55 + R() * .4}`; fx.appendChild(f); } }
   /* 彈出視窗輪流出現 */
   const pops = [...document.querySelectorAll(".pop")];
-  if (!RM) { let k = 0; const step = () => { pops.forEach(p => p.classList.remove("on")); pops[k % pops.length].classList.add("on"); k++; }; step(); setInterval(step, 3200); }
+  if (!RM) { let k = 0; const step = () => { const L = pops.filter(p => p.classList.contains("sl")), Rr = pops.filter(p => p.classList.contains("sr")); pops.forEach(p => p.classList.remove("on")); L[k % L.length].classList.add("on"); Rr[k % Rr.length].classList.add("on"); k++; }; step(); setInterval(step, 3200); }
   /* 計數器假裝在跳 */
   const cnt = document.getElementById("cnt"); let n = 2027; if (!RM) setInterval(() => { n += 1 + (R() * 3 | 0); cnt.textContent = String(n).padStart(6, "0"); }, 1700);
   /* 滑鼠閃粉 */
