@@ -907,7 +907,7 @@ Promise.all([fetch("genres.json",{cache:"no-cache"}).then(r=>r.json()),fetch("co
   G.forEach(g=>byId[g.id]=g);A.forEach(a=>byId[a.id]=a);(d.hubs||[]).forEach(h=>{h.kind="hub";byId[h.id]=h});F=F.filter(f=>byId[f.from]&&byId[f.to]);
   ORDER=G.slice().sort((a,b)=>a.year-b.year);
   [...G,...(d.hubs||[])].forEach(g=>(g.voices||[]).forEach(v=>{const k=slug(v.name);(ART[k]=ART[k]||{name:v.name,apps:[]}).apps.push({g,note:v.note,tag:v.tag})}));
-  Object.entries(d.artists||{}).forEach(([k,a])=>{if(ART[k])ART[k]=Object.assign({},a,{apps:ART[k].apps,name:a.name||ART[k].name})});
+  Object.entries(d.artists||{}).forEach(([k,a])=>{if(ART[k])ART[k]=Object.assign({},a,{apps:ART[k].apps,name:a.name||ART[k].name});else if(a.name&&a.kind)ART[k]=Object.assign({},a,{apps:[]})});
   INTRO=d.intro&&d.intro.cards?d.intro:null;OPENM=d.openMedia||[];$("openVid").innerHTML=openVids();wireOvid($("openVid"));QUEER=d.queer&&d.queer.cards?d.queer:null;
   ROUTE=(d.route||[]).filter(id=>byId[id]);EXTRA=(d.routeExtra||[]).filter(id=>byId[id]);
   TALK=(d.talk||[]).filter(id=>byId[id]&&byId[id].year);if(!TALK.length)TALK=ORDER.map(g=>g.id);
