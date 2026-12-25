@@ -6383,6 +6383,56 @@
    "countryEn": "Canada",
    "lat": 43.65,
    "lon": -79.38
+  },
+  "joyce-musicolor-sonidera-mx": {
+   "base": "墨西哥城 Iztapalapa",
+   "countryEn": "Mexico",
+   "lat": 19.36,
+   "lon": -99.06,
+   "tagline": "墨西哥城的 sonidera，又名 Sonidera MX、Sonidera Mixpower",
+   "points": [
+    "墨西哥城 Iztapalapa 出身",
+    "DJ、電台主持人、唱片廠牌主理人",
+    "做 sonidera 超過 15 年，也研究、推廣熱帶音樂",
+    "2024 年在 Boiler Room 墨西哥城 sonidero 專場演出（Sonidera MX）",
+    "和歌手 Eugenia León 合作〈Gota Fría〉"
+   ],
+   "sources": [
+    {
+     "t": "Refuge Worldwide：Sonidera Mixpower（Joyce Musicolor）",
+     "u": "https://refugeworldwide.com/artists/sonidera-mixpower"
+    },
+    {
+     "t": "Worldwide FM：Selección Mexicana: JOYCE MX POWERCUMBIERO（2021）",
+     "u": "https://worldwidefm.net/episode/selecci%C3%B3n-mexicana-joyce-mx-powercumbiero-01-02-21"
+    }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=yeN7x0pvAqg",
+     "title": "Sonidera MX｜Boiler Room SYSTEM CDMX: Sonidero Special",
+     "note": "Boiler Room，2024"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=KGIwQyHdSGA",
+     "title": "Eugenia León y Joyce Musicolor - Gota Fría",
+     "note": "Eugenia León 官方頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=PIX-KkEaMzY",
+     "title": "Sonidera MX｜Mosaico Sonidero",
+     "note": "Relink:Data"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=x8mCgFKyQL8",
+     "title": "Sonidera MX（DJ set）・Fiebre Sabrosa",
+     "note": "Ritmos Mulatos"
+    }
+   ]
   }
  },
  "queer": {
@@ -6930,6 +6980,11 @@
      "note": "墨西哥城 sonidera，「La Hija del Caballero」：「我爸從沒跟我說我得當 sonidera，是我自己找到的。」"
     },
     {
+     "name": "Joyce Musicolor（Sonidera MX）",
+     "tag": "women",
+     "note": "墨西哥城 Iztapalapa 出身的 sonidera，也是 DJ、電台主持人和唱片廠牌主理人；做 sonidera 超過 15 年，也研究、推廣熱帶音樂。又名 Sonidera MX、Sonidera Mixpower。"
+    },
+    {
      "name": "Sonido La Changa",
      "tag": "club",
      "scene": true,
@@ -7003,7 +7058,7 @@
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=yeN7x0pvAqg",
      "title": "Sonidera MX｜Boiler Room SYSTEM CDMX: Sonidero Special",
-     "note": "Boiler Room，2024-11-14"
+     "note": "Boiler Room，2024-11-14・Sonidera MX 就是 Joyce Musicolor"
     },
     {
      "type": "youtube",
