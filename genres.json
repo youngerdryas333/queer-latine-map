@@ -701,6 +701,18 @@
      "note": "官方影片"
     },
     {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=PRTY-gHwEL8",
+     "title": "Las Decapitadas - Cumbia Feminista",
+     "note": "官方音訊（YouTube Topic）"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Cje1mE92Ymg",
+     "title": "Lido Pimienta - Nada (feat. Li Saumet)",
+     "note": "官方 MV・ANTI- Records"
+    },
+    {
      "type": "link",
      "url": "https://ra.co/podcast/713",
      "title": "RA.713 Rosa Pistola",
@@ -4424,6 +4436,36 @@
      "url": "https://www.youtube.com/watch?v=hldVpswGtts",
      "title": "Kumbia Queers - Puesta",
      "note": "官方 MV"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=kYMYjVh0spk",
+     "title": "Kumbia Queers - La isla con Chikas",
+     "note": "Kumbia Queers 官方頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=uypgHoO-fSA",
+     "title": "Kumbia Queers ft. Susy Shock - Rara (2018)",
+     "note": "Kumbia Queers 官方頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ee7sU-aMC8A",
+     "title": "Kumbia Queers - Daniela",
+     "note": "Kumbia Queers 官方頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=AbCVco9SwOs",
+     "title": "Kumbia Queers - Kumbia Dark",
+     "note": "Kumbia Queers 官方頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=OkMGFf_Dk1A",
+     "title": "Kumbia Queers - Feriado Nacional",
+     "note": "Kumbia Queers 官方頻道"
     }
    ],
    "images": [
@@ -4432,7 +4474,11 @@
      "caption": "Kumbia Queers《God Save the Queers》（2010）",
      "link": "https://czcomfortzone.bandcamp.com/album/kumbia-queers-god-save-the-queers"
     }
-   ]
+   ],
+   "base": "布宜諾斯艾利斯",
+   "countryEn": "Argentina",
+   "lat": -34.6,
+   "lon": -58.38
   },
   "susobrino": {
    "name": "Susobrino",
