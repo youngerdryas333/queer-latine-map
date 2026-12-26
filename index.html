@@ -392,6 +392,7 @@ details.more p{font-size:17px}
 .mlegend span{display:flex;align-items:center;gap:8px}.mlegend i{display:inline-block;flex:none}
 .lg-c{width:16px;height:12px;background:#e9b3c3;border:1px solid #2b2621}.lg-r{width:22px;height:4px;background:#d1497c}.lg-x{width:22px;height:0;border-top:2px dashed #f08ab0;opacity:.8}
 #globe text.rlab{paint-order:stroke;stroke:#140c17;stroke-width:3.5px;stroke-linejoin:round}
+#globe text.clab{stroke:none;font-weight:400}
 </style>
 </head>
 <body>
@@ -493,7 +494,8 @@ const TW=(t,f)=>[...String(t)].reduce((w,c)=>w+(c.charCodeAt(0)>255?f:f*.6),0);
 /* push apart pins closer than d px (deterministic, same result every frame) */
 function spreadPts(P,d){for(let it=0;it<80;it++){let m=false;for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const a=P[i],b=P[j];let dx=b.x-a.x,dy=b.y-a.y,r=Math.hypot(dx,dy);if(r<d){if(r<.01){const t=(i*2.399+j*1.7)%6.283;dx=Math.cos(t);dy=Math.sin(t);r=1}const k=(d-r)/2/r;a.x-=dx*k;a.y-=dy*k;b.x+=dx*k;b.y+=dy*k;m=true}}if(!m)break}}
 /* route names: numbered for the main route, smaller "+" for the encore; placed where they hit no other label or pin */
-function routeLabels(Q,P,obst,W,H){const out=[],boxes=[...(obst||[])],tw=TW;
+let RBOX=[];
+function routeLabels(Q,P,obst,W,H){const out=[],boxes=[...(obst||[])],tw=TW;RBOX=boxes;
   const hit=(b)=>b.x<4||b.y<4||b.x+b.w>W-4||b.y+b.h>H-4||boxes.some(o=>b.x<o.x+o.w&&b.x+b.w>o.x&&b.y<o.y+o.h&&b.y+b.h>o.y)||P.some(p=>p.x>b.x-8&&p.x<b.x+b.w+8&&p.y>b.y-8&&p.y<b.y+b.h+8);
   Q.forEach(q=>{const main=true,f=12,name=gname(q.g),w=tw(name,f)+4,h=f+4;
     const C=[[12,-h/2],[-12-w,-h/2],[-w/2,-14-h],[-w/2,12],[10,-12-h],[-10-w,-12-h],[10,10],[-10-w,10],[20,-h/2],[-20-w,-h/2],[-w/2,-24-h],[-w/2,22]];
@@ -503,12 +505,22 @@ function routeLabels(Q,P,obst,W,H){const out=[],boxes=[...(obst||[])],tw=TW;
     {const lx=Math.max(best.x,Math.min(q.x,best.x+best.w)),ly=Math.max(best.y,Math.min(q.y,best.y+best.h));if(Math.hypot(lx-q.x,ly-q.y)>16)out.push(`<line x1="${q.x}" y1="${q.y}" x2="${lx}" y2="${ly}" stroke="#eee5d3" stroke-opacity=".7" stroke-width="1.2" pointer-events="none"/>`)}
     out.push(`<text class="rlab" x="${best.x+2}" y="${best.y+h-4}" font-size="${f}" font-weight="700" fill="#eee5d3" pointer-events="none">${esc(name)}</text>`)});
   return out.join("")}
+/* country names on the home globe (ching 2026-12-26): faint, wide-spaced base-map text; only where they hit no genre label, pin or each other; small places appear when zoomed in */
+const CNAMES=[["墨西哥",-102,24,0],["美國",-98,39,0],["古巴",-79,21.9,1.3],["牙買加",-77.4,18.15,1.7],["多明尼加",-70.4,18.85,1.7],["波多黎各",-66.4,18.25,2.2],["貝里斯",-88.7,17.2,2.2],["巴拿馬",-80.1,8.4,1.8],["哥倫比亞",-73.8,3.6,0],["委內瑞拉",-66.2,7.4,0],["厄瓜多",-78.4,-1.4,1.6],["秘魯",-75,-9.6,0],["巴西",-51,-10,0],["巴拉圭",-58.2,-23.2,1.6],["烏拉圭",-56,-32.8,1.8],["阿根廷",-65,-35.5,0],["智利",-71.2,-27.5,1.5],["庫拉索",-68.95,12.17,2.6],["馬丁尼克",-61.02,14.64,3],["瓜地洛普",-61.58,16.25,99],["葡萄牙",-8.1,39.6,1.6],["法國",2.4,46.6,0],["荷蘭",5.6,52.3,1.8],["安哥拉",17.6,-12.4,0],["南非",24,-30.5,0]];
+function countryLabels(P,W,H,zoom,vis,extra){const boxes=[...RBOX,...(extra||[])],out=[],f=11;
+  const hit=b=>b.x<4||b.y<4||b.x+b.w>W-4||b.y+b.h>H-4||boxes.some(o=>b.x<o.x+o.w&&b.x+b.w>o.x&&b.y<o.y+o.h&&b.y+b.h>o.y)||P.some(p=>p.x>b.x-7&&p.x<b.x+b.w+7&&p.y>b.y-7&&p.y<b.y+b.h+7);
+  const ctr=proj.invert([W/2,H/2]);CNAMES.forEach(([t,lon,lat,mz])=>{if(zoom<mz||!vis([lon,lat])||d3.geoDistance([lon,lat],ctr)>1.2)return;const[x0,y0]=proj([lon,lat]),w=TW(t,f)+(t.length-1)*f*.3+4,h=f+4;let b=null,x,y;
+    for(const[dx,dy]of[[0,0],[0,-14],[0,14],[-22,0],[22,0],[0,-26],[0,26],[-30,-14],[30,14],[-30,14],[30,-14]]){const c={x:x0+dx-w/2,y:y0+dy-h/2,w,h};if(!hit(c)){b=c;x=x0+dx;y=y0+dy;break}}
+    if(!b)return;boxes.push(b);
+    out.push(`<text class="clab" x="${x+f*.15}" y="${y+f/2-1}" text-anchor="middle" font-size="${f}" letter-spacing=".3em" fill="#2b2621" fill-opacity=".62" pointer-events="none">${esc(t)}</text>`)});
+  return out.join("")}
 function globeSVG(W,H,o){
   proj.translate([W/2,H/2]).scale(Math.min(W,H)/2*.92*o.zoom).rotate(o.rot);
   const R=proj.scale(),[cx,cy]=proj.translate(),center=proj.invert([W/2,H/2]),vis=p=>d3.geoDistance(p,center)<Math.PI/2-.02;
   const hot=new Set(G.filter(o.pass).map(g=>g.countryEn)),selC=o.selC||(o.sel&&byId[o.sel]&&byId[o.sel].countryEn);
   let s=DEFS+`<circle cx="${cx}" cy="${cy}" r="${R*1.08}" fill="url(#halo)"/><path d="${path({type:"Sphere"})}" fill="url(#sea)" stroke="#eee5d3" stroke-opacity="1" stroke-width="2.5"/><path d="${path(grat)}" fill="none" stroke="#2b2621" stroke-opacity=".12"/>`;
   s+=world.features.map(f=>{const n=f.properties.name;return `<path d="${path(f)||""}" fill="${n===selC?"#d1497c":hot.has(n)?"#e9b3c3":"#eee5d3"}" stroke="#2b2621" stroke-width=".7"/>`}).join("");
+  const CLI=s.length;
   const fl=F.filter(f=>{const a=byId[f.from],b=byId[f.to];return(!a.year||o.pass(a))&&(!b.year||o.pass(b))&&(!o.only||f.from===o.sel||f.to===o.sel)});
   s+=fl.map(f=>{const on=o.sel&&(f.from===o.sel||f.to===o.sel),d=path({type:"LineString",coordinates:[pos(f.from),pos(f.to)]});return d?`<path class="flow" d="${d}" stroke="${on?"#d1497c":"#2b2621"}" stroke-opacity="${on?1:o.route?.28:.6}"/>`:""}).join("");
   if(!o.only)s+=A.filter(a=>vis([a.lon,a.lat])).map(a=>{const[x,y]=proj([a.lon,a.lat]);return `<rect x="${x-4}" y="${y-4}" width="8" height="8" fill="none" stroke="#eee5d3" stroke-width="1.8" transform="rotate(45 ${x} ${y})"/><text x="${x+9}" y="${y+4}" font-size="13" fill="#eee5d3">${esc(a.zh)}</text>`}).join("");
@@ -525,7 +537,8 @@ function globeSVG(W,H,o){
     return `<g class="pin" data-id="${esc(g.id)}" data-x="${x}" data-y="${y}" style="cursor:pointer" opacity="${o.pass(g)?1:.25}">${on?drop(x,y):orb(x,y)}<circle cx="${x}" cy="${y}" r="${hr}" fill="transparent"/></g>`}).join("");
   if(o.route){const ob=A.filter(a=>vis([a.lon,a.lat])).map(a=>{const[x,y]=proj([a.lon,a.lat]);return{x:x-6,y:y-10,w:TW(a.zh,13)+16,h:16}});
     if(vis(START)){const[x,y]=proj(START),r=Math.max(26,R*.075),w=TW("START・哥倫比亞",15);ob.push({x:x-r-8-w,y:y-10,w,h:18})}
-    s+=routeLabels(RTE.map(id=>at[id]).filter(Boolean),P,ob,W,H)}
+    s+=routeLabels(RTE.map(id=>at[id]).filter(Boolean),P,ob,W,H);
+    if(o.clabels)s=s.slice(0,CLI)+countryLabels(P,W,H,o.zoom,vis,ob)+s.slice(CLI)}
   s+=`<ellipse cx="${cx-R*.32}" cy="${cy-R*.52}" rx="${R*.34}" ry="${R*.12}" transform="rotate(-28 ${cx-R*.32} ${cy-R*.52})" fill="#fff" opacity=".18" pointer-events="none"/>`;
   return s;
 }
@@ -541,10 +554,11 @@ function regionSVG(W,H,o){
   (o.ids||[]).forEach(id=>{const g=byId[id];if(!g||!g.year)return;const p=pr([g.lon,g.lat]);if(!inV(p))return;s+=`<g>${orb(p[0],p[1])}${Math.hypot(p[0]-m[0],p[1]-m[1])>46?lab(p[0],p[1],gname(g),0):""}</g>`});
   (o.pts||[]).forEach(q=>{const p=pr([q.lon,q.lat]);if(inV(p))s+=`<g>${orb(p[0],p[1])}${lab(p[0],p[1],q.label||"",1)}</g>`});
   if(!o.nodrop)s+=drop(m[0],m[1])+(o.label?lab(m[0]+2,m[1],o.label,1):"");
+  if(!o.nodrop&&o.label&&o.sub)s+=`<text class="csub" x="${m[0]+14}" y="${m[1]+21}" font-size="11" letter-spacing=".2em" style="fill:#2b2621;stroke:#eee5d3;stroke-width:3px;paint-order:stroke;stroke-linejoin:round;font-weight:400">${esc(o.sub)}</text>`;
   return s;
 }
 const svg=d3.select("#globe");
-function draw(){const el=svg.node(),W=el.clientWidth,H=el.clientHeight;if(!W||!world)return;el.innerHTML=globeSVG(W,H,{rot,zoom,pass,hover,start:true,route:true,spread:18})}
+function draw(){const el=svg.node(),W=el.clientWidth,H=el.clientHeight;if(!W||!world)return;el.innerHTML=globeSVG(W,H,{rot,zoom,pass,hover,start:true,route:true,spread:18,clabels:true})}
 const ro=new ResizeObserver(draw);ro.observe($("fig"));
 
 function tip(id,x,y){const t=$("tip");if(!id){t.hidden=true;return}const g=byId[id];t.innerHTML=`<b>${esc(g.name.split("（")[0])}</b>${esc(g.country||(g.kind==="hub"?"講座路線":""))}<br><small>點擊進入</small>`;t.style.left=x+"px";t.style.top=y+"px";t.hidden=false}
@@ -644,7 +658,7 @@ function page(id){
     <div class="era">${esc(g.era)}</div>
     ${rel?`<div class="rel"><h3>相關曲風</h3><div class="links">${rel}</div></div>`:""}
     ${g.see&&g.see.length?`<div class="rel"><h3>${esc(g.seeTitle||"延伸")}</h3><div class="links">${g.see.map(x=>`<a href="${esc(/^#[\w-]+$/.test(x.href)?x.href:"#map")}">${esc(x.name)}</a>`).join("")}</div></div>`:""}
-  </div>${miniMap(hub?Object.assign({lon:g.lon,lat:g.lat,aria:g.name+" 的城市"},g.globe):{lon:g.lon,lat:g.lat,sel:g.id,ids:near,label:short(g.place),aria:g.name+" 的發源地"})}</div></section>
+  </div>${miniMap(hub?Object.assign({lon:g.lon,lat:g.lat,aria:g.name+" 的城市"},g.globe):{lon:g.lon,lat:g.lat,sel:g.id,ids:near,label:short(g.place),sub:(short(g.country)!==short(g.place)?short(g.country):""),aria:g.name+" 的發源地"})}</div></section>
   <section class="band" style="padding-top:0"><div class="wrap cols">
     <div class="stackg">
       ${(g.cards||[]).map(c=>c.href&&/^#[\w-]+$/.test(c.href)?`<a class="glass cardlink" href="${esc(c.href)}"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}<span class="cgo">點入 →</span></a>`:`<div class="glass"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}</div>`).join("")}
