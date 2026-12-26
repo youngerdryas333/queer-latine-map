@@ -3,7 +3,7 @@
    之後有海報或照片：左上角（disco 球那一區）是留給它們的位置。 */
 (function(){
   const RM=matchMedia("(prefers-reduced-motion: reduce)");
-  const PARTIES=[["Putivuelta","波哥大","putivuelta"],["House of Tupamaras","波哥大","house-of-tupamaras"],["Grilleo","麥德林","grilleo"],["Mami Slut","墨西哥城","mami-slut"],["Cumbiatón L.A.","洛杉磯","cumbiaton-l-a"],["Hyperperreo","邁阿密","hyperperreo"],["Trakata","紐約","trakata"],["Exilio","倫敦","exilio"],["2CPerrea","倫敦","2cperrea"],["Suzio","倫敦","suzio"],["Latineo","巴塞隆納","latineo"],["Puticlub","柏林","puticlub"]];
+  const PARTIES=[["Putivuelta","波哥大","putivuelta"],["House of Tupamaras","波哥大","house-of-tupamaras"],["Grilleo","麥德林","grilleo"],["Mami Slut","墨西哥城","mami-slut"],["Cumbiatón L.A.","洛杉磯","cumbiaton-l-a"],["Hyperperreo","邁阿密","hyperperreo"],["Trakata","紐約","trakata"],["Exilio","倫敦","exilio"],["2CPerrea","倫敦","2cperrea"],["Suzio","倫敦","suzio"],["Latineo","巴塞隆納","latineo"],["Neowarras","瓦倫西亞","neowarras"],["Puticlub","柏林","puticlub"]];
   let sky=null,fx=[],offs=[];
   const pop=(x,y,n,big)=>{/* 小愛心／彩紙從一點噴出來，1.6 秒後自己消失 */
     const cs=["#d9534f","#e8913a","#e0bd57","#5fa36a","#4a7fb5","#8a5a9e","#8fc9e8","#f2a9c0","#f4efe6"];

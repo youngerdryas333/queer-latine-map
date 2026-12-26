@@ -8301,6 +8301,33 @@
      "u": "https://www.instagram.com/suzio.ldn/"
     }
    ]
+  },
+  "neowarras": {
+   "name": "Neowarras",
+   "kind": "scene",
+   "from": "西班牙瓦倫西亞",
+   "base": "瓦倫西亞",
+   "countryEn": "Spain",
+   "lat": 39.47,
+   "lon": -0.38,
+   "tagline": "瓦倫西亞的酷兒 rave",
+   "points": [
+    "創辦人 Yassy Elkak",
+    "以高 BPM 電子、trance 和 hyperpop 為主",
+    "2026 年和倫敦的 2CPerrea 在柏林合辦一場"
+   ],
+   "sources": [
+    {
+     "t": "Dazed：When London’s queer Latinx community met Valencia’s horniest hyperpop party（2026）",
+     "u": "https://www.dazeddigital.com/fashion/article/71203/1/when-london-s-queer-latinx-community-met-valencia-s-horniest-hyperpop-party"
+    }
+   ],
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/neowarras/"
+    }
+   ]
   }
  },
  "queer": {
@@ -8377,7 +8404,7 @@
    "name": "酷兒派對：從波哥大到柏林",
    "sub": "從波哥大到柏林",
    "country": "",
-   "place": "波哥大・麥德林・墨西哥城・洛杉磯・邁阿密・紐約・巴塞隆納・柏林・倫敦",
+   "place": "波哥大・麥德林・墨西哥城・洛杉磯・邁阿密・紐約・巴塞隆納・瓦倫西亞・柏林・倫敦",
    "countryEn": "",
    "lat": 49.5,
    "lon": 10,
@@ -8401,6 +8428,12 @@
      "tag": "queer",
      "scene": true,
      "note": "巴塞隆納，2023 年由三位智利移民創辦，以 FLINTA* 為主。"
+    },
+    {
+     "name": "Neowarras",
+     "tag": "queer",
+     "scene": true,
+     "note": "瓦倫西亞的酷兒 rave，Yassy Elkak 創辦，放高 BPM 電子、trance 和 hyperpop。"
     },
     {
      "name": "Puticlub",
@@ -8508,6 +8541,11 @@
       "lon": -0.13,
       "lat": 51.51,
       "label": "倫敦"
+     },
+     {
+      "lon": -0.38,
+      "lat": 39.47,
+      "label": "瓦倫西亞"
      }
     ]
    },
