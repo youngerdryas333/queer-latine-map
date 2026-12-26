@@ -324,7 +324,7 @@ html.proj #devSec{display:none}
 .bcw-i b{font-size:14px;line-height:1.25;margin-top:7px;overflow-wrap:anywhere}.bcw-i small{font-size:13px;color:#6b6257;margin-top:2px}
 .bcw-all{display:inline-block;margin:0 18px;background:#1a1714;color:#eee5d3;font-weight:700;padding:8px 14px;text-decoration:none;box-shadow:3px 3px 0 #d1497c}
 .bcw.wallpc{display:flex;flex-direction:column;padding:0}.bcw.wallpc .bcw-g{gap:14px 14px;padding:14px 16px 16px}.bcw.wallpc .bcw-i b{font-size:13px;margin-top:5px}.bcw.wallpc .bcw-i small{font-size:12px}
-.bcw.low{margin:16px 12px 0;padding:0}.bcw-top .bcw-all{margin:0;font-size:14px;padding:6px 12px}.bcw-top{gap:10px 16px}.bcw-top span{flex:1}
+.bcw.low{margin:16px 12px 0;padding:0}.bcw.wallpc .bcw-top{padding-top:22px;justify-content:flex-end}.bcw.wallpc .bcw-top span{flex:0 1 auto}.pc.stk.wlab{background:transparent;color:var(--ink);box-shadow:none;font-size:20px;padding:4px 0}.bcw-top .bcw-all{margin:0;font-size:14px;padding:6px 12px}.bcw-top{gap:10px 16px}.bcw-top span{flex:1}
 .lmg{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}.lm b{display:block;margin-top:8px;font-size:15px}
 .lmv{position:relative;aspect-ratio:16/9;background:#000;border:2px solid #eee5d3;box-shadow:5px 5px 0 #d1497c}.lmv.tall{aspect-ratio:9/16;max-width:260px}.lmv.sq{aspect-ratio:1/1;max-width:340px}.lmv iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .albums{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px}
@@ -661,20 +661,23 @@ function page(id){
 }
 
 /* label pages: the Bandcamp release wall takes the ring's place on the first screen */
-const wallHTML=(a,w)=>`<div class="bcw-top"><b>${esc(a.name)}</b><span>Bandcamp 上的發行・${w.items.length} 張，新到舊</span><a class="bcw-all" href="${esc(w.url)}" target="_blank" rel="noopener">到 Bandcamp 看全部 ↗</a></div><div class="bcw-g">${w.items.map(x=>`<a class="bcw-i" href="${esc(/^https:/.test(x.link)?x.link:"#")}" target="_blank" rel="noopener"><img src="${esc(x.src)}" alt="" loading="lazy"><b>${esc(x.t)}</b><small>${esc(x.a)}${x.d?"・"+esc(x.d.slice(0,4)):""}</small></a>`).join("")}</div>`;
+const wallHTML=(a,w)=>`<div class="bcw-top"><span>Bandcamp 上的發行・${w.items.length} 張，新到舊</span><a class="bcw-all" href="${esc(w.url)}" target="_blank" rel="noopener">到 Bandcamp 看全部 ↗</a></div><div class="bcw-g">${w.items.map(x=>`<a class="bcw-i" href="${esc(/^https:/.test(x.link)?x.link:"#")}" target="_blank" rel="noopener"><img src="${esc(x.src)}" alt="" loading="lazy"><b>${esc(x.t)}</b><small>${esc(x.a)}${x.d?"・"+esc(x.d.slice(0,4)):""}</small></a>`).join("")}</div>`;
 function placeWall(a){const box=$("collage"),w=a.bcwall,W=box.clientWidth;document.querySelectorAll("#page .bcw.low").forEach(e=>e.remove());
   const el=document.createElement("div");el.className="bcw wallpc";el.innerHTML=wallHTML(a,w);
-  if(innerWidth<700){el.classList.add("low");box.insertAdjacentElement("afterend",el);return}
-  /* stickers move into one row beside the title, so the wall can use the whole space above */
-  {const t=box.querySelector(".pc.title");let x=t.offsetLeft+t.offsetWidth+28;const y0=t.offsetTop+t.offsetHeight*.45;
-   box.querySelectorAll(".pc.stk").forEach(e=>{e.style.left=x+"px";e.style.top=Math.round(y0)+"px";e.style.transform="none";x+=e.offsetWidth+14})}
-  /* the wall shows every release at once (no scrolling inside it, ching 2026-12-26): it uses the whole width at the top and
-     takes the height it needs; if that reaches the title, the title band moves down and the first screen grows with it */
-  const top=10;Object.assign(el.style,{position:"absolute",left:"12px",top:top+"px",width:(W-24)+"px",zIndex:40});box.appendChild(el);
+  /* big title sits above the wall, its lower edge lapping onto the wall's top frame like a sticker (ching 2026-12-26);
+     LABEL and the link stickers line up to its right; the wall shows every release and the first screen takes its height */
+  const t=box.querySelector(".pc.title"),h2=t.querySelector("h2"),p=t.querySelector("p");
+  h2.style.fontSize=`${Math.round(Math.min(96,Math.max(56,W*.065)))}px`;t.style.transform="rotate(-2deg)";t.style.left="28px";t.style.top="14px";
+  if(p)p.style.display="none";
+  const th=h2.offsetHeight,cy=14+th*.5;let x=28+t.offsetWidth+24;
+  const lab=document.createElement("div");lab.className="pc stk wlab";lab.textContent=p?p.textContent:"LABEL";box.appendChild(lab);
+  let y=cy,sb=0;[lab,...box.querySelectorAll(".pc.stk:not(.wlab)")].forEach(e=>{e.style.transform="none";if(x+e.offsetWidth>W-12){x=28;y=Math.max(y,14+th)+e.offsetHeight/2+12}
+    e.style.left=x+"px";e.style.top=Math.round(y-e.offsetHeight/2)+"px";x+=e.offsetWidth+14;if(y>cy)sb=Math.max(sb,y+e.offsetHeight/2)});
+  box.querySelectorAll(".pc.globe,.pc.tias").forEach(e=>e.style.top="0px");
+  const top=Math.max(14+Math.round(th*.86),sb?Math.round(sb+12):0);Object.assign(el.style,{position:"absolute",left:"12px",top:top+"px",width:(W-24)+"px",zIndex:40});box.appendChild(el);
   {const g=el.querySelector(".bcw-g"),gw=g.clientWidth-32,n=w.items.length,c=Math.max(1,Math.min(n,Math.floor((gw+14)/(n>8?159:Math.min(214,Math.max(159,gw/6))))));
    g.style.gridTemplateColumns=`repeat(${c},minmax(0,1fr))`}
-  const t=box.querySelector(".pc.title"),low=[...box.querySelectorAll(".pc.title,.pc.stk,.pc.globe,.pc.tias")],need=top+el.offsetHeight+22,tt=Math.min(...low.map(e=>e.offsetTop));
-  if(need>tt){const d=need-tt;low.forEach(e=>e.style.top=(e.offsetTop+d)+"px");box.style.height=(box.clientHeight+d)+"px"}}
+  box.style.height=(top+el.offsetHeight+76)+"px"}
 const lowMedia=M=>{const L=(M||[]).map(m=>{const id=m.type==="youtube"&&ytId(m.url||"");
   if(id&&EMBED)return `<div class="lm"><div class="lmv${/\/shorts\//.test(m.url)?" tall":""}"><iframe src="https://${YTH}/embed/${esc(id)}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(m.title||"YouTube")}"></iframe></div><b>${esc(m.title||"")}</b></div>`;
   if(m.type==="bandcamp"&&/^\d+$/.test(String(m.track||m.album||""))&&EMBED)return `<div class="lm"><div class="lmv sq"><iframe src="https://bandcamp.com/EmbeddedPlayer/${m.track?"track":"album"}=${esc(String(m.track||m.album))}/size=large/bgcol=1a1714/linkcol=d1497c/minimal=true/transparent=true/" loading="lazy" seamless title="${esc(m.title||"Bandcamp")}"></iframe></div><b>${esc(m.title||"")}</b></div>`;return ""}).join("");
