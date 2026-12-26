@@ -3574,7 +3574,72 @@
      "best": "最佳瀏覽方式：開到最大聲 ✦ 1024×768"
     }
    },
-   "yearLabel": "2021/2022"
+   "yearLabel": "2021/2022",
+   "albums": [
+    {
+     "title": "XOXO",
+     "artist": "MUAKK（合輯）",
+     "year": 2023,
+     "src": "https://f4.bcbits.com/img/a0988193968_5.jpg",
+     "link": "https://muakk.bandcamp.com/album/xoxo"
+    },
+    {
+     "title": "XOXO II",
+     "artist": "MUAKK（合輯）",
+     "year": 2024,
+     "src": "https://f4.bcbits.com/img/a3261535464_5.jpg",
+     "link": "https://muakk.bandcamp.com/album/xoxo-ii"
+    },
+    {
+     "title": "XOXO III",
+     "artist": "MUAKK（合輯）",
+     "year": 2025,
+     "src": "https://f4.bcbits.com/img/a2126407736_5.jpg",
+     "link": "https://muakk.bandcamp.com/album/xoxo-iii"
+    },
+    {
+     "title": "#LATINCORESTARTERPACK",
+     "artist": "GLOBALCORE（合輯）",
+     "year": 2025,
+     "src": "https://f4.bcbits.com/img/a3353004792_5.jpg",
+     "link": "https://globalcore.bandcamp.com/album/latincorestarterpack"
+    },
+    {
+     "title": "GLOBALCORE",
+     "artist": "GLOBALCORE（合輯）",
+     "year": 2025,
+     "src": "https://f4.bcbits.com/img/a3912624561_5.jpg",
+     "link": "https://globalcore.bandcamp.com/album/globalcore"
+    },
+    {
+     "title": "Sueños En La Tormenta",
+     "artist": "Various Artists",
+     "year": 2025,
+     "src": "https://f4.bcbits.com/img/a2037571076_5.jpg",
+     "link": "https://rattlesnakke.bandcamp.com/album/sue-os-en-la-tormenta"
+    },
+    {
+     "title": "PERREOTEK V",
+     "artist": "AnGeLZ",
+     "year": 2025,
+     "src": "https://f4.bcbits.com/img/a3401314943_5.jpg",
+     "link": "https://angelsrecs.bandcamp.com/album/perreotek-v"
+    },
+    {
+     "title": "no pare, sigue sigue 4",
+     "artist": "TraTraTrax（合輯）",
+     "year": 2025,
+     "src": "https://f4.bcbits.com/img/a1866960330_5.jpg",
+     "link": "https://tratratrax.bandcamp.com/album/no-pare-sigue-sigue-4"
+    },
+    {
+     "title": "TU LATINA MAMI",
+     "artist": "ELLA（TRAMPA）",
+     "year": 2026,
+     "src": "https://f4.bcbits.com/img/a2405422338_5.jpg",
+     "link": "https://traaampaaa.bandcamp.com/album/tu-latina-mami"
+    }
+   ]
   },
   {
    "id": "vallenato",

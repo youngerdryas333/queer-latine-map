@@ -58,3 +58,11 @@ body.y2k #page .glass h3::before{content:"★ ";color:var(--y-mus)}
 @keyframes y2ksp{to{opacity:0;transform:translate(-50%,10px) scale(.4)}}
 @media(prefers-reduced-motion:reduce){.y2k-sky i,.y2k-mq-in,.y2k-new{animation:none}.y2k-pop{transition:none}}
 @media(max-width:700px){.y2k-pop,.y2k-new{display:none}.y2k-mq{top:58px}}
+/* 推薦專輯：Y2K 小視窗 */
+body.y2k .alb{background:#eee5d3;color:#1a1714;border:2px solid #1a1714;box-shadow:4px 4px 0 #d1497c;gap:0;padding-bottom:8px}
+body.y2k .alb::before{content:"♪ album.exe      _ □ ×";white-space:pre;display:block;padding:2px 6px;background:linear-gradient(90deg,#d1497c,#7d9ea6);color:#fff;font:700 11px/16px ui-monospace,Menlo,monospace;border-bottom:2px solid #1a1714;overflow:hidden}
+body.y2k .alb img{border:0;border-bottom:2px solid #1a1714;box-shadow:none}
+body.y2k .alb:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #e0bd57}
+body.y2k .alb:hover img{transform:none}
+body.y2k .alb b{font:900 14px/1.2 ui-monospace,Menlo,monospace;margin:6px 8px 0;overflow-wrap:anywhere}
+body.y2k .alb small{margin:2px 8px 0;font-size:12px;opacity:.8}
