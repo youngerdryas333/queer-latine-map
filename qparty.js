@@ -3,7 +3,7 @@
    之後有海報或照片：左上角（disco 球那一區）是留給它們的位置。 */
 (function(){
   const RM=matchMedia("(prefers-reduced-motion: reduce)");
-  const PARTIES=[["Putivuelta","波哥大","putivuelta"],["House of Tupamaras","波哥大","house-of-tupamaras"],["Grilleo","麥德林","grilleo"],["Mami Slut","墨西哥城","mami-slut"],["Cumbiatón L.A.","洛杉磯","cumbiaton-l-a"],["Exilio","倫敦","exilio"],["2CPerrea","倫敦","2cperrea"],["Latineo","巴塞隆納","latineo"],["Puticlub","柏林","puticlub"]];
+  const PARTIES=[["Putivuelta","波哥大","putivuelta"],["House of Tupamaras","波哥大","house-of-tupamaras"],["Grilleo","麥德林","grilleo"],["Mami Slut","墨西哥城","mami-slut"],["Cumbiatón L.A.","洛杉磯","cumbiaton-l-a"],["Hyperperreo","邁阿密","hyperperreo"],["Trakata","紐約","trakata"],["Exilio","倫敦","exilio"],["2CPerrea","倫敦","2cperrea"],["Latineo","巴塞隆納","latineo"],["Puticlub","柏林","puticlub"]];
   let sky=null;
   const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
   const disco=s=>{let t="";for(let y=-30;y<=30;y+=6)for(let x=-60;x<=60;x+=6){const v=((x*7+y*13)%5+5)%5;t+=`<rect x="${x}" y="${y}" width="5" height="5" fill="${["#cfd3d8","#9aa1aa","#eef0f2","#b8a6c8","#f2c4d3"][v]}"/>`}

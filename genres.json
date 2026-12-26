@@ -8217,6 +8217,59 @@
      }
     ]
    }
+  },
+  "hyperperreo": {
+   "name": "Hyperperreo",
+   "kind": "scene",
+   "from": "美國邁阿密",
+   "base": "Miami",
+   "countryEn": "United States of America",
+   "lat": 25.76,
+   "lon": -80.19,
+   "tagline": "邁阿密的 perreo rave",
+   "points": [
+    "自稱「對 perreo 的包容式詮釋」",
+    "把 reggaetón、dembow、hyperpop 和 trance 混成高能量的 rave"
+   ],
+   "sources": [
+    {
+     "t": "Shotgun：Hyperperreo",
+     "u": "https://shotgun.live/en/venues/hyperperreo"
+    }
+   ],
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/hyperperreo/"
+    }
+   ]
+  },
+  "trakata": {
+   "name": "Trakata",
+   "kind": "scene",
+   "from": "美國紐約",
+   "base": "New York",
+   "countryEn": "United States of America",
+   "lat": 40.69,
+   "lon": -73.94,
+   "tagline": "紐約的酷兒拉丁派對",
+   "points": [
+    "2025 年起在布魯克林 Bushwick 舉辦，第一場來了約 600 人",
+    "主辦人 Tani Shimizu 是 26 歲的秘魯裔跨性別男性",
+    "「由酷兒拉丁人打造、也為酷兒拉丁人而辦」，也替跨性別和酷兒拉丁組織募款"
+   ],
+   "sources": [
+    {
+     "t": "The FADER：Trakata, New York City’s queer Latine party（2026）",
+     "u": "https://www.thefader.com/2026/12/04/trakata-nyc-party-tani-shimizu-interview"
+    }
+   ],
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/trakata_nyc/"
+    }
+   ]
   }
  },
  "queer": {
@@ -8293,12 +8346,12 @@
    "name": "酷兒派對：從波哥大到柏林",
    "sub": "從波哥大到柏林",
    "country": "",
-   "place": "波哥大・麥德林・墨西哥城・洛杉磯・巴塞隆納・柏林・倫敦",
+   "place": "波哥大・麥德林・墨西哥城・洛杉磯・邁阿密・紐約・巴塞隆納・柏林・倫敦",
    "countryEn": "",
    "lat": 49.5,
    "lon": 10,
    "year": "",
-   "era": "不是曲風，是酷兒和移民替自己開的舞池：先在波哥大、麥德林、墨西哥城、洛杉磯，再到歐洲城市",
+   "era": "不是曲風，是酷兒和移民替自己開的舞池：先在波哥大、麥德林、墨西哥城、洛杉磯、邁阿密、紐約，再到歐洲城市",
    "tags": [
     "queer"
    ],
@@ -8337,7 +8390,7 @@
      "note": "倫敦的地下 perreo 之夜。"
     }
    ],
-   "seeTitle": "美洲的酷兒派對",
+   "seeTitle": "美洲的派對",
    "see": [
     {
      "name": "Putivuelta（波哥大）",
@@ -8358,6 +8411,14 @@
     {
      "name": "Cumbiatón L.A.（洛杉磯）",
      "href": "#artist-cumbiaton-l-a"
+    },
+    {
+     "name": "Hyperperreo（邁阿密）",
+     "href": "#artist-hyperperreo"
+    },
+    {
+     "name": "Trakata（紐約）",
+     "href": "#artist-trakata"
     }
    ],
    "globe": {
@@ -8385,6 +8446,16 @@
       "lon": -118.24,
       "lat": 34.05,
       "label": "洛杉磯"
+     },
+     {
+      "lon": -80.19,
+      "lat": 25.76,
+      "label": "邁阿密"
+     },
+     {
+      "lon": -73.94,
+      "lat": 40.69,
+      "label": "紐約"
      },
      {
       "lon": 2.17,
@@ -8427,6 +8498,14 @@
     {
      "t": "PBS SoCal：Cumbiatón, a Safe Space for L.A.'s Queer and Latinx Communities",
      "u": "https://pbssocal.org/shows/southland-sessions/this-vibrant-dance-party-is-a-safe-space-for-l-a-s-latinx-and-queer-communities"
+    },
+    {
+     "t": "Shotgun：Hyperperreo",
+     "u": "https://shotgun.live/en/venues/hyperperreo"
+    },
+    {
+     "t": "The FADER：Trakata, New York City’s queer Latine party（2026）",
+     "u": "https://www.thefader.com/2026/12/04/trakata-nyc-party-tani-shimizu-interview"
     }
    ],
    "media": [],
@@ -8435,8 +8514,8 @@
    "cards": [
     {
      "h": "先從美洲開始",
-     "p": "波哥大的 Putivuelta（2018 年起）、麥德林由跨性別者主導的 Grilleo，都在自己的城市替酷兒開出 perreo 和 guaracha 的舞池；更早一點，2010 年代中後期墨西哥城的 Mami Slut 也是這樣。在洛杉磯，Cumbiatón L.A.（2017 年起）由酷兒和無證移民主導，是跨世代的 cumbia 派對。",
-     "lead": "波哥大、麥德林、墨西哥城、洛杉磯的酷兒，先在自己的城市開出舞池。"
+     "p": "波哥大的 Putivuelta（2018 年起）、麥德林由跨性別者主導的 Grilleo，都在自己的城市替酷兒開出 perreo 和 guaracha 的舞池；更早一點，2010 年代中後期墨西哥城的 Mami Slut 也是這樣。在洛杉磯，Cumbiatón L.A.（2017 年起）由酷兒和無證移民主導，是跨世代的 cumbia 派對。邁阿密的 Hyperperreo 把 reggaetón、dembow、hyperpop 和 trance 混成 rave；紐約的 Trakata（2025 年起）則是 Tani Shimizu 為酷兒拉丁人辦的派對，也替跨性別和酷兒拉丁組織募款。",
+     "lead": "波哥大、麥德林、墨西哥城、洛杉磯、紐約的酷兒，先在自己的城市開出舞池。"
     }
    ],
    "cardsEnd": [
