@@ -263,7 +263,8 @@ html.proj #devSec{display:none}
 #lb{position:fixed;inset:0;z-index:200;background:rgba(26,23,20,.88);display:grid;place-items:center;padding:4vw}
 #lb[hidden]{display:none}
 .pc .vid.tall{aspect-ratio:9/16}
-#lb.tall .lbin{width:min(420px,100%,calc((100vh - 8vw - 60px)*9/16))}
+#lb.tall .lbin{width:min(420px,100%,calc((100vh - 8vw - 150px)*9/16))}
+#lb.tall .lbcap{font-size:clamp(14px,1.25vw,17px);padding:8px 12px;min-height:3.1em}
 #lb.tall .lbv{aspect-ratio:9/16}
 #lb .lbin{position:relative;width:min(1100px,100%,calc((100vh - 8vw - 140px)*16/9));background:#1a1714;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--q)}
 #lb .lbv{position:relative;aspect-ratio:16/9;background:#000}
@@ -880,7 +881,7 @@ const SUBS={};let subT=null,subP=null;
 function ytAPI(){return window.YT&&YT.Player?Promise.resolve():new Promise(r=>{const prev=window.onYouTubeIframeAPIReady;window.onYouTubeIframeAPIReady=()=>{prev&&prev();r()};
   if(!document.querySelector('script[src*="youtube.com/iframe_api"]')){const sc=document.createElement("script");sc.src="https://www.youtube.com/iframe_api";document.head.appendChild(sc)}})}
 function startSubs(url,cap){
-  Promise.all([SUBS[url]||(SUBS[url]=fetch(url).then(r=>r.json())),ytAPI()]).then(([cues])=>{
+  Promise.all([SUBS[url]||(SUBS[url]=fetch(url,{cache:"no-cache"}).then(r=>r.json())),ytAPI()]).then(([cues])=>{
     const f=$("lbyt");if(!f)return;
     subP=new YT.Player(f,{events:{onReady:()=>{cap.textContent="";let last=-1;
       subT=setInterval(()=>{let t;try{t=subP.getCurrentTime()}catch(e){return}
