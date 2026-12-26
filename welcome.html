@@ -62,7 +62,7 @@ body{cursor:pointer;user-select:none}
 .go{margin-top:.6vh;padding:.5em 1.3em;font:900 clamp(15px,2.3vh,21px)/1 var(--tc);color:var(--ink);background:var(--mus);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--rose);animation:pulse 1.4s ease-in-out infinite}
 @keyframes pulse{50%{box-shadow:5px 5px 0 var(--rose),0 0 0 8px rgba(224,189,87,.25)}}
 /* 兩邊跳舞的動物卡片 */
-.side{position:fixed;bottom:5vh;display:flex;flex-direction:column;gap:3vh;z-index:4;width:min(11vw,17vh)}.side.l{bottom:calc(5vh + 84px)}
+.side{position:fixed;bottom:5vh;display:flex;flex-direction:column;gap:3vh;z-index:4;width:min(11vw,17vh)}.side.l{bottom:calc(5vh + 112px)}
 .side.l{left:3vw}.side.r{right:3vw}
 .side figure{margin:0;transform:rotate(var(--rt));animation:bob 2.6s ease-in-out infinite}
 .side figure:nth-child(2){animation-delay:-1.3s}
@@ -83,9 +83,10 @@ body{cursor:pointer;user-select:none}
 .player{position:fixed;left:2.5vw;bottom:5vh;z-index:8;width:min(280px,20vw);background:var(--cream);border:2px solid var(--ink);box-shadow:5px 5px 0 var(--rose);cursor:default}
 .player .bar{display:flex;justify-content:space-between;padding:3px 8px;background:linear-gradient(90deg,var(--rose),var(--blue));color:#fff;font:700 12px/18px ui-monospace,Menlo,monospace;border-bottom:2px solid var(--ink)}
 .player iframe{display:block;border:0;width:100%;height:42px;background:var(--ink)}
+.ptabs{display:flex;border-bottom:2px solid var(--ink)}.ptabs button{flex:1;border:0;background:var(--cream);color:var(--ink);font:700 11px/1 ui-monospace,Menlo,monospace;padding:6px 4px;cursor:pointer;white-space:nowrap}.ptabs button+button{border-left:2px solid var(--ink)}.ptabs button.on{background:var(--ink);color:var(--cream)}
 .foot{position:fixed;left:0;right:0;bottom:1.2vh;z-index:6;text-align:center;font:700 12px/1 ui-monospace,Menlo,monospace;color:#bfb2a2;letter-spacing:.08em}
 .foot b{display:inline-block;padding:3px 6px;margin:0 4px;background:#000;color:#7cff8a;border:1px solid #555;letter-spacing:.2em}
-@media (max-width:900px){.side,.pop,.burst,.kao,.foot{display:none}.word{font-size:clamp(28px,10vw,60px)}:root{--S:min(38vh,74vw)}.player{left:50%;bottom:6px;width:260px;transform:translateX(-50%)}.player .bar{display:none}.stage{padding-bottom:52px}}
+@media (max-width:900px){.side,.pop,.burst,.kao,.foot{display:none}.word{font-size:clamp(28px,10vw,60px)}:root{--S:min(38vh,74vw)}.player{left:50%;bottom:6px;width:260px;transform:translateX(-50%)}.player .bar{display:none}.stage{padding-bottom:80px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.fall{display:none}.pop.p0{opacity:1;transform:none}}
 </style>
 </head>
@@ -119,7 +120,12 @@ body{cursor:pointer;user-select:none}
 <div class="pop p0 sr"><div class="bar">Perreo.exe<span>_ □ ×</span></div><div class="bd"><div class="ic">♪</div><p>Instalando perreo… 99%<small>正在安裝 perreo……99%</small></p></div><div class="bt"><span>Cancelar</span></div></div>
 
 <div class="player" data-stay><div class="bar">♪ Player<span>_ □ ×</span></div>
+  <div class="ptabs" role="tablist"><button type="button" class="on" data-src="track=1807248927" data-t="EL BLANCO NINO – CUMBIA XE2">CUMBIA XE2</button><button type="button" data-src="album=206361433" data-t="UNIVERSO SONIDERA – ESTUDIANDO CUMBIA VOL. 3">ESTUDIANDO CUMBIA 3</button></div>
   <iframe src="https://bandcamp.com/EmbeddedPlayer/track=1807248927/size=small/bgcol=1a1714/linkcol=e0bd57/artwork=none/transparent=true/" allow="autoplay" seamless title="EL BLANCO NINO – CUMBIA XE2"></iframe></div>
+<script>/* two picks, one player: only one iframe is ever loaded, so the two never play at once */
+document.querySelectorAll(".ptabs button").forEach(b=>b.addEventListener("click",e=>{e.stopPropagation();if(b.classList.contains("on"))return;
+  document.querySelectorAll(".ptabs button").forEach(x=>x.classList.toggle("on",x===b));const f=document.querySelector(".player iframe");
+  f.src=`https://bandcamp.com/EmbeddedPlayer/${b.dataset.src}/size=small/bgcol=1a1714/linkcol=e0bd57/artwork=none/transparent=true/`;f.title=b.dataset.t}));</script>
 <div class="foot">♥ 酷兒拉丁搖 ♥ 12.27 ♥ visitante nº <b id="cnt">002027</b> ♥ página en construcción ♥</div>
 
 <script src="tia-dance.js"></script>
