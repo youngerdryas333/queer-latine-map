@@ -3121,6 +3121,36 @@
      "name": "Lady Saw（Marion Hall，1969–）",
      "tag": "women",
      "note": "曾被稱為「Queen of Dancehall」。她的 slack 表演在牙買加部分地區被禁，同樣露骨的男性表演卻沒有，這個雙重標準促成她的〈Freedom of Speech〉。"
+    },
+    {
+     "name": "Shenseea",
+     "tag": "women",
+     "city": "京斯敦",
+     "note": "牙買加歌手，2016 年起活躍，2022 年發行首張專輯《Alpha》，也參與 Kanye West《Donda》，是近年最受矚目的 dancehall 女聲之一。"
+    },
+    {
+     "name": "Maureen",
+     "tag": "women",
+     "city": "馬丁尼克",
+     "note": "馬丁尼克的 shatta 歌手，〈Flex〉（2019）、〈Tic〉讓她走紅，2025 年發行首張專輯《Queen》。"
+    },
+    {
+     "name": "Kryssy",
+     "tag": "women",
+     "city": "馬丁尼克",
+     "note": "馬丁尼克的 dancehall／shatta 女歌手，2025 年在法蘭西堡辦了第一場個人演唱會。"
+    },
+    {
+     "name": "Lateena",
+     "tag": "queer",
+     "city": "蘇黎世",
+     "note": "牙買加出生的跨性別 sing-jay，因為家鄉的恐同離開，2019 年在瑞士取得難民身分；她想讓 dancehall 場景對 LGBTQIA+ 更友善。"
+    },
+    {
+     "name": "Bony Fly",
+     "tag": "club",
+     "city": "日內瓦",
+     "note": "日內瓦的製作人，把 dancehall、reggae、dub 和拉丁、club 音樂混在一起；和 Lateena 合作《Wicked Girl Era》（2025）。"
     }
    ],
    "resistance": "女性 DJ 在男性主導的場景裡，爭取談性和身體的權利。但也得誠實面對：1990 年代起，Buju Banton〈Boom Bye Bye〉等恐同歌詞受到批評，英國 OutRage! 等團體發起 Stop Murder Music 運動，部分歌手因此簽署 Reggae Compassionate Act。",
@@ -3136,6 +3166,30 @@
     {
      "t": "Wikipedia：Lady Saw",
      "u": "https://en.wikipedia.org/wiki/Lady_Saw"
+    },
+    {
+     "t": "RTBF Les Grenades：Le shatta, bien plus qu'une danse（2026）",
+     "u": "https://www.rtbf.be/article/le-shatta-bien-plus-qu-une-danse-11696980"
+    },
+    {
+     "t": "Riches Karayib：Shatta, the Martinican rhythm（2026）",
+     "u": "https://richeskarayib.com/shatta-the-martinican-rhythm-urban-music/"
+    },
+    {
+     "t": "Swiss Music Export：Lateena and Bony Fly（2025）",
+     "u": "https://swiss-music-export.com/2025/06/30/diving-into-the-wicked-girl-era-with-lateena-and-bony-fly/"
+    },
+    {
+     "t": "Wikipedia：Shenseea",
+     "u": "https://en.wikipedia.org/wiki/Shenseea"
+    },
+    {
+     "t": "RCI：Maureen《Queen》（2025）",
+     "u": "https://rci.fm/martinique/infos/Societe/Maureen-sort-ce-vendredi-24-octobre-son-premier-album-intitule-Queen"
+    },
+    {
+     "t": "RCI：Kryssy 演唱會（2025）",
+     "u": "https://rci.fm/martinique/infos/Culture/La-chanteuse-Kryssy-lance-son-Batche-Boy-Tour-Fort-de-France"
     }
    ],
    "see": [
@@ -3167,10 +3221,52 @@
      "url": "https://www.youtube.com/watch?v=9ggirUh6Jmo",
      "title": "Lady Saw - No Less Than A Woman",
      "note": "VP Records 官方"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=LzGCqIZco5M",
+     "title": "Lateena X Bony Fly - DON (Official video)",
+     "note": "Lateena 官方頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=-NE0uKRNKu4",
+     "title": "Maureen - Welcome to Shattaland (feat. Walshy Fire)",
+     "note": "Maureen 官方頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=j87yNuBoTiM",
+     "title": "Kryssy - Batché a boy (feat. Skunk)",
+     "note": "Kryssy 官方 visualizer"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=rJwEphsNVH8",
+     "title": "Shenseea - Hit & Run ft. Masicka, Di Genius",
+     "note": "Shenseea 官方頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=LFtIP9afba0",
+     "title": "5 questions sur le shatta",
+     "note": "Brut，4 分鐘，法語：shatta 是什麼"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=KKtNzV3PBFk",
+     "title": "Comment la vague shatta a inondé les charts",
+     "note": "ARTE Tracks，16 分鐘，法語"
     }
    ],
    "images": [],
-   "compact": true
+   "compact": true,
+   "cards2": [
+    {
+     "h": "Shatta：馬丁尼克的 dancehall",
+     "p": "Shatta 在 2010 年前後從法屬加勒比的馬丁尼克街區長出來，節奏承接牙買加 dancehall，但編曲更簡單、低音更重，用克里奧語唱。早期常是 dancehall 伴奏配上當地人聲，後來製作人做出自己的節奏。2020 年代起，很多女性歌手用 shatta 直接唱慾望、身體和憤怒，被稱為女性主義的 shatta；Maureen 是這一代最有名的聲音之一。"
+    }
+   ]
   },
   {
    "id": "bubbling",
@@ -7832,6 +7928,130 @@
     {
      "t": "Bandcamp：Schumacher Bubbling",
      "u": "https://stynstyn.bandcamp.com/track/schumacher-bubbling"
+    }
+   ]
+  },
+  "shenseea": {
+   "name": "Shenseea",
+   "tagline": "牙買加 dancehall 歌手",
+   "from": "曼德維爾（牙買加）",
+   "base": "京斯敦",
+   "countryEn": "Jamaica",
+   "lat": 18.0,
+   "lon": -76.8,
+   "points": [
+    "本名 Chinsea Linda Lee，1996 年生",
+    "2016 年起活躍，2022 年首張專輯《Alpha》登上 Billboard 雷鬼專輯榜第 2 名",
+    "參與 Kanye West《Donda》，2024 年專輯《Never Gets Late Here》入圍葛萊美最佳雷鬼專輯"
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia：Shenseea",
+     "u": "https://en.wikipedia.org/wiki/Shenseea"
+    }
+   ]
+  },
+  "maureen": {
+   "name": "Maureen",
+   "tagline": "馬丁尼克的 shatta 歌手",
+   "from": "馬丁尼克",
+   "base": "馬丁尼克",
+   "countryEn": "France",
+   "lat": 14.64,
+   "lon": -61.02,
+   "points": [
+    "〈Flex〉（2019）讓她走紅，〈Tic〉把她帶到國際",
+    "和牙買加歌手 Mr Vegas、Konshens 合作過",
+    "2025 年 10 月發行首張專輯《Queen》，14 首歌"
+   ],
+   "sources": [
+    {
+     "t": "Paléo Festival：Maureen",
+     "u": "https://yeah.paleo.ch/en/artist/2024/maureen"
+    },
+    {
+     "t": "RCI：Maureen《Queen》（2025）",
+     "u": "https://rci.fm/martinique/infos/Societe/Maureen-sort-ce-vendredi-24-octobre-son-premier-album-intitule-Queen"
+    }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=UUQuKWZJFWo",
+     "title": "MAUREEN - Pum fat (Clip Officiel)",
+     "note": "Maureen 官方頻道"
+    }
+   ]
+  },
+  "kryssy": {
+   "name": "Kryssy",
+   "tagline": "馬丁尼克的 dancehall／shatta 歌手",
+   "from": "馬丁尼克",
+   "base": "馬丁尼克",
+   "countryEn": "France",
+   "lat": 14.6,
+   "lon": -61.07,
+   "points": [
+    "RCI 稱她為 dancehall shatta 歌手，約有 40 首歌",
+    "2025 年 4 月在法蘭西堡辦了第一場個人演唱會，約 500 人到場，以〈Batché a boy〉收尾"
+   ],
+   "sources": [
+    {
+     "t": "RCI：Kryssy 演唱會（2025）",
+     "u": "https://rci.fm/martinique/infos/Culture/La-chanteuse-Kryssy-lance-son-Batche-Boy-Tour-Fort-de-France"
+    }
+   ]
+  },
+  "lateena": {
+   "name": "Lateena",
+   "tagline": "牙買加出生、在瑞士的跨性別 sing-jay",
+   "from": "牙買加",
+   "base": "蘇黎世",
+   "countryEn": "Switzerland",
+   "lat": 47.37,
+   "lon": 8.54,
+   "points": [
+    "因為牙買加的恐同離開家鄉，2019 年在蘇黎世取得政治難民身分",
+    "跨性別歌手、表演者、行動者，想讓 dancehall 場景對 LGBTQIA+ 更友善",
+    "2023 年在日內瓦認識製作人 Bony Fly，合作《Wicked Girl Era》（Bongo Joe Records）",
+    "她說：「瑞士是我被看見的地方。如果我還在家鄉，沒有人會知道 Lateena。」"
+   ],
+   "sources": [
+    {
+     "t": "Swiss Music Export：Lateena and Bony Fly（2025）",
+     "u": "https://swiss-music-export.com/2025/06/30/diving-into-the-wicked-girl-era-with-lateena-and-bony-fly/"
+    }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=aJRk7O_CLCc",
+     "title": "Lateena & Bony Fly｜Paléo 2024 訪談",
+     "note": "Into The WILD，法語"
+    }
+   ]
+  },
+  "bony-fly": {
+   "name": "Bony Fly",
+   "tagline": "日內瓦的製作人",
+   "from": "日內瓦",
+   "base": "日內瓦",
+   "countryEn": "Switzerland",
+   "lat": 46.2,
+   "lon": 6.14,
+   "points": [
+    "本名 Mateo Echeverria",
+    "把 1980 年代數位 reggae、1990 年代 dancehall、dub 和拉丁、club 音樂混在一起",
+    "和 Lateena 合作《Wicked Girl Era》（Bongo Joe Records）"
+   ],
+   "sources": [
+    {
+     "t": "Swiss Music Export：Lateena and Bony Fly（2025）",
+     "u": "https://swiss-music-export.com/2025/06/30/diving-into-the-wicked-girl-era-with-lateena-and-bony-fly/"
+    },
+    {
+     "t": "mx3：Bony Fly",
+     "u": "https://mx3.wms1.mx3.ch/bonyfly"
     }
    ]
   }
