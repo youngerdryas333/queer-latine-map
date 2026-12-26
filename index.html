@@ -465,7 +465,7 @@ details.more p{font-size:17px}
 <script src="https://cdn.jsdelivr.net/npm/d3@7.8.5/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script src="tia-dance.js"></script>
-<link rel="stylesheet" href="y2k.css"><script src="y2k.js"></script>
+<link rel="stylesheet" href="y2k.css"><script src="y2k.js"></script><link rel="stylesheet" href="qparty.css">
 <script>
 {
 /* voices on a genre page are grouped so the talk can go one group at a time */
@@ -929,6 +929,7 @@ function collage(g,base){
   box.onclick=e=>{const v=e.target.closest(".vid");if(!v)return;
     if(v.dataset.src||EMBED)openLB(v);else window.open(v.dataset.url,"_blank","noopener")};
   box.querySelectorAll("video").forEach(vd=>{vd.muted=true;const p=vd.play();if(p&&p.catch)p.catch(()=>{})});
+  if(g.skin==="qparty"&&window.QPLAY)QPLAY(g);/* 酷兒派對頁自己的第一屏（qparty.js） */
 }
 /* lightbox: a clicked video opens large, with sound */
 function openLB(v){const lb=$("lb"),box=lb.querySelector(".lbv"),cap=lb.querySelector(".lbcap");stopSubs();document.querySelectorAll(".snd.on").forEach(b=>b.click());
@@ -965,10 +966,10 @@ function route(){
   dropTia();
   const h=location.hash.slice(1);let id=null;
   if(/^talk-\d+$/.test(h)){talkIdx=Math.min(TALK.length,Math.max(1,+h.slice(5)))-1;id=TALK[talkIdx]}else{talkIdx=-1;if((byId[h]&&(byId[h].year||byId[h].kind==="hub"))||(h==="naming"&&INTRO)||(h==="queer"&&QUEER)||h==="open")id=h}
-  if(!id&&h.startsWith("artist-")&&ART[h.slice(7)]){window.Y2K&&Y2K(null);document.body.classList.remove("talk");$("vMap").hidden=true;$("vPage").hidden=false;tip(null);artistPage(h.slice(7));scrollTo(0,0);return}
+  if(!id&&h.startsWith("artist-")&&ART[h.slice(7)]){window.Y2K&&Y2K(null);window.QPARTY&&QPARTY(null);document.body.classList.remove("talk");$("vMap").hidden=true;$("vPage").hidden=false;tip(null);artistPage(h.slice(7));scrollTo(0,0);return}
   document.body.classList.toggle("talk",talkIdx>=0);
-  if(id){$("vMap").hidden=true;$("vPage").hidden=false;tip(null);page(id);scrollTo(0,0);window.Y2K&&Y2K(id,byId[id])}
-  else{window.Y2K&&Y2K(null);$("vPage").hidden=true;$("vMap").hidden=false;requestAnimationFrame(draw)}
+  if(id){$("vMap").hidden=true;$("vPage").hidden=false;tip(null);page(id);scrollTo(0,0);window.Y2K&&Y2K(id,byId[id]);window.QPARTY&&QPARTY(id,byId[id])}
+  else{window.Y2K&&Y2K(null);window.QPARTY&&QPARTY(null);$("vPage").hidden=true;$("vMap").hidden=false;requestAnimationFrame(draw)}
 }
 addEventListener("hashchange",route);
 false&&$("talkBtn").addEventListener("click",()=>{try{const p=document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();if(p&&p.catch)p.catch(()=>{})}catch(e){}});
@@ -1004,5 +1005,6 @@ document.addEventListener("fullscreenchange",()=>fb.textContent=document.fullscr
 document.addEventListener("keydown",e=>{if(e.target.closest&&e.target.closest("input,textarea,select")||e.metaKey||e.ctrlKey||e.altKey)return;if(e.key==="f"||e.key==="F")fs()});
 document.querySelectorAll(".jump [data-go]").forEach(b=>b.onclick=()=>document.getElementById(b.dataset.go).scrollIntoView({behavior:"smooth"}));})()</script>
 <script>document.getElementById("lb").addEventListener("click",e=>{if(e.target.id==="lb"||e.target.closest("#lb button"))closeLB()})</script>
+<script src="qparty.js"></script>
 </body>
 </html>

@@ -1,0 +1,43 @@
+/* 酷兒派對頁皮膚（qparty.js），只在 body.qparty 時生效。彩虹旗、跨性別旗、進步驕傲旗的顏色，調低飽和度配合網站 */
+body.qparty{--r1:#d9534f;--r2:#e8913a;--r3:#e0bd57;--r4:#5fa36a;--r5:#4a7fb5;--r6:#8a5a9e;--tb:#8fc9e8;--tp:#f2a9c0;--tw:#f4efe6;--br:#6b4a2f}
+body.qparty #page{background:radial-gradient(900px 520px at 50% 18%,rgba(242,169,192,.16),transparent 70%),radial-gradient(700px 480px at 8% 90%,rgba(143,201,232,.12),transparent 70%),radial-gradient(700px 480px at 95% 70%,rgba(224,189,87,.10),transparent 70%)}
+body.qparty #vPage,body.qparty #page{position:relative;z-index:1}
+.qp-sky{position:fixed;inset:0;pointer-events:none;z-index:0}
+.qp-sky i{position:absolute;font-style:normal;line-height:1;opacity:.5;animation:qptw 5s ease-in-out infinite}
+@keyframes qptw{0%,100%{opacity:.15;transform:scale(.85)}50%{opacity:.75;transform:scale(1)}}
+/* 中央的動物合集 */
+body.qparty #collage .pc.tias{z-index:20}
+body.qparty #collage .pc.tias .tia{border:3px solid var(--tw);box-shadow:5px 5px 0 var(--r1),10px 10px 0 var(--r2),15px 15px 0 var(--r3),20px 20px 0 var(--r4),25px 25px 0 var(--r5),30px 30px 0 var(--r6)}
+body.qparty #collage .pc.tias figcaption{font-size:16px;text-align:center;margin-top:40px}
+/* 旗子緞帶 */
+.qp-flag{position:absolute;z-index:5;pointer-events:none;box-shadow:4px 4px 0 rgba(0,0,0,.45)}
+/* 88×31 按鈕 */
+.qp-88{position:absolute;z-index:30}
+.qp-88 h3{margin:0 0 10px;font:900 15px/1.3 var(--tc,"Taipei Sans TC",sans-serif);color:var(--ink,#eee5d3);letter-spacing:.02em}
+.qp-88 h3 small{font-weight:400;opacity:.7;margin-left:6px}
+.qp-88 .g{display:grid;grid-template-columns:repeat(2,var(--bw,132px));gap:10px}
+.qp-88 a{width:var(--bw,132px);height:calc(var(--bw,132px)*31/88);box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;align-items:center;text-decoration:none;border:2px solid #1a1714;outline:2px solid var(--tw);box-shadow:3px 3px 0 #1a1714;font:700 calc(var(--bw,132px)*.118)/1.05 var(--tc,"Taipei Sans TC",sans-serif);color:#1a1714;text-align:center;padding:0 4px;transition:transform .12s}
+.qp-88 a.long{font-size:calc(var(--bw,132px)*.092)}
+.qp-88 a small{font-weight:400;font-size:.72em;opacity:.85}
+.qp-88 a:hover,.qp-88 a:focus-visible{transform:translate(-2px,-2px);box-shadow:5px 5px 0 #1a1714}
+.qp-88 a.c0{background:linear-gradient(180deg,var(--r1) 0 16.6%,var(--r2) 0 33.3%,var(--r3) 0 50%,var(--r4) 0 66.6%,var(--r5) 0 83.3%,var(--r6) 0);color:#fff;text-shadow:1px 1px 0 #1a1714,-1px -1px 0 #1a1714,1px -1px 0 #1a1714,-1px 1px 0 #1a1714}
+.qp-88 a.c1{background:linear-gradient(180deg,var(--tb) 0 20%,var(--tp) 0 40%,var(--tw) 0 60%,var(--tp) 0 80%,var(--tb) 0)}
+.qp-88 a.c2{background:var(--tp)}
+.qp-88 a.c3{background:var(--r3)}
+.qp-88 a.c4{background:var(--tb)}
+.qp-88 a.c5{background:#1a1714;color:var(--tp);outline-color:var(--tp)}
+/* 小貼紙 */
+.qp-stk{position:absolute;z-index:25;pointer-events:none;font:900 18px/1.1 var(--tc,"Taipei Sans TC",sans-serif);padding:7px 12px;border:2px solid #1a1714;box-shadow:4px 4px 0 #1a1714;white-space:nowrap}
+.qp-stk.a{background:var(--tp);color:#1a1714}
+.qp-stk.b{background:var(--tw);color:#1a1714}
+.qp-heart{position:absolute;z-index:6;pointer-events:none;line-height:1;text-shadow:3px 3px 0 #1a1714}
+/* disco 球 */
+.qp-disco{position:absolute;z-index:6;pointer-events:none}
+.qp-disco .tiles{animation:qpspin 6s linear infinite}
+@keyframes qpspin{to{transform:translateX(-24px)}}
+.qp-disco .glint{animation:qptw 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion: reduce){.qp-sky i,.qp-disco .tiles,.qp-disco .glint{animation:none}.qp-88 a{transition:none}}
+/* 手機：按鈕排在標題上面 */
+.qp-88.m .g{grid-template-columns:repeat(auto-fill,var(--bw,120px));justify-content:center}
+body.qparty .tiarow .tiafig{max-width:420px}
+body.qparty .tiarow .tia{border:3px solid var(--tw);box-shadow:4px 4px 0 var(--r1),8px 8px 0 var(--r3),12px 12px 0 var(--r4),16px 16px 0 var(--r5),20px 20px 0 var(--r6)}
