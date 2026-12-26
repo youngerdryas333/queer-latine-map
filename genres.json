@@ -4353,7 +4353,8 @@
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=UvnxXYkc7Ho",
      "title": "Cumbiaton Total",
-     "note": "NTS 紀錄短片"
+     "note": "NTS 紀錄短片｜中文字幕",
+     "subs": "subs/UvnxXYkc7Ho.zh.json"
     },
     {
      "type": "youtube",
@@ -4591,7 +4592,8 @@
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=UvnxXYkc7Ho",
      "title": "Cumbiaton Total",
-     "note": "NTS 紀錄短片"
+     "note": "NTS 紀錄短片｜中文字幕",
+     "subs": "subs/UvnxXYkc7Ho.zh.json"
     },
     {
      "type": "youtube",
