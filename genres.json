@@ -3675,26 +3675,6 @@
      ]
     },
     {
-     "title": "XOXO III",
-     "artist": "MUAKK（合輯）",
-     "year": 2025,
-     "src": "https://f4.bcbits.com/img/a2126407736_5.jpg",
-     "link": "https://muakk.bandcamp.com/album/xoxo-iii",
-     "by": [
-      "muakk"
-     ]
-    },
-    {
-     "title": "GLOBALCORE",
-     "artist": "GLOBALCORE（合輯）",
-     "year": 2025,
-     "src": "https://f4.bcbits.com/img/a3912624561_5.jpg",
-     "link": "https://globalcore.bandcamp.com/album/globalcore",
-     "by": [
-      "globalcore"
-     ]
-    },
-    {
      "title": "Sueños En La Tormenta",
      "artist": "Various Artists",
      "year": 2025,
@@ -3702,16 +3682,6 @@
      "link": "https://rattlesnakke.bandcamp.com/album/sue-os-en-la-tormenta",
      "by": [
       "rattlesnakke"
-     ]
-    },
-    {
-     "title": "no pare, sigue sigue 4",
-     "artist": "TraTraTrax（合輯）",
-     "year": 2025,
-     "src": "https://f4.bcbits.com/img/a1866960330_5.jpg",
-     "link": "https://tratratrax.bandcamp.com/album/no-pare-sigue-sigue-4",
-     "by": [
-      "tratratrax"
      ]
     },
     {
@@ -6335,6 +6305,15 @@
      "t": "Bandcamp",
      "u": "https://muakk.bandcamp.com/"
     }
+   ],
+   "albums": [
+    {
+     "title": "XOXO III",
+     "artist": "MUAKK（合輯）",
+     "year": 2025,
+     "src": "https://f4.bcbits.com/img/a2126407736_5.jpg",
+     "link": "https://muakk.bandcamp.com/album/xoxo-iii"
+    }
    ]
   },
   "tratratrax": {
@@ -6377,6 +6356,15 @@
     {
      "t": "Bandcamp",
      "u": "https://tratratrax.bandcamp.com/"
+    }
+   ],
+   "albums": [
+    {
+     "title": "no pare, sigue sigue 4",
+     "artist": "TraTraTrax（合輯）",
+     "year": 2025,
+     "src": "https://f4.bcbits.com/img/a1866960330_5.jpg",
+     "link": "https://tratratrax.bandcamp.com/album/no-pare-sigue-sigue-4"
     }
    ]
   },
@@ -6435,6 +6423,15 @@
      "url": "https://globalcore.bandcamp.com/album/latincorestarterpack",
      "title": "Various Artists｜#LATINCORESTARTERPACK",
      "note": "GLOBALCORE・2025"
+    }
+   ],
+   "albums": [
+    {
+     "title": "GLOBALCORE",
+     "artist": "GLOBALCORE（合輯）",
+     "year": 2025,
+     "src": "https://f4.bcbits.com/img/a3912624561_5.jpg",
+     "link": "https://globalcore.bandcamp.com/album/globalcore"
     }
    ]
   },
