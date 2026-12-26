@@ -760,7 +760,7 @@ function collage(g,base){
        /* 3D ring: every video stands on one tilted circle, facing out; the ring turns so one video comes to the front.
           Back ones turn round (still readable), get smaller and darker. Idle: slow drift; hover stops it */
        const wr=document.createElement("div");wr.className="swrap sv ring3w";const wW=W-24;Object.assign(wr.style,{left:"12px",top:top+"px",width:wW+"px",height:vh+"px"});box.appendChild(wr);
-       const fh=Math.max(100,vh*(nv+np===1?.94:nv+np<=4?.7:.54)-capH);vids.forEach(el=>{el.style.width=Math.round(fh*asp(el))+"px"});
+       const fh=Math.max(100,vh*(nv+np===1?.94:nv+np<=4?.62:.54)-capH);vids.forEach(el=>{el.style.width=Math.round(fh*asp(el))+"px"});
        /* album covers ride the same ring as small bare squares, spread between the videos */
        const cs=Math.round(Math.max(70,fh*(nv?.5:.8)));cards.forEach(c=>{c.classList.remove("inrow");c.classList.add("vstage","rcov");c.style.width=c.style.height=cs+"px"});
        const items=[];{const nc=cards.length;let ci=0;vids.forEach((v,i)=>{items.push(v);const upto=Math.round((i+1)*nc/nv);while(ci<upto)items.push(cards[ci++])});while(ci<nc)items.push(cards[ci++])}
@@ -786,7 +786,7 @@ function collage(g,base){
        const ZM=items.map(()=>1);let pick=false;
        let S3=1;const draw=()=>{stage.style.transform=`scale(${S3}) translateZ(${-RR}px) rotateX(${TILT}deg) rotateY(${rot}deg)`;let best=0,bd=999;
          items.forEach((el,k)=>{const rel=norm(ang[k]+rot),back=Math.abs(rel)>90,c=Math.cos(rel*Math.PI/180);if(Math.abs(rel)<bd){bd=Math.abs(rel);best=k}
-           const j=jit[k];const zt=(pick||sndWant)&&k===cur&&el.classList.contains("on")&&!matchMedia("(prefers-reduced-motion: reduce)").matches?1.32:1;ZM[k]+=(zt-ZM[k])*.18;if(Math.abs(zt-ZM[k])<.002)ZM[k]=zt;const zz=ZM[k],lift=(zz-1)*el.offsetHeight*j.sc/2;
+           const j=jit[k];const zt=(pick||sndWant)&&k===cur&&el.classList.contains("on")&&!matchMedia("(prefers-reduced-motion: reduce)").matches?(full?1.32:1.12):1;ZM[k]+=(zt-ZM[k])*.18;if(Math.abs(zt-ZM[k])<.002)ZM[k]=zt;const zz=ZM[k],lift=full?(zz-1)*el.offsetHeight*j.sc/2:0;
            el.style.transform=`translate(-50%,-50%) rotateY(${ang[k]}deg) translateZ(${RR+j.dz+(zz-1)*60}px)${back?" rotateY(180deg)":""} translateY(${j.dy-lift}px) rotateZ(${back?-j.rz:j.rz*(2-zz)}deg) scale(${j.sc*zz})`;
            el.style.filter=`brightness(${(.38+.62*(c+1)/2).toFixed(3)}) saturate(${(.6+.4*(c+1)/2).toFixed(3)})`;el.style.zIndex=Math.round(50+c*40+(zz>1.001?20:0))});
          if(sndOn>=0&&sndOn!==best)setSnd(sndOn,false);if(sndWant&&sndOn!==best&&bd<12&&items[best].querySelector(".snd"))setSnd(best,true);cur=best;items.forEach((el,k)=>el.classList.toggle("on",k===cur&&bd<(full?Math.min(20,180/ni):35)))};
