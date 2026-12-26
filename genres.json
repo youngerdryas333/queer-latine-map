@@ -56,6 +56,7 @@
   "changa-tuki",
   "bachata",
   "dembow",
+  "speed-dembow",
   "guaracha-cubana",
   "son",
   "bolero",
@@ -278,6 +279,11 @@
    "from": "dembow",
    "to": "latincore",
    "label": "dembow 鼓點接上 techno"
+  },
+  {
+   "from": "dembow",
+   "to": "speed-dembow",
+   "label": "加速成 club 速度"
   }
  ],
  "genres": [
@@ -1969,10 +1975,6 @@
      "name": "Yailin La Más Viral",
      "tag": "women",
      "note": "多明尼加 dembow 女歌手。"
-    },
-    {
-     "name": "Amor Satyr & Siu Mata",
-     "note": "巴黎的 club 雙人組，廠牌 WAJANG；Resident Advisor 說他們和 speed dembow 的興起有關。"
     }
    ],
    "resistance": "女性饒舌歌手直接拿性與身體當武器，挑戰天主教保守社會的道德審查。",
@@ -1984,14 +1986,6 @@
     {
      "t": "Wikipedia：Tokischa",
      "u": "https://en.wikipedia.org/wiki/Tokischa"
-    },
-    {
-     "t": "Resident Advisor：RA.948 Amor Satyr & Siu Mata",
-     "u": "https://ra.co/podcast/948"
-    },
-    {
-     "t": "WAJANG：Speed Dembow Vol.I（2021）",
-     "u": "https://wajang.bandcamp.com/album/speed-dembow-vol-i"
     }
    ],
    "media": [
@@ -2042,7 +2036,49 @@
      "url": "https://www.youtube.com/watch?v=YpoUzo-CflQ",
      "title": "Yailin La Más Viral - Bing Bong",
      "note": "官方影片"
+    }
+   ],
+   "images": [],
+   "compact": true
+  },
+  {
+   "id": "speed-dembow",
+   "name": "Speed dembow",
+   "zh": "",
+   "country": "法國",
+   "countryEn": "France",
+   "place": "巴黎",
+   "lat": 48.86,
+   "lon": 2.35,
+   "year": 2021,
+   "era": "2021 年起，巴黎廠牌 WAJANG 出《Speed Dembow》系列；最早由誰開始還查不到定論",
+   "tags": [
+    "club"
+   ],
+   "roots": "把多明尼加 dembow 的節奏加速到現代 club 的速度，再加上更重、常常歪掉的低音。WAJANG 的第一張《Speed Dembow Vol.I》（2021）就是把 El Alfa、La Materialista、Leo RD 等多明尼加 dembow 歌曲重新剪接。",
+   "club": "Resident Advisor 寫道，巴黎雙人組 Amor Satyr & Siu Mata 和這個風格的興起有關，「speed dembow」是他們喜歡用的叫法。他們的音樂也混了 tribal techno、baile funk、dubstep、jungle 和 dancehall；系列 2025 年出到第三張。",
+   "voices": [
+    {
+     "name": "Amor Satyr & Siu Mata",
+     "note": "巴黎的 club 雙人組，廠牌 WAJANG；Resident Advisor 說他們和 speed dembow 的興起有關。"
+    }
+   ],
+   "resistance": "它是歐洲 club 圈對多明尼加 dembow 的再加工。誰最早這樣做、多明尼加本地有沒有同名的場景，目前都還查不到可靠來源。",
+   "sources": [
+    {
+     "t": "Resident Advisor：RA.948 Amor Satyr & Siu Mata",
+     "u": "https://ra.co/podcast/948"
     },
+    {
+     "t": "WAJANG：Speed Dembow Vol.I（2021）",
+     "u": "https://wajang.bandcamp.com/album/speed-dembow-vol-i"
+    },
+    {
+     "t": "WAJANG：Speed Dembow Vol.3（2025）",
+     "u": "https://wajang.bandcamp.com/album/speed-dembow-vol-3"
+    }
+   ],
+   "media": [
     {
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=xA6IBKZ1PzE",
@@ -2057,14 +2093,7 @@
     }
    ],
    "images": [],
-   "compact": true,
-   "cardsEnd": [
-    {
-     "h": "Speed dembow",
-     "lead": "把 dembow 節奏加速到現代 club 的速度，再加上更重的低音。",
-     "p": "Resident Advisor 寫道，巴黎雙人組 Amor Satyr & Siu Mata 和這個風格的興起有關，「speed dembow」是他們喜歡用的叫法。2021 年起，他們的廠牌 WAJANG 出了《Speed Dembow》系列：第一張是把 El Alfa、La Materialista 等多明尼加 dembow 歌曲重新剪接加速，2025 年出到第三張。它是歐洲 club 圈對多明尼加 dembow 的再加工，不是多明尼加本地的新曲風。"
-    }
-   ]
+   "compact": true
   },
   {
    "id": "guaracha",
