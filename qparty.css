@@ -41,3 +41,21 @@ body.qparty #collage .pc.tias figcaption{font-size:16px;text-align:center;margin
 .qp-88.m .g{grid-template-columns:repeat(auto-fill,var(--bw,120px));justify-content:center}
 body.qparty .tiarow .tiafig{max-width:420px}
 body.qparty .tiarow .tia{border:3px solid var(--tw);box-shadow:4px 4px 0 var(--r1),8px 8px 0 var(--r3),12px 12px 0 var(--r4),16px 16px 0 var(--r5),20px 20px 0 var(--r6)}
+/* 「延伸加場」連結：和分類標籤同一排，看得出能點，但不搶標題 */
+.tags .qp-ext{text-transform:none;background:transparent;color:var(--ink,#eee5d3);border:1.5px dashed #f2a9c0;text-decoration:none;cursor:pointer}
+.tags .qp-ext:hover,.tags .qp-ext:focus-visible{background:#f2a9c0;color:#1a1714;border-style:solid}
+/* 特效：舞池燈光、飄落、按鈕閃一下、游標亮片、彩紙。都不擋點擊；沒有快速閃爍；減少動態時停住或不出現 */
+.qp-lights{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.qp-lights b{position:absolute;border-radius:50%;opacity:.22;animation:qpdrift 20s ease-in-out infinite alternate}
+@keyframes qpdrift{0%{transform:translate(0,0)}50%{transform:translate(18vw,8vh)}100%{transform:translate(-12vw,16vh)}}
+.qp-fall{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.qp-fall i{position:absolute;top:-30px;font-style:normal;opacity:.55;animation:qpfall 14s linear infinite}
+@keyframes qpfall{0%{transform:translate(0,-30px) rotate(0)}50%{transform:translate(30px,52vh) rotate(180deg)}100%{transform:translate(-10px,106vh) rotate(360deg)}}
+.qp-88 a:hover,.qp-88 a:focus-visible{animation:qpflash .45s ease-out 1}
+@keyframes qpflash{0%{filter:brightness(1.6) saturate(1.3)}100%{filter:none}}
+.qp-bit{position:fixed;z-index:9000;pointer-events:none;font-style:normal;font-size:16px;line-height:1;transform:translate(-50%,-50%);animation:qpbit 1.6s cubic-bezier(.2,.7,.3,1) forwards}
+.qp-bit.sq{width:9px;height:6px;font-size:0}
+@keyframes qpbit{0%{opacity:1;transform:translate(-50%,-50%)}80%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy) + 140px)) rotate(var(--r))}}
+.qp-spark{position:fixed;z-index:9000;pointer-events:none;font-style:normal;font-size:14px;transform:translate(-50%,-50%);animation:qpsp .7s ease-out forwards}
+@keyframes qpsp{to{opacity:0;transform:translate(-50%,10px) scale(.4)}}
+@media (prefers-reduced-motion: reduce){.qp-lights,.qp-lights b{animation:none}.qp-88 a:hover{animation:none}}
