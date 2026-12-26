@@ -523,6 +523,11 @@
    "club": "Cumbia 可能是中南美洲與加勒比海傳播最廣的節奏：在祕魯變成 chicha、在墨西哥變成 sonidero 與 cumbia rebajada、在阿根廷變成 villera 與 digital cumbia，再透過這些在地版本進入全球 bass／global club 圈。2010 年代起，墨西哥城周邊的 cumbiatón 把 cumbia 的鼓與 reggaetón 的 dembow 疊在一起，Rosa Pistola 等 DJ 再把它帶到歐洲的大型夜店和音樂節。",
    "voices": [
     {
+     "name": "Rosa Pistola",
+     "tag": "women",
+     "note": "把 cumbia 帶進今天夜店的關鍵人物之一，2024 年和 DJ Chekesito 發行《Mi Cordillera》。"
+    },
+    {
      "name": "Delia Zapata Olivella",
      "tag": "women",
      "note": "民俗學者與舞蹈家，研究並推廣哥倫比亞的傳統舞蹈。"
@@ -720,6 +725,24 @@
      "note": "官方 MV・ANTI- Records"
     },
     {
+     "type": "link",
+     "url": "https://ra.co/podcast/713",
+     "title": "RA.713 Rosa Pistola",
+     "note": "Resident Advisor podcast，2020"
+    },
+    {
+     "type": "link",
+     "url": "https://www.dazeddigital.com/music/article/45049/1/rosa-pistola-dazed-mix-interview",
+     "title": "Dazed Mix：Rosa Pistola",
+     "note": "訪談與混音，2019"
+    },
+    {
+     "type": "link",
+     "url": "https://nts.live/incoming/cumbiaton-total-rosa-pistola",
+     "title": "Cumbiaton Total（NTS）",
+     "note": "Rosa Pistola 編選的 cumbiatón 合輯，2023"
+    },
+    {
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=hldVpswGtts",
      "title": "Kumbia Queers - Puesta",
@@ -798,6 +821,11 @@
      "src": "https://f4.bcbits.com/img/a1715394194_5.jpg",
      "caption": "Meridian Brothers《Cumbia Siglo XXI》（2020）",
      "link": "https://meridianbrothers.bandcamp.com/album/cumbia-siglo-xxi"
+    },
+    {
+     "src": "https://f4.bcbits.com/img/a2325724351_5.jpg",
+     "caption": "Rosa Pistola ft. DJ Chekesito《Mi Cordillera》（2024）",
+     "link": "https://rosapistola.bandcamp.com/album/mi-cordillera"
     },
     {
      "src": "https://f4.bcbits.com/img/a1311052295_5.jpg",
@@ -1298,6 +1326,11 @@
      "name": "Villano Antillano",
      "tag": "queer",
      "note": "2022 年 6 月與 Bizarrap 合作 Music Session Vol. 51，成為第一位進入 Spotify 全球 Top 50 的跨性別女性。"
+    },
+    {
+     "name": "Rosa Pistola",
+     "tag": "women",
+     "note": "墨西哥城 underground reggaetón 場景的 DJ，2023 年 RA 為她拍了紀錄片《Estado de Reggaetón》。"
     },
     {
      "name": "Ana Macho",
@@ -2094,6 +2127,11 @@
      "name": "Marcela Reyes",
      "tag": "women",
      "note": "麥德林的電子 guaracha DJ，常被點名的代表人物之一。"
+    },
+    {
+     "name": "Rosa Pistola",
+     "tag": "women",
+     "note": "把 guaracha、tribal 和 underground reggaetón、cumbia 混在一起，帶進歐洲夜店。"
     },
     {
      "name": "Piolinda Marcela",
@@ -4290,7 +4328,7 @@
     {
      "name": "Rosa Pistola",
      "tag": "women",
-     "note": "Perreo Pesado 成員、La Chekera 共同創辦人；2023 年為 NTS 編選合輯《Cumbiaton Total》，把 cumbiatón 帶到國際舞台。"
+     "note": "從墨西哥城街區把 cumbiatón 帶上 Primavera Sound、Glastonbury、fabric 等歐洲舞台。"
     },
     {
      "name": "Bea Pelea",
@@ -4359,12 +4397,6 @@
      "url": "https://ra.co/podcast/713",
      "title": "RA.713 Rosa Pistola",
      "note": "2020"
-    },
-    {
-     "type": "link",
-     "url": "https://www.dazeddigital.com/music/article/45049/1/rosa-pistola-dazed-mix-interview",
-     "title": "Dazed Mix：Rosa Pistola",
-     "note": "訪談與混音，2019"
     }
    ],
    "sources": [
@@ -4406,11 +4438,6 @@
      "src": "https://f4.bcbits.com/img/a3746480111_5.jpg",
      "caption": "Cumbiaton Total（NTS，2023，Rosa Pistola 選輯）",
      "link": "https://n-t-s.bandcamp.com/album/cumbiaton-total"
-    },
-    {
-     "src": "https://f4.bcbits.com/img/a2325724351_5.jpg",
-     "caption": "Rosa Pistola ft. DJ Chekesito《Mi Cordillera》（2024）",
-     "link": "https://rosapistola.bandcamp.com/album/mi-cordillera"
     }
    ],
    "see": [
