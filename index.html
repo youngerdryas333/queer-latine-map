@@ -668,7 +668,7 @@ function artistPage(k){
     <div class="tags">${tags.map(t=>`<span class="tag t-${esc(t)}">${esc(TAGS[t]||t)}</span>`).join("")}</div>
     ${a.tagline?`<div class="era">${esc(a.tagline)}</div>`:""}
     <div class="rel"><h3>出現在這些曲風</h3><div class="links">${gs.map(g=>`<a href="#${esc(g.id)}">${esc(gname(g))} →<small>${esc(g.country)}</small></a>`).join("")}</div></div>
-  </div>${miniMap({lon:home.lon,lat:home.lat,selC:a.countryEn||gs[0].countryEn,ids:gs.map(g=>g.id),label:a.base||"",aria:a.name+" 的據點"})}</div></section>
+  </div>${/* one map per artist page: the first-screen collage already has it (ching 2026-12-26) */""}</div></section>
   <section class="band" style="padding-top:0"><div class="wrap cols">
     <div class="stackg">
       ${(a.points||[]).length?`<div class="glass"><h3>重點</h3><ul class="points">${a.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:""}
