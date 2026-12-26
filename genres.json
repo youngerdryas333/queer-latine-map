@@ -1959,6 +1959,20 @@
      "name": "Tokischa",
      "tag": "queer",
      "note": "1996 年生，公開說自己喜歡女人也喜歡男人，並因此在國內受到攻擊；2021 年與 Rosalía 合作〈Linda〉。2020 年〈Desacato Escolar〉因歌詞爭議被 YouTube 下架；2021 年在聖母聖殿半裸拍照後，被檢方禁止一年內造訪該省聖殿。"
+    },
+    {
+     "name": "La Perversa",
+     "tag": "women",
+     "note": "多明尼加 dembow 女饒舌歌手。"
+    },
+    {
+     "name": "Yailin La Más Viral",
+     "tag": "women",
+     "note": "多明尼加 dembow 女歌手。"
+    },
+    {
+     "name": "Amor Satyr & Siu Mata",
+     "note": "巴黎的 club 雙人組，廠牌 WAJANG；Resident Advisor 說他們和 speed dembow 的興起有關。"
     }
    ],
    "resistance": "女性饒舌歌手直接拿性與身體當武器，挑戰天主教保守社會的道德審查。",
@@ -1970,11 +1984,87 @@
     {
      "t": "Wikipedia：Tokischa",
      "u": "https://en.wikipedia.org/wiki/Tokischa"
+    },
+    {
+     "t": "Resident Advisor：RA.948 Amor Satyr & Siu Mata",
+     "u": "https://ra.co/podcast/948"
+    },
+    {
+     "t": "WAJANG：Speed Dembow Vol.I（2021）",
+     "u": "https://wajang.bandcamp.com/album/speed-dembow-vol-i"
     }
    ],
-   "media": [],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=1b924gSDcmI",
+     "title": "Made in RD: EL DEMBOW, de ritmo marginal a fenómeno global",
+     "note": "Listín Diario 紀錄片：從邊緣節奏到全球現象"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=wVib5FsxtMQ",
+     "title": "El Alfa El Jefe - Gogo Dance",
+     "note": "官方影片"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=p7SLV78BWO0",
+     "title": "Chimbala - Maniquí",
+     "note": "官方影片"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=RdN19sUoFZc",
+     "title": "Shelow Shaq - Abuse",
+     "note": "官方影片"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=CmmTz3W-JO0",
+     "title": "Tokischa x ROSALÍA - Linda",
+     "note": "官方影片，2021"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=iHAbqgNLHqA",
+     "title": "Tokischa｜Boiler Room Dominican Republic",
+     "note": "Boiler Room"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3S7HJMpz28o",
+     "title": "La Perversa - Putica",
+     "note": "官方影片"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=YpoUzo-CflQ",
+     "title": "Yailin La Más Viral - Bing Bong",
+     "note": "官方影片"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=xA6IBKZ1PzE",
+     "title": "Siu Mata & Amor Satyr - Movimiento",
+     "note": "speed dembow・巴黎"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=lm9C_o9dSj4",
+     "title": "Siu Mata & Amor Satyr - Subsuelo",
+     "note": "speed dembow・《Speed Dembow Vol.3》（WAJANG，2025）"
+    }
+   ],
    "images": [],
-   "compact": true
+   "compact": true,
+   "cardsEnd": [
+    {
+     "h": "Speed dembow",
+     "lead": "把 dembow 節奏加速到現代 club 的速度，再加上更重的低音。",
+     "p": "Resident Advisor 寫道，巴黎雙人組 Amor Satyr & Siu Mata 和這個風格的興起有關，「speed dembow」是他們喜歡用的叫法。2021 年起，他們的廠牌 WAJANG 出了《Speed Dembow》系列：第一張是把 El Alfa、La Materialista 等多明尼加 dembow 歌曲重新剪接加速，2025 年出到第三張。它是歐洲 club 圈對多明尼加 dembow 的再加工，不是多明尼加本地的新曲風。"
+    }
+   ]
   },
   {
    "id": "guaracha",
@@ -6473,6 +6563,43 @@
     {
      "t": "Instagram",
      "u": "https://www.instagram.com/sonidera_mxpowercumbiero/"
+    }
+   ]
+  },
+  "amor-satyr-siu-mata": {
+   "base": "巴黎",
+   "countryEn": "France",
+   "lat": 48.86,
+   "lon": 2.35,
+   "tagline": "巴黎 club 雙人組，speed dembow",
+   "points": [
+    "巴黎的 club 雙人組，經營廠牌 WAJANG",
+    "Resident Advisor 說他們和 speed dembow 的興起有關",
+    "音樂混合 tribal techno、baile funk、dubstep、jungle、dancehall",
+    "《Speed Dembow》系列：Vol.I（2021）到 Vol.3（2025）"
+   ],
+   "sources": [
+    {
+     "t": "Resident Advisor：RA.948",
+     "u": "https://ra.co/podcast/948"
+    },
+    {
+     "t": "WAJANG（Bandcamp）",
+     "u": "https://wajang.bandcamp.com/album/speed-dembow-vol-i"
+    }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=xA6IBKZ1PzE",
+     "title": "Siu Mata & Amor Satyr - Movimiento",
+     "note": "speed dembow・巴黎"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=lm9C_o9dSj4",
+     "title": "Siu Mata & Amor Satyr - Subsuelo",
+     "note": "speed dembow・《Speed Dembow Vol.3》（WAJANG，2025）"
     }
    ]
   }
