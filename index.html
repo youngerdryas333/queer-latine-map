@@ -564,7 +564,7 @@ const igUser=u=>{const m=String(u).match(/instagram\.com\/([\w.]+)\/?(\?|$)/);re
 const spPath=u=>{const m=String(u).match(/open\.spotify\.com\/(track|album|playlist|episode|artist)\/(\w+)/);return m?`${m[1]}/${m[2]}`:null};
 const PLAT={youtube:"YouTube",instagram:"Instagram",spotify:"Spotify",soundcloud:"SoundCloud",bandcamp:"Bandcamp",link:"連結",search:"YouTube 搜尋"};
 function embedSrc(m){const u=m.url||"";
-  if(m.type==="youtube"&&ytId(u))return `https://www.youtube-nocookie.com/embed/${ytId(u)}`;
+  if(m.type==="youtube"&&ytId(u))return `https://www.youtube.com/embed/${ytId(u)}`;
   if(m.type==="instagram"&&igPath(u))return `https://www.instagram.com/${igPath(u)}/embed`;
   if(m.type==="spotify"&&spPath(u))return `https://open.spotify.com/embed/${spPath(u)}`;
   if(m.type==="soundcloud"&&/^https:\/\/soundcloud\.com\//.test(u))return `https://w.soundcloud.com/player/?url=${encodeURIComponent(u)}&color=%23ff8fc4`;
@@ -706,7 +706,7 @@ function collage(g,base){
     else P.push({k:"win",title:im.title||im.caption||file(n,"jpg"),html:(/^https?:/.test(im.link||"")?`<a href="${esc(im.link)}" target="_blank" rel="noopener" title="開啟來源">`:"")+`<img src="${esc(src)}" alt="${esc(im.caption||g.name)}" loading="lazy" referrerpolicy="no-referrer" style="aspect-ratio:${esc(im.ar||"1/1")};object-fit:cover;width:100%;display:block">`+(/^https?:/.test(im.link||"")?"</a>":"")+(im.link?"":cap(im.title?im.caption:"",im.credit)),w:mob?.62:.24+R()*.08})});
   (g.media||[]).forEach(m=>{n++;const id=m.type==="youtube"&&ytId(m.url||"");const url=/^https?:/.test(m.url||"")?m.url:"#";const tall=/\/shorts\//.test(url)?" tall":"";
     if(id)P.push({k:"win",title:m.title||"YouTube",html:(EMBED
-        ?`<div class="vid live${tall}" data-yt="${esc(id)}" data-url="${esc(url)}" data-t="${esc(m.title||"YouTube")}"${m.subs?` data-subs="${esc(m.subs)}"`:""}${+m.start>0?` data-start="${+m.start}"`:""}><iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}?${+m.start>0?"start="+(+m.start)+"&":""}autoplay=1&mute=1&loop=1&playlist=${esc(id)}&controls=0&playsinline=1&rel=0&modestbranding=1&enablejsapi=1" allow="autoplay; encrypted-media; picture-in-picture" tabindex="-1" title="${esc(m.title||"YouTube")}"></iframe><span class="hit" title="點開有聲播放"></span></div>`
+        ?`<div class="vid live${tall}" data-yt="${esc(id)}" data-url="${esc(url)}" data-t="${esc(m.title||"YouTube")}"${m.subs?` data-subs="${esc(m.subs)}"`:""}${+m.start>0?` data-start="${+m.start}"`:""}><iframe src="https://www.youtube.com/embed/${esc(id)}?${+m.start>0?"start="+(+m.start)+"&":""}autoplay=1&mute=1&loop=1&playlist=${esc(id)}&controls=0&playsinline=1&rel=0&modestbranding=1&enablejsapi=1" allow="autoplay; encrypted-media; picture-in-picture" tabindex="-1" title="${esc(m.title||"YouTube")}"></iframe><span class="hit" title="點開有聲播放"></span></div>`
         :`<div class="vid${tall}" data-yt="${esc(id)}" data-url="${esc(url)}" data-t="${esc(m.title||"YouTube")}"${m.subs?` data-subs="${esc(m.subs)}"`:""}><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt=""></div>`)+cap("",m.note),w:tall?(mob?.42:.15):(mob?.7:.3)});
     else if(isVid(url,m.type))P.push({k:"win",title:m.title||file(n,"mp4"),html:ownVid(url,m.title||g.name)+cap("",m.note),w:mob?.7:.28});
     else if(m.type==="instagram"&&igPath(url)&&EMBED)P.push({k:"win",title:m.title||"Instagram",html:`<div class="igv"><iframe src="https://www.instagram.com/${igPath(url)}/embed" loading="lazy" allowtransparency="true" allow="autoplay; encrypted-media; picture-in-picture" title="${esc(m.title||"Instagram")}"></iframe></div>`+cap("",m.note),w:mob?.42:.15});
@@ -862,7 +862,7 @@ function collage(g,base){
 /* lightbox: a clicked video opens large, with sound */
 function openLB(v){const lb=$("lb"),box=lb.querySelector(".lbv"),cap=lb.querySelector(".lbcap");stopSubs();document.querySelectorAll(".snd.on").forEach(b=>b.click());
   const subs=v.dataset.yt&&v.dataset.subs;
-  box.innerHTML=v.dataset.yt?`<iframe${subs?' id="lbyt"':""} src="https://www.youtube-nocookie.com/embed/${esc(v.dataset.yt)}?${v.dataset.start?"start="+(+v.dataset.start)+"&":""}autoplay=1&playsinline=1&rel=0${subs?"&enablejsapi=1&origin="+encodeURIComponent(location.origin):""}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(v.dataset.t||"YouTube")}"></iframe>`
+  box.innerHTML=v.dataset.yt?`<iframe${subs?' id="lbyt"':""} src="https://www.youtube.com/embed/${esc(v.dataset.yt)}?${v.dataset.start?"start="+(+v.dataset.start)+"&":""}autoplay=1&playsinline=1&rel=0${subs?"&enablejsapi=1&origin="+encodeURIComponent(location.origin):""}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(v.dataset.t||"YouTube")}"></iframe>`
     :`<video src="${esc(v.dataset.src)}" controls autoplay playsinline></video>`;
   cap.hidden=!subs;cap.textContent=subs?"中文字幕載入中…":"";
   lb.querySelector("p").textContent=v.dataset.t||"";lb.classList.toggle("tall",v.classList.contains("tall"));lb.hidden=false;lb.querySelector("button").focus();
