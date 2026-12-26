@@ -3490,7 +3490,7 @@
    ],
    "see": [
     {
-     "name": "酷兒拉丁派對 →",
+     "name": "酷兒派對：從波哥大到柏林 →",
      "href": "#queer-latin-parties"
     }
    ],
@@ -7746,15 +7746,15 @@
  "hubs": [
   {
    "id": "queer-latin-parties",
-   "name": "酷兒拉丁派對",
-   "sub": "PARTIES",
+   "name": "酷兒派對：從波哥大到柏林",
+   "sub": "從波哥大到柏林",
    "country": "",
-   "place": "波哥大・麥德林・墨西哥城・巴塞隆納・柏林・倫敦",
+   "place": "波哥大・麥德林・墨西哥城・洛杉磯・巴塞隆納・柏林・倫敦",
    "countryEn": "",
    "lat": 49.5,
    "lon": 10,
    "year": "",
-   "era": "不是曲風，是酷兒和移民替自己開的舞池：先在波哥大、麥德林、墨西哥城，再到歐洲城市",
+   "era": "不是曲風，是酷兒和移民替自己開的舞池：先在波哥大、麥德林、墨西哥城、洛杉磯，再到歐洲城市",
    "tags": [
     "queer"
    ],
@@ -7793,7 +7793,7 @@
      "note": "倫敦的地下 perreo 之夜。"
     }
    ],
-   "seeTitle": "中南美洲的酷兒派對",
+   "seeTitle": "美洲的酷兒派對",
    "see": [
     {
      "name": "Putivuelta（波哥大）",
@@ -7810,12 +7810,16 @@
     {
      "name": "Mami Slut（墨西哥城）",
      "href": "#artist-mami-slut"
+    },
+    {
+     "name": "Cumbiatón L.A.（洛杉磯）",
+     "href": "#artist-cumbiaton-l-a"
     }
    ],
    "globe": {
-    "span": 145,
+    "span": 175,
     "nodrop": true,
-    "lon": -35,
+    "lon": -45,
     "lat": 30,
     "pts": [
      {
@@ -7832,6 +7836,11 @@
       "lon": -99.13,
       "lat": 19.43,
       "label": "墨西哥城"
+     },
+     {
+      "lon": -118.24,
+      "lat": 34.05,
+      "label": "洛杉磯"
      },
      {
       "lon": 2.17,
@@ -7866,6 +7875,14 @@
     {
      "t": "Dazed：When London’s queer Latinx community met Valencia’s horniest hyperpop party（2026）",
      "u": "https://www.dazeddigital.com/fashion/article/71203/1/when-london-s-queer-latinx-community-met-valencia-s-horniest-hyperpop-party"
+    },
+    {
+     "t": "Refinery29：queer cumbia parties（2023）",
+     "u": "https://www.refinery29.com/en-us/2023/04/11353285/queer-cumbia-parties"
+    },
+    {
+     "t": "PBS SoCal：Cumbiatón, a Safe Space for L.A.'s Queer and Latinx Communities",
+     "u": "https://pbssocal.org/shows/southland-sessions/this-vibrant-dance-party-is-a-safe-space-for-l-a-s-latinx-and-queer-communities"
     }
    ],
    "media": [],
@@ -7873,9 +7890,9 @@
    "compact": true,
    "cards": [
     {
-     "h": "先從中南美洲開始",
-     "p": "波哥大的 Putivuelta（2018 年起）、麥德林由跨性別者主導的 Grilleo，都在自己的城市替酷兒開出 perreo 和 guaracha 的舞池；更早一點，2010 年代中後期墨西哥城的 Mami Slut 也是這樣。",
-     "lead": "波哥大、麥德林、墨西哥城的酷兒，先在自己的城市開出舞池。"
+     "h": "先從美洲開始",
+     "p": "波哥大的 Putivuelta（2018 年起）、麥德林由跨性別者主導的 Grilleo，都在自己的城市替酷兒開出 perreo 和 guaracha 的舞池；更早一點，2010 年代中後期墨西哥城的 Mami Slut 也是這樣。在洛杉磯，Cumbiatón L.A.（2017 年起）由酷兒和無證移民主導，是跨世代的 cumbia 派對。",
+     "lead": "波哥大、麥德林、墨西哥城、洛杉磯的酷兒，先在自己的城市開出舞池。"
     }
    ],
    "cardsEnd": [

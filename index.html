@@ -657,7 +657,7 @@ function page(id){
   <section class="band meta-only" style="padding-top:0"><div class="wrap two">
     <div><h2 class="sec">資料來源</h2><ul class="src">${(g.sources||[]).map(s=>`<li><a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("")}</ul></div>
   </div></section>`;
-  collage(g,base);wireMini();
+  collage(g,base.split("：")[0]);wireMini();
 }
 
 /* label pages: the Bandcamp release wall takes the ring's place on the first screen */
