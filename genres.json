@@ -360,7 +360,7 @@
      "note": "在紐約帶領 Los Vecinos，是移民社群的 merengue 代表人物。"
     }
    ],
-   "resistance": "同一種音樂既被獨裁政權收編為國族工具，又被女性樂手重新奪回舞台。",
+   "resistance": "同一種音樂，被獨裁政權拿去當國族工具，也被女性樂手搶回舞台。",
    "sources": [
     {
      "t": "Wikipedia：Merengue music",
@@ -395,7 +395,7 @@
      "note": "Castro 家姊妹 1932 年在哈瓦那首演的全女子樂團，挑戰「女人不能玩 son」的偏見；1938 年在巴黎與 Django Reinhardt 輪番演出，Celia Cruz、Omara Portuondo 都曾加入。"
     }
    ],
-   "resistance": "女性樂團在男性主導的樂種裡自組、巡演、錄音，本身就是對性別分工的反抗。",
+   "resistance": "在男性主導的音樂裡，女性自己組團、巡演、錄音，這件事本身就是在挑戰性別分工。",
    "sources": [
     {
      "t": "Wikipedia：Son cubano",
@@ -446,7 +446,7 @@
      "scene": true
     }
    ],
-   "resistance": "酷兒探戈拆解了「男帶女跟」的舞蹈父權結構，把探戈可能本來就有的同性共舞歷史拿回來。",
+   "resistance": "酷兒探戈打破「男生帶、女生跟」的父權規矩，把探戈可能本來就有的同性共舞歷史找回來。",
    "sources": [
     {
      "t": "JSTOR Daily：女歌手如何顛覆探戈的陽剛",
@@ -935,7 +935,7 @@
      "note": "紐約的多明尼加裔歌手，以 bachata 起家。"
     }
    ],
-   "resistance": "長年被城市中產視為「妓院與貧窮黑人的音樂」；1980 年代樂手改稱 música de amargue（苦澀之歌）來爭取尊重。階級、種族、性的污名疊在一起。",
+   "resistance": "長年被城市中產階級看成「妓院與貧窮黑人的音樂」；1980 年代樂手改稱 música de amargue（苦澀之歌）來爭取尊重。階級、種族、性的污名疊在一起。",
    "sources": [
     {
      "t": "WLRN／AP：Bachata 如何從妓院與貧民區走向全球",
@@ -998,10 +998,10 @@
     "resist",
     "club"
    ],
-   "roots": "1950 年代起，手工打造的 picó 音響系統主宰加勒比海岸派對。可能經由西非水手帶來的 soukous、highlife、Fela Kuti 唱片點燃熱潮，在地樂手再創作，部分以 Palenquero 語演唱。Palenque 是逃脫奴隸建立的自由村落。",
+   "roots": "1950 年代起，手工打造的 picó 音響系統主宰加勒比海岸派對。西非水手可能帶來了 soukous、highlife、Fela Kuti 的唱片，點燃熱潮，在地樂手再創作，部分以 Palenquero 語演唱。Palenque 是逃脫奴隸建立的自由村落。",
    "club": "Palenque Records（Lucas Silva）1998 年起把 champeta 帶向國際；picó 的 sound-system 文化和非洲—加勒比的循環，正是今天 Afro-Latin club 音樂的核心。",
    "voices": [],
-   "resistance": "名稱可能來自市場工人用的刀 champeta，保守派把它和暴力連在一起；這種音樂曾遭遇帶有種族與階級偏見的禁播企圖。",
+   "resistance": "名稱可能來自市場工人用的刀 champeta，保守派把它和暴力連在一起；也有人帶著種族和階級偏見，想禁播這種音樂。",
    "sources": [
     {
      "t": "FACT：Champeta is liberation",
@@ -1046,7 +1046,7 @@
      "note": "製作人 Ivan Duran 1997 年起在海邊小屋錄下貝里斯、宏都拉斯、尼加拉瓜、瓜地馬拉的 Garifuna 女性，大多不是職業歌手，唱颶風、失去家人、分娩與日常。"
     }
    ],
-   "resistance": "被殖民者流放的民族，用語言與歌保存自己。",
+   "resistance": "被殖民者流放的民族，靠語言和歌把自己留下來。",
    "sources": [
     {
      "t": "Wikipedia：Punta rock",
@@ -1135,7 +1135,7 @@
      "note": "製作實驗性、DIY 的酷兒 funk carioca。"
     }
    ],
-   "resistance": "Funk 長期被當作犯罪：部分 proibidão 歌曲被視為違法。2017 年有民眾向巴西參議院提案將 funk 入罪，最後被否決；2024 年總統 Lula 簽署法律，定 7 月 12 日為「全國 Funk 日」。",
+   "resistance": "Funk 長期被當作犯罪：部分 proibidão 歌曲被視為違法。2017 年有民眾向巴西參議院提案，要把 funk 列為犯罪，最後被否決；2024 年總統 Lula 簽署法律，定 7 月 12 日為「全國 Funk 日」。",
    "sources": [
     {
      "t": "Wikipedia：Funk carioca",
@@ -1181,7 +1181,7 @@
     "resist"
    ],
    "roots": "蒙特雷的勞工階級街區熱愛哥倫比亞 cumbia 與 vallenato（「Kolombia」現象）。sonidero Gabriel Dueñez 的音響過熱、轉速變慢，意外讓 cumbia 降到約 76 BPM：銅管更厚、人聲更低。1990 年代末，這裡的青少年自稱 cholombianos（也叫 Kolombia，cholo＋colombiano），把哥倫比亞 cumbia、vallenato 當成自己的認同。",
-   "club": "Toy Selectah 稱它是「cumbia 的 dubstep」。這種降速美學和後來的 slowed、screwed 文化、以及 dub、dubstep 混搭彼此呼應。",
+   "club": "Toy Selectah 稱它是「cumbia 的 dubstep」。這種放慢的美學，和後來的 slowed、screwed 文化，還有 dub、dubstep 的混搭都互相呼應。",
    "voices": [
     {
      "name": "Cholombianos",
@@ -1586,7 +1586,7 @@
      "note": "1989 年生於卡拉卡斯，2018 年以非二元身分出櫃，之後表示認同為跨性別女性。《KiCk i》（2020）入圍葛萊美，《KiCk ii》大量使用 reggaeton；把加勒比舞曲帶進前衛 club 的關鍵人物。"
     }
    ],
-   "resistance": "主要由貧困家庭的黑人與膚色較深的青少年組成；暴力事件引發道德恐慌，政府立法管制 matinée，「tuki」變成針對 barrio 居民的階級歧視用語。",
+   "resistance": "參與的多半是貧困家庭的黑人和膚色較深的青少年；暴力事件引發道德恐慌，政府立法管制 matinée，「tuki」變成針對 barrio 居民的階級歧視用語。",
    "sources": [
     {
      "t": "Crack Magazine：Changa tuki 的歷史",
@@ -1789,7 +1789,7 @@
    "tags": [
     "club"
    ],
-   "roots": "Techno、electro house 加上 cumbia、technobanda、非裔古巴節奏，常用康加鼓、güira、笛聲。蒙特雷的 3Ball MTY 讓它成為主流，舞者穿著誇張的尖頭靴。",
+   "roots": "Techno、electro house 加上 cumbia、technobanda、非裔古巴節奏，常用康加鼓、güira、笛聲。蒙特雷的 3BallMTY 讓它成為主流，舞者穿著誇張的尖頭靴。",
    "club": "從墨西哥擴散到美國墨裔社群，也傳到哥倫比亞，是 guaracha 的源頭之一。",
    "voices": [
     {
@@ -1885,7 +1885,7 @@
     "women",
     "club"
    ],
-   "roots": "被嘲為「俗氣」（brega）的浪漫流行歌，加上電子節拍，在巨型音響車隊 aparelhagem 的派對中發展。誰是創始者沒有共識，Tonny Brasil 在 2023 年獲州議會表揚為創造者。",
+   "roots": "被笑「俗氣」（brega）的浪漫流行歌，加上電子節拍，在巨型音響車隊 aparelhagem 的派對中發展。誰是創始者沒有共識，Tonny Brasil 在 2023 年獲州議會表揚為創造者。",
    "club": "Aparelhagem 的燈光與音響奇觀是巴西最具代表性的 sound-system 文化之一，2025 年 COP30 在貝倫舉行時也成為全國話題。",
    "voices": [
     {
@@ -2790,7 +2790,7 @@
      "note": "伯南布哥的少女組合，自拍 MV 爆紅，Anitta 等巨星翻唱。"
     }
    ],
-   "resistance": "被視為「次等」的東北部與郊區文化，透過網路直接繞過南部主流產業。",
+   "resistance": "東北部和郊區的文化常被看成「次等」，它們靠網路直接繞過南部的主流產業。",
    "sources": [
     {
      "t": "Wikipedia：Envolvimento",
@@ -2871,7 +2871,7 @@
      "note": "1987 年生於盧安達的跨性別女性 kuduro 歌手與舞者，藝名意思是「沒用的東西」，把罵她的話收回來當名字；BBC 稱她是 kuduro 的「新面孔」，2013 年擔任 UNAIDS 親善大使。她說：「我因為做自己被打、被丟石頭。」"
     }
    ],
-   "resistance": "歌詞寫內戰與 musseques 的艱難生活，是許多人撐過去的方式。Titica 擁抱女性氣質與低音文化，很多人把這看作是在反抗安哥拉打壓同志與酷兒的法律。",
+   "resistance": "歌詞寫內戰與 musseques 的艱難生活，是許多人撐過去的方式。Titica 擁抱女性氣質與低音文化，很多人把這看成是在對抗安哥拉打壓同志與酷兒的法律。",
    "sources": [
     {
      "t": "Wikipedia：Kuduro",
@@ -2954,7 +2954,7 @@
     "club"
    ],
    "roots": "Batida 就是「節拍」，約 140 BPM，像是安哥拉 kuduro 的純器樂版，再混進 kizomba、funaná、tarraxinha 與 house、techno。製作人大多是來自安哥拉、維德角、聖多美普林西比的第一、二代移民。DJ Marfox 說 batida 是「車禍時你的心跳」。",
-   "club": "Príncipe Discos 每月在 Musicbox 辦 Noite Príncipe，讓原本只在街區派對放歌的 DJ 用上夜店音響；這批作品被全球前衛 club 圈視為最令人興奮的聲音之一。",
+   "club": "Príncipe Discos 每月在 Musicbox 辦 Noite Príncipe，讓原本只在街區派對放歌的 DJ 用上夜店音響；全球前衛 club 圈把這批作品看成最令人興奮的聲音之一。",
    "voices": [
     {
      "name": "Nídia（Nidia Minaj）",
@@ -2962,7 +2962,7 @@
      "note": "Príncipe Discos 的製作人，在幾乎全是男性的 batida 場景中發行自己的作品。"
     }
    ],
-   "resistance": "被稱為里斯本的「ghetto sound」：殖民帝國前首都邊緣的非洲移民後代，用自己的節奏回到城市中心的舞池。",
+   "resistance": "大家叫它里斯本的「ghetto sound」：住在前殖民帝國首都邊緣的非洲移民後代，用自己的節奏回到市中心的舞池。",
    "sources": [
     {
      "t": "Bandcamp Daily：Príncipe 與里斯本新聲音",
@@ -3067,7 +3067,7 @@
      "note": "被稱為「Queen of Reggae」。1974–1981 年是 Bob Marley & the Wailers 合音團 I Threes 的成員；〈Electric Boogie〉是女性雷鬼歌手史上最暢銷的單曲。"
     }
    ],
-   "resistance": "歌詞常談反殖民、反種族主義、反資本主義，批判「Babylon」。2018 年列入 UNESCO 人類非物質文化遺產，理由之一是它對不公、反抗、愛與人性等國際討論的貢獻。",
+   "resistance": "歌詞常談反殖民、反種族主義、反資本主義，批判「Babylon」。2018 年列入 UNESCO 人類非物質文化遺產，理由之一是它讓全世界一起談不公、反抗、愛與人性。",
    "sources": [
     {
      "t": "Wikipedia：Reggae",
@@ -3109,8 +3109,8 @@
     "resist",
     "club"
    ],
-   "roots": "由進不了上城舞會的內城年輕人發展出來，名字就來自舞會的場地「dance hall」。King Jammy 製作的〈Sleng Teng〉用完全數位的節奏，之後被超過 200 首歌重複使用。",
-   "club": "1980 年代末到 1990 年代更快、更簡化的電子節奏，直接影響巴拿馬的 reggae en español，再演變成 reggaeton 與 dembow；2010 年代 Rihanna〈Work〉、Drake〈One Dance〉等歐美熱門歌也大量借用。",
+   "roots": "由進不了上城舞會的內城年輕人發展出來，名字就來自舞會的場地「dance hall」。King Jammy 製作的〈Sleng Teng〉用完全數位的節奏，後來被超過 200 首歌拿去用。",
+   "club": "1980 年代末到 1990 年代，dancehall 的電子節奏變得更快、更簡單，直接影響巴拿馬的 reggae en español，再演變成 reggaeton 與 dembow；2010 年代 Rihanna〈Work〉、Drake〈One Dance〉等歐美熱門歌也都借了它的節奏。",
    "voices": [
     {
      "name": "Sister Nancy（1962–）",
@@ -3123,7 +3123,7 @@
      "note": "曾被稱為「Queen of Dancehall」。她的 slack 表演在牙買加部分地區被禁，同樣露骨的男性表演卻沒有，這個雙重標準促成她的〈Freedom of Speech〉。"
     }
    ],
-   "resistance": "女性 DJ 在男性主導的場景裡爭取說性與身體的權利。同時要誠實面對：1990 年代起，Buju Banton〈Boom Bye Bye〉等恐同歌詞受到批評，英國 OutRage! 等團體發起 Stop Murder Music 運動，部分歌手因此簽署 Reggae Compassionate Act。",
+   "resistance": "女性 DJ 在男性主導的場景裡，爭取談性和身體的權利。但也得誠實面對：1990 年代起，Buju Banton〈Boom Bye Bye〉等恐同歌詞受到批評，英國 OutRage! 等團體發起 Stop Murder Music 運動，部分歌手因此簽署 Reggae Compassionate Act。",
    "sources": [
     {
      "t": "Wikipedia：Dancehall",
@@ -3188,7 +3188,7 @@
     "resist",
     "club"
    ],
-   "roots": "DJ Moortje 把 dancehall 唱片從 33 轉調快到 45 轉現場放，MC 在旁邊炒熱氣氛。早期幾乎沒有「經典錄音」，因為它是 DJ 當下的即興。舞蹈融合庫拉索的 Robbe dop、嘻哈、霹靂舞與蘇利南的 skanking。",
+   "roots": "DJ Moortje 把 dancehall 唱片從 33 轉調快到 45 轉現場放，MC 在旁邊炒熱氣氛。早期幾乎沒有「經典錄音」，因為都是 DJ 現場即興。舞蹈融合庫拉索的 Robbe dop、嘻哈、霹靂舞與蘇利南的 skanking。",
    "club": "Chuckie、DJ Memmie 等人在 1990 年代末把 bubbling 做成舞曲，之後演變成 Dutch house 並進入 EDM 主流。moombahton 推手 Munchi 也公開推崇 bubbling house。",
    "voices": [
     {
@@ -3824,7 +3824,7 @@
     "women",
     "club"
    ],
-   "roots": "節奏快，歌詞滑稽、帶點鹹濕，滿是俚語，愛拿新聞裡的人和事開玩笑。結構是一個獨唱者和合唱團一問一答，加上即興和機智的嘴炮。 和哥倫比亞電子 guaracha 是兩回事。Aníbal Velásquez 說：「那不是 guaracha，那是電子節奏。」",
+   "roots": "節奏快，歌詞滑稽、帶點鹹濕，滿是俚語，愛拿新聞裡的人和事開玩笑。結構是一個獨唱者和合唱團一問一答，加上即興和機智的嘴炮。它和哥倫比亞的電子 guaracha 是兩回事。Aníbal Velásquez 說：「那不是 guaracha，那是電子節奏。」",
    "club": "很多樂團同時演 son 和 guaracha；今天它已經被吸收進 salsa，也被認為影響了 rumba，有人稱它是「salsa 的起源」。1960 年代透過 Sonora Matancera 與 Celia Cruz 傳到哥倫比亞，巴蘭基亞的 Aníbal Velásquez 加進手風琴，被叫做「guaracha 之王」。",
    "voices": [
     {
@@ -6942,7 +6942,7 @@
     },
     {
      "h": "墨西哥：sonidero",
-     "p": "1950 年代起在 Tepito、Iztapalapa、Peñón de los Baños 用自組音響放哥倫比亞 cumbia 和 salsa；Peñón 甚至被叫作「小哥倫比亞」。sonidero 在歌上喊 saludos：念出誰來了、問候遠方的家人。",
+     "p": "1950 年代起在 Tepito、Iztapalapa、Peñón de los Baños 用自組音響放哥倫比亞 cumbia 和 salsa；Peñón 甚至被叫作「小哥倫比亞」。sonidero 會在音樂上口播 saludos（問候）：念出誰來了，也問候遠方的家人。",
      "href": "#sonidero"
     },
     {
@@ -6963,7 +6963,7 @@
    ],
    "roots": "請不起樂團的街區，自己組音響開派對；音響常是家族事業，從祖父傳到孫子。曾被當成吵鬧、低俗（墨西哥叫 naco），派對常被警察關掉。",
    "club": "DJ Kool Herc 把牙買加 sound system 的做法帶到紐約布朗克斯，長出 hip hop；隨加勒比移民到英國。墨西哥 sonidero 把 cumbia 放慢、跟著移民去美國。",
-   "resistance": "sonidero 大約九成是男性，女性一成或更少。2017 年 Marisol Mendoza 成立 Musas Sonideras，從 30 人增加到上百人；女性常被少付錢、不被邀請。",
+   "resistance": "sonidero 大約九成是男性，女性只有一成，甚至更少。2017 年 Marisol Mendoza 成立 Musas Sonideras，從 30 人增加到上百人；女性常拿得比較少，也比較少被找去表演。",
    "voicesTitle": "人物與音響",
    "voices": [
     {
