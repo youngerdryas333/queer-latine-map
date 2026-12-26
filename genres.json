@@ -513,14 +513,14 @@
    "lat": 9.24,
    "lon": -74.43,
    "year": 1940,
-   "era": "19 世紀已有類似 cumbia 的聚會紀錄；1940 年代起商業化並席捲中南美洲",
+   "era": "19 世紀就有類似 cumbia 的聚會紀錄；1940 年代起開始商業化，紅遍中南美洲",
    "tags": [
     "women",
     "queer",
     "club"
    ],
-   "roots": "原住民的笛（gaita、caña de millo）、被奴役非洲人的鼓與節奏、西班牙的詩歌與服飾。傳統舞蹈中女性手持點燃的蠟燭，讓男伴保持距離，兩人不碰觸。",
-   "club": "Cumbia 可能是中南美洲與加勒比海傳播最廣的節奏：在祕魯變成 chicha、在墨西哥變成 sonidero 與 cumbia rebajada、在阿根廷變成 villera 與 digital cumbia，再透過這些在地變體進入全球 bass／global club 圈。 2010 年代起，墨西哥城周邊的 cumbiatón 把 cumbia 的鼓與 reggaetón 的 dembow 疊在一起，Rosa Pistola 等 DJ 再把它帶到歐洲大型俱樂部與音樂節。",
+   "roots": "原住民的笛（gaita、caña de millo）、被奴役非洲人的鼓與節奏、西班牙的詩歌與服飾。傳統跳法裡，女生手拿點燃的蠟燭，讓男舞伴保持距離，兩人身體不碰觸。",
+   "club": "Cumbia 可能是中南美洲與加勒比海傳播最廣的節奏：在祕魯變成 chicha、在墨西哥變成 sonidero 與 cumbia rebajada、在阿根廷變成 villera 與 digital cumbia，再透過這些在地版本進入全球 bass／global club 圈。2010 年代起，墨西哥城周邊的 cumbiatón 把 cumbia 的鼓與 reggaetón 的 dembow 疊在一起，Rosa Pistola 等 DJ 再把它帶到歐洲的大型夜店和音樂節。",
    "voices": [
     {
      "name": "Rosa Pistola",
@@ -610,7 +610,7 @@
      "scene": true
     }
    ],
-   "resistance": "舞蹈本身就寫著性別協商：女性用燭火控制距離。到了布宜諾斯艾利斯，「cumbia feminista」把同一種節奏接上性別與性政治：Kumbia Queers、Miss Bolivia、Tita Print。cumbia villera 常把女人寫成身體，cumbia feminista 則改由女人自己來敘述，也唱出異性戀以外的關係（Novick，2022）。在美國，Cumbiaton L.A. 這類酷兒 cumbia 派對把舞池變成安全空間。",
+   "resistance": "這支舞本身就在處理性別關係：女生用燭火決定兩人的距離。到了布宜諾斯艾利斯，「cumbia feminista」把同一種節奏接上性別與性政治：Kumbia Queers、Miss Bolivia、Tita Print。cumbia villera 常把女人寫成身體，cumbia feminista 則改由女人自己來敘述，也唱出異性戀以外的關係（Novick，2022）。在美國，Cumbiaton L.A. 這類酷兒 cumbia 派對把舞池變成安全空間。",
    "sources": [
     {
      "t": "Wikipedia：Cumbia (Colombia)",
@@ -1299,7 +1299,7 @@
     "club"
    ],
    "roots": "巴拿馬的西語雷鬼、牙買加 dancehall 的 Dem Bow 節奏，加上紐約 hip-hop。DJ 自錄卡帶與 CD，在夜店、街頭流通。",
-   "club": "從 underground 卡帶到 2020 年代的全球串流榜首，reggaeton 的 dembow 節奏可能是當代流行音樂最普及的律動。",
+   "club": "從 underground 卡帶到 2020 年代的全球串流榜首，reggaeton 的 dembow 節奏可能是現在流行音樂裡最常聽到的律動。",
    "voices": [
     {
      "name": "Ivy Queen",
@@ -1342,7 +1342,7 @@
      "note": "墨西哥城，dembow mexa；和 Rosa Pistola、Dj Chekesito 合作〈LA NENA〉（2024）。"
     }
    ],
-   "resistance": "1995 年警察與國民兵以「猥褻」為由突襲聖胡安一帶 6 家唱片行，沒收數百卷 underground 卡帶與 CD。2002 年參議員 Velda González 帶頭，波多黎各參議院舉行聽證會想審查 reggaeton，批評 perreo「煽動性行為」；審查失敗，reggaeton 反而走紅。2019 年 7 月民眾逼退總督 Rosselló 時，perreo 變成抗議語言：酷兒群眾在主教座堂前跳 perreo、集體接吻。",
+   "resistance": "1995 年警察與國民兵以「猥褻」為由突襲聖胡安一帶 6 家唱片行，沒收數百卷 underground 卡帶與 CD。2002 年參議員 Velda González 帶頭，波多黎各參議院舉行聽證會想審查 reggaeton，批評 perreo「煽動性行為」；審查失敗，reggaeton 反而走紅。2019 年 7 月民眾逼退總督 Rosselló 時，perreo 成了抗議的方式：酷兒群眾在主教座堂前跳 perreo、集體接吻。",
    "sources": [
     {
      "t": "NPR：Hasta 'Bajo reggaeton 檔案庫",
@@ -1541,7 +1541,7 @@
     {
      "h": "被針對的是誰的音樂",
      "lead": "Underground 在公共住宅社區（caseríos）裡長大，批評者把它連到島上最窮、最黑的人。",
-     "p": "Underground 一開始是波多黎各城市窮人做給自己聽的音樂，在 barrios 和公共住宅社區（caseríos）裡成形，根是黑人文化。批評者把它和島上「最窮、最黑」的人連在一起；研究者 Raquel Z. Rivera 說 1995 年的突襲背後是階級的歇斯底里。同一時期，教育部也禁了 underground 和寬褲。"
+     "p": "Underground 一開始是波多黎各城市窮人做給自己聽的音樂，在 barrios 和公共住宅社區（caseríos）裡成形，根是黑人文化。批評者把它和島上「最窮、最黑」的人連在一起；研究者 Raquel Z. Rivera 說 1995 年的突襲背後是對階級的恐慌。同一時期，教育部也禁了 underground 和寬褲。"
     }
    ],
    "cards1": [
@@ -2114,8 +2114,8 @@
     "queer",
     "resist"
    ],
-   "roots": "麥德林 DJ（Víctor Cárdenas、DJ Pereira 等）把加勒比 cumbia 的小號、tambora 鼓、手風琴放進電子舞曲，墨西哥 tribal 是源頭之一。aleteo（拍翅）和 zapateo（踏腳）是派對上常說的舞蹈特徵。 和古巴傳統 guaracha 只是同名，音樂上幾乎無關。老一輩的「guaracha 之王」Aníbal Velásquez 說：「那不是 guaracha，那是電子節奏。」",
-   "club": "2020 年代在中南美洲與西班牙的大型派對無所不在，Farruko〈Pepas〉讓 tribal／guaracha 的能量進入全球流行。",
+   "roots": "麥德林 DJ（Víctor Cárdenas、DJ Pereira 等）把加勒比 cumbia 的小號、tambora 鼓、手風琴放進電子舞曲，墨西哥 tribal 是源頭之一。派對上常提到的舞步是 aleteo（拍翅膀）和 zapateo（踏腳）。它和古巴傳統 guaracha 只是同名，音樂上幾乎沒有關係。老一輩的「guaracha 之王」Aníbal Velásquez 說：「那不是 guaracha，那是電子節奏。」",
+   "club": "2020 年代，中南美洲和西班牙的大型派對幾乎都聽得到；Farruko〈Pepas〉讓 tribal／guaracha 的能量進入全球流行。",
    "voices": [
     {
      "name": "Marcela Reyes",
@@ -2364,8 +2364,8 @@
     "women",
     "club"
    ],
-   "roots": "Reggaeton 的 dembow 加上 hyperpop、witch house、工業與 trap，以及網路美學與臥室製作。Tomasa del Real 說，她不是波多黎各人，直接說自己做 reggaeton 怕被看成文化挪用，所以叫它 neoperreo：新的 perreo。名稱由她與阿根廷的 Ms Nina 以 hashtag 推廣。",
-   "club": "場景靠網路連起來，不靠地方：iPhone 影片、數位藝術、製作人、刺青師在線上互相找到彼此。墨西哥城的酷兒派對 Mami Slut（約 2015 年起）與 Perreo Millennial 是重要據點。Arca、Rosalía《Motomami》都和這個場景對話；製作人 Dinamarca、El Licenciado、Paul Marmota、Safety Trance 串起中南美洲與西班牙的地下 club。",
+   "roots": "Reggaeton 的 dembow 加上 hyperpop、witch house、工業與 trap，還有網路美學和在臥室裡做音樂的方式。Tomasa del Real 說，她不是波多黎各人，直接說自己做 reggaeton 怕被看成文化挪用，所以叫它 neoperreo：新的 perreo。這個名字是她和阿根廷的 Ms Nina 用 hashtag 推廣開來的。",
+   "club": "場景靠網路連起來，不靠地方：iPhone 影片、數位藝術、製作人、刺青師在線上互相找到彼此。墨西哥城的酷兒派對 Mami Slut（約 2015 年起）與 Perreo Millennial 是重要據點。Arca、Rosalía《Motomami》都和這個場景有交集；製作人 Dinamarca、El Licenciado、Paul Marmota、Safety Trance 串起中南美洲與西班牙的地下 club。",
    "voices": [
     {
      "name": "Tomasa del Real",
@@ -4010,7 +4010,7 @@
     "women",
     "club"
    ],
-   "roots": "Reggaetón 的 dembow 疊上 cumbia 的康加鼓，速度約 100–115 BPM，比 reggaetón（80–95 BPM）快，常混入街頭和市集錄音。2000 年代中後期，墨西哥城的 DJ Pablito Mix 和朋友 Mega 開始把熱帶聲音疊進 reggaetón 節奏，在墨西哥城和墨西哥州的派對上傳開。背後是 sonidero 的街區派對文化。",
+   "roots": "Reggaetón 的 dembow 疊上 cumbia 的康加鼓，速度約 100–115 BPM，比 reggaetón（80–95 BPM）快，常混進街頭和市場的現場錄音。2000 年代中後期，墨西哥城的 DJ Pablito Mix 和朋友 Mega 開始把熱帶聲音疊進 reggaetón 節奏，在墨西哥城和墨西哥州的派對上傳開。背後是 sonidero 的街區派對文化。",
    "club": "Rosa Pistola、DJ Sueño、DJ Krizis 的 Perreo Pesado 把 cumbiatón 帶到 Primavera Sound、Glastonbury、fabric；2023 年 NTS 出版合輯《Cumbiaton Total》並拍紀錄短片。",
    "voices": [
     {
@@ -4029,7 +4029,7 @@
      "note": "和 Rosa Pistola、DJ Krizis 組成 Perreo Pesado，之後和 Rosa Pistola 創立廠牌 La Chekera；把 cumbiatón、guaracha、RKT 混在一起。"
     }
    ],
-   "resistance": "Rosa Pistola 說 cumbiatón「在美學、視覺和聲音上都和一切作對」。作家 Dahlia de la Cerda 提醒：浪漫化街頭男子氣概的風潮，也會讓女性付出安全代價。",
+   "resistance": "Rosa Pistola 說 cumbiatón「在美學、視覺和聲音上都和一切作對」。作家 Dahlia de la Cerda 提醒：把街頭男子氣概浪漫化的風潮，代價常常是女性的安全。",
    "media": [
     {
      "type": "youtube",
@@ -7218,12 +7218,12 @@
     },
     {
      "h": "saludos",
-     "p": "sonidero 在歌上喊 saludos：念出誰來了、問候遠方的家人。"
+     "p": "sonidero 會在音樂上口播 saludos（問候）：念出誰來了，也問候遠方的家人。"
     }
    ],
    "roots": "請不起樂團的街區，自己組音響開派對；音響常是家族事業，從祖父傳到孫子。曾被當成吵鬧、低俗（墨西哥叫 naco），派對常被警察關掉。",
    "club": "sonidero 把 cumbia 放慢，跟著移民去美國；墨西哥城後來把 sonidero 列為城市無形文化遺產。",
-   "resistance": "sonidero 大約九成是男性，女性一成或更少。2017 年 Marisol Mendoza 成立 Musas Sonideras，從 30 人增加到上百人；女性常被少付錢、不被邀請。",
+   "resistance": "sonidero 大約九成是男性，女性只有一成，甚至更少。2017 年 Marisol Mendoza 成立 Musas Sonideras，從 30 人增加到上百人；女性常拿得比較少，也比較少被找去表演。",
    "voicesTitle": "人物與音響",
    "voices": [
     {
