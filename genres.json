@@ -3472,6 +3472,13 @@
      "city": "普埃布拉"
     },
     {
+     "name": "Low Income $quad",
+     "tag": "club",
+     "label": true,
+     "city": "薩格勒布",
+     "note": "克羅埃西亞的 DIY 廠牌，發行範圍很廣，也出了一系列 Latin club 合輯（《LI$036》《LI$041》）。"
+    },
+    {
      "name": "Putivuelta",
      "tag": "queer",
      "note": "波哥大的酷兒派對。CRRDR 說：「在波哥大，這個 Latincore、latin club、guaracha 場景是從酷兒派對開始的。」",
@@ -3673,7 +3680,7 @@
     },
     {
      "h": "從廠牌開始聽",
-     "p": "這個圈子的新聲音，多半是透過廠牌和合輯被聽見的。像 MUAKK 的《XOXO》、GLOBALCORE 的《#LATINCORESTARTERPACK》（收了二十一組製作人），一張合輯就能認識一大串新名字。這些廠牌分散在波哥大、麥德林、柏林和普埃布拉，下面「廠牌」那一區就是它們。",
+     "p": "這個圈子的新聲音，多半是透過廠牌和合輯被聽見的。像 MUAKK 的《XOXO》、GLOBALCORE 的《#LATINCORESTARTERPACK》（收了二十一組製作人），一張合輯就能認識一大串新名字。這些廠牌分散在波哥大、麥德林、柏林、普埃布拉和薩格勒布，下面「廠牌」那一區就是它們。",
      "lead": "想認識 Latincore，從廠牌和合輯聽起最快。"
     },
     {
@@ -8103,6 +8110,151 @@
      "u": "https://archive.unsound.pl/2025/unsound-web-2025/en/artists/the-bug-and-warrior-queen"
     }
    ]
+  },
+  "low-income-quad": {
+   "name": "Low Income $quad",
+   "kind": "label",
+   "from": "薩格勒布",
+   "base": "薩格勒布",
+   "countryEn": "Croatia",
+   "lat": 45.81,
+   "lon": 15.98,
+   "tagline": "克羅埃西亞的 DIY 廠牌",
+   "points": [
+    "Bandcamp 寫在克羅埃西亞，NTS 稱它是克羅埃西亞的 DIY 廠牌；多張合輯由 Strahinja Arbutina 策畫",
+    "發行範圍很廣：ghettotech、hyperpop、trance、techno，也有一系列 Latin club 合輯",
+    "《LI$036》（2023）以 latin tek 為主，收 31 首，2AT 的〈Heroina (guaracha flip)〉也在裡面；Plant Bass'd 說它「支持 Latincore 的新聲音已經一陣子了」",
+    "《LI$041》（2025）標 dembow、baile funk、guaracha、latincore；也發過 CRRDR 的 EP《PUERKEO》（2022）"
+   ],
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/low_income_squad"
+    },
+    {
+     "t": "Bandcamp",
+     "u": "https://lowincomesquad.bandcamp.com/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Bandcamp：low income $quad",
+     "u": "https://lowincomesquad.bandcamp.com/music"
+    },
+    {
+     "t": "NTS：Low Income $quad（2025）",
+     "u": "https://www.nts.live/shows/low-income-squad/episodes/low-income-squad-12th-november-2025"
+    },
+    {
+     "t": "Plant Bass'd：Top 10 releases 2023",
+     "u": "https://www.plantbassd.com/top-ten-releases/crrdr-19-18-23"
+    }
+   ],
+   "media": [
+    {
+     "type": "bandcamp",
+     "album": "4288960872",
+     "url": "https://lowincomesquad.bandcamp.com/album/li-041",
+     "title": "low income $quad｜LI$041",
+     "note": "Bandcamp・2025"
+    },
+    {
+     "type": "bandcamp",
+     "album": "82585090",
+     "url": "https://lowincomesquad.bandcamp.com/album/li-036",
+     "title": "low income $quad｜LI$036",
+     "note": "Bandcamp・2023"
+    }
+   ],
+   "bcwall": {
+    "url": "https://lowincomesquad.bandcamp.com/",
+    "items": [
+     {
+      "t": "GHETTOMATIC (LIS044)",
+      "a": "RAMZI VIBE$",
+      "d": "2026-12-02",
+      "src": "https://f4.bcbits.com/img/a0437067213_5.jpg",
+      "link": "https://lowincomesquad.bandcamp.com/album/ghettomatic-lis044"
+     },
+     {
+      "t": "LIS043",
+      "a": "low income $quad",
+      "d": "2026-01-26",
+      "src": "https://f4.bcbits.com/img/a1165113000_5.jpg",
+      "link": "https://lowincomesquad.bandcamp.com/album/lis043"
+     },
+     {
+      "t": "LI$042",
+      "a": "low income $quad",
+      "d": "2025-12-15",
+      "src": "https://f4.bcbits.com/img/a3333454228_5.jpg",
+      "link": "https://lowincomesquad.bandcamp.com/album/li-042"
+     },
+     {
+      "t": "LI$041",
+      "a": "low income $quad",
+      "d": "2025-11-05",
+      "src": "https://f4.bcbits.com/img/a2810205847_5.jpg",
+      "link": "https://lowincomesquad.bandcamp.com/album/li-041"
+     },
+     {
+      "t": "LI$040",
+      "a": "low income $quad",
+      "d": "2025-05-26",
+      "src": "https://f4.bcbits.com/img/a3302447815_5.jpg",
+      "link": "https://lowincomesquad.bandcamp.com/album/li-040"
+     },
+     {
+      "t": "LI$039",
+      "a": "low income $quad",
+      "d": "2024-09-16",
+      "src": "https://f4.bcbits.com/img/a2393267010_5.jpg",
+      "link": "https://lowincomesquad.bandcamp.com/album/li-039"
+     },
+     {
+      "t": "Edits (LI$038)",
+      "a": "Overkissed",
+      "d": "2024-02-12",
+      "src": "https://f4.bcbits.com/img/a2009784413_5.jpg",
+      "link": "https://lowincomesquad.bandcamp.com/album/edits-li-038"
+     },
+     {
+      "t": "LI$037",
+      "a": "low income $quad",
+      "d": "2023-10-31",
+      "src": "https://f4.bcbits.com/img/a1446637101_5.jpg",
+      "link": "https://lowincomesquad.bandcamp.com/album/li-037"
+     },
+     {
+      "t": "LI$036",
+      "a": "low income $quad",
+      "d": "2023-09-11",
+      "src": "https://f4.bcbits.com/img/a3027739623_5.jpg",
+      "link": "https://lowincomesquad.bandcamp.com/album/li-036"
+     },
+     {
+      "t": "SPRINTER (LI$035)",
+      "a": "reinhaudt",
+      "d": "2023-05-22",
+      "src": "https://f4.bcbits.com/img/a0575720036_5.jpg",
+      "link": "https://lowincomesquad.bandcamp.com/album/sprinter-li-035"
+     },
+     {
+      "t": "PUERKEO (LI$032)",
+      "a": "CRRDR",
+      "d": "2022-12-12",
+      "src": "https://f4.bcbits.com/img/a3108879588_5.jpg",
+      "link": "https://lowincomesquad.bandcamp.com/album/puerkeo-li-032"
+     },
+     {
+      "t": "LI$028",
+      "a": "low income $quad",
+      "d": "2021-10-11",
+      "src": "https://f4.bcbits.com/img/a0992272530_5.jpg",
+      "link": "https://lowincomesquad.bandcamp.com/album/li-028"
+     }
+    ]
+   }
   }
  },
  "queer": {
