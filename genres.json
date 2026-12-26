@@ -3123,6 +3123,12 @@
      "note": "曾被稱為「Queen of Dancehall」。她的 slack 表演在牙買加部分地區被禁，同樣露骨的男性表演卻沒有，這個雙重標準促成她的〈Freedom of Speech〉。"
     },
     {
+     "name": "Warrior Queen",
+     "tag": "women",
+     "city": "倫敦",
+     "note": "牙買加出身的 MC，1989 年開始錄音，2000 年搬到英國；和英國製作人 The Bug 合作的〈Poison Dart〉〈Insane〉（2008《London Zoo》）把 dancehall 帶進倫敦的低音和 dubstep 場景。"
+    },
+    {
      "name": "Shenseea",
      "tag": "women",
      "city": "京斯敦",
@@ -3190,6 +3196,10 @@
     {
      "t": "RCI：Kryssy 演唱會（2025）",
      "u": "https://rci.fm/martinique/infos/Culture/La-chanteuse-Kryssy-lance-son-Batche-Boy-Tour-Fort-de-France"
+    },
+    {
+     "t": "Jamaica Observer：Warrior Queen（2016）",
+     "u": "https://www.jamaicaobserver.com/2016/11/19/warrior-queen-clinging-to-her-culture/"
     }
    ],
    "see": [
@@ -3204,6 +3214,12 @@
    ],
    "seeTitle": "延伸",
    "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=-aW7NFSGklM",
+     "title": "The Bug - Poison Dart feat. Warrior Queen",
+     "note": "Ninja Tune 官方 MV"
+    },
     {
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=ynPLAn8IGuM",
@@ -8052,6 +8068,39 @@
     {
      "t": "mx3：Bony Fly",
      "u": "https://mx3.wms1.mx3.ch/bonyfly"
+    }
+   ]
+  },
+  "warrior-queen": {
+   "name": "Warrior Queen",
+   "tagline": "牙買加出身、在英國的 dancehall MC",
+   "from": "牙買加",
+   "base": "倫敦",
+   "countryEn": "United Kingdom",
+   "lat": 51.51,
+   "lon": -0.13,
+   "points": [
+    "本名 Annette Henry；出生地說法不一（Jamaica Observer 寫 Spanish Town，Unsound 寫京斯敦），在 May Pen 長大，從 sound system 舞會認識 dancehall",
+    "1989 年發表第一首歌〈Outrageous〉；2000 年搬到英國，接觸倫敦的 grime、house、drum and bass",
+    "和 The Bug 合作〈Poison Dart〉〈Insane〉（2008《London Zoo》，Ninja Tune）、〈Money Honey〉；也和 Skream、Vex'd、Mungo's Hi-Fi 合作過",
+    "改名是因為歌詞從槍轉向文化：「以前唱的是槍，現在比較是文化。」"
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=AWp60u8m9Iw",
+     "title": "The Bug - Insane (feat. Warrior Queen)",
+     "note": "官方音檔"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Jamaica Observer：Warrior Queen（2016）",
+     "u": "https://www.jamaicaobserver.com/2016/11/19/warrior-queen-clinging-to-her-culture/"
+    },
+    {
+     "t": "Unsound：The Bug & Warrior Queen",
+     "u": "https://archive.unsound.pl/2025/unsound-web-2025/en/artists/the-bug-and-warrior-queen"
     }
    ]
   }
