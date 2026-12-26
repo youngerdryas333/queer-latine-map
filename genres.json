@@ -3195,6 +3195,24 @@
      "name": "Raziyah Heath（DJ Chinnamasta）",
      "tag": "women",
      "note": "Crack Magazine 提到她與探討女性在場景中角色的展覽《Bubbling Baby》。有受訪者說：「如果女孩們不跳，你就不算好 DJ。」"
+    },
+    {
+     "name": "Yucky",
+     "tag": "club",
+     "city": "海牙",
+     "note": "海牙的 DJ、製作人，外號「Bubbling Baby」，被介紹為新一代 bubbling house 的先驅，上過 Lowlands、Down The Rabbit Hole 等音樂節。"
+    },
+    {
+     "name": "Styn",
+     "tag": "club",
+     "city": "阿姆斯特丹",
+     "note": "阿姆斯特丹的製作人、DJ，從 hip hop 和 dubstep 起家，早期把 trap 歌做成 bubbling edit；2023 年開了自己的派對 Nachtwinkel，新作品把 bubbling 和 kuduro 的節奏混在一起。"
+    },
+    {
+     "name": "Ziggy Twiss",
+     "tag": "club",
+     "city": "Roermond",
+     "note": "荷蘭 Roermond 的製作人，作品標 bubbling、kuduro；和 Styn 合作〈Schumacher Bubbling〉（2023）。"
     }
    ],
    "resistance": "這是前殖民地蘇利南與安地列斯移民在荷蘭創造的聲音，卻常被當成「荷蘭的」。Munchi 說：「Dutch house 完全抄了它。它不是荷蘭的，是蘇利南和安地列斯的。」",
@@ -3210,6 +3228,10 @@
     {
      "t": "Immaterieel Erfgoed：Bubbling Groove Kings Style",
      "u": "https://www.immaterieelerfgoed.nl/en/id/16132"
+    },
+    {
+     "t": "Design Museum Den Bosch：De stijl van bubbling",
+     "u": "https://designmuseum.nl/verdieping-item/de-stijl-van-bubbling/"
     }
    ],
    "media": [
@@ -3230,6 +3252,37 @@
      "url": "https://www.youtube.com/watch?v=gVSX4u9R24c",
      "title": "Moortje (DJ Set) X Papi Chulo | Bubbling 2021",
      "note": "DJ Moortje 現場"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=8SFzmj-PJdM",
+     "title": "De stijl van bubbling｜Randy Telg 訪談",
+     "note": "Design Museum Den Bosch，2022；從一開始就在跳的舞者講舞步和球鞋（荷語）"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ES7ZDoYYSo4",
+     "title": "Yucky @ Lowlands 2026 - Haciënda Closing Set",
+     "note": "Yucky 官方頻道"
+    },
+    {
+     "type": "bandcamp",
+     "track": "3443700812",
+     "url": "https://stynstyn.bandcamp.com/track/schumacher-bubbling",
+     "title": "Styn x Ziggy Twiss｜Schumacher Bubbling",
+     "note": "Bandcamp・2023"
+    },
+    {
+     "type": "link",
+     "url": "https://vimeo.com/1079797593",
+     "title": "Bubbling Baby（紀錄短片，2025）",
+     "note": "Sharine Rijsenburg 導演，19 分鐘，荷語、英文字幕（Vimeo）"
+    },
+    {
+     "type": "link",
+     "url": "https://vimeo.com/158726479",
+     "title": "A Cult Phenomenon Called Bubbling",
+     "note": "Patta（Vimeo）"
     }
    ],
    "images": [],
@@ -7663,6 +7716,122 @@
      "url": "https://www.youtube.com/watch?v=lm9C_o9dSj4",
      "title": "Siu Mata & Amor Satyr - Subsuelo",
      "note": "speed dembow・《Speed Dembow Vol.3》（WAJANG，2025）"
+    }
+   ]
+  },
+  "yucky": {
+   "name": "Yucky",
+   "tagline": "海牙的 bubbling house DJ、製作人",
+   "from": "海牙",
+   "base": "海牙",
+   "countryEn": "Netherlands",
+   "lat": 52.08,
+   "lon": 4.31,
+   "points": [
+    "外號「Bubbling Baby」，被介紹為新一代 bubbling house 的先驅",
+    "把 bubbling 的能量和推進感強的 house 混在一起",
+    "上過 Lowlands、Down The Rabbit Hole、Wildeburg 等音樂節"
+   ],
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/yuckyshi/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Yucky 官網",
+     "u": "https://yucky.nl/"
+    },
+    {
+     "t": "ADE：Yucky",
+     "u": "https://www.amsterdam-dance-event.nl/en/artists-speakers/yucky/2736329/"
+    },
+    {
+     "t": "Operator Radio：Yucky",
+     "u": "https://operator-radio.com/artists/yucky"
+    }
+   ]
+  },
+  "styn": {
+   "name": "Styn",
+   "tagline": "阿姆斯特丹的製作人、DJ",
+   "from": "阿姆斯特丹",
+   "base": "阿姆斯特丹",
+   "countryEn": "Netherlands",
+   "lat": 52.37,
+   "lon": 4.9,
+   "points": [
+    "從 hip hop 和 dubstep 起家，2008 年開始做 beat",
+    "早期把當紅的 trap 歌做成 bubbling edit；媒體叫他「新的 bubbling 英雄」，他本人覺得太誇張",
+    "2023 年開了自己的派對 Nachtwinkel；新作品把 bubbling 和 kuduro 的節奏混在一起",
+    "常和 Ziggy Twiss 合作"
+   ],
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/stynstyn/"
+    },
+    {
+     "t": "Bandcamp",
+     "u": "https://stynstyn.bandcamp.com/"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Patta：Get Familiar: Styn（2022）",
+     "u": "https://ae.patta.nl/blogs/news/get-familiar-styn"
+    },
+    {
+     "t": "ADE：Styn",
+     "u": "https://www.amsterdam-dance-event.nl/en/artists-speakers/styn/21325"
+    },
+    {
+     "t": "Rinse FM：Styn",
+     "u": "https://www.rinse.fm/shows/styn"
+    }
+   ]
+  },
+  "ziggy-twiss": {
+   "name": "Ziggy Twiss",
+   "tagline": "荷蘭 Roermond 的製作人",
+   "from": "Roermond",
+   "base": "Roermond",
+   "countryEn": "Netherlands",
+   "lat": 51.19,
+   "lon": 5.99,
+   "points": [
+    "作品標 bubbling、kuduro、reggaeton、UK funky",
+    "2024 年 EP《ZIGGSTAR HOUR》，開頭一首叫〈BUBBLE SHOUT〉",
+    "和 Styn 合作〈Schumacher Bubbling〉（2023）"
+   ],
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/ziggyziggyzac/"
+    },
+    {
+     "t": "Bandcamp",
+     "u": "https://ziggytwiss.bandcamp.com/"
+    }
+   ],
+   "media": [
+    {
+     "type": "bandcamp",
+     "album": "463472392",
+     "url": "https://ziggytwiss.bandcamp.com/album/ziggstar-hour",
+     "title": "Ziggy Twiss｜ZIGGSTAR HOUR",
+     "note": "Bandcamp・2024"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Bandcamp：ZIGGSTAR HOUR",
+     "u": "https://ziggytwiss.bandcamp.com/album/ziggstar-hour"
+    },
+    {
+     "t": "Bandcamp：Schumacher Bubbling",
+     "u": "https://stynstyn.bandcamp.com/track/schumacher-bubbling"
     }
    ]
   }
