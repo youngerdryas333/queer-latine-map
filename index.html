@@ -126,6 +126,7 @@ body.talk .hero h2{font-size:clamp(56px,8vw,110px)}
 body.talk .glass p,body.talk .voice{font-size:19px}
 body.talk .meta-only{display:none}
 .ncards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));margin-top:18px}
+@media(min-width:1000px){.ncards.n5{grid-template-columns:repeat(6,1fr)}.ncards.n5>*{grid-column:span 2}.ncards.n5>:nth-child(n+4){grid-column:span 3}} /* 5 cards = 3 + 2 wide, no hole */
 .ncards h3{font:900 clamp(22px,2.2vw,28px)/1.15 var(--fr);font-variation-settings:"SOFT" 100,"WONK" 1;color:#ffe3ef;margin-bottom:8px}
 .ncards p{font-size:clamp(16px,1.5vw,18px)}
 body.talk .ncards p{font-size:22px}
@@ -596,7 +597,7 @@ function tile(m){
 }
 
 function introHTML(big,n=INTRO){return `${big?`<p class="where">開場</p>`:""}<h2 class="${big?"":"sec"}" ${big?'style="font-family:Taipei Sans TC,sans-serif;font-variation-settings:normal;font-size:clamp(32px,4.6vw,60px);line-height:1.15"':""}>${esc(n.title)}</h2><p class="lead">${esc(n.lead)}</p>
-  <div class="ncards">${(n.cards||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p></div>`).join("")}</div>
+  <div class="ncards${(n.cards||[]).length===5?" n5":""}">${(n.cards||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p></div>`).join("")}</div>
   ${(n.sources||[]).length?`<p class="note meta-only">資料來源：${n.sources.map(s=>`<a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join("、")}</p>`:""}`}
 const openVids=()=>OPENM.map(m=>{const id=ytId(m.url||"");return id?`<div class="ovid vid" data-yt="${esc(id)}" data-url="${esc(m.url)}" data-t="${esc(m.title||"YouTube")}"${m.subs?` data-subs="${esc(m.subs)}"`:""} role="button" tabindex="0" aria-label="播放：${esc(m.title||"")}"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt=""><span class="play">▶</span><b>${esc(m.title||"")}<small>${esc(m.note||"")}</small></b></div>${m.fix&&m.fix.p?`<div class="ofix"><b>影片小更正</b><p>${esc(m.fix.p)}</p>${m.fix.src?`<small>${esc(m.fix.src)}</small>`:""}</div>`:""}`:""}).join("");
 function wireOvid(r){r.querySelectorAll(".ovid").forEach(v=>{const go=()=>EMBED?openLB(v):window.open(v.dataset.url,"_blank","noopener");v.onclick=go;v.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}}})}
