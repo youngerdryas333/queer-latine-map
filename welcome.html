@@ -80,13 +80,16 @@ body{cursor:pointer;user-select:none}
 .pop p{margin:0;font-size:14px;line-height:1.4;font-weight:700}.pop p small{display:block;font-weight:400;font-size:12px;margin-top:3px;color:#5a4e44}
 .pop .bt{display:flex;justify-content:flex-end;gap:8px;padding:6px 12px 10px}.pop .bt span{min-width:50px;text-align:center;padding:1px 8px;border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);background:#fff;font:700 12px/18px ui-monospace,Menlo,monospace}
 /* 角落的 Y2K 小播放器：Bandcamp 官方嵌入 */
+#fsBtn{position:fixed;right:14px;bottom:14px;z-index:20;font:700 13px/1 "Taipei Sans TC",system-ui,sans-serif;padding:7px 11px;border:2px solid #eee5d3;background:#1a1714;color:#eee5d3;cursor:pointer;opacity:.75}
+#fsBtn:hover{opacity:1;background:#e0bd57;color:#1a1714}
+.side.r{bottom:calc(5vh + 34px)}
 .player{position:fixed;left:2.5vw;bottom:5vh;z-index:8;width:min(300px,24vw);background:var(--cream);border:2px solid var(--ink);box-shadow:5px 5px 0 var(--rose);cursor:default}
 .player .bar{display:flex;justify-content:space-between;padding:3px 8px;background:linear-gradient(90deg,var(--rose),var(--blue));color:#fff;font:700 12px/18px ui-monospace,Menlo,monospace;border-bottom:2px solid var(--ink)}
 .player iframe{display:block;border:0;width:100%;height:42px;background:var(--ink)}
 .ptabs{display:flex;border-bottom:2px solid var(--ink)}.ptabs button{flex:1;border:0;background:var(--cream);color:var(--ink);font:700 11px/1 ui-monospace,Menlo,monospace;padding:6px 4px;cursor:pointer;white-space:nowrap}.ptabs button+button{border-left:2px solid var(--ink)}.player.sp iframe{height:80px;background:transparent}body:has(.player.sp) .side.l{bottom:calc(5vh + 150px);gap:1.5vh;width:min(9.5vw,14.5vh)}.ptabs button{min-width:0;overflow:hidden}.player:has(.dice:not([style*=none])) .ptabs button{font-size:10px;padding:6px 2px}.ptabs .dice{flex:0 0 24px;padding:0!important;font-size:12px!important}.player:not(:has([data-src="album=206361433"].on)) .dice{display:none}.ptabs button.on{background:var(--ink);color:var(--cream)}
 .foot{position:fixed;left:0;right:0;bottom:1.2vh;z-index:6;text-align:center;font:700 12px/1 ui-monospace,Menlo,monospace;color:#bfb2a2;letter-spacing:.08em}
 .foot b{display:inline-block;padding:3px 6px;margin:0 4px;background:#000;color:#7cff8a;border:1px solid #555;letter-spacing:.2em}
-@media (max-width:900px){.side,.pop,.burst,.kao,.foot{display:none}.word{font-size:clamp(28px,10vw,60px)}:root{--S:min(38vh,74vw)}.player{left:50%;bottom:6px;width:260px;transform:translateX(-50%)}.player .bar{display:none}.stage{padding-bottom:80px}body:has(.player.sp) .stage{padding-bottom:118px}}
+@media (max-width:900px){.side,.pop,.burst,.kao,.foot{display:none}.word{font-size:clamp(28px,10vw,60px)}:root{--S:min(38vh,74vw)}.player{left:50%;bottom:6px;width:260px;transform:translateX(-50%)}.player .bar{display:none}#fsBtn{display:none}.stage{padding-bottom:80px}body:has(.player.sp) .stage{padding-bottom:118px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.fall{display:none}.pop.p0{opacity:1;transform:none}}
 </style>
 </head>
@@ -119,6 +122,7 @@ body{cursor:pointer;user-select:none}
 <div class="pop sl"><div class="bar">Windows Tía<span>_ □ ×</span></div><div class="bd"><div class="ic">✿</div><p>Buenos días, ¿ya dormiste?<small>早安，你睡了沒？</small></p></div><div class="bt"><span>OK</span></div></div>
 <div class="pop p0 sr"><div class="bar">Perreo.exe<span>_ □ ×</span></div><div class="bd"><div class="ic">♪</div><p>Instalando perreo… 99%<small>正在安裝 perreo……99%</small></p></div><div class="bt"><span>Cancelar</span></div></div>
 
+<button type="button" id="fsBtn" data-stay title="全螢幕（F）">全螢幕</button>
 <div class="player" data-stay><div class="bar">♪ Player<span>_ □ ×</span></div>
   <div class="ptabs" role="tablist"><button type="button" class="on" data-src="track=1807248927" data-t="EL BLANCO NINO – CUMBIA XE2">CUMBIA XE2</button><button type="button" data-src="album=206361433" data-t="UNIVERSO SONIDERA – ESTUDIANDO CUMBIA VOL. 3">ESTUDIANDO 3</button><button type="button" data-sp="album/3sGYGNszKff4jT44VfS1Ke" data-t="Tito Silva Music – All I Want for Christmas Is Cumbia (Cumbión Remix)">XMAS CUMBIA</button><button type="button" class="dice" title="從這張專輯隨機挑一首開始" aria-label="隨機挑一首">🎲</button></div>
   <iframe src="https://bandcamp.com/EmbeddedPlayer/track=1807248927/size=small/bgcol=1a1714/linkcol=e0bd57/artwork=none/transparent=true/" allow="autoplay" seamless title="EL BLANCO NINO – CUMBIA XE2"></iframe></div>
@@ -144,6 +148,13 @@ document.querySelectorAll(".ptabs [data-t]").forEach(b=>b.addEventListener("clic
   const go = () => { try { sessionStorage.setItem("welcomed", "1"); } catch (e) {} location.href = "index.html#map"; };
   addEventListener("click", e => { if (!e.target.closest("[data-stay]")) go(); });
   addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " " || e.key === "ArrowRight") go(); });
+  /* 全螢幕：same button as the map page (F key too). Browsers leave page fullscreen when the page changes,
+     so on the map press it again, or use the browser's own fullscreen (Mac: Control+Command+F), which stays. */
+  const fsb = document.getElementById("fsBtn"), H = document.documentElement;
+  const fs = () => { if (document.fullscreenElement) document.exitFullscreen(); else if (H.requestFullscreen) H.requestFullscreen().catch(() => {}); };
+  fsb.addEventListener("click", e => { e.stopPropagation(); fs(); });
+  document.addEventListener("fullscreenchange", () => fsb.textContent = document.fullscreenElement ? "離開全螢幕" : "全螢幕");
+  addEventListener("keydown", e => { if (!e.metaKey && !e.ctrlKey && !e.altKey && (e.key === "f" || e.key === "F")) fs(); });
   /* 跳舞動物 */
   if (typeof tiaDance === "function") document.querySelectorAll("[data-tia]").forEach(el => { const a = tiaDance(el, el.dataset.tia); el.nextElementSibling.textContent = a.caption.replace(/（todes[^）]*）/, ""); });
   /* 星星 */
