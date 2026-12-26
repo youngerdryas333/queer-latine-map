@@ -7436,7 +7436,13 @@
    "kind": "scene"
   },
   "putivuelta": {
-   "kind": "scene"
+   "kind": "scene",
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/putivueltabogota/"
+    }
+   ]
   },
   "la-red-de-cantadoras-del-pacifico-sur": {
    "kind": "scene"
