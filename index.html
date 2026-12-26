@@ -323,7 +323,7 @@ html.proj #devSec{display:none}
 .bcw-i:hover img{transform:translate(-2px,-2px);box-shadow:4px 4px 0 #d1497c}
 .bcw-i b{font-size:14px;line-height:1.25;margin-top:7px;overflow-wrap:anywhere}.bcw-i small{font-size:13px;color:#6b6257;margin-top:2px}
 .bcw-all{display:inline-block;margin:0 18px;background:#1a1714;color:#eee5d3;font-weight:700;padding:8px 14px;text-decoration:none;box-shadow:3px 3px 0 #d1497c}
-.bcw.wallpc{display:flex;flex-direction:column;padding:0;overflow:hidden}.bcw.wallpc .bcw-g{overflow-y:auto;flex:1;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:16px 14px;padding:14px 16px}
+.bcw.wallpc{display:flex;flex-direction:column;padding:0}.bcw.wallpc .bcw-g{gap:14px 14px;padding:14px 16px 16px}.bcw.wallpc .bcw-i b{font-size:13px;margin-top:5px}.bcw.wallpc .bcw-i small{font-size:12px}
 .bcw.low{margin:16px 12px 0;padding:0}.bcw-top .bcw-all{margin:0;font-size:14px;padding:6px 12px}.bcw-top{gap:10px 16px}.bcw-top span{flex:1}
 .lmg{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}.lm b{display:block;margin-top:8px;font-size:15px}
 .lmv{position:relative;aspect-ratio:16/9;background:#000;border:2px solid #eee5d3;box-shadow:5px 5px 0 #d1497c}.lmv.tall{aspect-ratio:9/16;max-width:260px}.lmv.sq{aspect-ratio:1/1;max-width:340px}.lmv iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -668,13 +668,13 @@ function placeWall(a){const box=$("collage"),w=a.bcwall,W=box.clientWidth;docume
   /* stickers move into one row beside the title, so the wall can use the whole space above */
   {const t=box.querySelector(".pc.title");let x=t.offsetLeft+t.offsetWidth+28;const y0=t.offsetTop+t.offsetHeight*.45;
    box.querySelectorAll(".pc.stk").forEach(e=>{e.style.left=x+"px";e.style.top=Math.round(y0)+"px";e.style.transform="none";x+=e.offsetWidth+14})}
-  const bx=box.getBoundingClientRect(),blk=[...box.querySelectorAll(".pc.title,.pc.globe,.pc.tias,.pc.stk")].map(e=>e.getBoundingClientRect()).filter(r=>r.width);
-  const bottom=Math.min(...blk.map(r=>r.top-bx.top))-16,top=10;
-  const hh=Math.max(160,bottom-top);Object.assign(el.style,{position:"absolute",left:"12px",top:top+"px",width:(W-24)+"px",height:hh+"px",zIndex:40});box.appendChild(el);
-  /* few releases: bigger covers, as many as fit without scrolling (never smaller than 132px) */
-  {const g=el.querySelector(".bcw-g"),gw=g.clientWidth-32,gh=g.clientHeight-28,n=w.items.length;let best=132;
-   for(let c=1;c<=n;c++){const sz=Math.min(260,(gw-(c-1)*14)/c),r=Math.ceil(n/c);if(sz>=132&&r*(sz+84)<=gh)best=Math.max(best,sz)}
-   g.style.gridTemplateColumns=`repeat(auto-fill,minmax(${Math.floor(best)}px,1fr))`}}
+  /* the wall shows every release at once (no scrolling inside it, ching 2026-12-26): it uses the whole width at the top and
+     takes the height it needs; if that reaches the title, the title band moves down and the first screen grows with it */
+  const top=10;Object.assign(el.style,{position:"absolute",left:"12px",top:top+"px",width:(W-24)+"px",zIndex:40});box.appendChild(el);
+  {const g=el.querySelector(".bcw-g"),gw=g.clientWidth-32,n=w.items.length,c=Math.max(1,Math.min(n,Math.floor((gw+14)/(n>8?159:Math.min(214,Math.max(159,gw/6))))));
+   g.style.gridTemplateColumns=`repeat(${c},minmax(0,1fr))`}
+  const t=box.querySelector(".pc.title"),low=[...box.querySelectorAll(".pc.title,.pc.stk,.pc.globe,.pc.tias")],need=top+el.offsetHeight+22,tt=Math.min(...low.map(e=>e.offsetTop));
+  if(need>tt){const d=need-tt;low.forEach(e=>e.style.top=(e.offsetTop+d)+"px");box.style.height=(box.clientHeight+d)+"px"}}
 const lowMedia=M=>{const L=(M||[]).map(m=>{const id=m.type==="youtube"&&ytId(m.url||"");
   if(id&&EMBED)return `<div class="lm"><div class="lmv${/\/shorts\//.test(m.url)?" tall":""}"><iframe src="https://${YTH}/embed/${esc(id)}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(m.title||"YouTube")}"></iframe></div><b>${esc(m.title||"")}</b></div>`;
   if(m.type==="bandcamp"&&/^\d+$/.test(String(m.track||m.album||""))&&EMBED)return `<div class="lm"><div class="lmv sq"><iframe src="https://bandcamp.com/EmbeddedPlayer/${m.track?"track":"album"}=${esc(String(m.track||m.album))}/size=large/bgcol=1a1714/linkcol=d1497c/minimal=true/transparent=true/" loading="lazy" seamless title="${esc(m.title||"Bandcamp")}"></iframe></div><b>${esc(m.title||"")}</b></div>`;return ""}).join("");
@@ -726,6 +726,7 @@ function rng(str){let h=2166136261;for(const c of str)h=Math.imul(h^c.charCodeAt
 function collage(g,base){
   /* the title is measured for the layout: if the heading font is still loading, lay out again once it is in */
   if(document.fonts&&document.fonts.status!=="ready"&&!collage.fw){collage.fw=1;const h=location.hash;document.fonts.ready.then(()=>{if(location.hash===h){collage(g,base);if(g.after)g.after();wireMini()}})}
+  $("collage").style.height="";/* a release wall may have made it taller */
   const box=$("collage"),R=rng(g.id),mob=innerWidth<700,W=box.clientWidth,H=box.clientHeight,file=(i,ext)=>`${g.id.replace(/^artist-/,"")}_${String(i).padStart(2,"0")}.${ext}`;
   const P=[];
   P.push({k:"title",html:`<h2 style="font-size:min(clamp(64px,11vw,170px),${Math.max(40,Math.floor(W*(mob?.9:.6)/(base.length*.46)))}px)">${esc(base)}</h2>${(g.sub||(g.name.split("（")[1]||"").replace("）",""))?`<p>${esc(g.sub||g.name.split("（")[1].replace("）",""))}</p>`:""}`,w:null});
