@@ -8270,6 +8270,37 @@
      "u": "https://www.instagram.com/trakata_nyc/"
     }
    ]
+  },
+  "suzio": {
+   "name": "Suzio",
+   "kind": "scene",
+   "from": "英國倫敦",
+   "base": "倫敦",
+   "countryEn": "United Kingdom",
+   "lat": 51.51,
+   "lon": -0.13,
+   "tagline": "倫敦的酷兒拉丁夜店之夜",
+   "points": [
+    "2022 年由委內瑞拉出身的 Baby Cocada 和 Manuka Honey 創辦，名字是西文俚語「髒」",
+    "Manuka Honey：「SUZIO 是給酷兒拉丁藝術家的。」",
+    "放 reggaeton、baile funk、cumbiatón、dembow、guaracha、Latincore"
+   ],
+   "sources": [
+    {
+     "t": "Service95：SUZIO, the UK's fiercest Latinx queer club night",
+     "u": "https://www.service95.com/suzio-queer-latinx-collective-interview"
+    },
+    {
+     "t": "METAL Magazine：Suzio",
+     "u": "https://metalmagazine.eu/en/post/suzio"
+    }
+   ],
+   "social": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/suzio.ldn/"
+    }
+   ]
   }
  },
  "queer": {
@@ -8388,6 +8419,12 @@
      "tag": "queer",
      "scene": true,
      "note": "倫敦的地下 perreo 之夜。"
+    },
+    {
+     "name": "Suzio",
+     "tag": "queer",
+     "scene": true,
+     "note": "倫敦，2022 年由 Baby Cocada 和 Manuka Honey 創辦，給酷兒拉丁藝術家的夜店之夜。"
     }
    ],
    "seeTitle": "美洲的派對",
@@ -8506,6 +8543,14 @@
     {
      "t": "The FADER：Trakata, New York City’s queer Latine party（2026）",
      "u": "https://www.thefader.com/2026/12/04/trakata-nyc-party-tani-shimizu-interview"
+    },
+    {
+     "t": "Service95：SUZIO, the UK's fiercest Latinx queer club night",
+     "u": "https://www.service95.com/suzio-queer-latinx-collective-interview"
+    },
+    {
+     "t": "METAL Magazine：Suzio",
+     "u": "https://metalmagazine.eu/en/post/suzio"
     }
    ],
    "media": [],
