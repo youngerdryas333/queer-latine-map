@@ -1793,10 +1793,8 @@
    "club": "從墨西哥擴散到美國墨裔社群，也傳到哥倫比亞，是 guaracha 的源頭之一。",
    "voices": [
     {
-     "name": "po$$$ole",
-     "tag": "club",
-     "label": true,
-     "note": "墨西哥普埃布拉的廠牌，發行 tribal 味很重的《TRIBALÍSTICA》。"
+     "name": "3BallMTY",
+     "note": "蒙特雷的 tribal 團體，2011 年發行的〈Inténtalo〉2012 年登上 Billboard Hot Latin Songs 第一名。"
     }
    ],
    "resistance": "",
@@ -1820,6 +1818,10 @@
     {
      "t": "Wikipedia：Mexican pointy boots",
      "u": "https://en.wikipedia.org/wiki/Mexican_pointy_boots"
+    },
+    {
+     "t": "Wikipedia：3BallMTY",
+     "u": "https://en.wikipedia.org/wiki/3BallMTY"
     }
    ],
    "media": [
