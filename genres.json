@@ -2365,7 +2365,7 @@
     "club"
    ],
    "roots": "Reggaeton 的 dembow 加上 hyperpop、witch house、工業與 trap，還有網路美學和在臥室裡做音樂的方式。Tomasa del Real 說，她不是波多黎各人，直接說自己做 reggaeton 怕被看成文化挪用，所以叫它 neoperreo：新的 perreo。這個名字是她和阿根廷的 Ms Nina 用 hashtag 推廣開來的。",
-   "club": "場景靠網路連起來，不靠地方：iPhone 影片、數位藝術、製作人、刺青師在線上互相找到彼此。墨西哥城的酷兒派對 Mami Slut（約 2015 年起）與 Perreo Millennial 是重要據點。Arca、Rosalía《Motomami》都和這個場景有交集；製作人 Dinamarca、El Licenciado、Paul Marmota、Safety Trance 串起中南美洲與西班牙的地下 club。",
+   "club": "場景靠網路連起來，不靠地方：iPhone 影片、數位藝術、製作人、刺青師在線上互相找到彼此。墨西哥城的 Mami Slut（2010 年代中後期的酷兒 perreo 派對）和 Perreo Millennial 是當時的重要據點。Arca、Rosalía《Motomami》都和這個場景有交集；製作人 Dinamarca、El Licenciado、Paul Marmota、Safety Trance 串起中南美洲與西班牙的地下 club。",
    "voices": [
     {
      "name": "Tomasa del Real",
@@ -2380,7 +2380,7 @@
     {
      "name": "Mami Slut",
      "tag": "queer",
-     "note": "墨西哥城的酷兒 perreo 派對，約 2015 年由 La Mendoza（travesti 身分的 vogue 表演者）和 DJ Travieza（Jovan Israel，常扮裝打碟）創辦，固定在 Bahía Bar。放 reggaeton、dembow、cumbia，不是同志派對常見的 house；口號是「desculonialización」，用拉丁節奏解放屁股。駐場 DJ Mataputos、Rosa Pistola，常排全女性陣容，女孩優先。",
+     "note": "2010 年代中後期墨西哥城的酷兒 perreo 派對，約 2015 年由 La Mendoza（travesti 身分的 vogue 表演者）和 DJ Travieza（Jovan Israel，常扮裝打碟）創辦，當時固定在 Bahía Bar。放的是 reggaeton、dembow、cumbia，不是同志派對常見的 house；口號是「desculonialización」，用拉丁節奏解放屁股。駐場 DJ 有 Mataputos、Rosa Pistola，常排全女性陣容，女孩優先。",
      "scene": true
     },
     {
@@ -5203,13 +5203,13 @@
    "countryEn": "Mexico",
    "lat": 19.43,
    "lon": -99.13,
-   "tagline": "墨西哥城的酷兒 perreo 派對",
+   "tagline": "2010 年代中後期墨西哥城的酷兒 perreo 派對",
    "points": [
-    "約 2015 年由 La Mendoza 和 DJ Travieza（Jovan Israel）創辦，第一場在 Diamond Disco Club，之後固定在 Bahía Bar",
+    "約 2015 年由 La Mendoza 和 DJ Travieza（Jovan Israel）創辦，第一場在 Diamond Disco Club，之後固定在 Bahía Bar 舉辦",
     "La Mendoza 是 vogue 表演者，自稱 travesti，拒絕西方的性別框架；Travieza 常扮裝打碟，也畫派對海報上的性別酷兒插畫",
-    "放 reggaeton、dembow、cumbia，不是同志派對常見的 house 和 Madonna",
+    "當時放的是 reggaeton、dembow、cumbia，不是同志派對常見的 house 和 Madonna",
     "口號「desculonialización」：用拉丁節奏解放屁股，帶著反殖民的意味",
-    "有 perreo 比賽，常排全女性陣容；駐場 DJ Mataputos、Rosa Pistola，女孩優先",
+    "辦過 perreo 比賽，常排全女性陣容；駐場 DJ 有 Mataputos、Rosa Pistola，女孩優先",
     "La Mendoza：「我們知道自己存在，而且我們正在墨西哥城製造噪音。」"
    ],
    "facts": [
@@ -5218,8 +5218,8 @@
      "Mexico City"
     ],
     [
-     "開始",
-     "約 2015"
+     "活躍",
+     "2010 年代中後期"
     ],
     [
      "場地",
@@ -7874,7 +7874,7 @@
    "cards": [
     {
      "h": "先從中南美洲開始",
-     "p": "波哥大的 Putivuelta（2018 年起）、麥德林由跨性別者主導的 Grilleo、墨西哥城的 Mami Slut（約 2015 年起），都在自己的城市替酷兒開出 perreo 和 guaracha 的舞池。",
+     "p": "波哥大的 Putivuelta（2018 年起）、麥德林由跨性別者主導的 Grilleo，都在自己的城市替酷兒開出 perreo 和 guaracha 的舞池；更早一點，2010 年代中後期墨西哥城的 Mami Slut 也是這樣。",
      "lead": "波哥大、麥德林、墨西哥城的酷兒，先在自己的城市開出舞池。"
     }
    ],
