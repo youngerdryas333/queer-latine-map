@@ -3577,67 +3577,152 @@
    "yearLabel": "2021/2022",
    "albums": [
     {
-     "title": "XOXO",
-     "artist": "MUAKK（合輯）",
-     "year": 2023,
-     "src": "https://f4.bcbits.com/img/a0988193968_5.jpg",
-     "link": "https://muakk.bandcamp.com/album/xoxo"
-    },
-    {
-     "title": "XOXO II",
-     "artist": "MUAKK（合輯）",
+     "title": "Latin Crush V.1",
+     "artist": "Felina（合輯）",
      "year": 2024,
-     "src": "https://f4.bcbits.com/img/a3261535464_5.jpg",
-     "link": "https://muakk.bandcamp.com/album/xoxo-ii"
+     "src": "https://f4.bcbits.com/img/a1721022126_5.jpg",
+     "link": "https://felinaaaaaaaaaa.bandcamp.com/album/latin-crush-v-1-supported-by-fuego-razzmatazz",
+     "by": []
     },
     {
-     "title": "XOXO III",
-     "artist": "MUAKK（合輯）",
-     "year": 2025,
-     "src": "https://f4.bcbits.com/img/a2126407736_5.jpg",
-     "link": "https://muakk.bandcamp.com/album/xoxo-iii"
+     "title": "TRAFUFA 002: I Killed Latincore",
+     "artist": "2AT",
+     "year": 2026,
+     "src": "https://f4.bcbits.com/img/a4231530135_5.jpg",
+     "link": "https://2at2at.bandcamp.com/album/trafufa-002-i-killed-latincore",
+     "by": [
+      "2at"
+     ]
+    },
+    {
+     "title": "Whimsytek",
+     "artist": "Isablu",
+     "year": 2026,
+     "src": "https://f4.bcbits.com/img/a4138757247_5.jpg",
+     "link": "https://isablu.bandcamp.com/album/whimsytek",
+     "by": [
+      "isablu"
+     ]
+    },
+    {
+     "title": "NOFUTURE V|A VOL. 3",
+     "artist": "NOFUTURE（合輯）",
+     "year": 2023,
+     "src": "https://f4.bcbits.com/img/a3502975093_5.jpg",
+     "link": "https://nofutureberlin.bandcamp.com/album/nofuture-v-a-vol-3",
+     "by": [
+      "nofuture"
+     ]
     },
     {
      "title": "#LATINCORESTARTERPACK",
      "artist": "GLOBALCORE（合輯）",
      "year": 2025,
      "src": "https://f4.bcbits.com/img/a3353004792_5.jpg",
-     "link": "https://globalcore.bandcamp.com/album/latincorestarterpack"
+     "link": "https://globalcore.bandcamp.com/album/latincorestarterpack",
+     "by": [
+      "globalcore"
+     ]
     },
     {
-     "title": "GLOBALCORE",
-     "artist": "GLOBALCORE（合輯）",
-     "year": 2025,
-     "src": "https://f4.bcbits.com/img/a3912624561_5.jpg",
-     "link": "https://globalcore.bandcamp.com/album/globalcore"
-    },
-    {
-     "title": "Sueños En La Tormenta",
-     "artist": "Various Artists",
-     "year": 2025,
-     "src": "https://f4.bcbits.com/img/a2037571076_5.jpg",
-     "link": "https://rattlesnakke.bandcamp.com/album/sue-os-en-la-tormenta"
+     "title": "PERREOTEK VOL.3",
+     "artist": "AnGeLZ",
+     "year": 2023,
+     "src": "https://f4.bcbits.com/img/a1988172569_5.jpg",
+     "link": "https://angelsrecs.bandcamp.com/album/perreotek-vol-3",
+     "by": [
+      "angelz"
+     ]
     },
     {
      "title": "PERREOTEK V",
      "artist": "AnGeLZ",
      "year": 2025,
      "src": "https://f4.bcbits.com/img/a3401314943_5.jpg",
-     "link": "https://angelsrecs.bandcamp.com/album/perreotek-v"
+     "link": "https://angelsrecs.bandcamp.com/album/perreotek-v",
+     "by": [
+      "angelz"
+     ]
+    },
+    {
+     "title": "DAMNBOW",
+     "artist": "CRRDR",
+     "year": 2022,
+     "src": "https://f4.bcbits.com/img/a0658857508_5.jpg",
+     "link": "https://crrdr.bandcamp.com/album/damnbow",
+     "by": [
+      "crrdr"
+     ]
+    },
+    {
+     "title": "XOXO",
+     "artist": "MUAKK（合輯）",
+     "year": 2023,
+     "src": "https://f4.bcbits.com/img/a0988193968_5.jpg",
+     "link": "https://muakk.bandcamp.com/album/xoxo",
+     "by": [
+      "muakk"
+     ]
+    },
+    {
+     "title": "XOXO II",
+     "artist": "MUAKK（合輯）",
+     "year": 2024,
+     "src": "https://f4.bcbits.com/img/a3261535464_5.jpg",
+     "link": "https://muakk.bandcamp.com/album/xoxo-ii",
+     "by": [
+      "muakk"
+     ]
+    },
+    {
+     "title": "XOXO III",
+     "artist": "MUAKK（合輯）",
+     "year": 2025,
+     "src": "https://f4.bcbits.com/img/a2126407736_5.jpg",
+     "link": "https://muakk.bandcamp.com/album/xoxo-iii",
+     "by": [
+      "muakk"
+     ]
+    },
+    {
+     "title": "GLOBALCORE",
+     "artist": "GLOBALCORE（合輯）",
+     "year": 2025,
+     "src": "https://f4.bcbits.com/img/a3912624561_5.jpg",
+     "link": "https://globalcore.bandcamp.com/album/globalcore",
+     "by": [
+      "globalcore"
+     ]
+    },
+    {
+     "title": "Sueños En La Tormenta",
+     "artist": "Various Artists",
+     "year": 2025,
+     "src": "https://f4.bcbits.com/img/a2037571076_5.jpg",
+     "link": "https://rattlesnakke.bandcamp.com/album/sue-os-en-la-tormenta",
+     "by": [
+      "rattlesnakke"
+     ]
     },
     {
      "title": "no pare, sigue sigue 4",
      "artist": "TraTraTrax（合輯）",
      "year": 2025,
      "src": "https://f4.bcbits.com/img/a1866960330_5.jpg",
-     "link": "https://tratratrax.bandcamp.com/album/no-pare-sigue-sigue-4"
+     "link": "https://tratratrax.bandcamp.com/album/no-pare-sigue-sigue-4",
+     "by": [
+      "tratratrax"
+     ]
     },
     {
      "title": "TU LATINA MAMI",
      "artist": "ELLA（TRAMPA）",
      "year": 2026,
      "src": "https://f4.bcbits.com/img/a2405422338_5.jpg",
-     "link": "https://traaampaaa.bandcamp.com/album/tu-latina-mami"
+     "link": "https://traaampaaa.bandcamp.com/album/tu-latina-mami",
+     "by": [
+      "trampa"
+     ]
     }
    ]
   },
