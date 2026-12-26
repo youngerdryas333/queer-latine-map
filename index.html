@@ -312,7 +312,7 @@ html.proj #devSec{display:none}
 .gridw .rc{position:absolute}
 .stagew .ring{position:absolute;inset:0}.pc.vstage{position:absolute;transition:left .5s cubic-bezier(.2,.7,.2,1),transform .5s cubic-bezier(.2,.7,.2,1),opacity .4s,filter .4s;box-shadow:6px 6px 0 rgba(0,0,0,.45)}
 .pc.vstage:not(.on){filter:brightness(.5) saturate(.7);cursor:pointer}.pc.vstage:not(.on) .vid,.pc.vstage:not(.on) .igv{pointer-events:none}.pc.vstage .cp{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-/* one map per genre page (2026-12-26): when the first screen has its map, hide the text-area one */#page:has(.pc.globe) .omap{display:none}.ring3w{overflow:visible}.ring3w .ring3{position:absolute;left:50%;width:0;height:0;transform-style:preserve-3d}.ring3 .pc.vstage{transition:none;left:0;top:0}.ring3 .pc.vstage:not(.on){cursor:pointer}.ring3 .snd{position:absolute;right:8px;top:8px;z-index:5;font:700 13px/1 var(--tc,system-ui),system-ui;padding:7px 10px;background:#1a1714;color:#eee5d3;border:2px solid #eee5d3;box-shadow:3px 3px 0 #d1497c;cursor:pointer}.ring3 .snd.on{background:#d1497c;color:#fff;border-color:#fff;box-shadow:3px 3px 0 #1a1714}.ring3 .inring:not(.on) .snd{display:none}.ring3 .snd{display:flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0}.ring3 .rcov img{width:100%;height:100%;object-fit:cover;display:block}.ring3 .rcov{box-shadow:4px 4px 0 rgba(0,0,0,.45)}.pc.stk.nx{background:#d1497c;color:#fff;border:2px solid #fff;font-size:15px;box-shadow:4px 4px 0 #1a1714;cursor:pointer}
+.pc.globe.ghost{visibility:hidden;height:0!important;min-height:0;padding:0;border:0;box-shadow:none;pointer-events:none}.ring3w{overflow:visible}.ring3w .ring3{position:absolute;left:50%;width:0;height:0;transform-style:preserve-3d}.ring3 .pc.vstage{transition:none;left:0;top:0}.ring3 .pc.vstage:not(.on){cursor:pointer}.ring3 .snd{position:absolute;right:8px;top:8px;z-index:5;font:700 13px/1 var(--tc,system-ui),system-ui;padding:7px 10px;background:#1a1714;color:#eee5d3;border:2px solid #eee5d3;box-shadow:3px 3px 0 #d1497c;cursor:pointer}.ring3 .snd.on{background:#d1497c;color:#fff;border-color:#fff;box-shadow:3px 3px 0 #1a1714}.ring3 .inring:not(.on) .snd{display:none}.ring3 .snd{display:flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0}.ring3 .rcov img{width:100%;height:100%;object-fit:cover;display:block}.ring3 .rcov{box-shadow:4px 4px 0 rgba(0,0,0,.45)}.pc.stk.nx{background:#d1497c;color:#fff;border:2px solid #fff;font-size:15px;box-shadow:4px 4px 0 #1a1714;cursor:pointer}
 /* 推薦專輯 */
 .bcw{background:#f6f1e7;color:#1a1714;border:2px solid #eee5d3;box-shadow:6px 6px 0 #d1497c;padding:0 0 18px}
 .bcw-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 18px;border-bottom:2px solid #1a1714;background:#eee5d3}
@@ -701,7 +701,7 @@ function artistPage(k){
     <div class="tags">${tags.map(t=>`<span class="tag t-${esc(t)}">${esc(TAGS[t]||t)}</span>`).join("")}</div>
     ${a.tagline?`<div class="era">${esc(a.tagline)}</div>`:""}
     <div class="rel"><h3>出現在這些曲風</h3><div class="links">${gs.map(g=>`<a href="#${esc(g.id)}">${esc(gname(g))} →<small>${esc(g.country)}</small></a>`).join("")}</div></div>
-  </div>${/* one map per artist page: the first-screen collage already has it (ching 2026-12-26) */""}</div></section>
+  </div>${miniMap({lon:home.lon,lat:home.lat,selC:a.countryEn||gs[0].countryEn,ids:gs.map(g=>g.id),label:a.base||"",aria:a.name+" 的據點"})}</div></section>
   <section class="band" style="padding-top:0"><div class="wrap cols">
     <div class="stackg">
       ${(a.points||[]).length?`<div class="glass"><h3>重點</h3><ul class="points">${a.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`:""}
@@ -732,7 +732,7 @@ function collage(g,base){
   const tiaAll=(Array.isArray(g.tia)?g.tia:[]).filter(TIA),tias=innerWidth<1000?[]:tiaAll;/* narrow screens: under the collage instead */
   document.querySelectorAll("#page .tiarow").forEach(e=>e.remove());if(tiaAll.length&&!tias.length)box.insertAdjacentHTML("afterend",`<div class="tiarow">${tiaAll.map(tiaFig).join("")}</div>`);
   if(tias.length)P.push({k:"tias",html:tias.map(tiaFig).join(""),w:.2});
-  else P.push({k:"globe",html:`<svg viewBox="0 0 360 270" role="img" aria-label="${esc(g.country)} 的位置">${regionSVG(360,270,Object.assign({lon:g.lon,lat:g.lat,label:g.globe?g.country:short(g.place)},g.globe||{sel:g.id,ids:F.filter(f=>f.from===g.id||f.to===g.id).map(f=>f.from===g.id?f.to:f.from)})).replace(/id="/g,'id="m-').replace(/url\(#/g,"url(#m-")}</svg><span class="gocap">點地圖回全球地圖</span>`,w:mob?.5:.2});
+  else P.push({k:"globe ghost",html:"",w:.2});/* first-screen map removed (ching 2026-12-26): only the text-area map stays; this empty spot keeps the layout */
   let n=0;
   const cap=(a,b)=>a||b?`<div class="cp">${a?`<b>${esc(a)}</b> `:""}${b?esc(b):""}</div>`:"";
   const isVid=(u,t)=>t==="video"||/\.(mp4|webm|mov|m4v)(\?|$)/i.test(u||"");
