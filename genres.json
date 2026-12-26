@@ -6163,6 +6163,28 @@
      "t": "MUAKK：XOXO III（2025）",
      "u": "https://muakk.bandcamp.com/album/xoxo-iii"
     }
+   ],
+   "media": [
+    {
+     "type": "bandcamp",
+     "album": "1812468564",
+     "url": "https://muakk.bandcamp.com/album/xoxo",
+     "title": "MUAKK｜XOXO",
+     "note": "合輯・2023・43 首"
+    },
+    {
+     "type": "bandcamp",
+     "album": "3537906346",
+     "url": "https://muakk.bandcamp.com/album/xoxo-iii",
+     "title": "MUAKK｜XOXO III",
+     "note": "合輯・2025・42 首"
+    }
+   ],
+   "social": [
+    {
+     "t": "Bandcamp",
+     "u": "https://muakk.bandcamp.com/"
+    }
    ]
   },
   "tratratrax": {
@@ -6183,9 +6205,27 @@
     {
      "t": "Crack Magazine：TraTraTrax（Rachel Grace Almeida，2023-11-02）",
      "u": "https://crackmagazine.net/article/profiles/tra-tra-trax/"
+    }
+   ],
+   "media": [
+    {
+     "type": "bandcamp",
+     "album": "1274363752",
+     "url": "https://tratratrax.bandcamp.com/album/no-pare-sigue-sigue-4",
+     "title": "Various Artists｜no pare, sigue sigue 4",
+     "note": "TraTraTrax 合輯・2025・18 首，收 Brenda、Nick León 等"
     },
     {
-     "t": "Bandcamp：TraTraTrax",
+     "type": "bandcamp",
+     "album": "3428057646",
+     "url": "https://tratratrax.bandcamp.com/album/mzansi-bass-compilation",
+     "title": "Various Artists｜Mzansi Bass compilation",
+     "note": "TraTraTrax 合輯・2026・Shannen SP 策劃的南非 gqom、3-step、amapiano"
+    }
+   ],
+   "social": [
+    {
+     "t": "Bandcamp",
      "u": "https://tratratrax.bandcamp.com/"
     }
    ]
