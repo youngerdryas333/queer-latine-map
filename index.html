@@ -323,6 +323,10 @@ html.proj #devSec{display:none}
 .bcw-i:hover img{transform:translate(-2px,-2px);box-shadow:4px 4px 0 #d1497c}
 .bcw-i b{font-size:14px;line-height:1.25;margin-top:7px;overflow-wrap:anywhere}.bcw-i small{font-size:13px;color:#6b6257;margin-top:2px}
 .bcw-all{display:inline-block;margin:0 18px;background:#1a1714;color:#eee5d3;font-weight:700;padding:8px 14px;text-decoration:none;box-shadow:3px 3px 0 #d1497c}
+.bcw.wallpc{display:flex;flex-direction:column;padding:0;overflow:hidden}.bcw.wallpc .bcw-g{overflow-y:auto;flex:1;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:16px 14px;padding:14px 16px}
+.bcw.low{margin:16px 12px 0;padding:0}.bcw-top .bcw-all{margin:0;font-size:14px;padding:6px 12px}.bcw-top{gap:10px 16px}.bcw-top span{flex:1}
+.lmg{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}.lm b{display:block;margin-top:8px;font-size:15px}
+.lmv{position:relative;aspect-ratio:16/9;background:#000;border:2px solid #eee5d3;box-shadow:5px 5px 0 #d1497c}.lmv.tall{aspect-ratio:9/16;max-width:260px}.lmv.sq{aspect-ratio:1/1;max-width:340px}.lmv iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .albums{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px}
 .alb{display:flex;flex-direction:column;gap:4px;color:var(--cream,#eee5d3);text-decoration:none}
 .alb img{width:100%;aspect-ratio:1/1;object-fit:cover;border:2px solid #eee5d3;box-shadow:5px 5px 0 #d1497c;transition:transform .15s}
@@ -655,11 +659,27 @@ function page(id){
   </div></section>`;
   collage(g,base);wireMini();
 }
+
+/* label pages: the Bandcamp release wall takes the ring's place on the first screen */
+const wallHTML=(a,w)=>`<div class="bcw-top"><b>${esc(a.name)}</b><span>Bandcamp 上的發行・${w.items.length} 張，新到舊</span><a class="bcw-all" href="${esc(w.url)}" target="_blank" rel="noopener">到 Bandcamp 看全部 ↗</a></div><div class="bcw-g">${w.items.map(x=>`<a class="bcw-i" href="${esc(/^https:/.test(x.link)?x.link:"#")}" target="_blank" rel="noopener"><img src="${esc(x.src)}" alt="" loading="lazy"><b>${esc(x.t)}</b><small>${esc(x.a)}${x.d?"・"+esc(x.d.slice(0,4)):""}</small></a>`).join("")}</div>`;
+function placeWall(a){const box=$("collage"),w=a.bcwall,W=box.clientWidth;document.querySelectorAll("#page .bcw.low").forEach(e=>e.remove());
+  const el=document.createElement("div");el.className="bcw wallpc";el.innerHTML=wallHTML(a,w);
+  if(innerWidth<700){el.classList.add("low");box.insertAdjacentElement("afterend",el);return}
+  /* stickers move into one row beside the title, so the wall can use the whole space above */
+  {const t=box.querySelector(".pc.title");let x=t.offsetLeft+t.offsetWidth+28;const y0=t.offsetTop+t.offsetHeight*.45;
+   box.querySelectorAll(".pc.stk").forEach(e=>{e.style.left=x+"px";e.style.top=Math.round(y0)+"px";e.style.transform="none";x+=e.offsetWidth+14})}
+  const bx=box.getBoundingClientRect(),blk=[...box.querySelectorAll(".pc.title,.pc.globe,.pc.tias,.pc.stk")].map(e=>e.getBoundingClientRect()).filter(r=>r.width);
+  const bottom=Math.min(...blk.map(r=>r.top-bx.top))-16,top=10;
+  Object.assign(el.style,{position:"absolute",left:"12px",top:top+"px",width:(W-24)+"px",height:Math.max(160,bottom-top)+"px",zIndex:40});box.appendChild(el)}
+const lowMedia=M=>{const L=(M||[]).map(m=>{const id=m.type==="youtube"&&ytId(m.url||"");
+  if(id&&EMBED)return `<div class="lm"><div class="lmv${/\/shorts\//.test(m.url)?" tall":""}"><iframe src="https://${YTH}/embed/${esc(id)}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(m.title||"YouTube")}"></iframe></div><b>${esc(m.title||"")}</b></div>`;
+  if(m.type==="bandcamp"&&/^\d+$/.test(String(m.track||m.album||""))&&EMBED)return `<div class="lm"><div class="lmv sq"><iframe src="https://bandcamp.com/EmbeddedPlayer/${m.track?"track":"album"}=${esc(String(m.track||m.album))}/size=large/bgcol=1a1714/linkcol=d1497c/minimal=true/transparent=true/" loading="lazy" seamless title="${esc(m.title||"Bandcamp")}"></iframe></div><b>${esc(m.title||"")}</b></div>`;return ""}).join("");
+  return L?`<section class="band" style="padding-top:0"><div class="wrap"><h2 class="sec">試聽與影片</h2><div class="lmg">${L}</div></div></section>`:""};
 function artistPage(k){
   const a=ART[k],gs=a.apps.map(x=>x.g),home=a.lat!=null?{lon:a.lon,lat:a.lat}:{lon:gs[0].lon,lat:gs[0].lat};
   $("prev").style.visibility="hidden";$("next").style.visibility="hidden";$("pmid").textContent=a.kind==="label"?"廠牌":a.kind==="scene"?"場景":"藝人";
   const tags=[...new Set(a.apps.map(x=>x.tag).filter(Boolean))];
-  const S=a.sources||[];
+  const S=a.sources||[],WALL=a.kind==="label"&&a.bcwall&&a.bcwall.items.length?a.bcwall:null;
   /* everything of theirs that sits on a genre page also shows here (matched by name in the title / caption) */
   {const nz=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase(),re=new RegExp("(^|[^a-z0-9])"+nz(a.name).replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"($|[^a-z0-9])"),
      key=m=>ytId(m.url||"")||m.link||m.url||m.src,seen=new Set([...(a.media||[]),...(a.images||[])].map(key));
@@ -690,18 +710,18 @@ function artistPage(k){
   ${(IGP.length||IGU)&&EMBED?`<section class="band" style="padding-top:0"><div class="wrap"><h2 class="sec">Instagram ${IGU?`<a class="igtag" href="https://www.instagram.com/${esc(IGU)}/" data-igu="${esc(IGU)}" target="_blank" rel="noopener">@${esc(IGU)} ↗</a>`:""}</h2>${IGU&&!NOVIS&&!IGP.length?`<div class="igprof"><iframe src="https://www.instagram.com/${esc(IGU)}/embed" loading="lazy" allowtransparency="true" title="@${esc(IGU)} Instagram"></iframe></div>`:""}${IGP.length?`<div class="igwall">${IGP.map((x,k)=>{const r=rng(x.p),rot=((r()-.5)*7).toFixed(1),w=Math.round(230+r()*90),dy=Math.round(r()*36);
       return x.embed?`<button type="button" class="igfly" data-igp="${esc(x.p)}" style="--w:${Math.round(w*(+x.ar>1.5?1.35:1))}px;--rot:${rot}deg;--dy:${dy}px" aria-label="打開這則 Instagram 貼文"><span class="tape"></span><span class="igcrop" style="aspect-ratio:${x.ar}"><iframe src="https://www.instagram.com/${esc(x.p)}/embed" loading="lazy" tabindex="-1" title="Instagram"></iframe></span></button>`
         :x.img?`<a class="igfly" href="https://www.instagram.com/${esc(x.p)}/" target="_blank" rel="noopener" style="--w:${w}px;--rot:${rot}deg;--dy:${dy}px" title="在 Instagram 看"><span class="tape"></span><span class="igcrop" style="aspect-ratio:${x.img?x.ar:1}"><img src="${esc(x.img)}" alt="Instagram 貼文" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></span></a>`:`<a class="igfly igno" href="https://www.instagram.com/${esc(x.p)}/" target="_blank" rel="noopener" style="--w:${w}px;--rot:${rot}deg;--dy:${dy}px"><span class="tape"></span><span class="igcrop"><b>Instagram</b><small>這則貼文不能嵌入網頁</small><i>在 Instagram 看 ↗</i></span></a>`}).join("")}</div>`:""}</div></section>`:""}
-  ${a.bcwall?`<section class="band" style="padding-top:0"><div class="wrap"><h2 class="sec">發行</h2><div class="bcw"><div class="bcw-top"><b>${esc(a.name)}</b><span>Bandcamp 上的發行・${a.bcwall.items.length} 張，新到舊</span></div><div class="bcw-g">${a.bcwall.items.map(x=>`<a class="bcw-i" href="${esc(/^https:/.test(x.link)?x.link:"#")}" target="_blank" rel="noopener"><img src="${esc(x.src)}" alt="" loading="lazy"><b>${esc(x.t)}</b><small>${esc(x.a)}${x.d?"・"+esc(x.d.slice(0,4)):""}</small></a>`).join("")}</div><a class="bcw-all" href="${esc(a.bcwall.url)}" target="_blank" rel="noopener">到 Bandcamp 看全部 ↗</a></div></div></section>`:""}
+  ${WALL?lowMedia(a.allMedia):""}
   ${a.bcwall?"":albumSec([...(a.albums||[]),...G.flatMap(g=>(g.albums||[]).filter(x=>(x.by||[]).includes(k)))].filter((x,i,l)=>l.findIndex(y=>y.link===x.link)===i))}
   ${zhSec(a.allMedia)}${linkSec(linkList(a.allMedia))}
   ${S.length?`<section class="band meta-only" style="padding-top:0"><div class="wrap"><h2 class="sec">資料來源</h2><ul class="src">${S.map(s=>`<li><a href="${esc(/^https?:/.test(s.u)?s.u:"#")}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("")}</ul></div></section>`:""}`;
-  collage({id:"artist-"+k,name:a.name,sub:a.kind==="label"?"LABEL":a.kind==="scene"?"SCENE":"ARTIST",lon:home.lon,lat:home.lat,country:a.base||gs[0].country,year:a.year||"",images:a.allImages,media:[...a.allMedia,...(NOVIS&&IGU?[{type:"igprofile",url:"https://www.instagram.com/"+IGU+"/",title:"@"+IGU}]:[]),...SOC.filter(x=>!igUser(x.u)).map(x=>({type:"link",url:x.u,title:x.t}))],
-    stickers:gs.map(g=>({name:gname(g),href:"#"+g.id})),globe:{selC:a.countryEn||gs[0].countryEn,ids:gs.map(g=>g.id)}},a.name);wireMini();document.querySelectorAll(".igfly[data-igp]").forEach(b=>b.onclick=()=>openIGPost(b.dataset.igp));document.querySelectorAll(".igtag[data-igu]").forEach(x=>x.onclick=e=>{if(openIG(x.href))e.preventDefault()});
+  collage({id:"artist-"+k,name:a.name,sub:a.kind==="label"?"LABEL":a.kind==="scene"?"SCENE":"ARTIST",lon:home.lon,lat:home.lat,country:a.base||gs[0].country,year:a.year||"",images:WALL?[]:a.allImages,media:[...(WALL?[]:a.allMedia),...(NOVIS&&IGU?[{type:"igprofile",url:"https://www.instagram.com/"+IGU+"/",title:"@"+IGU}]:[]).filter(()=>!WALL),...SOC.filter(x=>!igUser(x.u)).map(x=>({type:"link",url:x.u,title:x.t}))],
+    stickers:gs.map(g=>({name:gname(g),href:"#"+g.id})),after:WALL?()=>placeWall(a):null,globe:{selC:a.countryEn||gs[0].countryEn,ids:gs.map(g=>g.id)}},a.name);if(WALL)placeWall(a);wireMini();document.querySelectorAll(".igfly[data-igp]").forEach(b=>b.onclick=()=>openIGPost(b.dataset.igp));document.querySelectorAll(".igtag[data-igu]").forEach(x=>x.onclick=e=>{if(openIG(x.href))e.preventDefault()});
 }
 /* seeded random so each genre always gets the same spread */
 function rng(str){let h=2166136261;for(const c of str)h=Math.imul(h^c.charCodeAt(0),16777619);return()=>{h^=h<<13;h^=h>>>17;h^=h<<5;return((h>>>0)%10000)/10000}}
 function collage(g,base){
   /* the title is measured for the layout: if the heading font is still loading, lay out again once it is in */
-  if(document.fonts&&document.fonts.status!=="ready"&&!collage.fw){collage.fw=1;const h=location.hash;document.fonts.ready.then(()=>{if(location.hash===h){collage(g,base);wireMini()}})}
+  if(document.fonts&&document.fonts.status!=="ready"&&!collage.fw){collage.fw=1;const h=location.hash;document.fonts.ready.then(()=>{if(location.hash===h){collage(g,base);if(g.after)g.after();wireMini()}})}
   const box=$("collage"),R=rng(g.id),mob=innerWidth<700,W=box.clientWidth,H=box.clientHeight,file=(i,ext)=>`${g.id.replace(/^artist-/,"")}_${String(i).padStart(2,"0")}.${ext}`;
   const P=[];
   P.push({k:"title",html:`<h2 style="font-size:min(clamp(64px,11vw,170px),${Math.max(40,Math.floor(W*(mob?.9:.6)/(base.length*.46)))}px)">${esc(base)}</h2>${(g.sub||(g.name.split("（")[1]||"").replace("）",""))?`<p>${esc(g.sub||g.name.split("（")[1].replace("）",""))}</p>`:""}`,w:null});
