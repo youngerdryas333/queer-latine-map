@@ -670,7 +670,11 @@ function placeWall(a){const box=$("collage"),w=a.bcwall,W=box.clientWidth;docume
    box.querySelectorAll(".pc.stk").forEach(e=>{e.style.left=x+"px";e.style.top=Math.round(y0)+"px";e.style.transform="none";x+=e.offsetWidth+14})}
   const bx=box.getBoundingClientRect(),blk=[...box.querySelectorAll(".pc.title,.pc.globe,.pc.tias,.pc.stk")].map(e=>e.getBoundingClientRect()).filter(r=>r.width);
   const bottom=Math.min(...blk.map(r=>r.top-bx.top))-16,top=10;
-  Object.assign(el.style,{position:"absolute",left:"12px",top:top+"px",width:(W-24)+"px",height:Math.max(160,bottom-top)+"px",zIndex:40});box.appendChild(el)}
+  const hh=Math.max(160,bottom-top);Object.assign(el.style,{position:"absolute",left:"12px",top:top+"px",width:(W-24)+"px",height:hh+"px",zIndex:40});box.appendChild(el);
+  /* few releases: bigger covers, as many as fit without scrolling (never smaller than 132px) */
+  {const g=el.querySelector(".bcw-g"),gw=g.clientWidth-32,gh=g.clientHeight-28,n=w.items.length;let best=132;
+   for(let c=1;c<=n;c++){const sz=Math.min(260,(gw-(c-1)*14)/c),r=Math.ceil(n/c);if(sz>=132&&r*(sz+84)<=gh)best=Math.max(best,sz)}
+   g.style.gridTemplateColumns=`repeat(auto-fill,minmax(${Math.floor(best)}px,1fr))`}}
 const lowMedia=M=>{const L=(M||[]).map(m=>{const id=m.type==="youtube"&&ytId(m.url||"");
   if(id&&EMBED)return `<div class="lm"><div class="lmv${/\/shorts\//.test(m.url)?" tall":""}"><iframe src="https://${YTH}/embed/${esc(id)}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(m.title||"YouTube")}"></iframe></div><b>${esc(m.title||"")}</b></div>`;
   if(m.type==="bandcamp"&&/^\d+$/.test(String(m.track||m.album||""))&&EMBED)return `<div class="lm"><div class="lmv sq"><iframe src="https://bandcamp.com/EmbeddedPlayer/${m.track?"track":"album"}=${esc(String(m.track||m.album))}/size=large/bgcol=1a1714/linkcol=d1497c/minimal=true/transparent=true/" loading="lazy" seamless title="${esc(m.title||"Bandcamp")}"></iframe></div><b>${esc(m.title||"")}</b></div>`;return ""}).join("");
