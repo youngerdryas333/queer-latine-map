@@ -4,7 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>/* YouTube player host: privacy-enhanced (nocookie) by default; ?yt=premium switches THIS browser to www.youtube.com (so a signed-in Premium account can skip ads), ?yt=off switches back */try{const q=new URLSearchParams(location.search).get("yt");if(q==="premium")localStorage.setItem("ytHost","www.youtube.com");else if(q==="off")localStorage.removeItem("ytHost")}catch(e){}window.YTH=(()=>{try{return localStorage.getItem("ytHost")==="www.youtube.com"?"www.youtube.com":"www.youtube-nocookie.com"}catch(e){return "www.youtube-nocookie.com"}})();</script>
-<script>/* 開場歡迎畫面：從首頁網址進來（沒有 #）時先看 welcome.html，每個分頁只看一次 */try{if(!location.hash&&/github\.io$|^localhost$/.test(location.hostname)&&!sessionStorage.getItem("welcomed"))location.replace("welcome.html")}catch(e){}</script>
+<script>/* 開場歡迎畫面：從首頁網址進來（沒有 #）時先看 welcome.html，每個分頁只看一次 */try{if(window.top===window&&!location.hash&&/github\.io$|^localhost$/.test(location.hostname)&&!sessionStorage.getItem("welcomed"))document.documentElement.classList.add("wel")}catch(e){}
+/* 歡迎畫面疊在地圖上（同一頁、不換頁），所以全螢幕進地圖時不會被瀏覽器關掉；按「進入地圖」只是拿掉這層 */
+window.__closeWelcome=()=>{try{sessionStorage.setItem("welcomed","1")}catch(e){}const f=document.getElementById("welcomeLayer");if(f)f.remove();document.documentElement.classList.remove("wel");try{window.focus();document.body.focus()}catch(e){}};</script>
+<style>#welcomeLayer{position:fixed;inset:0;width:100%;height:100%;border:0;z-index:2147483000;background:#1a1714}html.wel,html.wel body{overflow:hidden}</style>
 
 <title>酷兒拉丁搖｜殖民的鼓，酷兒的舞</title>
 <meta name="claude:search" content="nectar 風格的互動網站：可旋轉的地球標出中南美洲、加勒比海與黑色大西洋各種舞曲的發源地，例如 cumbia、reggaeton、baile funk、tango、kuduro、gqom、bouyon。點光點進入每種風格的獨立頁面，看歷史文化根源、全球俱樂部連結、酷兒與女性音樂人、反抗父權的故事，以及 YouTube、Instagram 等媒體小格。開頭有一段談「拉丁」「Hispanic」「Latinx」「Abya Yala」等命名的盲點。附講座模式，可全螢幕用方向鍵依序播放。夜晚海邊岩洞的風格：深藍夜空、黑色岩壁、透出粉紅光的門、蜂蜜色路燈與海面，地球上有蜂蜜光球與粉紅蜜滴。">
@@ -391,6 +394,7 @@ details.more p{font-size:17px}
 </style>
 </head>
 <body>
+<script>if(document.documentElement.classList.contains("wel")){const f=document.createElement("iframe");f.id="welcomeLayer";f.title="歡迎";f.src="welcome.html?layer=1";f.setAttribute("allow","autoplay; fullscreen; encrypted-media; clipboard-write; picture-in-picture");f.onload=()=>{try{f.focus();f.contentWindow.focus()}catch(e){}};document.body.appendChild(f)}</script>
 <div id="vMap">
 <header class="band top"><div class="wrap">
   <div><div class="logo"><img src="nectar-logo.png" alt="nectar"><span>× 中南美洲與加勒比海・黑色大西洋舞曲</span></div>
@@ -937,7 +941,7 @@ function route(){
   if(!id&&h.startsWith("artist-")&&ART[h.slice(7)]){window.Y2K&&Y2K(null);document.body.classList.remove("talk");$("vMap").hidden=true;$("vPage").hidden=false;tip(null);artistPage(h.slice(7));scrollTo(0,0);return}
   document.body.classList.toggle("talk",talkIdx>=0);
   if(id){$("vMap").hidden=true;$("vPage").hidden=false;tip(null);page(id);scrollTo(0,0);window.Y2K&&Y2K(id,byId[id])}
-  else{window.Y2K&&Y2K(null);$("vPage").hidden=true;$("vMap").hidden=false;if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});requestAnimationFrame(draw)}
+  else{window.Y2K&&Y2K(null);$("vPage").hidden=true;$("vMap").hidden=false;requestAnimationFrame(draw)}
 }
 addEventListener("hashchange",route);
 false&&$("talkBtn").addEventListener("click",()=>{try{const p=document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();if(p&&p.catch)p.catch(()=>{})}catch(e){}});

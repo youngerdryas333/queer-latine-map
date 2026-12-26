@@ -145,15 +145,18 @@ document.querySelectorAll(".ptabs [data-t]").forEach(b=>b.addEventListener("clic
 <script>
 (() => {
   const RM = matchMedia("(prefers-reduced-motion: reduce)").matches, fx = document.getElementById("fx");
-  const go = () => { try { sessionStorage.setItem("welcomed", "1"); } catch (e) {} location.href = "index.html#map"; };
+  /* shown as a layer over index.html (same page, so fullscreen survives); opened on its own it still links over */
+  const P = (() => { try { return parent !== window && typeof parent.__closeWelcome === "function" ? parent : null; } catch (e) { return null; } })();
+  let gone = false;
+  const go = () => { if (gone) return; gone = true; if (P) { P.__closeWelcome(); return; } try { sessionStorage.setItem("welcomed", "1"); } catch (e) {} location.href = "index.html#map"; };
   addEventListener("click", e => { if (!e.target.closest("[data-stay]")) go(); });
   addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " " || e.key === "ArrowRight") go(); });
-  /* 全螢幕：same button as the map page (F key too). Browsers leave page fullscreen when the page changes,
-     so on the map press it again, or use the browser's own fullscreen (Mac: Control+Command+F), which stays. */
-  const fsb = document.getElementById("fsBtn"), H = document.documentElement;
-  const fs = () => { if (document.fullscreenElement) document.exitFullscreen(); else if (H.requestFullscreen) H.requestFullscreen().catch(() => {}); };
+  /* 全螢幕：same button as the map page (F key too). As a layer, it asks the map page (the top page) for fullscreen,
+     so entering the map keeps it. */
+  const D = P ? P.document : document, fsb = document.getElementById("fsBtn"), H = D.documentElement;
+  const fs = () => { if (D.fullscreenElement) D.exitFullscreen().catch(() => {}); else if (H.requestFullscreen) H.requestFullscreen().catch(() => {}); };
   fsb.addEventListener("click", e => { e.stopPropagation(); fs(); });
-  document.addEventListener("fullscreenchange", () => fsb.textContent = document.fullscreenElement ? "離開全螢幕" : "全螢幕");
+  const fsl = () => fsb.textContent = D.fullscreenElement ? "離開全螢幕" : "全螢幕"; D.addEventListener("fullscreenchange", fsl); fsl();
   addEventListener("keydown", e => { if (!e.metaKey && !e.ctrlKey && !e.altKey && (e.key === "f" || e.key === "F")) fs(); });
   /* 跳舞動物 */
   if (typeof tiaDance === "function") document.querySelectorAll("[data-tia]").forEach(el => { const a = tiaDance(el, el.dataset.tia); el.nextElementSibling.textContent = a.caption.replace(/（todes[^）]*）/, ""); });
