@@ -53,6 +53,7 @@
   "reggae-espanol",
   "reggae",
   "dancehall",
+  "shatta",
   "changa-tuki",
   "bachata",
   "dembow",
@@ -214,6 +215,11 @@
    "from": "dancehall",
    "to": "bubbling",
    "label": "DJ Moortje 把 dancehall 唱片調快"
+  },
+  {
+   "from": "dancehall",
+   "to": "shatta",
+   "label": "馬丁尼克人配上克里奧語，做成更簡單、更重的版本"
   },
   {
    "from": "guaracha",
@@ -3153,18 +3159,6 @@
      "note": "牙買加歌手，2016 年起活躍，2022 年發行首張專輯《Alpha》，也參與 Kanye West《Donda》，是近年最受矚目的 dancehall 女聲之一。"
     },
     {
-     "name": "Maureen",
-     "tag": "women",
-     "city": "馬丁尼克",
-     "note": "馬丁尼克的 shatta 歌手，〈Flex〉（2019）、〈Tic〉讓她走紅，2025 年發行首張專輯《Queen》。"
-    },
-    {
-     "name": "Kryssy",
-     "tag": "women",
-     "city": "馬丁尼克",
-     "note": "馬丁尼克的 dancehall／shatta 女歌手，2025 年在法蘭西堡辦了第一場個人演唱會。"
-    },
-    {
      "name": "Lateena",
      "tag": "queer",
      "city": "蘇黎世",
@@ -3192,28 +3186,12 @@
      "u": "https://en.wikipedia.org/wiki/Lady_Saw"
     },
     {
-     "t": "RTBF Les Grenades：Le shatta, bien plus qu'une danse（2026）",
-     "u": "https://www.rtbf.be/article/le-shatta-bien-plus-qu-une-danse-11696980"
-    },
-    {
-     "t": "Riches Karayib：Shatta, the Martinican rhythm（2026）",
-     "u": "https://richeskarayib.com/shatta-the-martinican-rhythm-urban-music/"
-    },
-    {
      "t": "Swiss Music Export：Lateena and Bony Fly（2025）",
      "u": "https://swiss-music-export.com/2025/06/30/diving-into-the-wicked-girl-era-with-lateena-and-bony-fly/"
     },
     {
      "t": "Wikipedia：Shenseea",
      "u": "https://en.wikipedia.org/wiki/Shenseea"
-    },
-    {
-     "t": "RCI：Maureen《Queen》（2025）",
-     "u": "https://rci.fm/martinique/infos/Societe/Maureen-sort-ce-vendredi-24-octobre-son-premier-album-intitule-Queen"
-    },
-    {
-     "t": "RCI：Kryssy 演唱會（2025）",
-     "u": "https://rci.fm/martinique/infos/Culture/La-chanteuse-Kryssy-lance-son-Batche-Boy-Tour-Fort-de-France"
     },
     {
      "t": "MasterClass：Dancehall Music Guide（2022）",
@@ -3253,15 +3231,104 @@
     },
     {
      "type": "youtube",
-     "url": "https://www.youtube.com/watch?v=9ggirUh6Jmo",
-     "title": "Lady Saw - No Less Than A Woman",
-     "note": "VP Records 官方"
-    },
-    {
-     "type": "youtube",
      "url": "https://www.youtube.com/watch?v=LzGCqIZco5M",
      "title": "Lateena X Bony Fly - DON (Official video)",
      "note": "Lateena 官方頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=84HKF32zhWE",
+     "title": "Shenseea - Bad Habit/Don't Rush Freestyle (Raw Cut)",
+     "note": "Shenseea 官方 VEVO"
+    }
+   ],
+   "images": [],
+   "compact": true,
+   "cards2": [
+    {
+     "h": "從京斯敦到全球排行榜",
+     "p": "2003 年，Sean Paul〈Get Busy〉拿下美國 Billboard Hot 100 冠軍。更早的 1990 年代，Shabba Ranks 就靠《As Raw As Ever》和《X-Tra Naked》連兩年拿到葛萊美獎。"
+    }
+   ]
+  },
+  {
+   "id": "shatta",
+   "name": "Shatta",
+   "zh": "",
+   "country": "馬丁尼克",
+   "countryEn": "France",
+   "place": "法蘭西堡",
+   "lat": 14.6,
+   "lon": -61.07,
+   "year": 2010,
+   "yearLabel": "2010 前後",
+   "era": "2010 年前後，從馬丁尼克的法蘭西堡街區長出來",
+   "tags": [
+    "women",
+    "resist",
+    "club"
+   ],
+   "roots": "Shatta 是馬丁尼克版的 dancehall：低音更重、旋律更少，多半用克里奧語唱。它從法蘭西堡的 Volga-Plage 一帶長出來，早期常是拿 dancehall 伴奏配上當地人聲，後來製作人才做出自己的節奏，也聽得到嘉年華打擊樂和傳統 bèlè 的影子。名字借自牙買加的「shatta」一詞。",
+   "club": "Kalash 和 Maureen 的〈Laptop〉（2022）是第一首在法國拿到銷售認證的 shatta 單曲，2024 年升到白金。Shatta 早期很少上電台，靠派對和社群網路傳開；2024 年底起在法國大紅，也進了排行榜。",
+   "voices": [
+    {
+     "name": "Maureen",
+     "tag": "women",
+     "city": "馬丁尼克",
+     "note": "馬丁尼克的 shatta 歌手，〈Flex〉（2019）、〈Tic〉讓她走紅，2025 年發行首張專輯《Queen》。"
+    },
+    {
+     "name": "Kryssy",
+     "tag": "women",
+     "city": "馬丁尼克",
+     "note": "馬丁尼克的 dancehall／shatta 女歌手，2025 年在法蘭西堡辦了第一場個人演唱會。"
+    },
+    {
+     "name": "PSK",
+     "tag": "club",
+     "city": "馬丁尼克",
+     "note": "Shatta 的先驅之一（RCI 2026）。"
+    },
+    {
+     "name": "Danthology",
+     "tag": "club",
+     "city": "馬丁尼克",
+     "note": "Shatta 的先驅之一；認為年輕女歌手唱得露骨，是對男性主導場景的合理回應（RCI 2026）。"
+    }
+   ],
+   "resistance": "場景長期由男性主導，歌詞常把女性當成身體來唱；2020 年代起，女歌手反過來用 shatta 唱自己的慾望和憤怒。也有歌手拿它談奴隸制、失業，還有香蕉園農藥 chlordecone 留下的污染。",
+   "sources": [
+    {
+     "t": "RTBF Les Grenades：Le shatta, bien plus qu'une danse（2026）",
+     "u": "https://www.rtbf.be/article/le-shatta-bien-plus-qu-une-danse-11696980"
+    },
+    {
+     "t": "Riches Karayib：Shatta, the Martinican rhythm（2026）",
+     "u": "https://richeskarayib.com/shatta-the-martinican-rhythm-urban-music/"
+    },
+    {
+     "t": "RCI：Maureen《Queen》（2025）",
+     "u": "https://rci.fm/martinique/infos/Societe/Maureen-sort-ce-vendredi-24-octobre-son-premier-album-intitule-Queen"
+    },
+    {
+     "t": "RCI：Kryssy 演唱會（2025）",
+     "u": "https://rci.fm/martinique/infos/Culture/La-chanteuse-Kryssy-lance-son-Batche-Boy-Tour-Fort-de-France"
+    },
+    {
+     "t": "Billboard France：Shatta, bouyon（2025）",
+     "u": "https://fr.billboard.com/?p=1684"
+    },
+    {
+     "t": "RCI：Shatta, l'émergence d'un phénomène de société（2026）",
+     "u": "https://rci.fm/martinique/infos/Culture/Shatta-lemergence-dun-phenomene-de-societe"
+    }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=D6UufFpt_sc",
+     "title": "Maureen - Kompet x Jiggle (by Dj Whyne)",
+     "note": "Maureen 官方頻道"
     },
     {
      "type": "youtube",
@@ -3274,12 +3341,6 @@
      "url": "https://www.youtube.com/watch?v=vhmSoETSjxA",
      "title": "Kryssy - Wine & Go Down",
      "note": "Kryssy 官方頻道"
-    },
-    {
-     "type": "youtube",
-     "url": "https://www.youtube.com/watch?v=84HKF32zhWE",
-     "title": "Shenseea - Bad Habit/Don't Rush Freestyle (Raw Cut)",
-     "note": "Shenseea 官方 VEVO"
     },
     {
      "type": "youtube",
@@ -3296,16 +3357,10 @@
    ],
    "images": [],
    "compact": true,
-   "cards2": [
-    {
-     "h": "從京斯敦到全球排行榜",
-     "p": "2003 年，Sean Paul〈Get Busy〉拿下美國 Billboard Hot 100 冠軍。更早的 1990 年代，Shabba Ranks 就靠《As Raw As Ever》和《X-Tra Naked》連兩年拿到葛萊美獎。"
-    },
-    {
-     "h": "Shatta：馬丁尼克的 dancehall",
-     "p": "Shatta 在 2010 年前後從法屬加勒比的馬丁尼克街區長出來，節奏承接牙買加 dancehall，但編曲更簡單、低音更重，用克里奧語唱。早期常是 dancehall 伴奏配上當地人聲，後來製作人做出自己的節奏。2020 年代起，很多女性歌手用 shatta 直接唱慾望、身體和憤怒，被稱為女性主義的 shatta；Maureen 是這一代最有名的聲音之一。"
-    }
-   ]
+   "leads": {
+    "resistance": "2020 年代起，女歌手反過來用 shatta 唱自己的慾望和憤怒。"
+   },
+   "placeEn": "Martinique"
   },
   {
    "id": "bubbling",

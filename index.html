@@ -708,7 +708,7 @@ function page(id){
     <div class="era">${esc(g.era)}</div>
     ${rel?`<div class="rel"><h3>相關曲風</h3><div class="links">${rel}</div></div>`:""}
     ${g.see&&g.see.length?`<div class="rel"><h3>${esc(g.seeTitle||"延伸")}</h3><div class="links">${g.see.map(x=>`<a href="${esc(/^#[\w-]+$/.test(x.href)?x.href:"#map")}">${esc(x.name)}</a>`).join("")}</div></div>`:""}
-  </div>${miniMap(hub?Object.assign({lon:g.lon,lat:g.lat,aria:g.name+" 的城市"},g.globe):{lon:g.lon,lat:g.lat,sel:g.id,ids:near,label:short(g.place),sub:(short(g.country)!==short(g.place)?short(g.country):""),subEn:CEN[g.countryEn]||g.countryEn||"",aria:g.name+" 的發源地"})}</div></section>
+  </div>${miniMap(hub?Object.assign({lon:g.lon,lat:g.lat,aria:g.name+" 的城市"},g.globe):{lon:g.lon,lat:g.lat,sel:g.id,ids:near,label:short(g.place),sub:(short(g.country)!==short(g.place)?short(g.country):""),subEn:g.placeEn||CEN[g.countryEn]||g.countryEn||"",aria:g.name+" 的發源地"})}</div></section>
   <section class="band" style="padding-top:0"><div class="wrap cols">
     <div class="stackg">
       ${(g.cards||[]).map(c=>c.href&&/^#[\w-]+$/.test(c.href)?`<a class="glass cardlink" href="${esc(c.href)}"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}<span class="cgo">點入 →</span></a>`:`<div class="glass"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}</div>`).join("")}
