@@ -91,6 +91,7 @@ body{cursor:pointer;user-select:none}
 .foot b{display:inline-block;padding:3px 6px;margin:0 4px;background:#000;color:#7cff8a;border:1px solid #555;letter-spacing:.2em}
 @media (max-width:900px){.side,.pop,.burst,.kao,.foot{display:none}.word{font-size:clamp(28px,10vw,60px)}:root{--S:min(38vh,74vw)}.player{left:50%;bottom:6px;width:260px;transform:translateX(-50%)}.player .bar{display:none}#fsBtn{display:none}.stage{padding-bottom:80px}body:has(.player.sp) .stage{padding-bottom:118px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.fall{display:none}.pop.p0{opacity:1;transform:none}}
+.ptabs button{padding:6px 2px;letter-spacing:-.03em;flex:1 1 auto}
 </style>
 </head>
 <body>
@@ -124,7 +125,7 @@ body{cursor:pointer;user-select:none}
 
 <button type="button" id="fsBtn" data-stay title="全螢幕（F）">全螢幕</button>
 <div class="player" data-stay><div class="bar">♪ Player<span>_ □ ×</span></div>
-  <div class="ptabs" role="tablist"><button type="button" class="on" data-src="track=1807248927" data-t="EL BLANCO NINO – CUMBIA XE2">CUMBIA XE2</button><button type="button" data-src="album=206361433" data-t="UNIVERSO SONIDERA – ESTUDIANDO CUMBIA VOL. 3">ESTUDIANDO 3</button><button type="button" data-sp="album/3sGYGNszKff4jT44VfS1Ke" data-t="Tito Silva Music – All I Want for Christmas Is Cumbia (Cumbión Remix)">XMAS CUMBIA</button><button type="button" class="dice" title="從這張專輯隨機挑一首開始" aria-label="隨機挑一首">🎲</button></div>
+  <div class="ptabs" role="tablist"><button type="button" class="on" data-src="track=1807248927" data-t="EL BLANCO NINO – CUMBIA XE2">CUMBIA XE2</button><button type="button" data-src="album=2329302208" data-t="Yelram Selectah – KUMBIA GRILLZ">GRILLZ</button><button type="button" data-src="album=206361433" data-t="UNIVERSO SONIDERA – ESTUDIANDO CUMBIA VOL. 3">ESTUDIANDO 3</button><button type="button" data-sp="album/3sGYGNszKff4jT44VfS1Ke" data-t="Tito Silva Music – All I Want for Christmas Is Cumbia (Cumbión Remix)">XMAS CUMBIA</button><button type="button" class="dice" title="從這張專輯隨機挑一首開始" aria-label="隨機挑一首">🎲</button></div>
   <iframe src="https://bandcamp.com/EmbeddedPlayer/track=1807248927/size=small/bgcol=1a1714/linkcol=e0bd57/artwork=none/transparent=true/" allow="autoplay" seamless title="EL BLANCO NINO – CUMBIA XE2"></iframe></div>
 <script>/* two picks, one player: only one iframe is ever loaded, so the two never play at once */
 /* 🎲 on ESTUDIANDO 3: start the album at a random track (not the intro), then it plays on in order */
