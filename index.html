@@ -415,6 +415,7 @@ details.more p{font-size:17px}
 .minfo{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:4px 12px;padding:0 16px;min-height:64px;text-align:center}
 .minfo .mt{grid-column:2;font-size:15px;line-height:1.4}.minfo .mt b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.minfo .mt small{display:block;font-size:13px;color:var(--mute)}
 .minfo .mn{grid-column:2;font-size:13px;color:var(--mute)}
+.msnd{grid-column:2;justify-self:center;display:inline-flex;align-items:center;gap:8px;margin-top:4px;min-height:44px;padding:0 16px;border:2px solid var(--ink);background:#1a1714;color:var(--ink);font:700 16px/1 var(--tc,system-ui),system-ui;box-shadow:3px 3px 0 var(--q);cursor:pointer}.msnd.on{background:var(--q);color:#fff;border-color:#fff;box-shadow:3px 3px 0 #1a1714}
 .ma{width:46px;height:46px;border:2px solid #1a1714;background:var(--ink);color:#1a1714;font:900 20px/1 system-ui;box-shadow:3px 3px 0 var(--q);cursor:pointer}
 #globe.touch *{pointer-events:none}
 .near{position:absolute;left:8px;right:8px;bottom:80px;z-index:6;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 44px 10px 10px;background:#1a1714;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--q)}.near[hidden]{display:none}
@@ -805,6 +806,7 @@ function phone(box){
 }
 /* the desktop ring, made for one thumb: the front item is big, the rest curve away and up behind it.
    Only thumbnails load; the front YouTube video starts by itself (muted) once the ring rests. Swipe turns, tap a side one brings it forward, tap the front opens it */
+let ringSound=false;/* stays on while turning the ring and going to other pages, until switched off */
 function phoneRing(box,win,row){
   const V=e=>e.querySelector(".vid,.igv"),vs=win.filter(V),cs=win.filter(e=>!V(e)),it=[];
   {let c=0;vs.forEach((v,i)=>{it.push(v);const up=Math.round((i+1)*cs.length/vs.length);while(c<up)it.push(cs[c++])});while(c<cs.length)it.push(cs[c++])}
@@ -826,11 +828,17 @@ function phoneRing(box,win,row){
     const k=q(Math.round(cur));if(k!==front){front=k;halt();info.querySelector(".mt").innerHTML=`<b>${esc(T[k].t)}</b>${T[k].note?`<small>${esc(T[k].note)}</small>`:""}`;info.querySelector(".mn").textContent=`${k+1} / ${n}`}};
   /* the front video plays muted; it is taken out again as soon as the ring turns */
   const halt=()=>{clearTimeout(timer);st.querySelectorAll(".mlive").forEach(f=>{f.parentNode.classList.remove("on");f.remove()})};
-  const rest=()=>{clearTimeout(timer);if(still||!EMBED)return;timer=setTimeout(()=>{const v=st.isConnected&&it[front].querySelector(".vid[data-yt]");if(!v||v.querySelector(".mlive")||!$("lb").hidden)return;const id=esc(v.dataset.yt),f=document.createElement("iframe");f.className="mlive";f.tabIndex=-1;f.title=v.dataset.t||"YouTube";f.allow="autoplay; encrypted-media; picture-in-picture";
-    f.src=`https://${YTH}/embed/${id}?${v.dataset.start?"start="+(+v.dataset.start)+"&":""}autoplay=1&mute=1&loop=1&playlist=${id}&controls=0&playsinline=1&rel=0&modestbranding=1`;f.onload=()=>v.classList.add("on");v.appendChild(f)},700)};
+  const rest=now=>{clearTimeout(timer);if((still&&!ringSound)||!EMBED)return;timer=setTimeout(()=>{const v=st.isConnected&&it[front].querySelector(".vid[data-yt]");if(!v||v.querySelector(".mlive")||!$("lb").hidden||$("vPage").hidden)return;const id=esc(v.dataset.yt),f=document.createElement("iframe");f.className="mlive";f.tabIndex=-1;f.title=v.dataset.t||"YouTube";f.allow="autoplay; encrypted-media; picture-in-picture";
+    f.src=`https://${YTH}/embed/${id}?${v.dataset.start?"start="+(+v.dataset.start)+"&":""}autoplay=1&mute=1&loop=1&playlist=${id}&controls=0&playsinline=1&rel=0&modestbranding=1&enablejsapi=1`;f.onload=()=>{v.classList.add("on");voice()};v.appendChild(f)},now?0:700);voice()};
+  /* starts muted (browsers insist), then the sound is switched on; asked a few times because the player needs a moment to get ready */
+  const say=(f,on)=>[["playVideo",[]],[on?"unMute":"mute",[]],["setVolume",[80]]].slice(on?0:1,on?3:2).forEach(([func,args])=>f.contentWindow&&f.contentWindow.postMessage(JSON.stringify({event:"command",func,args}),"*"));
+  const voice=()=>{it.forEach((e,k)=>{const o=e.querySelector("video");if(o)o.muted=!(ringSound&&k===front)});const f=st.querySelector(".mlive");if(!f)return;if(!ringSound){say(f,false);return}[0,400,1000,2000,3500].forEach(t=>setTimeout(()=>{if(ringSound&&f.isConnected&&$("lb").hidden)say(f,true)},t))};
+  const face=()=>{const b=info.querySelector(".msnd");if(!b)return;b.innerHTML=`${SPK(ringSound)}<span>${ringSound?"關聲音":"開聲音"}</span>`;b.classList.toggle("on",ringSound);b.setAttribute("aria-pressed",ringSound)};
   const step=()=>{raf=0;const d=goal-cur;if(Math.abs(d)<.004||still){cur=goal;paint();rest();return}cur+=d*.17;paint();raf=requestAnimationFrame(step)};
   const go=k=>{goal=loop?k:Math.max(0,Math.min(n-1,k));clearTimeout(timer);if(!raf)raf=requestAnimationFrame(step)};
-  info.innerHTML=(n>1?`<button type="button" class="ma" aria-label="上一個">←</button>`:"")+`<div class="mt" aria-live="polite"></div>`+(n>1?`<button type="button" class="ma" aria-label="下一個">→</button>`:"")+`<span class="mn"${n>1?"":" hidden"}></span>`;
+  info.innerHTML=(n>1?`<button type="button" class="ma" aria-label="上一個">←</button>`:"")+`<div class="mt" aria-live="polite"></div>`+(n>1?`<button type="button" class="ma" aria-label="下一個">→</button>`:"")+`<span class="mn"${n>1?"":" hidden"}></span>`+(EMBED&&it.some(e=>e.querySelector(".vid"))?`<button type="button" class="msnd"></button>`:"");face();
+  {const b=info.querySelector(".msnd");if(b)b.onclick=()=>{ringSound=!ringSound;face();voice();if(ringSound&&!st.querySelector(".mlive"))rest(1)}}
+  box._rest=()=>rest();
   info.querySelectorAll(".ma").forEach((b,i)=>b.onclick=()=>go(Math.round(goal)+(i?1:-1)));
   if(n>1){
     st.onpointerdown=e=>{sx=lx=e.clientX;sy=e.clientY;lt=e.timeStamp;vx=0;moved=false;if(raf){cancelAnimationFrame(raf);raf=0}c0=cur};
@@ -843,6 +851,7 @@ function phoneRing(box,win,row){
     const ig=el.querySelector(".igv:not(.bcv):not(.shv) iframe");if(ig){e.stopPropagation();const p=igPath(ig.src),u=(ig.src.match(/instagram\.com\/([\w.]+)\/embed/)||[])[1];if(p)openIGPost(p);else if(u)openIG("https://www.instagram.com/"+u+"/")}else if(el.querySelector(".vid"))halt()},true);
   st.addEventListener("dragstart",e=>e.preventDefault());
   paint();rest()}
+const SPK=on=>`<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="${on?"M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12":"M16 9l6 6M22 9l-6 6"}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`;
 /* turning a phone or resizing across the phone width lays the page out again */
 {let was=null;addEventListener("resize",()=>{const m=MOB();if(was===null)was=m0;if(m!==was){was=m;if($("lb").hidden&&!document.fullscreenElement&&!$("vPage").hidden){const y=scrollY;route();scrollTo(0,y)}}})}
 const m0=MOB();
@@ -1040,7 +1049,7 @@ function openIG(u){const user=igUser(u);if(!user||!EMBED)return false;const lb=$
 function openIGPost(pth){const lb=$("lb"),box=lb.querySelector(".lbv");stopSubs();document.querySelectorAll(".snd.on").forEach(b=>b.click());
   box.innerHTML=`<iframe src="https://www.instagram.com/${esc(pth)}/embed/captioned" allowtransparency="true" title="Instagram"></iframe>`;lb.querySelector(".lbcap").hidden=true;
   lb.querySelector("p").innerHTML=`<a href="https://www.instagram.com/${esc(pth)}/" target="_blank" rel="noopener">在 Instagram 開啟 ↗</a>`;lb.classList.remove("tall");lb.classList.add("ig");lb.hidden=false;lb.querySelector("button").focus()}
-function closeLB(){$("lb").classList.remove("ig");const lb=$("lb");if(lb.hidden)return false;stopSubs();lb.querySelector(".lbv").innerHTML="";const c=lb.querySelector(".lbcap");c.hidden=true;c.textContent="";lb.hidden=true;return true}
+function closeLB(){$("lb").classList.remove("ig");const lb=$("lb");if(lb.hidden)return false;stopSubs();lb.querySelector(".lbv").innerHTML="";const c=lb.querySelector(".lbcap");c.hidden=true;c.textContent="";lb.hidden=true;const cb=$("collage");if(cb&&cb.classList.contains("mcol")&&cb._rest)cb._rest();return true}
 /* synced Chinese subtitles for YouTube in the lightbox (needs the YouTube iframe API, so only when self-hosted) */
 const SUBS={};let subT=null,subP=null;
 function ytAPI(){return window.YT&&YT.Player?Promise.resolve():new Promise(r=>{const prev=window.onYouTubeIframeAPIReady;window.onYouTubeIframeAPIReady=()=>{prev&&prev();r()};
@@ -1062,7 +1071,7 @@ function route(){
   if(!id&&h.startsWith("artist-")&&ART[h.slice(7)]){window.Y2K&&Y2K(null);window.QPARTY&&QPARTY(null);document.body.classList.remove("talk");$("vMap").hidden=true;$("vPage").hidden=false;tip(null);artistPage(h.slice(7));scrollTo(0,0);return}
   document.body.classList.toggle("talk",talkIdx>=0);
   if(id){$("vMap").hidden=true;$("vPage").hidden=false;tip(null);page(id);scrollTo(0,0);window.Y2K&&Y2K(id,byId[id]);window.QPARTY&&QPARTY(id,byId[id])}
-  else{window.Y2K&&Y2K(null);window.QPARTY&&QPARTY(null);$("vPage").hidden=true;$("vMap").hidden=false;requestAnimationFrame(draw)}
+  else{window.Y2K&&Y2K(null);window.QPARTY&&QPARTY(null);$("vPage").hidden=true;$("vPage").querySelectorAll("iframe").forEach(f=>f.remove());/* or a video with sound keeps playing over the map */$("vMap").hidden=false;requestAnimationFrame(draw)}
 }
 addEventListener("hashchange",route);
 false&&$("talkBtn").addEventListener("click",()=>{try{const p=document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();if(p&&p.catch)p.catch(()=>{})}catch(e){}});
