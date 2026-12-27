@@ -3159,6 +3159,18 @@
      "note": "牙買加歌手，2016 年起活躍，2022 年發行首張專輯《Alpha》，也參與 Kanye West《Donda》，是近年最受矚目的 dancehall 女聲之一。"
     },
     {
+     "name": "Maureen",
+     "tag": "women",
+     "city": "馬丁尼克",
+     "note": "馬丁尼克的 shatta 歌手，〈Flex〉（2019）、〈Tic〉讓她走紅，2025 年發行首張專輯《Queen》。"
+    },
+    {
+     "name": "Kryssy",
+     "tag": "women",
+     "city": "馬丁尼克",
+     "note": "馬丁尼克的 dancehall／shatta 女歌手，2025 年在法蘭西堡辦了第一場個人演唱會。"
+    },
+    {
      "name": "Lateena",
      "tag": "queer",
      "city": "蘇黎世",
@@ -3240,6 +3252,24 @@
      "url": "https://www.youtube.com/watch?v=84HKF32zhWE",
      "title": "Shenseea - Bad Habit/Don't Rush Freestyle (Raw Cut)",
      "note": "Shenseea 官方 VEVO"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=D6UufFpt_sc",
+     "title": "Maureen - Kompet x Jiggle (by Dj Whyne)",
+     "note": "Maureen 官方頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=-NE0uKRNKu4",
+     "title": "Maureen - Welcome to Shattaland (feat. Walshy Fire)",
+     "note": "Maureen 官方頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=vhmSoETSjxA",
+     "title": "Kryssy - Wine & Go Down",
+     "note": "Kryssy 官方頻道"
     }
    ],
    "images": [],
@@ -3324,24 +3354,6 @@
     }
    ],
    "media": [
-    {
-     "type": "youtube",
-     "url": "https://www.youtube.com/watch?v=D6UufFpt_sc",
-     "title": "Maureen - Kompet x Jiggle (by Dj Whyne)",
-     "note": "Maureen 官方頻道"
-    },
-    {
-     "type": "youtube",
-     "url": "https://www.youtube.com/watch?v=-NE0uKRNKu4",
-     "title": "Maureen - Welcome to Shattaland (feat. Walshy Fire)",
-     "note": "Maureen 官方頻道"
-    },
-    {
-     "type": "youtube",
-     "url": "https://www.youtube.com/watch?v=vhmSoETSjxA",
-     "title": "Kryssy - Wine & Go Down",
-     "note": "Kryssy 官方頻道"
-    },
     {
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=LFtIP9afba0",
