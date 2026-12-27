@@ -7,7 +7,11 @@
 <script>/* 開場歡迎畫面：從首頁網址進來（沒有 #）時先看 welcome.html，每個分頁只看一次 */try{if(window.top===window&&!location.hash&&/github\.io$|^localhost$/.test(location.hostname)&&!sessionStorage.getItem("welcomed"))document.documentElement.classList.add("wel")}catch(e){}
 /* 歡迎畫面疊在地圖上（同一頁、不換頁），所以全螢幕進地圖時不會被瀏覽器關掉；按「進入地圖」只是拿掉這層 */
 window.__closeWelcome=()=>{try{sessionStorage.setItem("welcomed","1")}catch(e){}const f=document.getElementById("welcomeLayer");if(f)f.remove();document.documentElement.classList.remove("wel");try{window.focus();document.body.focus()}catch(e){}};</script>
-<style>#welcomeLayer{position:fixed;inset:0;width:100%;height:100%;border:0;z-index:2147483000;background:#1a1714}html.wel,html.wel body{overflow:hidden}</style>
+<style>#welcomeLayer{position:fixed;inset:0;width:100%;height:100%;border:0;z-index:2147483000;background:#1a1714}html.wel,html.wel body{overflow:hidden}/* 有中文字幕的影片：角落的「中字」小標籤（ching 2026-12-27） */
+.vid[data-subs]::before,.zhsub{content:"中字";font:900 16px/1 var(--tc,"Taipei Sans TC"),sans-serif;letter-spacing:.04em;background:#e0bd57;color:#1a1714;border:2px solid #1a1714;box-shadow:3px 3px 0 #d1497c;padding:5px 7px 4px}
+.vid[data-subs]::before{position:absolute;left:8px;top:8px;z-index:7;pointer-events:none}
+.zhsub{display:inline-block;margin-right:6px;vertical-align:2px}
+</style>
 
 <title>酷兒拉丁搖｜殖民的鼓，酷兒的舞</title>
 <meta name="claude:search" content="nectar 風格的互動網站：可旋轉的地球標出中南美洲、加勒比海與黑色大西洋各種舞曲的發源地，例如 cumbia、reggaeton、baile funk、tango、kuduro、gqom、bouyon。點光點進入每種風格的獨立頁面，看歷史文化根源、全球俱樂部連結、酷兒與女性音樂人、反抗父權的故事，以及 YouTube、Instagram 等媒體小格。開頭有一段談「拉丁」「Hispanic」「Latinx」「Abya Yala」等命名的盲點。附講座模式，可全螢幕用方向鍵依序播放。夜晚海邊岩洞的風格：深藍夜空、黑色岩壁、透出粉紅光的門、蜂蜜色路燈與海面，地球上有蜂蜜光球與粉紅蜜滴。">
@@ -937,7 +941,7 @@ function openLB(v){const lb=$("lb"),box=lb.querySelector(".lbv"),cap=lb.querySel
   box.innerHTML=v.dataset.yt?`<iframe${subs?' id="lbyt"':""} src="https://${YTH}/embed/${esc(v.dataset.yt)}?${v.dataset.start?"start="+(+v.dataset.start)+"&":""}autoplay=1&playsinline=1&rel=0${subs?"&enablejsapi=1&origin="+encodeURIComponent(location.origin):""}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(v.dataset.t||"YouTube")}"></iframe>`
     :`<video src="${esc(v.dataset.src)}" controls autoplay playsinline></video>`;
   cap.hidden=!subs;cap.textContent=subs?"中文字幕載入中…":"";
-  lb.querySelector("p").textContent=v.dataset.t||"";lb.classList.toggle("tall",v.classList.contains("tall"));lb.hidden=false;lb.querySelector("button").focus();
+  lb.querySelector("p").innerHTML=(subs?'<span class="zhsub">中字</span> ':"")+esc(v.dataset.t||"");lb.classList.toggle("tall",v.classList.contains("tall"));lb.hidden=false;lb.querySelector("button").focus();
   if(subs)startSubs(subs,cap)}
 /* an Instagram profile opens big on the page (profile + recent posts), with a link out; only when self-hosted */
 function openIG(u){const user=igUser(u);if(!user||!EMBED)return false;const lb=$("lb"),box=lb.querySelector(".lbv");stopSubs();document.querySelectorAll(".snd.on").forEach(b=>b.click());
