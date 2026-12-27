@@ -3368,18 +3368,30 @@
    "zh": "泡泡舞曲",
    "country": "荷蘭（安地列斯與蘇利南移民社群）",
    "countryEn": "Netherlands",
-   "place": "鹿特丹，也在海牙、阿姆斯特丹與庫拉索",
-   "lat": 51.92,
-   "lon": 4.48,
+   "place": "海牙，也在鹿特丹、阿姆斯特丹與庫拉索",
+   "lat": 52.08,
+   "lon": 4.31,
    "year": 1988,
-   "era": "1980 年代末由庫拉索出生的 DJ Moortje 開始；1990 年代中期在荷蘭大流行；2000 年代初海牙與鹿特丹的青少年發展出 bubbling house",
+   "era": "1988 年由庫拉索出生的 DJ Moortje 在海牙開始；1990 年代中期在荷蘭大流行；2000 年代初海牙與鹿特丹的青少年發展出 bubbling house",
    "tags": [
     "women",
     "resist",
     "club"
    ],
-   "roots": "DJ Moortje 把 dancehall 唱片從 33 轉調快到 45 轉現場放，MC 在旁邊炒熱氣氛。早期幾乎沒有「經典錄音」，因為都是 DJ 現場即興。舞蹈融合庫拉索的 Robbe dop、嘻哈、霹靂舞與蘇利南的 skanking。",
+   "roots": "加勒比海移民把 dancehall 帶進荷蘭的夜店，DJ 把唱片調快，MC 在旁邊炒熱氣氛。早期幾乎沒有「經典錄音」，因為都是 DJ 現場即興。舞蹈融合庫拉索的 Robbe dop、嘻哈、霹靂舞與蘇利南的 skanking。",
+   "cards1": [
+    {
+     "h": "33 轉放成 45 轉",
+     "p": "1988 年，DJ Moortje 在海牙的 Club Voltage，把 dancehall 唱片從 33 轉放成 45 轉。人聲變得尖尖的、節奏變快，全場都愛，bubbling 就這樣開始。廠牌 Nyege Nyege Tapes 說是不小心放錯；ADE（阿姆斯特丹電子音樂節）的介紹則說不只是巧合，他早就在拿螺絲起子調唱盤，想讓唱片轉得更快。"
+    }
+   ],
    "club": "Chuckie、DJ Memmie 等人在 1990 年代末把 bubbling 做成舞曲，之後演變成 Dutch house 並進入 EDM 主流。moombahton 推手 Munchi 也公開推崇 bubbling house。",
+   "cards2": [
+    {
+     "h": "青少年用 FruityLoops 接手",
+     "p": "2000 年代末，海牙的青少年 De Schuurman 用 FruityLoops 做出新一代的 bubbling。他把 bubbling 的節奏混進饒舌和 R&B 取樣、trance 合成器和 electro house。這些 2007 到 2009 年的曲子大多沒有正式發行，直到 2021 年才收進《Bubbling Inside》。"
+    }
+   ],
    "voices": [
     {
      "name": "Raziyah Heath（DJ Chinnamasta）",
@@ -3432,6 +3444,14 @@
     {
      "t": "Nyege Nyege Tapes：De Schuurman《Bubbling Forever》（2024）",
      "u": "https://nyegenyegetapes.bandcamp.com/album/bubbling-forever"
+    },
+    {
+     "t": "Nyege Nyege Tapes：De Schuurman《Bubbling Inside》（2021）",
+     "u": "https://nyegenyegetapes.bandcamp.com/album/bubbling-inside"
+    },
+    {
+     "t": "Amsterdam Dance Event：DJ Moortje",
+     "u": "https://www.amsterdam-dance-event.nl/en/artists-speakers/dj-moortje/14836/"
     }
    ],
    "media": [
@@ -3476,6 +3496,13 @@
      "url": "https://www.youtube.com/watch?v=ZPOuHAZP4Ew",
      "title": "De Schuurman | Boiler Room Den Haag: Bubbling Forever",
      "note": "Boiler Room，海牙，59 分鐘"
+    },
+    {
+     "type": "bandcamp",
+     "album": "3696850673",
+     "url": "https://nyegenyegetapes.bandcamp.com/album/bubbling-inside",
+     "title": "De Schuurman｜Bubbling Inside",
+     "note": "Nyege Nyege Tapes・2021・13 首"
     },
     {
      "type": "youtube",
@@ -8432,6 +8459,28 @@
      "url": "https://www.youtube.com/watch?v=VKBqSI-XojY",
      "title": "IMPACTO (feat. De Schuurman)",
      "note": "音檔"
+    }
+   ],
+   "name": "De Schuurman",
+   "from": "海牙",
+   "base": "海牙",
+   "countryEn": "Netherlands",
+   "lat": 52.08,
+   "lon": 4.31,
+   "tagline": "從青少年時期就在做 bubbling 的海牙製作人",
+   "points": [
+    "叔叔 DJ Chippie 是 bubbling 的開創者之一，好幾個表親也是 DJ",
+    "2007 到 2009 年用 FruityLoops 做出大量曲子，在荷蘭的派對一直有人放，但大多沒有正式發行",
+    "《Bubbling Inside》（2021）把這些曲子收在一起，《Bubbling Forever》（2024）是續作"
+   ],
+   "sources": [
+    {
+     "t": "Nyege Nyege Tapes：De Schuurman《Bubbling Forever》（2024）",
+     "u": "https://nyegenyegetapes.bandcamp.com/album/bubbling-forever"
+    },
+    {
+     "t": "Nyege Nyege Tapes：De Schuurman《Bubbling Inside》（2021）",
+     "u": "https://nyegenyegetapes.bandcamp.com/album/bubbling-inside"
     }
    ]
   }
