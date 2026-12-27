@@ -33,6 +33,10 @@
     if(nx){const tg=document.querySelector("#page .tags");if(tg&&!tg.querySelector(".qp-ext")){const a=el("a","tag qp-ext",nx.textContent.trim());a.href=nx.dataset.href;tg.appendChild(a)}nx.remove()}
     if(cue)cue.style.bottom="";
     const cueTop=cue?cue.offsetTop:H-40;
+    if(box.classList.contains("mcol")){/* 手機：標題 → 派對按鈕 → 動物（.tiarow），照順序往下排 */
+      btns.style.setProperty("--bw",Math.min(150,Math.floor((innerWidth-32-18)/3))+"px");box.appendChild(btns);
+      const fig=document.querySelector("#page .tiarow .pc,#page .tiarow [data-tia]");if(fig&&!RM.matches&&!fig.dataset.qp){fig.dataset.qp=1;fig.addEventListener("click",e=>pop(e.clientX,e.clientY,36,true))}
+      return}
     if(mob){/* 手機：動物在拼貼下面（.tiarow），按鈕放在標題上方 */
       const bw=Math.min(120,Math.floor((W-48)/2.2));btns.style.setProperty("--bw",bw+"px");btns.style.left="12px";btns.style.right="12px";btns.style.top="14px";box.appendChild(btns);
       if(t){t.style.top=Math.max(btns.offsetTop+btns.offsetHeight+16,cueTop-t.offsetHeight-10)+"px"}

@@ -92,6 +92,9 @@ body{cursor:pointer;user-select:none}
 @media (max-width:900px){.side,.pop,.burst,.kao,.foot{display:none}.word{font-size:clamp(28px,10vw,60px)}:root{--S:min(38vh,74vw)}.player{left:50%;bottom:6px;width:260px;transform:translateX(-50%)}.player .bar{display:none}#fsBtn{display:none}.stage{padding-bottom:80px}body:has(.player.sp) .stage{padding-bottom:118px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.fall{display:none}.pop.p0{opacity:1;transform:none}}
 .ptabs button{padding:6px 2px;letter-spacing:-.03em;flex:1 1 auto}
+/* 手機：畫面矮的時候縮小中間那張圖，按鈕不會被播放器蓋住；橫拿時改成可以往下捲 */
+@media (max-width:900px){:root{--S:max(130px,min(38vh,74vw,calc(100svh - 485px)))}}
+@media (max-width:950px) and (max-height:500px){:root{--S:150px}html,body{overflow:auto!important;height:auto!important}.side,.pop,.burst,.kao,.foot,#fsBtn{display:none}.stage{position:relative!important;height:auto!important;min-height:100svh;padding:24px 0 20px!important}.player{position:relative;left:auto;bottom:auto;transform:none;width:260px;margin:0 auto 20px}}
 </style>
 </head>
 <body>

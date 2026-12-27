@@ -59,3 +59,6 @@ body.qparty .tiarow .tia{border:3px solid var(--tw);box-shadow:4px 4px 0 var(--r
 .qp-spark{position:fixed;z-index:9000;pointer-events:none;font-style:normal;font-size:14px;transform:translate(-50%,-50%);animation:qpsp .7s ease-out forwards}
 @keyframes qpsp{to{opacity:0;transform:translate(-50%,10px) scale(.4)}}
 @media (prefers-reduced-motion: reduce){.qp-lights,.qp-lights b{animation:none}.qp-88 a:hover{animation:none}}
+/* 手機版 */
+.mcol .qp-88.m{position:relative;padding:0 16px}.mcol .qp-88.m .g{grid-template-columns:repeat(3,var(--bw));gap:9px;justify-content:start}
+body.qparty .tiarow .tiafig figcaption{margin-top:32px}
