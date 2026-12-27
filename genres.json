@@ -3403,6 +3403,12 @@
      "tag": "club",
      "city": "Roermond",
      "note": "荷蘭 Roermond 的製作人，作品標 bubbling、kuduro；和 Styn 合作〈Schumacher Bubbling〉（2023）。"
+    },
+    {
+     "name": "De Schuurman",
+     "tag": "club",
+     "city": "海牙",
+     "note": "Guillermo Schuurman，叔叔 DJ Chippie 是 bubbling 的開創者之一；2000 年代末起重新帶動這個曲風，在 Nyege Nyege Tapes 發行《Bubbling Inside》（2021）和《Bubbling Forever》（2024）。"
     }
    ],
    "resistance": "這是前殖民地蘇利南與安地列斯移民在荷蘭創造的聲音，卻常被當成「荷蘭的」。Munchi 說：「Dutch house 完全抄了它。它不是荷蘭的，是蘇利南和安地列斯的。」",
@@ -3422,6 +3428,10 @@
     {
      "t": "Design Museum Den Bosch：De stijl van bubbling",
      "u": "https://designmuseum.nl/verdieping-item/de-stijl-van-bubbling/"
+    },
+    {
+     "t": "Nyege Nyege Tapes：De Schuurman《Bubbling Forever》（2024）",
+     "u": "https://nyegenyegetapes.bandcamp.com/album/bubbling-forever"
     }
    ],
    "media": [
@@ -3460,6 +3470,12 @@
      "url": "https://www.youtube.com/watch?v=gVSX4u9R24c",
      "title": "Moortje (DJ Set) X Papi Chulo | Bubbling 2021",
      "note": "DJ Moortje 現場"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ZPOuHAZP4Ew",
+     "title": "De Schuurman | Boiler Room Den Haag: Bubbling Forever",
+     "note": "Boiler Room，海牙，59 分鐘"
     },
     {
      "type": "youtube",
