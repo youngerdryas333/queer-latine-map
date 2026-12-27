@@ -401,15 +401,25 @@ details.more p{font-size:17px}
 .mcol .pc{position:relative;touch-action:auto;transform:none}
 .mcol .pc.title{padding:0 16px;cursor:auto}.mcol .pc.title h2{text-shadow:4px 4px 0 var(--q);white-space:normal;overflow-wrap:anywhere}
 .mstk{display:flex;flex-wrap:wrap;gap:10px 12px;padding:0 16px}.mcol .pc.stk{cursor:pointer}
-.mstrip{position:relative;display:flex;align-items:center;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding:4px 16px 12px;scroll-padding:16px;scrollbar-width:none}
-.mstrip::-webkit-scrollbar{display:none}
-.mstrip .pc.win{flex:none;scroll-snap-align:center;max-width:460px}
-.mstrip .m-wide{width:84vw}.mstrip .m-tall{width:42vw;max-width:210px}.mstrip .m-sq{width:62vw;max-width:300px}.mstrip .m-ig{width:66vw;max-width:300px}
-.mstrip .bar{cursor:auto;touch-action:auto}.mstrip .bar i{display:none}
-.mstrip .cp{font-size:14px;padding:0;margin:6px 10px 8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.mcol .vid>img{width:100%;height:100%;object-fit:cover;display:block}
-.mcol .vid[data-yt]::after{content:"▶";position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;display:grid;place-items:center;background:var(--q);color:#fff;border:2px solid #fff;font-size:20px;padding-left:4px;box-sizing:border-box;pointer-events:none}
-.mcount{padding:0 16px;font-size:14px;color:var(--mute);margin-top:-8px}
+.mring{position:relative;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none;margin-top:-6px}
+.mring .pc.win{position:absolute;left:50%;bottom:auto;top:var(--cy,50%);overflow:hidden;box-shadow:none;will-change:transform;cursor:pointer;backface-visibility:visible}
+.mring .pc.win::after{content:"";position:absolute;inset:0;background:#1a1714;opacity:var(--dim,0);pointer-events:none;z-index:9}
+.mring .pc.front{box-shadow:5px 5px 0 var(--q)}
+.mring .vid,.mring .igv{width:100%;height:100%;aspect-ratio:auto!important}
+.mring .igv iframe{pointer-events:none}.mring .front .bcv iframe{pointer-events:auto}
+.mring .vid::after{content:none!important}
+.mring img{width:100%!important;height:100%!important;object-fit:cover;display:block;-webkit-user-drag:none}
+.mring .mlive{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none;opacity:0;transition:opacity .4s}.mring .on .mlive{opacity:1}
+.mplay{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;display:grid;place-items:center;background:var(--q);color:#fff;border:2px solid #fff;font:20px/1 system-ui;padding-left:4px;box-sizing:border-box;pointer-events:none;z-index:3}
+.vid.on .mplay{left:auto;top:auto;right:8px;bottom:8px;width:34px;height:34px;margin:0;font-size:13px}
+.minfo{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:4px 12px;padding:0 16px;min-height:64px;text-align:center}
+.minfo .mt{grid-column:2;font-size:15px;line-height:1.4}.minfo .mt b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.minfo .mt small{display:block;font-size:13px;color:var(--mute)}
+.minfo .mn{grid-column:2;font-size:13px;color:var(--mute)}
+.ma{width:46px;height:46px;border:2px solid #1a1714;background:var(--ink);color:#1a1714;font:900 20px/1 system-ui;box-shadow:3px 3px 0 var(--q);cursor:pointer}
+#globe.touch *{pointer-events:none}
+.near{position:absolute;left:8px;right:8px;bottom:80px;z-index:6;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 44px 10px 10px;background:#1a1714;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--q)}.near[hidden]{display:none}
+.near b{width:100%;font-size:14px}.near a{padding:9px 12px;background:var(--ink);color:#1a1714;font-weight:700;font-size:16px;text-decoration:none}
+.near button{position:absolute;right:4px;top:4px;width:36px;height:36px;border:0;background:none;color:var(--ink);font-size:22px}
 @media(max-width:700px),(max-height:500px) and (pointer:coarse){
   .kb,#fsBtn{display:none}
   .pbar .mid{font-size:14px}
@@ -421,8 +431,7 @@ details.more p{font-size:17px}
   .y2k-kao{display:none}
   #lb{padding:12px}#lb button{top:-50px;right:-2px}
 }
-@media(max-height:500px) and (pointer:coarse){.collage.mcol{padding-top:12px;gap:10px}.mcol .pc.title h2{font-size:44px!important}
-  .mstrip .m-wide{width:78vh}.mstrip .m-tall{width:32vh}.mstrip .m-sq{width:48vh}.mstrip .m-ig{width:44vh}}
+@media(max-height:500px) and (pointer:coarse){.collage.mcol{padding-top:12px;gap:8px}.mcol .pc.title h2{font-size:44px!important}}
 </style>
 </head>
 <body>
@@ -447,6 +456,7 @@ details.more p{font-size:17px}
     <div class="load" id="load">地圖載入中…</div>
     <svg id="globe" role="img" aria-label="可拖曳旋轉的地球，標示音樂風格發源地"></svg>
     <div class="tip" id="tip" hidden></div>
+    <div class="near" id="near" hidden></div>
     <div class="zoom">
       <button class="btn" id="zin" aria-label="放大">＋</button>
       <button class="btn" id="zout" aria-label="縮小">－</button>
@@ -587,20 +597,30 @@ function regionSVG(W,H,o){
   return s;
 }
 const svg=d3.select("#globe");
-function draw(){const el=svg.node(),W=el.clientWidth,H=el.clientHeight;if(!W||!world)return;el.innerHTML=globeSVG(W,H,{rot,zoom,pass,hover,start:true,route:true,spread:18,clabels:true})}
+/* phones: redrawing replaces every shape in the svg, and a finger's touch dies with the shape it started on.
+   So on touch screens the shapes ignore pointers, the svg itself gets the touch, and taps look for the nearest pins */
+const TOUCH=matchMedia("(pointer:coarse)").matches;if(TOUCH)svg.classed("touch",true);
+let moving=false,rafD=0;const drawSoon=()=>{if(!rafD)rafD=requestAnimationFrame(()=>{rafD=0;draw()})};
+function nearPins(x,y){const r=svg.node().getBoundingClientRect();return [...svg.node().querySelectorAll(".pin")].map(e=>({id:e.dataset.id,d:Math.hypot(+e.dataset.x+r.left-x,+e.dataset.y+r.top-y)})).filter(q=>q.d<30).sort((a,b)=>a.d-b.d)}
+function near(L){const n=$("near");n.hidden=!L;if(!L)return;n.style.pointerEvents="none";setTimeout(()=>n.style.pointerEvents="",300);/* the same tap must not press a name that appears under the finger */n.innerHTML=`<b>要去哪一頁？</b>`+L.slice(0,6).map(q=>`<a href="#${esc(q.id)}">${esc(byId[q.id].name.split(/[（：]/)[0])}</a>`).join("")+`<button type="button" aria-label="關閉">×</button>`;n.querySelector("button").onclick=()=>near(null)}
+function draw(){const el=svg.node(),W=el.clientWidth,H=el.clientHeight;if(!W||!world)return;el.innerHTML=globeSVG(W,H,{rot,zoom,pass,hover,start:true,route:true,spread:18,clabels:!moving})}
 const ro=new ResizeObserver(draw);ro.observe($("fig"));
 
 function tip(id,x,y){const t=$("tip");if(!id){t.hidden=true;return}const g=byId[id];t.innerHTML=`<b>${esc(g.name.split("（")[0])}</b>${esc(g.country||(g.kind==="hub"?"講座路線":""))}<br><small>點擊進入</small>`;t.style.left=x+"px";t.style.top=y+"px";t.hidden=false}
 let down=null;
 const pinAt=(x,y)=>{const el=document.elementFromPoint(x,y);return el&&el.closest?el.closest(".pin"):null};
 svg.node().addEventListener("pointerdown",e=>{down={x:e.clientX,y:e.clientY,pin:pinAt(e.clientX,e.clientY)}},true);
-addEventListener("pointerup",e=>{if(!down)return;const m=Math.hypot(e.clientX-down.x,e.clientY-down.y),p=down.pin;down=null;if(p&&m<10)location.hash=p.dataset.id},true);
+addEventListener("pointerup",e=>{if(!down)return;const m=Math.hypot(e.clientX-down.x,e.clientY-down.y),p=down.pin;down=null;
+  if(TOUCH){if(m>=10||e.type!=="pointerup"||fingers>1)return;const L=nearPins(e.clientX,e.clientY);/* one pin under the finger: go; several close together: ask which */
+    if(L.length===1||(L.length&&L[1].d-L[0].d>14))setTimeout(()=>{location.hash=L[0].id},60);else setTimeout(()=>near(L.length?L:null),60);return}
+  if(p&&m<10)location.hash=p.dataset.id},true);
+let fingers=0;if(TOUCH)svg.node().addEventListener("touchstart",e=>{fingers=e.touches.length===1?1:Math.max(fingers,e.touches.length)},{capture:true,passive:true});
 svg.on("mousemove",e=>{const p=e.target.closest(".pin"),id=p?p.dataset.id:null;if(id){tip(id,+p.dataset.x,+p.dataset.y)}else tip(null);if(id!==hover){hover=id;draw()}});
 svg.on("mouseleave",()=>{tip(null);if(hover){hover=null;draw()}});
 let last=null;
-const zb=d3.zoom().scaleExtent([.9,7]).clickDistance(10).tapDistance(10).on("start",()=>last=null).on("zoom",e=>{
-  const t=e.transform;if(last&&t.k===last.k){const s=.32/zoom;rot=[rot[0]+(t.x-last.x)*s,Math.max(-80,Math.min(80,rot[1]-(t.y-last.y)*s))]}
-  zoom=t.k;last={k:t.k,x:t.x,y:t.y};draw()});
+const zb=d3.zoom().scaleExtent([.9,7]).clickDistance(10).tapDistance(10).on("start",()=>last=null).on("end",()=>{if(moving){moving=false;drawSoon()}}).on("zoom",e=>{
+  const t=e.transform;if(last&&t.k===last.k){const s=TOUCH?62/(Math.min(svg.node().clientWidth,svg.node().clientHeight)*.46*zoom):.32/zoom;rot=[rot[0]+(t.x-last.x)*s,Math.max(-80,Math.min(80,rot[1]-(t.y-last.y)*s))]}
+  zoom=t.k;last={k:t.k,x:t.x,y:t.y};if(TOUCH&&e.sourceEvent){if(!moving)near(null);moving=true;drawSoon()}else draw()});
 svg.call(zb).on("dblclick.zoom",null);svg.call(zb.scaleTo,zoom);
 const spin=(to,k)=>{svg.transition().duration(300).call(zb.scaleTo,k);const it=d3.interpolate(rot,to);d3.transition().duration(800).tween("h",()=>t=>{rot=it(t);draw()})};
 $("zin").onclick=()=>svg.transition().duration(300).call(zb.scaleBy,1.5);
@@ -780,13 +800,49 @@ function phone(box){
   [t,...stk,...win].forEach(e=>{["left","top","width","transform","zIndex","display"].forEach(k=>e.style[k]="")});
   box.innerHTML="";box.classList.add("mcol");box.style.height="";box.appendChild(t);
   const row=(c,els)=>{const d=document.createElement("div");d.className=c;els.forEach(e=>d.appendChild(e));box.appendChild(d);return d};
-  win.sort((a,b)=>!a.querySelector(".vid,.igv")-!b.querySelector(".vid,.igv"));/* videos first, covers after */
-  if(win.length){win.forEach(e=>{const v=e.querySelector(".vid,.igv");e.classList.add(!v?"m-sq":v.matches(".tall")?"m-tall":v.matches(".bcv,.shv")?"m-sq":v.matches(".igv")?"m-ig":"m-wide")});
-    const st=row("mstrip",win);
-    if(win.length>1){const n=document.createElement("div");n.className="mcount";box.appendChild(n);
-      const upd=()=>{const m=st.scrollLeft+st.clientWidth/2,end=st.scrollLeft+st.clientWidth>st.scrollWidth-4;let k=0,b=1e9;win.forEach((e,i)=>{const d=Math.abs(e.offsetLeft+e.offsetWidth/2-m);if(d<b){b=d;k=i}});if(st.scrollLeft<4)k=0;else if(end)k=win.length-1;n.textContent=`← 左右滑 → ${k+1} / ${win.length}`};st.onscroll=upd;upd()}}
+  if(win.length)phoneRing(box,win,row);
   if(stk.length)row("mstk",stk);
 }
+/* the desktop ring, made for one thumb: the front item is big, the rest curve away and up behind it.
+   Only thumbnails load; the front YouTube video starts by itself (muted) once the ring rests. Swipe turns, tap a side one brings it forward, tap the front opens it */
+function phoneRing(box,win,row){
+  const V=e=>e.querySelector(".vid,.igv"),vs=win.filter(V),cs=win.filter(e=>!V(e)),it=[];
+  {let c=0;vs.forEach((v,i)=>{it.push(v);const up=Math.round((i+1)*cs.length/vs.length);while(c<up)it.push(cs[c++])});while(c<cs.length)it.push(cs[c++])}
+  const n=it.length,SW=box.clientWidth,land=innerHeight<500,mh=land?Math.min(230,innerHeight*.56):Math.min(300,SW*.74),still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const st=row("mring",it),info=row("minfo",[]),q=k=>((k%n)+n)%n,loop=n>4;let tall=0;
+  const T=it.map(e=>{const v=V(e),bar=e.querySelector(".bar"),cp=e.querySelector(".cp"),img=e.querySelector("img"),t=bar?bar.querySelector("span").textContent:img?img.alt:"",note=cp?cp.textContent.trim():"";if(bar)bar.remove();if(cp)cp.remove();
+    const a=!v?1:v.matches(".tall")?9/16:v.matches(".bcv,.shv")?1:v.matches(".igp")?.95:v.matches(".igv")?.8:16/9;let w=a>1?Math.min(SW*.78,430):Math.min(SW*.54,240),h=w/a;if(h>mh){h=mh;w=h*a}
+    e.style.width=Math.round(w)+"px";e.style.height=Math.round(h)+"px";tall=Math.max(tall,h);
+    if(v&&v.matches(".vid")){const b=document.createElement("i");b.className="mplay";b.textContent="▶";v.appendChild(b)}
+    return {t,note:note===t?"":note}});
+  const back=n>2?(land?34:62):0,H=Math.round(tall/2+Math.max(tall/2,n>2?tall*.42+back:0)+22),cy=H-tall/2-12,top=n>4?34:cy*.6;st.style.height=H+"px";st.style.setProperty("--cy",cy+"px");
+  const wrap=d=>loop?((d%n)+n*1.5)%n-n/2:d;
+  /* distance from the front (in items) to the angle on the ring: roomy at the front, closer together at the back */
+  const ang=d=>{const a=Math.abs(d);return Math.sign(d)*(a<1?56*a:loop?56+124*Math.pow((a-1)/(n/2-1),.8):56+22*(a-1))*Math.PI/180};
+  let cur=0,goal=0,raf=0,front=-1,timer=0,sx=null,sy=0,c0=0,moved=false,vx=0,lx=0,lt=0;
+  const paint=()=>{it.forEach((e,k)=>{const d=wrap(k-cur),a=ang(d),c=Math.cos(a),f=(1+c)/2,sc=.24+.76*Math.pow(f,2.3);
+      e.style.transform=`translate(-50%,-50%) translate(${(Math.sin(a)*(SW*.5-16)).toFixed(1)}px,${(-(1-f)*(cy-top)).toFixed(1)}px) perspective(700px) rotateY(${(Math.sin(a)*-32).toFixed(1)}deg) scale(${sc.toFixed(3)})`;
+      e.style.zIndex=Math.round(f*100);e.style.setProperty("--dim",(.62*(1-Math.pow(f,1.5))).toFixed(2));e.classList.toggle("front",Math.abs(d)<.5)});
+    const k=q(Math.round(cur));if(k!==front){front=k;halt();info.querySelector(".mt").innerHTML=`<b>${esc(T[k].t)}</b>${T[k].note?`<small>${esc(T[k].note)}</small>`:""}`;info.querySelector(".mn").textContent=`${k+1} / ${n}`}};
+  /* the front video plays muted; it is taken out again as soon as the ring turns */
+  const halt=()=>{clearTimeout(timer);st.querySelectorAll(".mlive").forEach(f=>{f.parentNode.classList.remove("on");f.remove()})};
+  const rest=()=>{clearTimeout(timer);if(still||!EMBED)return;timer=setTimeout(()=>{const v=st.isConnected&&it[front].querySelector(".vid[data-yt]");if(!v||v.querySelector(".mlive")||!$("lb").hidden)return;const id=esc(v.dataset.yt),f=document.createElement("iframe");f.className="mlive";f.tabIndex=-1;f.title=v.dataset.t||"YouTube";f.allow="autoplay; encrypted-media; picture-in-picture";
+    f.src=`https://${YTH}/embed/${id}?${v.dataset.start?"start="+(+v.dataset.start)+"&":""}autoplay=1&mute=1&loop=1&playlist=${id}&controls=0&playsinline=1&rel=0&modestbranding=1`;f.onload=()=>v.classList.add("on");v.appendChild(f)},700)};
+  const step=()=>{raf=0;const d=goal-cur;if(Math.abs(d)<.004||still){cur=goal;paint();rest();return}cur+=d*.17;paint();raf=requestAnimationFrame(step)};
+  const go=k=>{goal=loop?k:Math.max(0,Math.min(n-1,k));clearTimeout(timer);if(!raf)raf=requestAnimationFrame(step)};
+  info.innerHTML=(n>1?`<button type="button" class="ma" aria-label="上一個">←</button>`:"")+`<div class="mt" aria-live="polite"></div>`+(n>1?`<button type="button" class="ma" aria-label="下一個">→</button>`:"")+`<span class="mn"${n>1?"":" hidden"}></span>`;
+  info.querySelectorAll(".ma").forEach((b,i)=>b.onclick=()=>go(Math.round(goal)+(i?1:-1)));
+  if(n>1){
+    st.onpointerdown=e=>{sx=lx=e.clientX;sy=e.clientY;lt=e.timeStamp;vx=0;moved=false;if(raf){cancelAnimationFrame(raf);raf=0}c0=cur};
+    const mv=e=>{if(sx===null)return;if(!st.isConnected){removeEventListener("pointermove",mv);removeEventListener("pointerup",up);removeEventListener("pointercancel",up);return}
+      const dx=e.clientX-sx;if(!moved&&Math.abs(dx)<8)return;moved=true;const dt=e.timeStamp-lt;if(dt>0)vx=.6*vx+.4*(e.clientX-lx)/dt;lx=e.clientX;lt=e.timeStamp;cur=c0-dx/(SW*.42);if(!loop)cur=Math.max(-.3,Math.min(n-.7,cur));paint()};
+    const up=e=>{if(!st.isConnected){removeEventListener("pointermove",mv);removeEventListener("pointerup",up);removeEventListener("pointercancel",up);return}if(sx===null)return;sx=null;if(moved){const fl=e.timeStamp-lt<80?vx*-1.1:0;go(Math.round(cur+Math.max(-4,Math.min(4,fl))))}else go(Math.round(goal))};
+    addEventListener("pointermove",mv);addEventListener("pointerup",up);addEventListener("pointercancel",up)}
+  st.addEventListener("click",e=>{const el=e.target.closest(".pc.win");if(moved){moved=false;e.preventDefault();e.stopPropagation();return}if(!el)return;const k=it.indexOf(el);
+    if(k!==front){e.preventDefault();e.stopPropagation();go(Math.round(cur)+Math.round(wrap(k-Math.round(cur))));return}
+    const ig=el.querySelector(".igv:not(.bcv):not(.shv) iframe");if(ig){e.stopPropagation();const p=igPath(ig.src),u=(ig.src.match(/instagram\.com\/([\w.]+)\/embed/)||[])[1];if(p)openIGPost(p);else if(u)openIG("https://www.instagram.com/"+u+"/")}else if(el.querySelector(".vid"))halt()},true);
+  st.addEventListener("dragstart",e=>e.preventDefault());
+  paint();rest()}
 /* turning a phone or resizing across the phone width lays the page out again */
 {let was=null;addEventListener("resize",()=>{const m=MOB();if(was===null)was=m0;if(m!==was){was=m;if($("lb").hidden&&!document.fullscreenElement&&!$("vPage").hidden){const y=scrollY;route();scrollTo(0,y)}}})}
 const m0=MOB();
