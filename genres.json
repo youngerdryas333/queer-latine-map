@@ -3124,6 +3124,16 @@
     "club"
    ],
    "roots": "由進不了上城舞會的內城年輕人發展出來，名字就來自舞會的場地「dance hall」。King Jammy 製作的〈Sleng Teng〉用完全數位的節奏，後來被超過 200 首歌拿去用。",
+   "cards1": [
+    {
+     "h": "從信仰唱到派對",
+     "p": "Roots reggae 唱信仰和政治，dancehall 唱街頭、派對和慾望。DJ 在伴奏上喊唱叫 toasting，很像饒舌，U-Roy 是先驅。露骨的歌詞叫 slackness，1980 年代的 Yellowman 靠這個走紅。"
+    },
+    {
+     "h": "一個 riddim，很多首歌",
+     "p": "Riddim 就是伴奏，同一個 riddim 會有很多人拿去唱自己的歌。1967 年的〈Real Rock〉，到 2006 年已經被用在超過 250 首歌裡。"
+    }
+   ],
    "club": "1980 年代末到 1990 年代，dancehall 的電子節奏變得更快、更簡單，直接影響巴拿馬的 reggae en español，再演變成 reggaeton 與 dembow；2010 年代 Rihanna〈Work〉、Drake〈One Dance〉等歐美熱門歌也都借了它的節奏。",
    "voices": [
     {
@@ -3204,6 +3214,10 @@
     {
      "t": "RCI：Kryssy 演唱會（2025）",
      "u": "https://rci.fm/martinique/infos/Culture/La-chanteuse-Kryssy-lance-son-Batche-Boy-Tour-Fort-de-France"
+    },
+    {
+     "t": "MasterClass：Dancehall Music Guide（2022）",
+     "u": "https://www.masterclass.com/articles/dancehall-music"
     }
    ],
    "see": [
@@ -3218,6 +3232,13 @@
    ],
    "seeTitle": "延伸",
    "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=8tjAgG8bN_o",
+     "title": "The Evolution of Dancehall: A History of Jamaican Music",
+     "note": "DJ Prince Data，8 分鐘：dancehall 的歷史和樂理，有中文字幕",
+     "subs": "subs/8tjAgG8bN_o.zh.json"
+    },
     {
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=ynPLAn8IGuM",
@@ -3276,6 +3297,10 @@
    "images": [],
    "compact": true,
    "cards2": [
+    {
+     "h": "從京斯敦到全球排行榜",
+     "p": "2003 年，Sean Paul〈Get Busy〉拿下美國 Billboard Hot 100 冠軍。更早的 1990 年代，Shabba Ranks 就靠《As Raw As Ever》和《X-Tra Naked》連兩年拿到葛萊美獎。"
+    },
     {
      "h": "Shatta：馬丁尼克的 dancehall",
      "p": "Shatta 在 2010 年前後從法屬加勒比的馬丁尼克街區長出來，節奏承接牙買加 dancehall，但編曲更簡單、低音更重，用克里奧語唱。早期常是 dancehall 伴奏配上當地人聲，後來製作人做出自己的節奏。2020 年代起，很多女性歌手用 shatta 直接唱慾望、身體和憤怒，被稱為女性主義的 shatta；Maureen 是這一代最有名的聲音之一。"
