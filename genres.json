@@ -3320,6 +3320,12 @@
      "note": "馬丁尼克的 dancehall／shatta 女歌手，2025 年在法蘭西堡辦了第一場個人演唱會。"
     },
     {
+     "name": "Shannon",
+     "tag": "women",
+     "city": "馬丁尼克",
+     "note": "被稱為女性 shatta 的先驅，〈Mal à dit〉被 Mugler 選進 2021 年的時裝秀。"
+    },
+    {
      "name": "PSK",
      "tag": "club",
      "city": "馬丁尼克",
@@ -3357,6 +3363,10 @@
     {
      "t": "RCI：Shatta, l'émergence d'un phénomène de société（2026）",
      "u": "https://rci.fm/martinique/infos/Culture/Shatta-lemergence-dun-phenomene-de-societe"
+    },
+    {
+     "t": "InfoConcert：Shannon",
+     "u": "https://www.infoconcert.com/artiste/shannon-211527/concerts/presentation"
     }
    ],
    "media": [
@@ -3371,6 +3381,12 @@
      "url": "https://www.youtube.com/shorts/KoKVfmz0Jik",
      "title": "Shatta VS DanceHall - Hear similarities But notice the Differences",
      "note": "Afroplug，44 秒：shatta 和 dancehall 對照著聽"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=PXEyMBEyfdk",
+     "title": "Shannon x TitoBSQ - Tching Tchong",
+     "note": "Shannon 官方頻道"
     },
     {
      "type": "youtube",
@@ -8505,6 +8521,30 @@
     {
      "t": "Nyege Nyege Tapes：De Schuurman《Bubbling Inside》（2021）",
      "u": "https://nyegenyegetapes.bandcamp.com/album/bubbling-inside"
+    }
+   ]
+  },
+  "shannon": {
+   "name": "Shannon",
+   "tagline": "馬丁尼克的 shatta 歌手",
+   "from": "馬丁尼克",
+   "base": "馬丁尼克",
+   "countryEn": "France",
+   "lat": 14.62,
+   "lon": -61.05,
+   "points": [
+    "用馬丁尼克克里奧語唱，混合 dancehall、reggaeton 和 bouyon",
+    "〈Mal à dit〉被 Mugler 選進 2021 年的時裝秀，同年發行第一張 mixtape《Periodt》",
+    "2026 年 5 月在法蘭西體育場替 Aya Nakamura 開場，11 月在巴黎 La Cigale 辦專場"
+   ],
+   "sources": [
+    {
+     "t": "InfoConcert：Shannon",
+     "u": "https://www.infoconcert.com/artiste/shannon-211527/concerts/presentation"
+    },
+    {
+     "t": "Les Ardentes：Shannon",
+     "u": "https://lesardentes.be/en/concerts/shannon/"
     }
    ]
   }
