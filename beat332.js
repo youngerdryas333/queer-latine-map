@@ -4,7 +4,7 @@
   const HIT=[0,3,6],KICK=[0,4],LISTEN=2,WARM=2,GUIDED=4,SOLO=4,TOTAL=LISTEN+WARM+GUIDED+SOLO;
   const GOOD=.07,OK=.13;                       /* 秒：準、可以 */
   const SPEED=[["慢",80],["中",95],["快",110]],KEY="beat332";
-  let el,ac,raf=0,timer=0,run=null,bpm=95,back=null;
+  let el,ac,ovf="",raf=0,timer=0,run=null,bpm=95,back=null;
   const $=s=>el.querySelector(s);
   const best=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}};
 
@@ -82,7 +82,7 @@
     $(".b3menu").innerHTML=`<button type="button" class="b3go">再玩一次</button><button type="button" class="b3re">換速度</button><p>這個節奏在：<a href="#reggaeton">Reggaeton</a><a href="#dembow">Dembow</a><a href="#son">Son cubano</a></p>`;
     $(".b3go").onclick=start;$(".b3re").onclick=()=>{menu();$(".b3go").focus()};$(".b3go").focus()}
   function stop(){clearInterval(timer);cancelAnimationFrame(raf);run=null;el.querySelectorAll(".now").forEach(e=>e.classList.remove("now"))}
-  function open(){if(!el)build();back=document.activeElement;el.hidden=false;document.documentElement.style.overflow="hidden";menu();$(".b3go").focus()}
-  function close(){stop();if(ac)ac.suspend();el.hidden=true;document.documentElement.style.overflow="";if(back&&back.isConnected)back.focus({preventScroll:true})}
+  function open(){if(!el)build();back=document.activeElement;el.hidden=false;ovf=document.documentElement.style.overflow;document.documentElement.style.overflow="hidden";menu();$(".b3go").focus()}
+  function close(){stop();if(ac)ac.suspend();el.hidden=true;document.documentElement.style.overflow=/^#(map)?$|^$/.test(location.hash)?ovf:"";if(back&&back.isConnected)back.focus({preventScroll:true})}
   window.BEAT332={open,close,_state:()=>run&&{hits:run.hits.map(x=>({t:x.t,c:x.c,done:x.done})),heard:heard(),cal:run.cal}};
 })();

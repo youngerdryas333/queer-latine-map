@@ -434,8 +434,10 @@ details.more p{font-size:17px}
 }
 @media(max-height:500px) and (pointer:coarse){.collage.mcol{padding-top:12px;gap:8px}.mcol .pc.title h2{font-size:44px!important}}
 /* 首頁的 3-3-2 節奏卡 */
-.hright{display:flex;flex-direction:column;gap:30px;align-items:stretch;flex:0 1 430px;min-width:0}.hright .stats{justify-content:space-between;gap:14px}
-#r332{position:relative;z-index:2;max-width:520px;box-sizing:border-box;padding:18px 20px;background:#1a1714;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--q)}
+#r3dlg{position:fixed;inset:0;z-index:88;display:grid;place-items:center;overflow:auto;padding:14px;background:rgba(10,8,7,.85)}#r3dlg[hidden]{display:none}
+#r3tag{display:flex;align-items:center;gap:10px;width:fit-content;min-height:44px;box-sizing:border-box;margin-top:16px;padding:0 14px 0 0;border:2px solid var(--ink);background:#1a1714;color:var(--ink);font-family:inherit;font-size:15px;font-weight:700;cursor:pointer;box-shadow:4px 4px 0 var(--q)}#r3tag b{align-self:stretch;display:grid;place-items:center;padding:0 12px;background:var(--w);color:#1a1714;font:400 20px/1 var(--an)}#r3tag:hover,#r3tag:focus-visible{box-shadow:4px 4px 0 var(--w);outline:none}
+.r3x{position:absolute;right:4px;top:6px;width:44px;height:44px;border:0;background:none;color:var(--ink);font:700 28px/1 system-ui;cursor:pointer}.r3txt{margin:16px 0 4px;font-size:16px;line-height:1.75;color:var(--ink)}#r332 .r3src{margin:10px 0 0}
+#r332{position:relative;width:min(460px,100%);box-sizing:border-box;padding:18px 20px;background:#1a1714;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--q)}
 #r332 h2{margin:0 0 14px;font-size:23px;line-height:1.3;color:var(--ink)}
 .r3row{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px;padding-bottom:12px}
 .r3row i{position:relative;display:grid;place-items:center;height:42px;border:2px solid #6d6457;color:var(--mute);font:400 20px/1 var(--an)}
@@ -446,7 +448,6 @@ details.more p{font-size:17px}
 .r3lead{margin:0 0 8px;font-size:18px;line-height:1.6;color:var(--ink)}#r332 .more p{font-size:16px;line-height:1.75;margin:10px 0 0}#r332 .r3src{font-size:14px!important;color:var(--mute)}#r332 .r3src a{color:var(--w)}
 .r3btn{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.r3btn button{min-height:44px;padding:0 14px;border:2px solid var(--ink);background:transparent;color:var(--ink);font-family:inherit;font-size:15px;font-weight:700;cursor:pointer}.r3btn .r3play{background:var(--ink);color:#1a1714}.r3btn .r3play.on{background:var(--q);color:#fff}
 .r3go{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;margin:8px 0 0;font-size:15px;color:var(--mute)}.r3go a{color:var(--w);font-weight:700;padding:6px 0}
-@media(max-width:1020px){.hright{flex:1 1 100%}}
 </style>
 </head>
 <body>
@@ -458,17 +459,8 @@ details.more p{font-size:17px}
   <div class="opening" id="openBody">
     <p>攤開世界地圖，這次我們從 Land of a Thousand Rhythms - 哥倫比亞出發，沿著加勒比海往四周擴散。在殖民與反抗之間，音樂在戰火中蔓延。</p>
     <p>當我們掙脫父權的框架，中南美洲的音樂會呈現出什麼樣貌？而我們口中的「拉丁」，又是誰的拉丁？</p>
-  </div><div id="openVid"></div><nav class="jump" aria-label="開場段落"><a href="#naming">命名：你的拉丁不是他們的拉丁</a><a href="#queer">為什麼是酷兒</a><button type="button" data-go="mapSec">看地圖 ↓</button></nav></div>
-  <div class="hright"><section id="r332" aria-labelledby="r3h">
-    <h2 id="r3h">3-3-2：聽一次就認得</h2>
-    <div class="r3row" role="img" aria-label="8 個小拍分成 3、3、2，重音在第 1、4、7 拍，大鼓在第 1、5 拍"><i class="hit kick">1</i><i class="">2</i><i class="">3</i><i class="hit gap">1</i><i class=" kick">2</i><i class="">3</i><i class="hit gap">1</i><i class="">2</i></div>
-    <p class="r3key"><i class="k1"></i>重音<i class="k2"></i>大鼓</p>
-    <p class="r3lead">把 8 個小拍分成 3、3、2，重音就落在第 1、4、7 拍。</p>
-    <details class="more"><summary>看更多</summary><p>這個節奏型叫 tresillo，在撒哈拉以南的非洲音樂裡很常見，隨著大西洋奴隸貿易來到古巴，成為 habanera 和 son 的基礎。今天最好認的例子，就是 reggaeton 的 dembow。它的結構很簡單，換速度、換音色都還認得出來，所以能一路傳進各種 club 音樂。</p><p class="r3src">參考：<a href="https://www.ujam.com/blog/9-latin-rhythms-every-producer-should-know/" target="_blank" rel="noopener">UJAM</a>、<a href="https://en.wikipedia.org/wiki/Tresillo_(rhythm)" target="_blank" rel="noopener">Wikipedia：Tresillo</a></p></details>
-    <div class="r3btn"><button type="button" class="r3play" aria-pressed="false">▶ 聽節奏</button><button type="button" class="r3game">玩打拍子</button><button type="button" class="r3vid">看影片 8:10</button></div>
-    <p class="r3go">去聽聽看：<a href="#son">Son cubano</a><a href="#reggaeton">Reggaeton</a><a href="#dembow">Dembow</a></p>
-    <p class="r3go">自己排節奏：<a href="https://swung.app/patterns/tresillo" target="_blank" rel="noopener">Swung 的 tresillo 互動課（英文）↗</a></p>
-  </section><div class="stats" id="stats"></div></div>
+  </div><div id="openVid"></div><button type="button" id="r3tag" aria-haspopup="dialog"><b>3-3-2</b>影片裡的節奏，聽聽看 →</button><nav class="jump" aria-label="開場段落"><a href="#naming">命名：你的拉丁不是他們的拉丁</a><a href="#queer">為什麼是酷兒</a><button type="button" data-go="mapSec">看地圖 ↓</button></nav></div>
+  <div class="stats" id="stats"></div>
 </div></header>
 <div class="ticker" aria-hidden="true"><div class="tk" id="tk"></div></div>
 <main>
@@ -517,6 +509,17 @@ details.more p{font-size:17px}
   <article id="page"></article>
 </div>
 
+<div id="r3dlg" role="dialog" aria-modal="true" aria-labelledby="r3h" hidden><section id="r332"><button type="button" class="r3x" aria-label="關閉">×</button>
+    <h2 id="r3h">3-3-2：聽一次就認得</h2>
+    <div class="r3row" role="img" aria-label="8 個小拍分成 3、3、2，重音在第 1、4、7 拍，大鼓在第 1、5 拍"><i class="hit kick">1</i><i class="">2</i><i class="">3</i><i class="hit gap">1</i><i class=" kick">2</i><i class="">3</i><i class="hit gap">1</i><i class="">2</i></div>
+    <p class="r3key"><i class="k1"></i>重音<i class="k2"></i>大鼓</p>
+    <p class="r3lead">把 8 個小拍分成 3、3、2，重音就落在第 1、4、7 拍。</p>
+    <div class="r3btn"><button type="button" class="r3play" aria-pressed="false">▶ 聽節奏</button><button type="button" class="r3game">玩打拍子</button><button type="button" class="r3vid">看影片 8:10</button></div>
+    <p class="r3txt">這個節奏型叫 tresillo，在撒哈拉以南的非洲音樂裡很常見，隨著大西洋奴隸貿易來到古巴，成為 habanera 和 son 的基礎。今天最好認的例子，就是 reggaeton 的 dembow。它的結構很簡單，換速度、換音色都還認得出來，所以能一路傳進各種 club 音樂。</p>
+    <p class="r3go">去聽聽看：<a href="#son">Son cubano</a><a href="#reggaeton">Reggaeton</a><a href="#dembow">Dembow</a></p>
+    <p class="r3go">自己排節奏：<a href="https://swung.app/patterns/tresillo" target="_blank" rel="noopener">Swung 的 tresillo 互動課（英文）↗</a></p>
+    <p class="r3src">參考：<a href="https://www.ujam.com/blog/9-latin-rhythms-every-producer-should-know/" target="_blank" rel="noopener">UJAM</a>、<a href="https://en.wikipedia.org/wiki/Tresillo_(rhythm)" target="_blank" rel="noopener">Wikipedia：Tresillo</a></p>
+  </section></div>
 <script src="https://cdn.jsdelivr.net/npm/d3@7.8.5/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script src="tia-dance.js"></script>
@@ -1096,11 +1099,17 @@ const R3=(()=>{const box=$("r332"),btn=box.querySelector(".r3play"),c=[...box.qu
   const stop=()=>{if(!on)return;on=false;clearInterval(t);c.forEach(e=>e.classList.remove("now"));btn.textContent="▶ 聽節奏";btn.classList.remove("on");btn.setAttribute("aria-pressed","false");if(ac)ac.suspend()};
   btn.onclick=()=>{if(on)return stop();const A=window.AudioContext||window.webkitAudioContext;if(!A)return;ac=ac||new A();ac.resume();on=true;n=0;next=ac.currentTime+.08;btn.textContent="■ 停止";btn.classList.add("on");btn.setAttribute("aria-pressed","true");tick();t=setInterval(tick,30)};
   box.querySelector(".r3game").onclick=()=>{stop();window.BEAT332&&BEAT332.open()};
-  box.querySelector(".r3vid").onclick=()=>{stop();const v=document.querySelector("#openVid .ovid");if(!v)return;if(!EMBED){window.open(v.dataset.url+"&t=490s","_blank","noopener");return}const w=v.cloneNode(false);w.dataset.start=490;openLB(w)};
+  box.querySelector(".r3vid").onclick=()=>{close();const v=document.querySelector("#openVid .ovid");if(!v)return;if(!EMBED){window.open(v.dataset.url+"&t=490s","_blank","noopener");return}const w=v.cloneNode(false);w.dataset.start=490;openLB(w)};
   document.addEventListener("visibilitychange",()=>{if(document.hidden)stop()});
-  return{stop}})();
+  const dlg=$("r3dlg"),tag=$("r3tag"),close=f=>{stop();if(dlg.hidden)return;dlg.hidden=true;document.documentElement.style.overflow="";if(f)tag.focus({preventScroll:true})};
+  tag.onclick=()=>{dlg.hidden=false;dlg.scrollTop=0;document.documentElement.style.overflow="hidden";btn.focus()};
+  box.querySelector(".r3x").onclick=()=>close(true);dlg.onclick=e=>{if(e.target===dlg)close(true)};
+  document.addEventListener("keydown",e=>{if(dlg.hidden||document.querySelector("#b332:not([hidden])"))return;
+    if(e.key==="Escape"){e.preventDefault();e.stopImmediatePropagation();close(true)}
+    else if(e.key==="Tab"){const f=[...dlg.querySelectorAll("button,a")],i=f.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}}},true);
+  return{stop,close}})();
 function route(){
-  R3.stop();
+  R3.close();
   dropTia();
   const h=location.hash.slice(1);let id=null;
   if(/^talk-\d+$/.test(h)){talkIdx=Math.min(TALK.length,Math.max(1,+h.slice(5)))-1;id=TALK[talkIdx]}else{talkIdx=-1;if((byId[h]&&(byId[h].year||byId[h].kind==="hub"))||(h==="naming"&&INTRO)||(h==="queer"&&QUEER)||h==="open")id=h}
