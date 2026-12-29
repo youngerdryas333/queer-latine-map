@@ -569,7 +569,8 @@
     {
      "name": "Leonor González Mina",
      "tag": "women",
-     "note": "「La Negra Grande de Colombia」，1934 年生於 Valle del Cauca 的 Jamundí，2024 年過世。非裔哥倫比亞歌手，18 歲從 Delia 與 Manuel Zapata Olivella 的舞團起步，代表曲〈Yo me llamo cumbia〉。1998 年當選國會議員。"
+     "note": "「La Negra Grande de Colombia」，1934 年生於 Valle del Cauca 的 Jamundí，2024 年過世。非裔哥倫比亞歌手，18 歲從 Delia 與 Manuel Zapata Olivella 的舞團起步，代表曲〈Yo me llamo cumbia〉。1998 年當選國會議員。",
+     "dup": true
     },
     {
      "name": "Totó La Momposina",
@@ -604,7 +605,8 @@
     {
      "name": "Meridian Brothers",
      "tag": "club",
-     "note": "波哥大的 Eblis Álvarez 1998 年開始的計畫，2007 年變成樂團，把電子與前衛音樂混進 cumbia、vallenato、salsa。2020 年《Cumbia Siglo XXI》用合成器、鼓機和演算法重寫 1980 年代的哥倫比亞 cumbia。"
+     "note": "波哥大的 Eblis Álvarez 1998 年開始的計畫，2007 年變成樂團，把電子與前衛音樂混進 cumbia、vallenato、salsa。2020 年《Cumbia Siglo XXI》用合成器、鼓機和演算法重寫 1980 年代的哥倫比亞 cumbia。",
+     "dup": true
     },
     {
      "name": "Susobrino",
@@ -614,29 +616,34 @@
     {
      "name": "Kings del Wepa",
      "tag": "club",
-     "note": "2012 年在墨西哥科阿韋拉州 Monclova 成軍，帶頭的是 Abraham Ismael Perales。做的是 wepa：cumbia 混 rap、reggaetón 等新聲音；他說不是他發明的，但是他讓它紅起來。舞者的現場短影片和舞蹈挑戰讓他們在網路上爆紅。"
+     "note": "2012 年在墨西哥科阿韋拉州 Monclova 成軍，帶頭的是 Abraham Ismael Perales。做的是 wepa：cumbia 混 rap、reggaetón 等新聲音；他說不是他發明的，但是他讓它紅起來。舞者的現場短影片和舞蹈挑戰讓他們在網路上爆紅。",
+     "dup": true
     },
     {
      "name": "Cholombianos",
      "tag": "resist",
      "note": "cumbia 在墨西哥蒙特雷長出來的青少年場景，自稱 cholombianos，聽的是哥倫比亞 cumbia 和放慢的 cumbia rebajada。",
-     "scene": true
+     "scene": true,
+     "dup": true
     },
     {
      "name": "Tita Print",
      "tag": "women",
-     "note": "布宜諾斯艾利斯的 cumbia 歌手（Maira Jalil）。〈La gladiadora〉是把 cumbia villera 團 Supermerk-2 的〈El Gladiador〉改寫成女性主義版本。也和其他女性音樂人合唱談女性被殺害的〈La espada de Juana〉（2019），和 Chocolate Remix 合唱談跨性別抗爭的〈Santa Trava〉。"
+     "note": "布宜諾斯艾利斯的 cumbia 歌手（Maira Jalil）。〈La gladiadora〉是把 cumbia villera 團 Supermerk-2 的〈El Gladiador〉改寫成女性主義版本。也和其他女性音樂人合唱談女性被殺害的〈La espada de Juana〉（2019），和 Chocolate Remix 合唱談跨性別抗爭的〈Santa Trava〉。",
+     "dup": true
     },
     {
      "name": "Dalila",
      "tag": "queer",
-     "note": "阿根廷 cumbia 歌手，唱過〈Amor entre mujeres〉（女人之間的愛）。Novick（2022）在談 cumbia feminista 時特別提到這首歌。"
+     "note": "阿根廷 cumbia 歌手，唱過〈Amor entre mujeres〉（女人之間的愛）。Novick（2022）在談 cumbia feminista 時特別提到這首歌。",
+     "dup": true
     },
     {
      "name": "Cumbiaton L.A.",
      "tag": "queer",
      "note": "2017 年由 Zacil Pech（DJ Sizzle Fantastic）和 Normz La Oaxaqueña 在洛杉磯創辦的 cumbia 派對，是酷兒與拉丁裔社群的安全空間，後來辦到舊金山、西雅圖、紐約。同類的還有亞特蘭大的 La Choloteca（2016）和紐約皇后區的 Arrebato（2019）。",
-     "scene": true
+     "scene": true,
+     "dup": true
     }
    ],
    "resistance": "這支舞本身就在處理性別關係：女生用燭火決定兩人的距離。到了布宜諾斯艾利斯，「cumbia feminista」把同一種節奏接上性別與性政治：Kumbia Queers、Miss Bolivia、Tita Print。cumbia villera 常把女人寫成身體，cumbia feminista 則改由女人自己來敘述，也唱出異性戀以外的關係（Novick，2022）。在美國，Cumbiaton L.A. 這類酷兒 cumbia 派對把舞池變成安全空間。",
@@ -1222,7 +1229,8 @@
      "name": "Cholombianos",
      "tag": "resist",
      "note": "蒙特雷街區的青少年場景（1990 年代末到 2000 年代），用哥倫比亞 cumbia、誇張的髮型和寬大衣服打造自己的認同；後來因為被警察看髮型盤查而消退。",
-     "scene": true
+     "scene": true,
+     "dup": true
     },
     {
      "name": "Celso Piña",
@@ -1369,12 +1377,14 @@
     {
      "name": "Chocolate Remix",
      "tag": "queer",
-     "note": "阿根廷 Tucumán 出身的 Romina Bernardo（Choco），2013 年開始做「reggaetón lésbico」，從酷兒與女性主義的角度把 reggaeton 拿回來；BBC 2017 年 100 位女性之一。"
+     "note": "阿根廷 Tucumán 出身的 Romina Bernardo（Choco），2013 年開始做「reggaetón lésbico」，從酷兒與女性主義的角度把 reggaeton 拿回來；BBC 2017 年 100 位女性之一。",
+     "dup": true
     },
     {
      "name": "Shimi La Malyka",
      "tag": "women",
-     "note": "墨西哥城，dembow mexa；和 Rosa Pistola、Dj Chekesito 合作〈LA NENA〉（2024）。"
+     "note": "墨西哥城，dembow mexa；和 Rosa Pistola、Dj Chekesito 合作〈LA NENA〉（2024）。",
+     "dup": true
     }
    ],
    "resistance": "1995 年警察與國民兵以「猥褻」為由突襲聖胡安一帶 6 家唱片行，沒收數百卷 underground 卡帶與 CD。2002 年參議員 Velda González 帶頭，波多黎各參議院舉行聽證會想審查 reggaeton，批評 perreo「煽動性行為」；審查失敗，reggaeton 反而走紅。2019 年 7 月民眾逼退總督 Rosselló 時，perreo 成了抗議的方式：酷兒群眾在主教座堂前跳 perreo、集體接吻。",
@@ -2105,7 +2115,8 @@
    "voices": [
     {
      "name": "Amor Satyr & Siu Mata",
-     "note": "巴黎的 club 雙人組，廠牌 WAJANG；Resident Advisor 說他們和 speed dembow 的興起有關。"
+     "note": "巴黎的 club 雙人組，廠牌 WAJANG；Resident Advisor 說他們和 speed dembow 的興起有關。",
+     "dup": true
     }
    ],
    "resistance": "它是歐洲 club 圈對多明尼加 dembow 的再加工。誰最早這樣做、多明尼加本地有沒有同名的場景，目前都還查不到可靠來源。",
@@ -2179,7 +2190,8 @@
      "name": "Grilleo",
      "tag": "queer",
      "note": "麥德林的酷兒集體，2022 年 12 月起由 Alexa TMG 和 Anastasia Sánchez 創辦，跨性別者主導、以 femme 創作者為中心，放 guaracha、raptor house、bala。",
-     "scene": true
+     "scene": true,
+     "dup": true
     },
     {
      "name": "Putivuelta",
@@ -2201,7 +2213,8 @@
     {
      "name": "Puppy Sierna",
      "tag": "queer",
-     "note": "波哥大出身、2020 年搬到麥德林的 guaracha 先驅，從同志酒吧放 reggaeton 起家。說自己想跨進異性戀場景時因為是 gay 被歧視，在同志場景裡又因為 guaracha「太花、太吵」被排擠。也把 guaracha 混進 flamenco。"
+     "note": "波哥大出身、2020 年搬到麥德林的 guaracha 先驅，從同志酒吧放 reggaeton 起家。說自己想跨進異性戀場景時因為是 gay 被歧視，在同志場景裡又因為 guaracha「太花、太吵」被排擠。也把 guaracha 混進 flamenco。",
+     "dup": true
     },
     {
      "name": "Ynfynyt Scroll",
@@ -2211,7 +2224,8 @@
     {
      "name": "Linapary",
      "tag": "women",
-     "note": "哥倫比亞加勒比海岸出身、現居馬德里的 DJ、歌手、製作人，混 perreo、guaracha、tribal；柏林 Puticlub 駐場，也主理 perreo 和 guaracha 派對 FELINA。"
+     "note": "哥倫比亞加勒比海岸出身、現居馬德里的 DJ、歌手、製作人，混 perreo、guaracha、tribal；柏林 Puticlub 駐場，也主理 perreo 和 guaracha 派對 FELINA。",
+     "dup": true
     }
    ],
    "sources": [
@@ -2424,7 +2438,8 @@
      "name": "Mami Slut",
      "tag": "queer",
      "note": "2010 年代中後期墨西哥城的酷兒 perreo 派對，約 2015 年由 La Mendoza（travesti 身分的 vogue 表演者）和 DJ Travieza（Jovan Israel，常扮裝打碟）創辦，當時固定在 Bahía Bar。放的是 reggaeton、dembow、cumbia，不是同志派對常見的 house；口號是「desculonialización」，用拉丁節奏解放屁股。駐場 DJ 有 Mataputos、Rosa Pistola，常排全女性陣容，女孩優先。",
-     "scene": true
+     "scene": true,
+     "dup": true
     },
     {
      "name": "Ms Nina",
@@ -2454,7 +2469,7 @@
     {
      "name": "La Favi",
      "tag": "women",
-     "note": "西班牙歌手，和 neoperreo 關鍵製作人 Dinamarca 合作過，常和 Ms Nina 同台。"
+     "note": "舊金山出身的歌手，和 neoperreo 關鍵製作人 Dinamarca 合作過，常和 Ms Nina 同台。"
     },
     {
      "name": "La Zowi",
@@ -2494,7 +2509,8 @@
     {
      "name": "DJ Guapis",
      "tag": "queer",
-     "note": "墨西哥城的 DJ，一位「看得出來是跨性別」的女性（她自己的話）；2018 年辦了由跨性別社群經營、為跨性別社群而辦的派對 TRNSX，主打 techno、dubstep 加 perreo。"
+     "note": "墨西哥城的 DJ，一位「看得出來是跨性別」的女性（她自己的話）；2018 年辦了由跨性別社群經營、為跨性別社群而辦的派對 TRNSX，主打 techno、dubstep 加 perreo。",
+     "dup": true
     }
    ],
    "resistance": "「Neoperreo 證明，文化可以從內部改造。」（Neoperreo demonstrates how cultural forms can be transformed from within.）它把原本男性主導的 reggaeton 改造成女性與酷兒的安全空間；墨西哥城的地下 reggaeton 派對被形容為 LGBTIQA+ 社群的家。",
@@ -3179,25 +3195,29 @@
      "name": "Shenseea",
      "tag": "women",
      "city": "京斯敦",
-     "note": "牙買加歌手，2016 年起活躍，2022 年發行首張專輯《Alpha》，也參與 Kanye West《Donda》，是近年最受矚目的 dancehall 女聲之一。"
+     "note": "牙買加歌手，2016 年起活躍，2022 年發行首張專輯《Alpha》，也參與 Kanye West《Donda》，是近年最受矚目的 dancehall 女聲之一。",
+     "dup": true
     },
     {
      "name": "Kryssy",
      "tag": "women",
      "city": "馬丁尼克",
-     "note": "馬丁尼克的 dancehall／shatta 女歌手，2025 年在法蘭西堡辦了第一場個人演唱會。"
+     "note": "馬丁尼克的 dancehall／shatta 女歌手，2025 年在法蘭西堡辦了第一場個人演唱會。",
+     "dup": true
     },
     {
      "name": "Lateena",
      "tag": "queer",
      "city": "蘇黎世",
-     "note": "牙買加出生的跨性別 sing-jay，因為家鄉的恐同離開，2019 年在瑞士取得難民身分；她想讓 dancehall 場景對 LGBTQIA+ 更友善。"
+     "note": "牙買加出生的跨性別 sing-jay，因為家鄉的恐同離開，2019 年在瑞士取得難民身分；她想讓 dancehall 場景對 LGBTQIA+ 更友善。",
+     "dup": true
     },
     {
      "name": "Bony Fly",
      "tag": "club",
      "city": "日內瓦",
-     "note": "日內瓦的製作人，把 dancehall、reggae、dub 和拉丁、club 音樂混在一起；和 Lateena 合作《Wicked Girl Era》（2025）。"
+     "note": "日內瓦的製作人，把 dancehall、reggae、dub 和拉丁、club 音樂混在一起；和 Lateena 合作《Wicked Girl Era》（2025）。",
+     "dup": true
     }
    ],
    "resistance": "女性 DJ 在男性主導的場景裡，爭取談性和身體的權利。但也得誠實面對：1990 年代起，Buju Banton〈Boom Bye Bye〉等恐同歌詞受到批評，英國 OutRage! 等團體發起 Stop Murder Music 運動，部分歌手因此簽署 Reggae Compassionate Act。",
@@ -3316,31 +3336,36 @@
      "name": "Maureen",
      "tag": "women",
      "city": "馬丁尼克",
-     "note": "馬丁尼克的 shatta 歌手，〈Flex〉（2019）、〈Tic〉讓她走紅，2025 年發行首張專輯《Queen》。"
+     "note": "馬丁尼克的 shatta 歌手，〈Flex〉（2019）、〈Tic〉讓她走紅，2025 年發行首張專輯《Queen》。",
+     "dup": true
     },
     {
      "name": "Kryssy",
      "tag": "women",
      "city": "馬丁尼克",
-     "note": "馬丁尼克的 dancehall／shatta 女歌手，2025 年在法蘭西堡辦了第一場個人演唱會。"
+     "note": "馬丁尼克的 dancehall／shatta 女歌手，2025 年在法蘭西堡辦了第一場個人演唱會。",
+     "dup": true
     },
     {
      "name": "Shannon",
      "tag": "women",
      "city": "馬丁尼克",
-     "note": "被稱為女性 shatta 的先驅，〈Mal à dit〉被 Mugler 選進 2021 年的時裝秀。"
+     "note": "被稱為女性 shatta 的先驅，〈Mal à dit〉被 Mugler 選進 2021 年的時裝秀。",
+     "dup": true
     },
     {
      "name": "Cécinelle",
      "tag": "women",
      "city": "馬丁尼克",
-     "note": "馬丁尼克的 dancehall／shatta 歌手，RTBF 談女性主義 shatta 時舉的例子之一。"
+     "note": "馬丁尼克的 dancehall／shatta 歌手，RTBF 談女性主義 shatta 時舉的例子之一。",
+     "dup": true
     },
     {
      "name": "Shaydee's",
      "tag": "women",
      "city": "馬丁尼克",
-     "note": "2010 年代後期就在唱 shatta，RTBF 談女性主義 shatta 時舉的例子之一。"
+     "note": "2010 年代後期就在唱 shatta，RTBF 談女性主義 shatta 時舉的例子之一。",
+     "dup": true
     },
     {
      "name": "PSK",
@@ -3358,13 +3383,15 @@
      "name": "DJ Chinwax",
      "tag": "resist",
      "city": "馬丁尼克",
-     "note": "從 DJ、作曲開始，後來也自己唱；RTBF 談有政治意識的 shatta 時舉的例子之一。"
+     "note": "從 DJ、作曲開始，後來也自己唱；RTBF 談有政治意識的 shatta 時舉的例子之一。",
+     "dup": true
     },
     {
      "name": "Mikado",
      "tag": "club",
      "city": "法蘭西堡",
-     "note": "1998 年生於法蘭西堡的製作人，〈Cvni〉和〈Pa Taw〉都有參與。"
+     "note": "1998 年生於法蘭西堡的製作人，〈Cvni〉和〈Pa Taw〉都有參與。",
+     "dup": true
     }
    ],
    "resistance": "場景長期由男性主導，歌詞常把女性當成身體來唱；2020 年代起，女歌手反過來用 shatta 唱自己的慾望和憤怒。也有歌手拿它談奴隸制、失業，還有香蕉園農藥 chlordecone 留下的污染。",
@@ -3501,19 +3528,22 @@
      "name": "Yucky",
      "tag": "club",
      "city": "海牙",
-     "note": "海牙的 DJ、製作人，外號「Bubbling Baby」，被介紹為新一代 bubbling house 的先驅，上過 Lowlands、Down The Rabbit Hole 等音樂節。"
+     "note": "海牙的 DJ、製作人，外號「Bubbling Baby」，被介紹為新一代 bubbling house 的先驅，上過 Lowlands、Down The Rabbit Hole 等音樂節。",
+     "dup": true
     },
     {
      "name": "Styn",
      "tag": "club",
      "city": "阿姆斯特丹",
-     "note": "阿姆斯特丹的製作人、DJ，從 hip hop 和 dubstep 起家，早期把 trap 歌做成 bubbling edit；2023 年開了自己的派對 Nachtwinkel，新作品把 bubbling 和 kuduro 的節奏混在一起。"
+     "note": "阿姆斯特丹的製作人、DJ，從 hip hop 和 dubstep 起家，早期把 trap 歌做成 bubbling edit；2023 年開了自己的派對 Nachtwinkel，新作品把 bubbling 和 kuduro 的節奏混在一起。",
+     "dup": true
     },
     {
      "name": "Ziggy Twiss",
      "tag": "club",
      "city": "Roermond",
-     "note": "荷蘭 Roermond 的製作人，作品標 bubbling、kuduro；和 Styn 合作〈Schumacher Bubbling〉（2023）。"
+     "note": "荷蘭 Roermond 的製作人，作品標 bubbling、kuduro；和 Styn 合作〈Schumacher Bubbling〉（2023）。",
+     "dup": true
     },
     {
      "name": "De Schuurman",
@@ -3665,56 +3695,64 @@
      "tag": "club",
      "label": true,
      "note": "波哥大的廠牌與集體，Aleroj、2AT 共同創辦；《XOXO》系列合輯收了很多 Latincore 新人的作品。",
-     "city": "波哥大"
+     "city": "波哥大",
+     "dup": true
     },
     {
      "name": "TraTraTrax",
      "tag": "club",
      "label": true,
      "note": "2020 年由 Nyksan、Verraco、DJ Lomalinda 創辦的哥倫比亞廠牌，把 reggaeton、dembow、raptor house 混進 techno 和 bass；Brenda 在這裡發行。",
-     "city": "麥德林"
+     "city": "麥德林",
+     "dup": true
     },
     {
      "name": "GLOBALCORE",
      "tag": "club",
      "label": true,
      "note": "CRRDR 在波哥大策畫的平台，2025 年出了同名合輯，橫跨美洲、亞洲、歐洲的 breakcore、hardcore、club。也發了《#LATINCORESTARTERPACK》。",
-     "city": "波哥大"
+     "city": "波哥大",
+     "dup": true
     },
     {
      "name": "TRAMPA",
      "tag": "club",
      "label": true,
      "note": "CRRDR 和 Dybbukks 在波哥大策畫的 Latin club 廠牌。",
-     "city": "波哥大"
+     "city": "波哥大",
+     "dup": true
     },
     {
      "name": "AnGeLZ",
      "tag": "club",
      "label": true,
      "note": "義大利的 Bandcamp 廠牌，發行《PERREOTEK V》等。",
-     "city": "義大利"
+     "city": "義大利",
+     "dup": true
     },
     {
      "name": "NOFUTURE",
      "tag": "club",
      "label": true,
      "note": "柏林的網路電台、廠牌和 raver 社群，2020 年成立。",
-     "city": "柏林"
+     "city": "柏林",
+     "dup": true
     },
     {
      "name": "po$$$ole",
      "tag": "club",
      "label": true,
      "note": "墨西哥普埃布拉的廠牌，發行 tribal 味很重的《TRIBALÍSTICA》。",
-     "city": "普埃布拉"
+     "city": "普埃布拉",
+     "dup": true
     },
     {
      "name": "Low Income $quad",
      "tag": "club",
      "label": true,
      "city": "薩格勒布",
-     "note": "克羅埃西亞的 DIY 廠牌，發行範圍很廣，也出了一系列 Latin club 合輯（《LI$036》《LI$041》）。"
+     "note": "克羅埃西亞的 DIY 廠牌，發行範圍很廣，也出了一系列 Latin club 合輯（《LI$036》《LI$041》）。",
+     "dup": true
     },
     {
      "name": "Putivuelta",
@@ -3750,12 +3788,14 @@
     {
      "name": "L'Miranda",
      "tag": "club",
-     "note": "委內瑞拉出身、住在巴塞隆納的製作人與 DJ，創辦派對集體 Deprerreo；說「曲風的界線幾乎不存在」。"
+     "note": "委內瑞拉出身、住在巴塞隆納的製作人與 DJ，創辦派對集體 Deprerreo；說「曲風的界線幾乎不存在」。",
+     "dup": true
     },
     {
      "name": "Negraconda",
      "tag": "women",
-     "note": "墨西哥城的 hard Latin club DJ、製作人，廠牌 Naca 成員，也是 vogue 舞團 Kiki House of Minerva 的 mother。"
+     "note": "墨西哥城的 hard Latin club DJ、製作人，廠牌 Naca 成員，也是 vogue 舞團 Kiki House of Minerva 的 mother。",
+     "dup": true
     },
     {
      "name": "rattlesnakke",
@@ -3765,7 +3805,8 @@
     {
      "name": "Isablu",
      "tag": "women",
-     "note": "MUAKK 合輯《XOXO》和《XOXO III》都有作品，也和 Aleroj 在波哥大 b2b。"
+     "note": "MUAKK 合輯《XOXO》和《XOXO III》都有作品，也和 Aleroj 在波哥大 b2b。",
+     "dup": true
     },
     {
      "name": "Brenda",
@@ -3775,12 +3816,14 @@
     {
      "name": "João Lágrima de Ouro",
      "tag": "club",
-     "note": "巴西製作人，把 neoperreo、guaracha、tribal house、baile funk 混在一起。"
+     "note": "巴西製作人，把 neoperreo、guaracha、tribal house、baile funk 混在一起。",
+     "dup": true
     },
     {
      "name": "Salomelody",
      "tag": "queer",
-     "note": "布卡拉曼加長大、住在馬德里的非二元 DJ、製作人，混 Latin club、巴西 funk、global bass、reggaetón；巴塞隆納酷兒集體 Ninfekta 成員，和 Perla Preciosa 自己製作、混音、母帶 EP《THEYTHEMBOW》。"
+     "note": "布卡拉曼加長大、住在馬德里的非二元 DJ、製作人，混 Latin club、巴西 funk、global bass、reggaetón；巴塞隆納酷兒集體 Ninfekta 成員，和 Perla Preciosa 自己製作、混音、母帶 EP《THEYTHEMBOW》。",
+     "dup": true
     }
    ],
    "resistance": "這個場景是從對酷兒和跨性別友善的派對開始的；也有人拿它來對抗「全球北方」的文化提取，CRRDR 說「以前 reggaeton 不酷，現在全球北方開始認可它」。這個標籤本身也有爭議：DJ Mag 說，只把它叫成「拉丁美洲音樂」，就跟把東西都歸成「非洲音樂」一樣，會誤導人。",
@@ -4720,7 +4763,8 @@
     {
      "name": "Chocolate Remix",
      "tag": "queer",
-     "note": "來自 Tucumán 的 reggaetón lésbico 先驅；她的新聞資料把 RKT 列進混合的曲風之一。"
+     "note": "來自 Tucumán 的 reggaetón lésbico 先驅；她的新聞資料把 RKT 列進混合的曲風之一。",
+     "dup": true
     }
    ],
    "resistance": "和 cumbia villera 一樣，RKT 背著「貧民區音樂」的污名，卻拿下數百萬播放。SoundCloud 的 RKT 史寫道，女性在這個場景佔有中心位置。",
@@ -5453,10 +5497,10 @@
    "from": "哥倫比亞 Valle del Cauca 的 Jamundí",
    "base": "Bogotá",
    "countryEn": "Colombia",
-   "lat": 3.26,
-   "lon": -76.54,
+   "lat": 4.71,
+   "lon": -74.07,
    "points": [
-    "「La Negra Grande de Colombia」，1934–2024",
+    "「La Negra Grande de Colombia」，1934 年生於 Valle del Cauca 的 Jamundí，2024 年過世",
     "非裔哥倫比亞歌手、演員，被視為太平洋岸非裔認同的代表",
     "18 歲在 Delia 與 Manuel Zapata Olivella 的舞團當舞者，隨團到中國、德國、蘇聯巡演",
     "代表曲〈Yo me llamo cumbia〉〈Mi Buenaventura〉〈Navidad Negra〉",
@@ -5495,7 +5539,7 @@
    "lat": -34.6,
    "lon": -58.38,
    "points": [
-    "本名 Maira Jalil，cumbia feminista 的代表之一",
+    "本名 Maira Jalil，布宜諾斯艾利斯的 cumbia 歌手，cumbia feminista 的代表之一",
     "〈La gladiadora〉：把 cumbia villera〈El Gladiador〉（Supermerk-2）改寫成女性主義版本",
     "〈La espada de Juana〉（2019）談女性被殺害；〈Santa Trava〉和 Chocolate Remix 合唱談跨性別抗爭",
     "專輯《Encuéntrate》《Gladiadora》（2019）"
@@ -5555,14 +5599,7 @@
     "後來辦到舊金山、西雅圖、紐約",
     "同類派對：亞特蘭大 La Choloteca（2016）、紐約皇后區 Arrebato（2019）"
    ],
-   "media": [
-    {
-     "type": "youtube",
-     "url": "https://www.youtube.com/watch?v=-ZzCgWhu2Ow",
-     "title": "Cumbiatón no es solo música…",
-     "note": "Univision Los Angeles"
-    }
-   ],
+   "media": [],
    "sources": [
     {
      "t": "Refinery29：queer cumbia parties（2023）",
@@ -5718,7 +5755,11 @@
      "u": "https://www.instagram.com/p/C9BDYyvuusv/",
      "ar": "1"
     }
-   ]
+   ],
+   "from": "哥倫比亞",
+   "countryEn": "Colombia",
+   "lat": 4.71,
+   "lon": -74.07
   },
   "grilleo": {
    "name": "Grilleo",
@@ -5882,7 +5923,8 @@
     "從波哥大的同志酒吧放 reggaeton 起家，2010 年代初轉向 tribal 和 Dutch house 的混合",
     "說自己想跨進異性戀場景時，因為是 gay 被歧視",
     "在同志場景裡，又因為 guaracha「太花、太吵、太鬧」被排擠",
-    "〈La Guarachita〉是波哥大場景的經典曲"
+    "〈La Guarachita〉是波哥大場景的經典曲",
+    "也把 guaracha 混進 flamenco"
    ],
    "sources": [
     {
@@ -6379,7 +6421,7 @@
    "tagline": "墨西哥城的跨性別 DJ，跨足 perreo、reggaetón 和實驗 club。",
    "points": [
     "本名 Havi Sánchez，也做數位藝術、雕塑和模特兒。",
-    "2018 年創辦 TRNSX：由跨性別社群經營、為跨性別社群而辦的派對，「不只是派對，是反思和情感的空間」。",
+    "2018 年創辦 TRNSX：由跨性別社群經營、為跨性別社群而辦的派對，主打 techno、dubstep 加 perreo，「不只是派對，是反思和情感的空間」。",
     "她說自己身上有刺青、又「看得出來是跨性別」，這會影響別人怎麼看她。"
    ],
    "media": [
@@ -6477,7 +6519,12 @@
      "title": "LIZZ, Tomasa del Real, Sugaarrbbaby, Main Costa ★ LA CHISMOTEKA",
      "note": "官方頻道 · LIZZ aka DJ LIZZ"
     }
-   ]
+   ],
+   "from": "智利康塞普西翁",
+   "base": "聖地牙哥",
+   "countryEn": "Chile",
+   "lat": -33.45,
+   "lon": -70.67
   },
   "ms-nina": {
    "media": [
@@ -6499,7 +6546,12 @@
      "title": "Isabella Lovestory & Ms Nina - Gateo (Official Video)",
      "note": "官方頻道 · Isabella Lovestory"
     }
-   ]
+   ],
+   "from": "阿根廷",
+   "base": "馬德里",
+   "countryEn": "Spain",
+   "lat": 40.42,
+   "lon": -3.7
   },
   "bad-gyal": {
    "media": [
@@ -6521,7 +6573,11 @@
      "title": "Bad Gyal - Perdió Este Culo (Official Video)",
      "note": "官方頻道 · BadGyalVEVO"
     }
-   ]
+   ],
+   "from": "西班牙加泰隆尼亞",
+   "countryEn": "Spain",
+   "lat": 41.6,
+   "lon": 2.0
   },
   "la-goony-chonga": {
    "media": [
@@ -6537,7 +6593,11 @@
      "title": "La Goony - Gordichii",
      "note": "官方頻道 · LaGoonyVEVO"
     }
-   ]
+   ],
+   "base": "邁阿密",
+   "countryEn": "United States of America",
+   "lat": 25.76,
+   "lon": -80.19
   },
   "isabella-lovestory": {
    "media": [
@@ -6559,7 +6619,12 @@
      "title": "Isabella Lovestory & Ms Nina - Gateo (Official Video)",
      "note": "官方頻道 · Isabella Lovestory"
     }
-   ]
+   ],
+   "from": "宏都拉斯德古西加巴",
+   "base": "蒙特婁",
+   "countryEn": "Canada",
+   "lat": 45.5,
+   "lon": -73.57
   },
   "la-favi": {
    "media": [
@@ -6581,7 +6646,11 @@
      "title": "La Favi- Wachu Did",
      "note": "官方頻道 · La Favi"
     }
-   ]
+   ],
+   "from": "舊金山",
+   "countryEn": "United States of America",
+   "lat": 37.77,
+   "lon": -122.42
   },
   "la-zowi": {
    "media": [
@@ -6597,7 +6666,11 @@
      "title": "La Zowi - THOR (Official Video)",
      "note": "官方頻道 · La Zowi"
     }
-   ]
+   ],
+   "from": "西班牙",
+   "countryEn": "Spain",
+   "lat": 40.0,
+   "lon": -3.7
   },
   "bea-pelea": {
    "media": [
@@ -6613,7 +6686,11 @@
      "title": "Bea Pelea, La Zowi, Ms Nina - Oye Mami (Videoclip Oficial)",
      "note": "官方頻道 · BEA PELEA"
     }
-   ]
+   ],
+   "from": "西班牙",
+   "countryEn": "Spain",
+   "lat": 40.0,
+   "lon": -3.7
   },
   "meth-math": {
    "media": [
@@ -6629,7 +6706,11 @@
      "title": "Meth Math - Muro de los Lamentos (Official Video)",
      "note": "官方頻道 · Meth Math"
     }
-   ]
+   ],
+   "from": "墨西哥 Hermosillo",
+   "countryEn": "Mexico",
+   "lat": 29.07,
+   "lon": -110.96
   },
   "jedet": {
    "media": [
@@ -6651,7 +6732,11 @@
      "title": "JEDET, VILLANO ANTILLANO - SEX TAPE (Videoclip Oficial)",
      "note": "官方頻道 · JEDET"
     }
-   ]
+   ],
+   "from": "西班牙",
+   "countryEn": "Spain",
+   "lat": 40.0,
+   "lon": -3.7
   },
   "sailorfag": {
    "media": [
@@ -6673,7 +6758,11 @@
      "title": "Sailorfag ft. Maire Wink - Perrear Llorando (VIDEO OFICIAL)",
      "note": "官方頻道 · Sailorfag Music"
     }
-   ]
+   ],
+   "from": "墨西哥",
+   "countryEn": "Mexico",
+   "lat": 23.6,
+   "lon": -102.5
   },
   "muakk": {
    "name": "MUAKK",
@@ -7831,7 +7920,11 @@
      "t": "Instagram",
      "u": "https://www.instagram.com/putivueltabogota/"
     }
-   ]
+   ],
+   "base": "波哥大",
+   "countryEn": "Colombia",
+   "lat": 4.71,
+   "lon": -74.07
   },
   "la-red-de-cantadoras-del-pacifico-sur": {
    "kind": "scene"
@@ -7840,7 +7933,11 @@
    "kind": "scene"
   },
   "musas-sonideras": {
-   "kind": "scene"
+   "kind": "scene",
+   "base": "墨西哥城",
+   "countryEn": "Mexico",
+   "lat": 19.43,
+   "lon": -99.13
   },
   "sonido-la-changa": {
    "kind": "scene"
@@ -7849,7 +7946,11 @@
    "kind": "scene"
   },
   "el-rey-de-rocha": {
-   "kind": "scene"
+   "kind": "scene",
+   "base": "卡塔赫納",
+   "countryEn": "Colombia",
+   "lat": 10.39,
+   "lon": -75.51
   },
   "rubi": {
    "kind": "scene"
@@ -8586,7 +8687,7 @@
    "lat": 14.62,
    "lon": -61.05,
    "points": [
-    "用馬丁尼克克里奧語唱，混合 dancehall、reggaeton 和 bouyon",
+    "被稱為女性 shatta 的先驅，用馬丁尼克克里奧語唱，混合 dancehall、reggaeton 和 bouyon",
     "〈Mal à dit〉被 Mugler 選進 2021 年的時裝秀，同年發行第一張 mixtape《Periodt》",
     "2026 年 5 月在法蘭西體育場替 Aya Nakamura 開場，11 月在巴黎 La Cigale 辦專場"
    ],
@@ -8708,6 +8809,43 @@
      "u": "https://nrjantilles.com/cecinelle-pa-taw/"
     }
    ]
+  },
+  "ynfynyt-scroll": {
+   "base": "波哥大",
+   "countryEn": "Colombia",
+   "lat": 4.71,
+   "lon": -74.07
+  },
+  "3ballmty": {
+   "base": "蒙特雷",
+   "countryEn": "Mexico",
+   "lat": 25.67,
+   "lon": -100.31
+  },
+  "coxsone-dodd": {
+   "base": "京斯頓",
+   "countryEn": "Jamaica",
+   "lat": 18.0,
+   "lon": -76.79
+  },
+  "duke-reid": {
+   "base": "京斯頓",
+   "countryEn": "Jamaica",
+   "lat": 18.0,
+   "lon": -76.79
+  },
+  "edna-martinez": {
+   "from": "哥倫比亞加勒比海岸",
+   "base": "柏林",
+   "countryEn": "Germany",
+   "lat": 52.52,
+   "lon": 13.4
+  },
+  "raziyah-heath-dj-chinnamasta": {
+   "base": "阿姆斯特丹",
+   "countryEn": "Netherlands",
+   "lat": 52.37,
+   "lon": 4.9
   }
  },
  "queer": {
@@ -8807,37 +8945,43 @@
      "name": "Latineo",
      "tag": "queer",
      "scene": true,
-     "note": "巴塞隆納，2023 年由三位智利移民創辦，以 FLINTA* 為主。"
+     "note": "巴塞隆納，2023 年由三位智利移民創辦，以 FLINTA* 為主。",
+     "dup": true
     },
     {
      "name": "Neowarras",
      "tag": "queer",
      "scene": true,
-     "note": "瓦倫西亞的酷兒 rave，Yassy Elkak 創辦，放高 BPM 電子、trance 和 hyperpop。"
+     "note": "瓦倫西亞的酷兒 rave，Yassy Elkak 創辦，放高 BPM 電子、trance 和 hyperpop。",
+     "dup": true
     },
     {
      "name": "Puticlub",
      "tag": "queer",
      "scene": true,
-     "note": "柏林，DJ Isa GT 2019 年創辦；駐場 DJ 有 Linapary。"
+     "note": "柏林，DJ Isa GT 2019 年創辦；駐場 DJ 有 Linapary。",
+     "dup": true
     },
     {
      "name": "Exilio",
      "tag": "queer",
      "scene": true,
-     "note": "倫敦，1996 年起。"
+     "note": "倫敦，1996 年起。",
+     "dup": true
     },
     {
      "name": "2CPerrea",
      "tag": "queer",
      "scene": true,
-     "note": "倫敦的地下 perreo 之夜。"
+     "note": "倫敦的地下 perreo 之夜。",
+     "dup": true
     },
     {
      "name": "Suzio",
      "tag": "queer",
      "scene": true,
-     "note": "倫敦，2022 年由 Baby Cocada 和 Manuka Honey 創辦，給酷兒拉丁藝術家的夜店之夜。"
+     "note": "倫敦，2022 年由 Baby Cocada 和 Manuka Honey 創辦，給酷兒拉丁藝術家的夜店之夜。",
+     "dup": true
     }
    ],
    "seeTitle": "美洲的派對",
@@ -9043,7 +9187,8 @@
      "name": "Musas Sonideras",
      "tag": "women",
      "scene": true,
-     "note": "墨西哥城，2017 年 Marisol Mendoza 成立的女性 sonidera 集體，成員遍及墨西哥和美國。"
+     "note": "墨西哥城，2017 年 Marisol Mendoza 成立的女性 sonidera 集體，成員遍及墨西哥和美國。",
+     "dup": true
     },
     {
      "name": "Coxsone Dodd",
@@ -9318,7 +9463,8 @@
     {
      "name": "Joyce Musicolor（Sonidera MX）",
      "tag": "women",
-     "note": "墨西哥城 Iztapalapa 出身的 sonidera，也是 DJ、電台主持人和唱片廠牌主理人；做 sonidera 超過 15 年，也研究、推廣熱帶音樂。又名 Sonidera MX、Sonidera Mixpower。"
+     "note": "墨西哥城 Iztapalapa 出身的 sonidera，也是 DJ、電台主持人和唱片廠牌主理人；做 sonidera 超過 15 年，也研究、推廣熱帶音樂。又名 Sonidera MX、Sonidera Mixpower。",
+     "dup": true
     },
     {
      "name": "Sonido La Changa",
