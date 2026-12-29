@@ -3498,7 +3498,7 @@
    "lat": 52.08,
    "lon": 4.31,
    "year": 1988,
-   "era": "1988 年由庫拉索出生的 DJ Moortje 在海牙開始；1990 年代中期在荷蘭大流行；2000 年代初海牙與鹿特丹的青少年發展出 bubbling house",
+   "era": "1988 年由在庫拉索長大的 DJ Moortje 在海牙開始；1990 年代中期在荷蘭大流行；2000 年代初海牙與鹿特丹的青少年發展出 bubbling house",
    "tags": [
     "women",
     "resist",
@@ -3507,8 +3507,20 @@
    "roots": "加勒比海移民把 dancehall 帶進荷蘭的夜店，DJ 把唱片調快，MC 在旁邊炒熱氣氛。早期幾乎沒有「經典錄音」，因為都是 DJ 現場即興。舞蹈融合庫拉索的 Robbe dop、嘻哈、霹靂舞與蘇利南的 skanking。",
    "cards1": [
     {
+     "h": "安地列斯移民帶來的聲音",
+     "p": "Bubbling 是安地列斯和蘇利南移民社群的年輕人，在荷蘭玩出來的。庫拉索等安地列斯島嶼和蘇利南都當過荷蘭的殖民地。蘇利南 1975 年獨立前後，很多人搬到荷蘭；1980 年代起，安地列斯人也越來越多。他們的派對放牙買加的 dancehall，DJ Moortje 就是在庫拉索長大、在那裡開始當 DJ，1988 年回到荷蘭，和 MC Pester 一起帶起 bubbling。發源地說法不一：有人說是海牙，也有人說是鹿特丹南區。Moortje 和 Pester 對誰做了什麼，也各有說法。"
+    },
+    {
      "h": "33 轉放成 45 轉",
      "p": "1988 年，DJ Moortje 在海牙的 Club Voltage，把 dancehall 唱片從 33 轉放成 45 轉。人聲變得尖尖的、節奏變快，全場都愛，bubbling 就這樣開始。廠牌 Nyege Nyege Tapes 說是不小心放錯；ADE（阿姆斯特丹電子音樂節）的介紹則說不只是巧合，他早就在拿螺絲起子調唱盤，想讓唱片轉得更快。"
+    },
+    {
+     "h": "阿姆斯特丹 vs 鹿特丹",
+     "p": "1990 年代，阿姆斯特丹和鹿特丹的舞者會上台 battle，代表自己的城市比輸贏。這個對決是派對主辦人 Mr. B（Lloyd Stuart Holtuin）想出來的。舞者 Randy Telg 說第一場在 1994 年，之後荷蘭各地的人都想代表自己的城市上場。鹿特丹的夜店 Imperium 辦過好幾場大的；1995 年那場的錄影裡，還看得到評審和獎盃。鹿特丹自己也分西區和南區在比。2022 年 9 月在鹿特丹辦了決賽，鹿特丹贏。"
+    },
+    {
+     "h": "抄別人的動作，會被喊「Go Home」",
+     "p": "跳 bubbling 要有自己的風格，抄別人的動作，全場觀眾會大喊「Go Home」。舞步常常是雙腿一開一合，像蝴蝶；有人靠搞笑，有人靠特技和霹靂舞，也有人跳 electric boogie，還會戴面具上場。穿著也在比：Nike Air Max、Energie 褲子、Carlo Colucci 毛衣，全身都搭好才會有人注意。Randy Telg 現在還在教舞，也繼續辦 battle。"
     }
    ],
    "club": "Chuckie、DJ Memmie 等人在 1990 年代末把 bubbling 做成舞曲，之後演變成 Dutch house 並進入 EDM 主流。moombahton 推手 Munchi 也公開推崇 bubbling house。",
@@ -3550,6 +3562,18 @@
      "tag": "club",
      "city": "海牙",
      "note": "Guillermo Schuurman，叔叔 DJ Chippie 是 bubbling 的開創者之一；2000 年代末起重新帶動這個曲風，在 Nyege Nyege Tapes 發行《Bubbling Inside》（2021）和《Bubbling Forever》（2024）。"
+    },
+    {
+     "name": "DJ Moortje",
+     "tag": "club",
+     "city": "海牙",
+     "note": "在荷蘭出生、庫拉索長大，1985 年在庫拉索的夜店開始放歌，1988 年回到荷蘭。和 MC Pester 一起被視為 bubbling 的創始人。"
+    },
+    {
+     "name": "Randy Telg",
+     "tag": "club",
+     "city": "鹿特丹",
+     "note": "鹿特丹的 bubbling 舞者，十幾歲開始跳，共同創辦 Bubbling TV，現在教舞、辦 battle。"
     }
    ],
    "resistance": "這是前殖民地蘇利南與安地列斯移民在荷蘭創造的聲音，卻常被當成「荷蘭的」。Munchi 說：「Dutch house 完全抄了它。它不是荷蘭的，是蘇利南和安地列斯的。」",
@@ -3581,6 +3605,30 @@
     {
      "t": "Amsterdam Dance Event：DJ Moortje",
      "u": "https://www.amsterdam-dance-event.nl/en/artists-speakers/dj-moortje/14836/"
+    },
+    {
+     "t": "De Ware Tijd：Geestesvader bubblingparties（Mr. B）",
+     "u": "https://dwtonline.com/geestesvader-bubblingparties-in-nederland-is-niet-meer/"
+    },
+    {
+     "t": "OPEN Rotterdam：Rotterdam vs Amsterdam（2022）",
+     "u": "https://openrotterdam.nl/geschiedenis-van-de-bubbling-scene-leeft-op-tijdens-rotterdam-vs-amsterdam-op-zuid/"
+    },
+    {
+     "t": "The Wire：Dutch bubbling（2014）",
+     "u": "https://www.thewire.co.uk/in-writing/the-portal/dutch-bubbling-portal"
+    },
+    {
+     "t": "Geschiedenis van Zuid-Holland：bubbling",
+     "u": "https://www.geschiedenisvanzuidholland.nl/verhalen/verhalen/tien-keer-immaterieel-erfgoed/"
+    },
+    {
+     "t": "bpb：Netherlands, historical trends in immigration",
+     "u": "https://bpb.de/themen/migration-integration/regionalprofile/english-version-country-profiles/197446/historical-trends-in-immigration-and-emigration"
+    },
+    {
+     "t": "VICE：DJ Moortje en MC Pester（2016）",
+     "u": "https://www.vice.com/nl/article/dj-moortje-en-mc-pester-na-25-jaar-herenigd-om-te-praten-over-het-ontstaan-van-bubbling/"
     }
    ],
    "media": [
@@ -3640,6 +3688,18 @@
      "title": "De stijl van bubbling｜Randy Telg 訪談",
      "note": "Design Museum Den Bosch，2022；從一開始就在跳的舞者講舞步和球鞋（荷語，中英字幕）",
      "subs": "subs/8SFzmj-PJdM.zh.json"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=jCsOR3HMfcA",
+     "title": "Bubbling Dance Battle's Between Rotterdam VS Amsterdam!",
+     "note": "battle 片段，1 分鐘（Bubbling Remix 上傳）"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=YofDTCFvM2Y",
+     "title": "Rotterdam vs. Amsterdam battle｜OPEN Rotterdam",
+     "note": "2022 年決賽報導，6 分鐘（荷語）"
     },
     {
      "type": "youtube",
@@ -8848,6 +8908,46 @@
    "countryEn": "Netherlands",
    "lat": 52.37,
    "lon": 4.9
+  },
+  "dj-moortje": {
+   "name": "DJ Moortje",
+   "from": "荷蘭 Goirle",
+   "base": "海牙",
+   "countryEn": "Netherlands",
+   "lat": 52.08,
+   "lon": 4.31,
+   "sources": [
+    {
+     "t": "Amsterdam Dance Event：DJ Moortje",
+     "u": "https://www.amsterdam-dance-event.nl/en/artists-speakers/dj-moortje/14836/"
+    }
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=gVSX4u9R24c",
+     "title": "Moortje (DJ Set) X Papi Chulo | Bubbling 2021",
+     "note": "DJ Moortje 現場"
+    }
+   ]
+  },
+  "randy-telg": {
+   "name": "Randy Telg",
+   "from": "鹿特丹",
+   "base": "鹿特丹",
+   "countryEn": "Netherlands",
+   "lat": 51.92,
+   "lon": 4.48,
+   "sources": [
+    {
+     "t": "Roffa.nu：Randy Telg（2024）",
+     "u": "https://roffa.nu/verhalen/randy-telg-is-de-pionier-van-bubbling-uit-roffa"
+    },
+    {
+     "t": "Patta：Bubbling in the 90s",
+     "u": "https://www.patta.nl/blogs/news/bubbling-in-the-90s"
+    }
+   ]
   }
  },
  "queer": {
