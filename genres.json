@@ -3206,6 +3206,24 @@
      "dup": true
     },
     {
+     "name": "J Capri",
+     "tag": "women",
+     "note": "牙買加歌手，和 Charly Black 合唱〈Whine & Kotch〉。2015 年車禍後過世，得年 23 歲。",
+     "dup": true
+    },
+    {
+     "name": "Tifa",
+     "tag": "women",
+     "note": "牙買加歌手，2009 年以〈Spell It Out〉走紅。",
+     "dup": true
+    },
+    {
+     "name": "Khalia",
+     "tag": "women",
+     "note": "牙買加歌手，2017 年和 Tifa 合唱〈Ride Up〉。",
+     "dup": true
+    },
+    {
      "name": "Lateena",
      "tag": "queer",
      "city": "蘇黎世",
@@ -3217,6 +3235,12 @@
      "tag": "club",
      "city": "日內瓦",
      "note": "日內瓦的製作人，把 dancehall、reggae、dub 和拉丁、club 音樂混在一起；和 Lateena 合作《Wicked Girl Era》（2025）。",
+     "dup": true
+    },
+    {
+     "name": "Charly Black",
+     "tag": "club",
+     "note": "牙買加歌手，〈Gyal You a Party Animal〉在墨西哥、南美洲和西班牙都很紅。",
      "dup": true
     }
    ],
@@ -3253,6 +3277,26 @@
     {
      "t": "GRAMMY.com：Spice 專訪（2024）",
      "u": "https://grammy.com/news/spice-dancehall-legend-new-album-mirror-25-interview"
+    },
+    {
+     "t": "Wikipedia：Charly Black",
+     "u": "https://en.wikipedia.org/wiki/Charly_Black"
+    },
+    {
+     "t": "oaccessjamaica.com：J Capri（2015）",
+     "u": "https://oaccessjamaica.com/2015/12/04/dancehall-star-j-capri-dies-at-age-23/"
+    },
+    {
+     "t": "Go-Jamaica：Tifa",
+     "u": "http://go-jamaica.com/chat/biography-tifa.html"
+    },
+    {
+     "t": "The Jamaica Star：Ride Up（2017）",
+     "u": "http://jamaica-star.com/article/entertainment/20170622/khalia-collabs-tifa-ride"
+    },
+    {
+     "t": "The Gleaner：Khalia（2018）",
+     "u": "http://past.jamaica-gleaner.com/article/entertainment/20180831/khalia-rise"
     }
    ],
    "see": [
@@ -3303,6 +3347,18 @@
      "url": "https://www.youtube.com/watch?v=84HKF32zhWE",
      "title": "Shenseea - Bad Habit/Don't Rush Freestyle (Raw Cut)",
      "note": "Shenseea 官方 VEVO"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=KlSKYJ8TuFc",
+     "title": "Khalia, TIFA - Ride Up",
+     "note": "Khalia 官方 VEVO"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=NKJIIHgy1E0",
+     "title": "Charly Black & J Capri - Whine & Kotch (Prod by Rvssian)",
+     "note": "製作人 Rvssian 官方頻道"
     },
     {
      "type": "youtube",
@@ -8984,6 +9040,94 @@
     {
      "t": "GRAMMY.com：Spice 專訪（2024）",
      "u": "https://grammy.com/news/spice-dancehall-legend-new-album-mirror-25-interview"
+    }
+   ]
+  },
+  "j-capri": {
+   "name": "J Capri",
+   "tagline": "牙買加 dancehall 歌手",
+   "from": "牙買加",
+   "countryEn": "Jamaica",
+   "lat": 18.0,
+   "lon": -76.8,
+   "points": [
+    "本名 Jordan Phillips，2012 年開始受到注意",
+    "和 Charly Black 合唱〈Whine & Kotch〉，和 Konshens 合唱〈Pull Up To Mi Bumper〉",
+    "2015 年車禍後過世，得年 23 歲"
+   ],
+   "sources": [
+    {
+     "t": "oaccessjamaica.com：J Capri（2015）",
+     "u": "https://oaccessjamaica.com/2015/12/04/dancehall-star-j-capri-dies-at-age-23/"
+    },
+    {
+     "t": "Wikipedia：Charly Black",
+     "u": "https://en.wikipedia.org/wiki/Charly_Black"
+    }
+   ]
+  },
+  "tifa": {
+   "name": "Tifa",
+   "tagline": "牙買加 dancehall 歌手",
+   "from": "牙買加",
+   "countryEn": "Jamaica",
+   "lat": 18.0,
+   "lon": -76.8,
+   "points": [
+    "2008 年的〈Bottom of the Barrel〉第一次登上 dancehall 排行榜冠軍",
+    "2009 年的〈Spell It Out〉也拿下冠軍，由 Ward 21 製作",
+    "2017 年和 Khalia 合唱〈Ride Up〉"
+   ],
+   "sources": [
+    {
+     "t": "Go-Jamaica：Tifa",
+     "u": "http://go-jamaica.com/chat/biography-tifa.html"
+    },
+    {
+     "t": "The Jamaica Star：Ride Up（2017）",
+     "u": "http://jamaica-star.com/article/entertainment/20170622/khalia-collabs-tifa-ride"
+    }
+   ]
+  },
+  "khalia": {
+   "name": "Khalia",
+   "tagline": "牙買加 dancehall 歌手",
+   "from": "Westmoreland（牙買加）",
+   "countryEn": "Jamaica",
+   "lat": 18.25,
+   "lon": -78.13,
+   "points": [
+    "在英國住了十多年，回牙買加後 2017 年出道",
+    "〈Ride Up〉找 Tifa 合唱，靈感來自女生在夜店跳舞的影片，Khalia 想做一首女生的歌",
+    "製作人是 Tony Kelly"
+   ],
+   "sources": [
+    {
+     "t": "The Jamaica Star：Ride Up（2017）",
+     "u": "http://jamaica-star.com/article/entertainment/20170622/khalia-collabs-tifa-ride"
+    },
+    {
+     "t": "The Gleaner：Khalia（2018）",
+     "u": "http://past.jamaica-gleaner.com/article/entertainment/20180831/khalia-rise"
+    }
+   ]
+  },
+  "charly-black": {
+   "name": "Charly Black",
+   "tagline": "牙買加 dancehall 歌手",
+   "from": "Trelawny（牙買加）",
+   "countryEn": "Jamaica",
+   "lat": 18.45,
+   "lon": -77.48,
+   "points": [
+    "本名 Desmond Méndez，1980 年生",
+    "2012 年和 J Capri 合唱〈Whine & Kotch〉",
+    "〈Gyal You a Party Animal〉在墨西哥、南美洲和西班牙都很紅"
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia：Charly Black",
+     "u": "https://en.wikipedia.org/wiki/Charly_Black"
     }
    ]
   }
