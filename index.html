@@ -452,7 +452,7 @@ details.more p{font-size:17px}
 .r3btn{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.r3btn button{min-height:44px;padding:0 14px;border:2px solid var(--ink);background:transparent;color:var(--ink);font-family:inherit;font-size:15px;font-weight:700;cursor:pointer}.r3btn .r3play{background:var(--ink);color:#1a1714}.r3btn .r3play.on{background:var(--q);color:#fff}
 .r3go{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;margin:8px 0 0;font-size:15px;color:var(--mute)}.r3go a{color:var(--w);font-weight:700;padding:6px 0}
 .pcnote{display:none}
-@media (max-width:767px) and (pointer:coarse),(max-width:950px) and (max-height:500px) and (pointer:coarse){.pcnote{display:block;margin:0 0 10px;font-size:14px;line-height:1.4;color:var(--ink)}.mnote.ph:not([hidden]){margin-bottom:2px}}
+@media (max-width:767px) and (pointer:coarse),(max-width:950px) and (max-height:500px) and (pointer:coarse){.pcnote{display:table;position:relative;z-index:2;margin:12px 0 14px 2px;padding:6px 12px;background:#e0bd57;color:#1a1714;border:3px solid #1a1714;outline:2px solid #e0bd57;font-size:18px;font-weight:900;line-height:1.3;white-space:nowrap}}
 .logo img{flex:none}.logo .towel{position:relative;z-index:2;flex:none;display:inline-flex;align-items:center;min-height:32px;padding:2px 10px;border:2px solid var(--ink);color:var(--ink);font-size:14px;font-weight:700;line-height:1.3;text-decoration:none;white-space:nowrap}.logo .towel:hover,.logo .towel:focus-visible{background:var(--ink);color:#1a1714}@media (pointer:coarse){.logo .towel{min-height:44px;padding:2px 12px}}
 </style>
 </head>
@@ -462,6 +462,7 @@ details.more p{font-size:17px}
 <header class="band top"><div class="wrap">
   <div><div class="logo"><img src="nectar-logo.png" alt="nectar"><span>× 中南美洲與加勒比海・黑色大西洋舞曲</span><a class="towel" href="welcome.html" onclick="if(window.top===window&&!event.metaKey&&!event.ctrlKey&&!event.shiftKey){event.preventDefault();window.__openWelcome()}">歡迎頁</a></div>
   <h1 id="openTitle">酷兒拉丁搖<span id="openSub">殖民的鼓，酷兒的舞</span></h1>
+  <p class="pcnote">建議用電腦觀看，體驗更順暢</p>
   <div class="opening" id="openBody">
     <p>攤開世界地圖，這次我們從 Land of a Thousand Rhythms - 哥倫比亞出發，沿著加勒比海往四周擴散。在殖民與反抗之間，音樂在戰火中蔓延。</p>
     <p>當我們掙脫父權的框架，中南美洲的音樂會呈現出什麼樣貌？而我們口中的「拉丁」，又是誰的拉丁？</p>
@@ -475,7 +476,6 @@ details.more p{font-size:17px}
     <div class="ctrl" id="filters" role="group" aria-label="主題篩選"></div>
   </div>
   <p class="mnote ph" hidden>世界音樂地圖整理中，之後陸續開放</p>
-  <p class="pcnote">建議用電腦觀看，體驗更順暢</p>
   <div class="fig" id="fig">
     <div class="load" id="load">地圖載入中…</div>
     <svg id="globe" role="img" aria-label="可拖曳旋轉的地球，標示音樂風格發源地"></svg>
