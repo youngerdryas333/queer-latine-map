@@ -523,7 +523,7 @@ details.more p{font-size:17px}
     <div class="r3btn"><button type="button" class="r3game">挑戰：自己打 3-3-2</button><button type="button" class="r3vid">看影片 8:10</button></div>
     <p class="r3txt">這個節奏型叫 tresillo，在撒哈拉以南的非洲音樂裡很常見，隨著大西洋奴隸貿易來到古巴，成為 habanera 和 son 的基礎。</p>
     <p class="r3go">自己排節奏：<a href="https://swung.app/patterns/tresillo" target="_blank" rel="noopener">Swung 的 tresillo 互動課（英文）↗</a></p>
-    <p class="r3src">鼓點是簡化過的基本型，每首歌會有變化。參考：<a href="https://www.ujam.com/blog/9-latin-rhythms-every-producer-should-know/" target="_blank" rel="noopener">UJAM</a>、<a href="https://en.wikipedia.org/wiki/Tresillo_(rhythm)" target="_blank" rel="noopener">Tresillo</a>、<a href="https://en.wikipedia.org/wiki/Tumbao" target="_blank" rel="noopener">Tumbao</a>、<a href="https://jamzone.musicwill.org/wp-content/uploads/2021/04/Cumbia-Print-Lessons-2.pdf" target="_blank" rel="noopener">Music Will（cumbia）</a>、<a href="https://www.musicradar.com/how-to/how-to-program-dancehall-drum-patterns" target="_blank" rel="noopener">MusicRadar（dancehall）</a>、<a href="https://orphiq.com/resources/what-is-dembow" target="_blank" rel="noopener">Orphiq（dembow）</a>、<a href="https://www.zmmusic.com.ar/us/blog/posts/como-hacer-guaracha-fl-studio-c840df5daf7f" target="_blank" rel="noopener">ZM Music（guaracha）</a></p>
+    <p class="r3src">鼓點是簡化過的基本型，每首歌會有變化。參考：<a href="https://www.ujam.com/blog/9-latin-rhythms-every-producer-should-know/" target="_blank" rel="noopener">UJAM</a>、<a href="https://en.wikipedia.org/wiki/Tresillo_(rhythm)" target="_blank" rel="noopener">Tresillo</a>、<a href="https://en.wikipedia.org/wiki/Tumbao" target="_blank" rel="noopener">Tumbao</a>、<a href="https://jamzone.musicwill.org/wp-content/uploads/2021/04/Cumbia-Print-Lessons-2.pdf" target="_blank" rel="noopener">Music Will（cumbia）</a>、<a href="https://www.musicradar.com/how-to/how-to-program-dancehall-drum-patterns" target="_blank" rel="noopener">MusicRadar（dancehall）</a>、<a href="https://orphiq.com/resources/what-is-dembow" target="_blank" rel="noopener">Orphiq（dembow）</a>、<a href="https://www.genprompt.site/learn/dembow-dominicano-suno-prompts" target="_blank" rel="noopener">GenPrompt（dembow dominicano）</a>、<a href="https://www.zmmusic.com.ar/blog/posts/como-hacer-guaracha-en-fl-studio-0dbc065da46f" target="_blank" rel="noopener">ZM Music（guaracha）</a></p>
   </section></div>
 <script src="https://cdn.jsdelivr.net/npm/d3@7.8.5/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
@@ -1100,22 +1100,25 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&closeLB()){e.preven
 /* 3-3-2 視窗：換曲風、拆拍子。16 格；聲音由瀏覽器即時合成，沒有音檔。
    每層 [名稱, 音色, 鼓點, 其中算 3-3-2 骨架的格子]；son 的 16 格是兩小節的八分音符，其他是一小節的十六分音符。 */
 const R3=(()=>{const box=$("r332"),q=x=>box.querySelector(x),btn=q(".r3play"),G332=[0,3,6,8,11,14],Q=[0,4,8,12],EV=[0,2,4,6,8,10,12,14],ALL=[...Array(16).keys()];
-  const DEM=[["大鼓","kick",Q,[0,8]],["小鼓","snare",[3,6,11,14],[3,6,11,14]],["鈸","hat",EV,[]]];
   const GEN=[
     {id:"son",n:"Son cubano",bpm:87,say:"<b>3-3-2 藏在 clave 的前三下。</b>後兩下換位置回應它。貝斯整圈都跟著 3-3-2，但跳過第一拍，聽起來一直往前傾。",L:[["貝斯","bass",[3,6,11,14],[3,6,11,14]],["Clave","clave",[0,3,6,10,12],[0,3,6]],["邦哥鼓","bongo",ALL,[]]]},
-    {id:"cumbia",n:"Cumbia",bpm:88,say:"<b>這裡帶路的不是 3-3-2。</b>大鼓踩穩每一拍，llamador 打在兩拍中間，güira 刷出「恰、恰恰」，身體就跟著左右搖。",L:[["大鼓","kick",Q,[]],["Llamador","llam",[2,6,10,14],[]],["Güira","guira",[0,2,3,4,6,7,8,10,11,12,14,15],[]]]},
+    {id:"cumbia",n:"Cumbia",bpm:88,say:"<b>基本型不是 3-3-2，它有自己的骨架。</b>每一拍都是一組「恰－恰恰」，由 güira 刷出來。大鼓踩正拍，llamador 和 güira 的重音一起落在兩拍中間的反拍，身體就跟著左右搖。",L:[["大鼓","kick",Q,[]],["Llamador","llam",[2,6,10,14],[]],["Güira","guira",[0,2,3,4,6,7,8,10,11,12,14,15],[]]]},
     {id:"dancehall",n:"Dancehall",bpm:95,say:"<b>大鼓和小鼓合打 3-3-2。</b>大鼓打前兩下，小鼓補上第三下。",L:[["大鼓","kick",[0,3,8,11],[0,3,8,11]],["小鼓","snare",[6,14],[6,14]],["鈸","hat",EV,[]]]},
-    {id:"reggaeton",n:"Reggaeton",bpm:92,say:"<b>3-3-2 很明顯。</b>大鼓每拍都踩，小鼓打在 3-3-2 的後兩下，就是「咚－恰－咚恰」的 dembow。",L:DEM},
-    {id:"dembow",n:"Dembow dominicano",bpm:120,say:"<b>跟 reggaeton 同一副骨架，速度快很多。</b>切回 reggaeton 比比看，身體的反應完全不同。",L:DEM},
-    {id:"guaracha",n:"Guaracha",bpm:130,say:"<b>這裡帶路的是大鼓。</b>大鼓每拍都踩，跟 house 一樣，康加鼓在縫隙裡跑。康加鼓每首歌不同，這裡用常見的 tumbao 打法示範。",L:[["大鼓","kick",Q,[]],["康加鼓","conga",[2,6,7,10,14,15],[]],["拍手＋鈸","claphat",[2,4,6,10,12,14],[]]]}];
-  let g=GEN[3],mute=[true,false,false,false],ac=null,out,nz,t=0,raf=0,next=0,n=0,on=false,cue=[];   /* mute[0] = 3-3-2 提示音 */
+    {id:"reggaeton",n:"Reggaeton",bpm:92,say:"<b>3-3-2 很明顯，而且很沉。</b>大鼓每拍都踩，小鼓打在 3-3-2 的後兩下，就是「咚－恰－咚恰」的 dembow。低沉的貝斯拉長音，留出空間慢慢搖。",L:[["大鼓","kick",Q,[0,8]],["小鼓","snare",[3,6,11,14],[3,6,11,14]],["鈸","hat",EV,[]],["貝斯","sub",[0,6,8],[0,6,8]]]},
+    {id:"dembow",n:"Dembow dominicano",bpm:120,say:"<b>骨架和 reggaeton 同源，但更快、更硬、更滿。</b>大鼓變短變脆，低音拿掉，換成 güira 一路刷、tambora 在小鼓後面補一下，幾乎沒有空隙。",L:[["大鼓","kick2",Q,[0,8]],["小鼓","rim",[3,6,11,14],[3,6,11,14]],["Güira","guira",[0,2,3,4,6,7,8,10,11,12,14,15],[]],["Tambora","tamb",[7,10,15],[]]]},
+    {id:"guaracha",n:"Guaracha",bpm:130,say:"<b>這裡帶路的是大鼓，不是 3-3-2。</b>大鼓每拍都踩，有音高的貝斯鼓在空隙裡連打，康加鼓和沙鈴一前一後推著跑，再加一小段重複的小號。空隙裡的打法每首歌不同，這裡是示範。",L:[["大鼓","kick3",Q,[]],["貝斯鼓","btom",[2,3,6,10,11,14,15],[]],["康加＋沙鈴","cshk",ALL,[]],["小號","horn",[0,2,3,6,8,10,11],[]]]}];
+  let g=GEN[3],mute=[true,false,false,false,false],ac=null,out,nz,t=0,raf=0,next=0,n=0,on=false,cue=[];   /* mute[0] = 3-3-2 提示音 */
   const env=(at,len,vol)=>{const e=ac.createGain();e.gain.setValueAtTime(vol,at);e.gain.exponentialRampToValueAtTime(.001,at+len);e.connect(out);return e};
   const tone=(at,f0,f1,len,vol,type)=>{const o=ac.createOscillator();o.type=type;o.frequency.setValueAtTime(f0,at);o.frequency.exponentialRampToValueAtTime(f1,at+len);o.connect(env(at,len,vol));o.start(at);o.stop(at+len)};
   const noise=(at,type,f,len,vol)=>{const b=ac.createBufferSource(),l=ac.createBiquadFilter();b.buffer=nz;l.type=type;l.frequency.value=f;b.connect(l).connect(env(at,len,vol));b.start(at,Math.random()*.5);b.stop(at+len)};
   const S={kick:a=>tone(a,140,45,.2,.85,"sine"),snare:a=>{noise(a,"bandpass",2200,.13,.6);tone(a,240,170,.08,.3,"triangle")},hat:a=>noise(a,"highpass",8000,.04,.16),
     clave:a=>tone(a,2300,2200,.06,.4,"sine"),bass:(a,k)=>{const f=k===6||k===14?110:82.4;tone(a,f,f*.98,.3,.75,"triangle")},bongo:(a,k)=>tone(a,k%8===6?330:480,k%8===6?290:430,.06,k%4===0?.24:.1,"sine"),
-    llam:a=>tone(a,330,250,.12,.5,"sine"),guira:(a,k)=>noise(a,"bandpass",5500,k%4===0?.11:.045,k%4===0?.3:.22),
-    conga:(a,k)=>k%8===2?noise(a,"bandpass",1500,.05,.5):tone(a,215,190,.16,.5,"sine"),claphat:(a,k)=>k%8===4?noise(a,"bandpass",1500,.12,.6):noise(a,"highpass",7500,.07,.2),guide:a=>tone(a,1250,1150,.05,.3,"square")};
+    llam:a=>tone(a,330,250,.12,.5,"sine"),guira:(a,k)=>{const j=k%4;tone(a,3600,3000,.012,j===2?.3:j?.08:.14,"square");noise(a,"bandpass",5500,j===0?.1:j===2?.06:.035,j===2?.6:j?.16:.24)},
+    kick2:a=>{tone(a,190,60,.1,.85,"sine");noise(a,"highpass",3000,.012,.25)},rim:a=>{noise(a,"bandpass",3200,.07,.75);tone(a,420,300,.05,.35,"triangle")},sub:(a,k)=>tone(a,k===6?73.4:55,k===6?72:54,k===6?.26:.6,.55,"sine"),
+    tamb:(a,k)=>k===10?tone(a,150,115,.16,.5,"sine"):(tone(a,290,240,.08,.4,"triangle"),noise(a,"bandpass",1200,.04,.3)),
+    kick3:a=>{tone(a,170,48,.17,.9,"sine");noise(a,"highpass",2500,.015,.3)},btom:(a,k)=>{const f=[2,3,10,11].includes(k)?130.8:98;tone(a,f*1.5,f,.13,.55,"triangle");noise(a,"bandpass",900,.03,.2)},
+    cshk:(a,k)=>{noise(a+.008,"highpass",6500,.035,k%4===2?.26:.1);if([3,6].includes(k%8))tone(Math.max(a-.008,ac.currentTime),330,290,.09,.32,"sine");if(k%8===7)tone(a+.012,250,215,.12,.36,"sine");if(k%8===4)noise(a,"bandpass",1500,.1,.45)},
+    horn:(a,k)=>{const f={0:523.3,2:523.3,3:554.4,6:523.3,8:392,10:415.3,11:392}[k],o=ac.createOscillator(),l=ac.createBiquadFilter();o.type="sawtooth";o.frequency.value=f;l.type="lowpass";l.frequency.setValueAtTime(900,a);l.frequency.linearRampToValueAtTime(3200,a+.025);o.connect(l).connect(env(a,.12,.2));o.start(a);o.stop(a+.12)},guide:a=>tone(a,1250,1150,.05,.3,"square")};
   const rows=()=>[["3-3-2","guide",G332,G332],...g.L];
   function paint(){
     q(".r3gen").innerHTML=GEN.map(x=>`<button type="button" data-g="${x.id}" aria-pressed="${x===g}">${x.n}</button>`).join("");
