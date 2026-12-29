@@ -79,7 +79,7 @@
     const avg=ds.length?Math.round(ds.reduce((a,x)=>a+x,0)/ds.length*1000):0;
     $(".b3msg").innerHTML=`<b>${name}</b>準 ${good}・可以 ${ok}・漏掉 ${miss}${extra?`・多打 ${extra}`:""}<br>提示音不見之後，12 下打中 ${solo} 下${ds.length>5&&Math.abs(avg)>=15?`。你習慣${avg<0?"搶拍":"拖拍"}一點點`:""}`;
     $(".sr").textContent=`${score} 分，${name}`;
-    $(".b3menu").innerHTML=`<button type="button" class="b3go">再玩一次</button><button type="button" class="b3re">換速度</button><p>這個節奏在：<a href="#reggaeton">Reggaeton</a><a href="#dembow">Dembow</a><a href="#son">Son cubano</a></p>`;
+    $(".b3menu").innerHTML=`<button type="button" class="b3go">再玩一次</button><button type="button" class="b3re">換速度</button><p>這個節奏在：<a href="#reggaeton">Reggaeton</a><a href="#dembow">Dembow</a><a href="#cumbiaton">Cumbiatón</a></p>`;
     $(".b3go").onclick=start;$(".b3re").onclick=()=>{menu();$(".b3go").focus()};$(".b3go").focus()}
   function stop(){clearInterval(timer);cancelAnimationFrame(raf);run=null;el.querySelectorAll(".now").forEach(e=>e.classList.remove("now"))}
   function open(){if(!el)build();back=document.activeElement;el.hidden=false;ovf=document.documentElement.style.overflow;document.documentElement.style.overflow="hidden";menu();$(".b3go").focus()}
