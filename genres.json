@@ -3199,13 +3199,6 @@
      "dup": true
     },
     {
-     "name": "Kryssy",
-     "tag": "women",
-     "city": "馬丁尼克",
-     "note": "馬丁尼克的 dancehall／shatta 女歌手，2025 年在法蘭西堡辦了第一場個人演唱會。",
-     "dup": true
-    },
-    {
      "name": "Lateena",
      "tag": "queer",
      "city": "蘇黎世",
@@ -3295,12 +3288,6 @@
      "url": "https://www.youtube.com/shorts/KoKVfmz0Jik",
      "title": "Shatta VS DanceHall - Hear similarities But notice the Differences",
      "note": "Afroplug，44 秒：shatta 和 dancehall 對照著聽"
-    },
-    {
-     "type": "youtube",
-     "url": "https://www.youtube.com/watch?v=vhmSoETSjxA",
-     "title": "Kryssy - Wine & Go Down",
-     "note": "Kryssy 官方頻道"
     }
    ],
    "images": [],
@@ -3449,6 +3436,12 @@
      "url": "https://www.youtube.com/watch?v=NgNnROdu48E",
      "title": "Cécinelle - PA TAW (Clip Officiel)",
      "note": "Cécinelle 官方頻道，2023；製作 Mikado、DJ Tutuss、JD"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=vhmSoETSjxA",
+     "title": "Kryssy - Wine & Go Down",
+     "note": "Kryssy 官方頻道"
     },
     {
      "type": "youtube",
