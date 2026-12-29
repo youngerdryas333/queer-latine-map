@@ -445,7 +445,7 @@ details.more p{font-size:17px}
 .r3key{display:flex;align-items:center;gap:6px;margin:6px 0 10px;font-size:14px;color:var(--mute)}.r3key i{width:12px;height:12px;background:var(--q)}.r3key i.k2{width:9px;height:9px;margin-left:10px;border-radius:50%;background:var(--w)}
 .r3lead{margin:0 0 8px;font-size:18px;line-height:1.6;color:var(--ink)}#r332 .more p{font-size:16px;line-height:1.75;margin:10px 0 0}#r332 .r3src{font-size:14px!important;color:var(--mute)}#r332 .r3src a{color:var(--w)}
 .r3btn{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.r3btn button{min-height:44px;padding:0 14px;border:2px solid var(--ink);background:transparent;color:var(--ink);font-family:inherit;font-size:15px;font-weight:700;cursor:pointer}.r3btn .r3play{background:var(--ink);color:#1a1714}.r3btn .r3play.on{background:var(--q);color:#fff}
-.r3go{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin:12px 0 0;font-size:15px;color:var(--mute)}.r3go a{color:var(--w);font-weight:700;padding:6px 0}
+.r3go{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;margin:8px 0 0;font-size:15px;color:var(--mute)}.r3go a{color:var(--w);font-weight:700;padding:6px 0}
 @media(max-width:1020px){.hright{flex:1 1 100%}}
 </style>
 </head>
@@ -465,8 +465,9 @@ details.more p{font-size:17px}
     <p class="r3key"><i class="k1"></i>重音<i class="k2"></i>大鼓</p>
     <p class="r3lead">把 8 個小拍分成 3、3、2，重音就落在第 1、4、7 拍。</p>
     <details class="more"><summary>看更多</summary><p>這個節奏型叫 tresillo，在撒哈拉以南的非洲音樂裡很常見，隨著大西洋奴隸貿易來到古巴，成為 habanera 和 son 的基礎。今天最好認的例子，就是 reggaeton 的 dembow。它的結構很簡單，換速度、換音色都還認得出來，所以能一路傳進各種 club 音樂。</p><p class="r3src">參考：<a href="https://www.ujam.com/blog/9-latin-rhythms-every-producer-should-know/" target="_blank" rel="noopener">UJAM</a>、<a href="https://en.wikipedia.org/wiki/Tresillo_(rhythm)" target="_blank" rel="noopener">Wikipedia：Tresillo</a></p></details>
-    <div class="r3btn"><button type="button" class="r3play" aria-pressed="false">▶ 聽節奏</button><button type="button" class="r3vid">看影片怎麼說 8:10</button></div>
+    <div class="r3btn"><button type="button" class="r3play" aria-pressed="false">▶ 聽節奏</button><button type="button" class="r3game">玩打拍子</button><button type="button" class="r3vid">看影片 8:10</button></div>
     <p class="r3go">去聽聽看：<a href="#son">Son cubano</a><a href="#reggaeton">Reggaeton</a><a href="#dembow">Dembow</a></p>
+    <p class="r3go">自己排節奏：<a href="https://swung.app/patterns/tresillo" target="_blank" rel="noopener">Swung 的 tresillo 互動課（英文）↗</a></p>
   </section><div class="stats" id="stats"></div></div>
 </div></header>
 <div class="ticker" aria-hidden="true"><div class="tk" id="tk"></div></div>
@@ -519,6 +520,7 @@ details.more p{font-size:17px}
 <script src="https://cdn.jsdelivr.net/npm/d3@7.8.5/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script src="tia-dance.js"></script>
+<link rel="stylesheet" href="beat332.css"><script src="beat332.js"></script>
 <link rel="stylesheet" href="y2k.css"><script src="y2k.js"></script><link rel="stylesheet" href="qparty.css">
 <script>
 {
@@ -1093,6 +1095,7 @@ const R3=(()=>{const box=$("r332"),btn=box.querySelector(".r3play"),c=[...box.qu
       setTimeout(()=>{if(on)c.forEach((e,i)=>e.classList.toggle("now",i===k))},Math.max(0,(next-ac.currentTime)*1000));next+=STEP;n++}};
   const stop=()=>{if(!on)return;on=false;clearInterval(t);c.forEach(e=>e.classList.remove("now"));btn.textContent="▶ 聽節奏";btn.classList.remove("on");btn.setAttribute("aria-pressed","false");if(ac)ac.suspend()};
   btn.onclick=()=>{if(on)return stop();const A=window.AudioContext||window.webkitAudioContext;if(!A)return;ac=ac||new A();ac.resume();on=true;n=0;next=ac.currentTime+.08;btn.textContent="■ 停止";btn.classList.add("on");btn.setAttribute("aria-pressed","true");tick();t=setInterval(tick,30)};
+  box.querySelector(".r3game").onclick=()=>{stop();window.BEAT332&&BEAT332.open()};
   box.querySelector(".r3vid").onclick=()=>{stop();const v=document.querySelector("#openVid .ovid");if(!v)return;if(!EMBED){window.open(v.dataset.url+"&t=490s","_blank","noopener");return}const w=v.cloneNode(false);w.dataset.start=490;openLB(w)};
   document.addEventListener("visibilitychange",()=>{if(document.hidden)stop()});
   return{stop}})();
