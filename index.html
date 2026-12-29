@@ -444,7 +444,7 @@ details.more p{font-size:17px}
 .r3ly{display:grid;grid-template-columns:86px repeat(16,minmax(0,1fr));gap:3px;margin-bottom:5px}.r3ly button{min-height:44px;word-break:keep-all;margin-right:5px;padding:0 6px;border:2px solid var(--ink);background:var(--ink);color:#1a1714;font-family:inherit;font-size:14px;font-weight:700;text-align:left;cursor:pointer}
 .r3ly i{display:grid;place-items:center;border:1px solid #4a433b;color:var(--mute);font:400 13px/1 var(--an)}.r3ly i.half{margin-left:4px}.r3ly i.x{background:var(--w);border-color:var(--w)}.r3ly i.hit{background:var(--q);border-color:var(--q);color:#fff}
 .r3ly.off button{background:none;color:var(--mute);border-color:#6d6457;text-decoration:line-through}.r3ly.guide.off button{text-decoration:none}.r3ly.off:not(.guide) i{opacity:.25}.r3ly i.now{outline:2px solid var(--ink);outline-offset:0;opacity:1!important}.r3ly i.x.now,.r3ly i.hit.now{background:#fff;color:#1a1714}
-.r3say{min-height:5.1em;margin:8px 0 0;font-size:17px;line-height:1.7;color:var(--ink)}.r3say b{color:var(--w)}.r3say a{color:var(--w);font-weight:700;white-space:nowrap}
+.r3say{min-height:5.1em;margin:8px 0 0;font-size:17px;line-height:1.7;color:var(--ink)}.r3say b{color:var(--w)}.r3say a{color:var(--w);font-weight:700;white-space:nowrap}.r3say .r3ig{display:flex;align-items:center;width:fit-content;min-height:44px;margin-top:10px;padding:0 14px;box-sizing:border-box;border:2px solid var(--w);font-size:15px;text-decoration:none}
 .r3key{flex-wrap:wrap}.r3key span{flex-basis:100%}
 @media(max-width:480px){.r3gen{grid-template-columns:1fr;gap:12px}.r3gen div+div{grid-template-columns:1fr 1fr}#r332{padding:16px 12px}.r3ly{grid-template-columns:74px repeat(16,minmax(0,1fr));gap:2px}.r3ly button{font-size:13px;padding:0 4px;margin-right:3px}}
 .r3key{display:flex;align-items:center;gap:6px;margin:6px 0 10px;font-size:14px;color:var(--mute)}.r3key i{width:12px;height:12px;background:var(--q)}.r3key i.k2{margin-left:10px;background:var(--w)}
@@ -1101,7 +1101,7 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&closeLB()){e.preven
    每層 [名稱, 音色, 鼓點, 其中負責打出 3-3-2 的格子（剛好同位置但不是在打 3-3-2 的不算）]；16 格是一小節的十六分音符。 */
 const R3=(()=>{const box=$("r332"),q=x=>box.querySelector(x),btn=q(".r3play"),G332=[0,3,6,8,11,14],Q=[0,4,8,12],EV=[0,2,4,6,8,10,12,14],ALL=[...Array(16).keys()];
   const GEN=[
-    {id:"cumbia",n:"Cumbia",alt:"反拍",bpm:88,say:"<b>主要的骨架是反拍，3-3-2 可以疊上去。</b>每一拍都是一組「恰－恰恰」，由 güira 刷出來。大鼓踩正拍，llamador 和 güira 的重音一起落在兩拍中間的反拍，身體就跟著左右搖。混進 reggaeton 的 dembow，3-3-2 就疊上來了，切到 Cumbiatón 就聽得到。",L:[["大鼓","kick",Q,[]],["Llamador","llam",[2,6,10,14],[]],["Güira","guira",[0,2,3,4,6,7,8,10,11,12,14,15],[]]]},
+    {id:"cumbia",n:"Cumbia",alt:"反拍",bpm:88,ig:"reel/DfkhfasTTZB",say:"<b>主要的骨架是反拍，3-3-2 可以疊上去。</b>每一拍都是一組「恰－恰恰」，由 güira 刷出來。大鼓踩正拍，llamador 和 güira 的重音一起落在兩拍中間的反拍，身體就跟著左右搖。混進 reggaeton 的 dembow，3-3-2 就疊上來了，切到 Cumbiatón 就聽得到。",L:[["大鼓","kick",Q,[]],["Llamador","llam",[2,6,10,14],[]],["Güira","guira",[0,2,3,4,6,7,8,10,11,12,14,15],[]]]},
     {id:"dancehall",n:"Dancehall",bpm:95,say:"<b>大鼓和小鼓合打 3-3-2。</b>大鼓打前兩下，小鼓補上第三下。",L:[["大鼓","kick",[0,3,8,11],[0,3,8,11]],["小鼓","snare",[6,14],[6,14]],["鈸","hat",EV,[]]]},
     {id:"reggaeton",n:"Reggaeton",bpm:95,sw:.15,say:"<b>3-3-2 很明顯，而且很沉。</b>大鼓每拍都踩，小鼓打在 3-3-2 的後兩下，就是「咚－恰－咚恰」的 dembow。低沉的貝斯整圈跟著 3-3-2 走，鈸打在反拍。小拍帶一點搖擺，不會太死板。",L:[["大鼓","kick",Q,[0,8]],["小鼓","snap",[3,6,11,14],[3,6,11,14]],["貝斯","sub",G332,G332],["鈸","hat2",[2,6,10,14],[]],["沙鈴＋康加","shkc",ALL,[]]]},
     {id:"cumbiaton",n:"Cumbiatón",bpm:108,say:"<b>3-3-2 加上 cumbia。</b>大鼓和小鼓是 reggaeton 的 dembow，上面疊 cumbia 的康加鼓，güira 的重音也照 cumbia 落在反拍。速度比 reggaeton 快，貝斯更厚。",L:[["大鼓","kick",Q,[0,8]],["小鼓","snap",[3,6,11,14],[3,6,11,14]],["康加鼓","cong",[4,6,7,12,14,15],[]],["Güira","guira",[0,2,3,4,6,7,8,10,11,12,14,15],[]],["貝斯","cbass",[0,8,14],[]]]},
@@ -1128,7 +1128,8 @@ const R3=(()=>{const box=$("r332"),q=x=>box.querySelector(x),btn=q(".r3play"),G3
     q(".r3bpm").textContent=`每分鐘約 ${g.bpm} 拍`;
     q(".r3grid").innerHTML=rows().map(([nm,,hit,p],r)=>`<div class="r3ly${r?"":" guide"}${mute[r]?" off":""}"><button type="button" data-l="${r}" aria-pressed="${!mute[r]}" aria-label="${r?nm:"3-3-2 提示音"}">${nm.replace("＋","＋<wbr>").replace("（","<wbr>（")}</button>${ALL.map(k=>`<i class="${hit.includes(k)?p.includes(k)?"hit":"x":""}${k===8?" half":""}">${r?"":"12312312"[k%8]}</i>`).join("")}</div>`).join("");
     q(".r3grid").querySelectorAll("button").forEach(b=>b.onclick=()=>{const r=+b.dataset.l;mute[r]=!mute[r];b.setAttribute("aria-pressed",!mute[r]);b.parentNode.classList.toggle("off",mute[r])});
-    q(".r3say").innerHTML=g.say+` <a href="#${g.id}">看 ${g.n} 頁面 →</a>`}
+    q(".r3say").innerHTML=g.say+` <a href="#${g.id}">看 ${g.n} 頁面 →</a>`+(g.ig?`<a class="r3ig" href="https://www.instagram.com/${g.ig}/" target="_blank" rel="noopener">▶ 看 ${g.n} 節奏示範（Instagram）</a>`:"");
+    const ig=q(".r3ig");if(ig&&EMBED)ig.onclick=e=>{e.preventDefault();stop();openIGPost(g.ig);$("lb").querySelector("button").focus()}}
   const tick=()=>{while(next<ac.currentTime+.12){const k=n%16,due=next+(k%2?(g.sw||0)*60/g.bpm/4:0),at=Math.max(due,ac.currentTime);rows().forEach(([,snd,hit],r)=>{if(!mute[r]&&hit.includes(k))S[snd](at,k)});cue.push([due,k]);next+=60/g.bpm/4;n++}};
   const draw=()=>{if(!on)return;const l=ac.outputLatency||0,now=ac.currentTime-(l<.5?l:0);let k=-1;while(cue.length&&cue[0][0]<=now)k=cue.shift()[1];
     if(k>=0)q(".r3grid").querySelectorAll(".r3ly").forEach(r=>[...r.querySelectorAll("i")].forEach((e,i)=>e.classList.toggle("now",i===k)));raf=requestAnimationFrame(draw)};
@@ -1143,7 +1144,7 @@ const R3=(()=>{const box=$("r332"),q=x=>box.querySelector(x),btn=q(".r3play"),G3
   const dlg=$("r3dlg"),tag=$("r3tag"),close=f=>{stop();if(dlg.hidden)return;dlg.hidden=true;document.documentElement.style.overflow="";if(f)tag.focus({preventScroll:true})};
   tag.onclick=()=>{dlg.hidden=false;dlg.scrollTop=0;document.documentElement.style.overflow="hidden";btn.focus()};
   box.querySelector(".r3x").onclick=()=>close(true);dlg.onclick=e=>{if(e.target===dlg)close(true)};
-  document.addEventListener("keydown",e=>{if(dlg.hidden||document.querySelector("#b332:not([hidden])"))return;
+  document.addEventListener("keydown",e=>{if(dlg.hidden||!$("lb").hidden||document.querySelector("#b332:not([hidden])"))return;
     if(e.key==="Escape"){e.preventDefault();e.stopImmediatePropagation();close(true)}
     else if(e.key==="Tab"){const f=[...dlg.querySelectorAll("button,a")],i=f.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}}},true);
   return{stop,close}})();
