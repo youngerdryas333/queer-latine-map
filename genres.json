@@ -3331,6 +3331,18 @@
      "note": "被稱為女性 shatta 的先驅，〈Mal à dit〉被 Mugler 選進 2021 年的時裝秀。"
     },
     {
+     "name": "Cécinelle",
+     "tag": "women",
+     "city": "馬丁尼克",
+     "note": "馬丁尼克的 dancehall／shatta 歌手，RTBF 談女性主義 shatta 時舉的例子之一。"
+    },
+    {
+     "name": "Shaydee's",
+     "tag": "women",
+     "city": "馬丁尼克",
+     "note": "2010 年代後期就在唱 shatta，RTBF 談女性主義 shatta 時舉的例子之一。"
+    },
+    {
      "name": "PSK",
      "tag": "club",
      "city": "馬丁尼克",
@@ -3341,6 +3353,18 @@
      "tag": "club",
      "city": "馬丁尼克",
      "note": "Shatta 的先驅之一；認為年輕女歌手唱得露骨，是對男性主導場景的合理回應（RCI 2026）。"
+    },
+    {
+     "name": "DJ Chinwax",
+     "tag": "resist",
+     "city": "馬丁尼克",
+     "note": "從 DJ、作曲開始，後來也自己唱；RTBF 談有政治意識的 shatta 時舉的例子之一。"
+    },
+    {
+     "name": "Mikado",
+     "tag": "club",
+     "city": "法蘭西堡",
+     "note": "1998 年生於法蘭西堡的製作人，〈Cvni〉和〈Pa Taw〉都有參與。"
     }
    ],
    "resistance": "場景長期由男性主導，歌詞常把女性當成身體來唱；2020 年代起，女歌手反過來用 shatta 唱自己的慾望和憤怒。也有歌手拿它談奴隸制、失業，還有香蕉園農藥 chlordecone 留下的污染。",
@@ -3389,6 +3413,18 @@
     },
     {
      "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=obtOBQ8Zvs8",
+     "title": "Shaydee's x Maureen x Mikado - Cvni (Clip Officiel)",
+     "note": "Shaydee's 官方頻道，2025"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=NgNnROdu48E",
+     "title": "Cécinelle - PA TAW (Clip Officiel)",
+     "note": "Cécinelle 官方頻道，2023；製作 Mikado、DJ Tutuss、JD"
+    },
+    {
+     "type": "youtube",
      "url": "https://www.youtube.com/watch?v=LFtIP9afba0",
      "title": "5 questions sur le shatta",
      "note": "Brut，4 分鐘，法語：shatta 是什麼"
@@ -3410,6 +3446,12 @@
      "url": "https://www.youtube.com/watch?v=KKtNzV3PBFk",
      "title": "Comment la vague shatta a inondé les charts",
      "note": "ARTE Tracks，16 分鐘，法語"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/track/3u023dY0esoiIcGwX1y6uu",
+     "title": "DJ Chinwax - Shatta",
+     "note": "2020 年單曲"
     }
    ],
    "images": [],
@@ -8562,6 +8604,114 @@
     {
      "t": "Les Ardentes：Shannon",
      "u": "https://lesardentes.be/en/concerts/shannon/"
+    }
+   ]
+  },
+  "cecinelle": {
+   "name": "Cécinelle",
+   "tagline": "馬丁尼克的 dancehall／shatta 歌手",
+   "from": "馬丁尼克",
+   "base": "馬丁尼克",
+   "countryEn": "France",
+   "lat": 14.64,
+   "lon": -61.02,
+   "points": [
+    "〈Pa Taw〉（2023）和製作人 Mikado、DJ Tutuss、JD 合作",
+    "2026 年 9 月發行單曲〈Nou Sav〉",
+    "RTBF 談女性主義 shatta 時舉的例子之一：女歌手自己唱身體、慾望和憤怒"
+   ],
+   "sources": [
+    {
+     "t": "RTBF Les Grenades：Le shatta, bien plus qu'une danse（2026）",
+     "u": "https://www.rtbf.be/article/le-shatta-bien-plus-qu-une-danse-11696980"
+    },
+    {
+     "t": "NRJ Antilles：Cécinelle, PA TAW",
+     "u": "https://nrjantilles.com/cecinelle-pa-taw/"
+    },
+    {
+     "t": "Zouk Generation：Cécinelle, Nou Sav（2026）",
+     "u": "https://www.zouk-generation.com/cecinelle-nou-sav-shatta-2026/"
+    }
+   ]
+  },
+  "shaydee-s": {
+   "name": "Shaydee's",
+   "tagline": "馬丁尼克的 shatta 歌手",
+   "from": "馬丁尼克",
+   "base": "馬丁尼克",
+   "countryEn": "France",
+   "lat": 14.64,
+   "lon": -61.02,
+   "points": [
+    "樂評人 Jonathan Bogart 稱為 2010 年代後期 shatta 的先驅之一",
+    "2025 年 1 月和 Maureen、Mikado 發行〈Cvni〉",
+    "RTBF 談女性主義 shatta 時舉的例子之一"
+   ],
+   "sources": [
+    {
+     "t": "RTBF Les Grenades：Le shatta, bien plus qu'une danse（2026）",
+     "u": "https://www.rtbf.be/article/le-shatta-bien-plus-qu-une-danse-11696980"
+    },
+    {
+     "t": "Jonathan Bogart：2025 Favorites, Martinique（2026）",
+     "u": "https://www.jonathanbogart.net/blog/2026/3/24/2025-favorites-martinique"
+    },
+    {
+     "t": "Shazam：Cvni",
+     "u": "https://www.shazam.com/en-us/song/1790715490/cvni"
+    }
+   ]
+  },
+  "dj-chinwax": {
+   "name": "DJ Chinwax",
+   "tagline": "馬丁尼克的 DJ、作曲人和歌手",
+   "from": "馬丁尼克",
+   "base": "馬丁尼克",
+   "countryEn": "France",
+   "lat": 14.64,
+   "lon": -61.02,
+   "points": [
+    "從 DJ、作曲開始，後來才拿起麥克風",
+    "2020 年發行單曲〈Shatta〉",
+    "RTBF 談有政治意識的 shatta 時舉的例子之一：這類歌會唱到奴隸制和農藥 chlordecone 的污染"
+   ],
+   "sources": [
+    {
+     "t": "RTBF Les Grenades：Le shatta, bien plus qu'une danse（2026）",
+     "u": "https://www.rtbf.be/article/le-shatta-bien-plus-qu-une-danse-11696980"
+    },
+    {
+     "t": "Pepseeactus：DJ Chinwax",
+     "u": "https://pepseeactus.com/artist/dj-chinwax/"
+    }
+   ]
+  },
+  "mikado": {
+   "name": "Mikado",
+   "tagline": "法蘭西堡的 shatta 製作人",
+   "from": "馬丁尼克",
+   "base": "馬丁尼克",
+   "countryEn": "France",
+   "lat": 14.64,
+   "lon": -61.02,
+   "points": [
+    "1998 年生於法蘭西堡，從 DJ 開始，後來做 beat",
+    "靠 shatta remix 打開名氣，2024 年參與 Damso 和 Kalash〈Alpha〉的作曲",
+    "Shaydee's 和 Maureen 的〈Cvni〉、Cécinelle 的〈Pa Taw〉都有參與"
+   ],
+   "sources": [
+    {
+     "t": "Pepseeactus：Mikado",
+     "u": "https://pepseeactus.com/beatmaker/mikado/"
+    },
+    {
+     "t": "Shazam：Cvni",
+     "u": "https://www.shazam.com/en-us/song/1790715490/cvni"
+    },
+    {
+     "t": "NRJ Antilles：Cécinelle, PA TAW",
+     "u": "https://nrjantilles.com/cecinelle-pa-taw/"
     }
    ]
   }
