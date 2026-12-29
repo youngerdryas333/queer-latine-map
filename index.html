@@ -437,14 +437,17 @@ details.more p{font-size:17px}
 #r3dlg{position:fixed;inset:0;z-index:88;display:grid;place-items:center;overflow:auto;padding:14px;background:rgba(10,8,7,.85)}#r3dlg[hidden]{display:none}
 #r3tag{display:flex;align-items:center;gap:10px;width:fit-content;min-height:44px;box-sizing:border-box;margin-top:16px;padding:0 14px 0 0;border:2px solid var(--ink);background:#1a1714;color:var(--ink);font-family:inherit;font-size:15px;font-weight:700;cursor:pointer;box-shadow:4px 4px 0 var(--q)}#r3tag b{align-self:stretch;display:grid;place-items:center;padding:0 12px;background:var(--w);color:#1a1714;font:400 20px/1 var(--an)}#r3tag:hover,#r3tag:focus-visible{box-shadow:4px 4px 0 var(--w);outline:none}
 .r3x{position:absolute;right:4px;top:6px;width:44px;height:44px;border:0;background:none;color:var(--ink);font:700 28px/1 system-ui;cursor:pointer}.r3txt{margin:16px 0 4px;font-size:16px;line-height:1.75;color:var(--ink)}#r332 .r3src{margin:10px 0 0}
-#r332{position:relative;width:min(460px,100%);box-sizing:border-box;padding:18px 20px;background:#1a1714;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--q)}
+#r332{position:relative;width:min(640px,100%);box-sizing:border-box;padding:18px 20px;background:#1a1714;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--q)}
 #r332 h2{margin:0 0 14px;font-size:23px;line-height:1.3;color:var(--ink)}
-.r3row{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px;padding-bottom:12px}
-.r3row i{position:relative;display:grid;place-items:center;height:42px;border:2px solid #6d6457;color:var(--mute);font:400 20px/1 var(--an)}
-.r3row i.gap{margin-left:5px}.r3row i.hit{background:var(--q);border-color:var(--ink);color:#fff}
-.r3row i.kick::after{content:"";position:absolute;bottom:-14px;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--w)}
-.r3row i.now{outline:3px solid var(--w);outline-offset:1px}.r3row i.hit.now{background:var(--w);color:#1a1714}
-.r3key{display:flex;align-items:center;gap:6px;margin:6px 0 10px;font-size:14px;color:var(--mute)}.r3key i{width:12px;height:12px;background:var(--q)}.r3key i.k2{width:9px;height:9px;margin-left:10px;border-radius:50%;background:var(--w)}
+.r3gen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}.r3gen button{min-height:44px;padding:4px 6px;border:2px solid #6d6457;background:none;color:var(--ink);font-family:inherit;font-size:15px;line-height:1.2;font-weight:700;cursor:pointer}.r3gen button[aria-pressed=true]{background:var(--w);border-color:var(--w);color:#1a1714}
+.r3main{align-items:center;margin:0 0 14px!important}.r3bpm{font-size:15px;color:var(--mute)}
+.r3ly{display:grid;grid-template-columns:86px repeat(16,minmax(0,1fr));gap:3px;margin-bottom:5px}.r3ly button{min-height:44px;margin-right:5px;padding:0 6px;border:2px solid var(--ink);background:var(--ink);color:#1a1714;font-family:inherit;font-size:14px;font-weight:700;text-align:left;cursor:pointer}
+.r3ly i{display:grid;place-items:center;border:1px solid #4a433b;color:var(--mute);font:400 13px/1 var(--an)}.r3ly i.half{margin-left:4px}.r3ly i.x{background:var(--w);border-color:var(--w)}.r3ly i.hit{background:var(--q);border-color:var(--q);color:#fff}
+.r3ly.off button{background:none;color:var(--mute);border-color:#6d6457;text-decoration:line-through}.r3ly.guide.off button{text-decoration:none}.r3ly.off:not(.guide) i{opacity:.25}.r3ly i.now{outline:2px solid var(--ink);outline-offset:0;opacity:1!important}.r3ly i.x.now,.r3ly i.hit.now{background:#fff;color:#1a1714}
+.r3say{min-height:5.1em;margin:8px 0 0;font-size:17px;line-height:1.7;color:var(--ink)}.r3say b{color:var(--w)}.r3say a{color:var(--w);font-weight:700;white-space:nowrap}
+.r3key{flex-wrap:wrap}.r3key span{flex-basis:100%}
+@media(max-width:480px){#r332{padding:16px 12px}.r3ly{grid-template-columns:74px repeat(16,minmax(0,1fr));gap:2px}.r3ly button{font-size:13px;padding:0 4px;margin-right:3px}}
+.r3key{display:flex;align-items:center;gap:6px;margin:6px 0 10px;font-size:14px;color:var(--mute)}.r3key i{width:12px;height:12px;background:var(--q)}.r3key i.k2{margin-left:10px;background:var(--w)}
 .r3lead{margin:0 0 8px;font-size:18px;line-height:1.6;color:var(--ink)}#r332 .more p{font-size:16px;line-height:1.75;margin:10px 0 0}#r332 .r3src{font-size:14px!important;color:var(--mute)}#r332 .r3src a{color:var(--w)}
 .r3btn{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.r3btn button{min-height:44px;padding:0 14px;border:2px solid var(--ink);background:transparent;color:var(--ink);font-family:inherit;font-size:15px;font-weight:700;cursor:pointer}.r3btn .r3play{background:var(--ink);color:#1a1714}.r3btn .r3play.on{background:var(--q);color:#fff}
 .r3go{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;margin:8px 0 0;font-size:15px;color:var(--mute)}.r3go a{color:var(--w);font-weight:700;padding:6px 0}
@@ -459,7 +462,7 @@ details.more p{font-size:17px}
   <div class="opening" id="openBody">
     <p>攤開世界地圖，這次我們從 Land of a Thousand Rhythms - 哥倫比亞出發，沿著加勒比海往四周擴散。在殖民與反抗之間，音樂在戰火中蔓延。</p>
     <p>當我們掙脫父權的框架，中南美洲的音樂會呈現出什麼樣貌？而我們口中的「拉丁」，又是誰的拉丁？</p>
-  </div><div id="openVid"></div><button type="button" id="r3tag" aria-haspopup="dialog"><b>3-3-2</b>影片裡的節奏，聽聽看 →</button><nav class="jump" aria-label="開場段落"><a href="#naming">命名：你的拉丁不是他們的拉丁</a><a href="#queer">為什麼是酷兒</a><button type="button" data-go="mapSec">看地圖 ↓</button></nav></div>
+  </div><div id="openVid"></div><button type="button" id="r3tag" aria-haspopup="dialog"><b>3-3-2</b>影片裡的節奏，換曲風聽聽看 →</button><nav class="jump" aria-label="開場段落"><a href="#naming">命名：你的拉丁不是他們的拉丁</a><a href="#queer">為什麼是酷兒</a><button type="button" data-go="mapSec">看地圖 ↓</button></nav></div>
   <div class="stats" id="stats"></div>
 </div></header>
 <div class="ticker" aria-hidden="true"><div class="tk" id="tk"></div></div>
@@ -484,8 +487,8 @@ details.more p{font-size:17px}
   </div>
   <div class="time">
     <label for="yr">顯示在這一年以前成形的風格</label>
-    <output id="yrv">2025</output>
-    <input type="range" id="yr" min="1800" max="2025" step="1" value="2025">
+    <output id="yrv">2026</output>
+    <input type="range" id="yr" min="1800" max="2026" step="1" value="2026">
     <button class="btn" id="play">播放年代</button>
   </div>
 </div></section>
@@ -510,15 +513,17 @@ details.more p{font-size:17px}
 </div>
 
 <div id="r3dlg" role="dialog" aria-modal="true" aria-labelledby="r3h" hidden><section id="r332"><button type="button" class="r3x" aria-label="關閉">×</button>
-    <h2 id="r3h">3-3-2：聽一次就認得</h2>
-    <div class="r3row" role="img" aria-label="8 個小拍分成 3、3、2，重音在第 1、4、7 拍，大鼓在第 1、5 拍"><i class="hit kick">1</i><i class="">2</i><i class="">3</i><i class="hit gap">1</i><i class=" kick">2</i><i class="">3</i><i class="hit gap">1</i><i class="">2</i></div>
-    <p class="r3key"><i class="k1"></i>重音<i class="k2"></i>大鼓</p>
-    <p class="r3lead">把 8 個小拍分成 3、3、2，重音就落在第 1、4、7 拍。</p>
-    <div class="r3btn"><button type="button" class="r3play" aria-pressed="false">▶ 聽節奏</button><button type="button" class="r3game">玩打拍子</button><button type="button" class="r3vid">看影片 8:10</button></div>
-    <p class="r3txt">這個節奏型叫 tresillo，在撒哈拉以南的非洲音樂裡很常見，隨著大西洋奴隸貿易來到古巴，成為 habanera 和 son 的基礎。今天最好認的例子，就是 reggaeton 的 dembow。它的結構很簡單，換速度、換音色都還認得出來，所以能一路傳進各種 club 音樂。</p>
-    <p class="r3go">去聽聽看：<a href="#son">Son cubano</a><a href="#reggaeton">Reggaeton</a><a href="#dembow">Dembow</a></p>
+    <h2 id="r3h">3-3-2：換個曲風聽聽看</h2>
+    <p class="r3lead">把 8 個小拍分成 3、3、2，重音落在每組的第一拍。切換曲風，聽聽看它躲在哪裡。</p>
+    <div class="r3gen" role="group" aria-label="選曲風"></div>
+    <div class="r3btn r3main"><button type="button" class="r3play" aria-pressed="false">▶ 播放</button><span class="r3bpm"></span></div>
+    <div class="r3grid"></div>
+    <p class="r3key"><i class="k1"></i>落在 3-3-2 上<i class="k2"></i>其他鼓點<span>點樂器名稱可以開關那一層；點「3-3-2」會加上提示音</span></p>
+    <p class="r3say" aria-live="polite"></p>
+    <div class="r3btn"><button type="button" class="r3game">挑戰：自己打 3-3-2</button><button type="button" class="r3vid">看影片 8:10</button></div>
+    <p class="r3txt">這個節奏型叫 tresillo，在撒哈拉以南的非洲音樂裡很常見，隨著大西洋奴隸貿易來到古巴，成為 habanera 和 son 的基礎。</p>
     <p class="r3go">自己排節奏：<a href="https://swung.app/patterns/tresillo" target="_blank" rel="noopener">Swung 的 tresillo 互動課（英文）↗</a></p>
-    <p class="r3src">參考：<a href="https://www.ujam.com/blog/9-latin-rhythms-every-producer-should-know/" target="_blank" rel="noopener">UJAM</a>、<a href="https://en.wikipedia.org/wiki/Tresillo_(rhythm)" target="_blank" rel="noopener">Wikipedia：Tresillo</a></p>
+    <p class="r3src">鼓點是簡化過的基本型，每首歌會有變化。參考：<a href="https://www.ujam.com/blog/9-latin-rhythms-every-producer-should-know/" target="_blank" rel="noopener">UJAM</a>、<a href="https://en.wikipedia.org/wiki/Tresillo_(rhythm)" target="_blank" rel="noopener">Tresillo</a>、<a href="https://en.wikipedia.org/wiki/Tumbao" target="_blank" rel="noopener">Tumbao</a>、<a href="https://jamzone.musicwill.org/wp-content/uploads/2021/04/Cumbia-Print-Lessons-2.pdf" target="_blank" rel="noopener">Music Will（cumbia）</a>、<a href="https://www.musicradar.com/how-to/how-to-program-dancehall-drum-patterns" target="_blank" rel="noopener">MusicRadar（dancehall）</a>、<a href="https://orphiq.com/resources/what-is-dembow" target="_blank" rel="noopener">Orphiq（dembow）</a>、<a href="https://www.zmmusic.com.ar/us/blog/posts/como-hacer-guaracha-fl-studio-c840df5daf7f" target="_blank" rel="noopener">ZM Music（guaracha）</a></p>
   </section></div>
 <script src="https://cdn.jsdelivr.net/npm/d3@7.8.5/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
@@ -537,7 +542,8 @@ const HOME=[58,-8],START=[-74.3,4.6],AFR=[-5,-14],esc=s=>String(s??"").replace(/
 const $=id=>document.getElementById(id);
 const EMBED=(()=>{try{return window.self===window.top}catch(e){return false}})();
 
-let ROUTE=[],EXTRA=[],INTRO=null,QUEER=null,OPENM=[],SEQ=[],G=[],F=[],A=[],TALK=[],byId={},world,filt="all",maxY=2025,rot=[...HOME],zoom=1.3,hover=null,ORDER=[];
+const NOW=Math.max(2026,new Date().getFullYear());$("yr").max=NOW;$("yr").value=NOW;$("yrv").textContent=NOW;   /* 年代滑桿的終點跟著當年走 */
+let ROUTE=[],EXTRA=[],INTRO=null,QUEER=null,OPENM=[],SEQ=[],G=[],F=[],A=[],TALK=[],byId={},world,filt="all",maxY=NOW,rot=[...HOME],zoom=1.3,hover=null,ORDER=[];
 const proj=d3.geoOrthographic().clipAngle(90).precision(.6),path=d3.geoPath(proj),grat=d3.geoGraticule10();
 const pass=g=>g.year<=maxY&&(filt==="all"||g.tags.includes(filt));
 const pos=id=>{const o=byId[id];return o?[o.lon,o.lat]:null};
@@ -657,7 +663,7 @@ $("home").onclick=()=>spin([...HOME],1.3);$("africa").onclick=()=>spin([...AFR],
 const yr=$("yr");yr.oninput=()=>{maxY=+yr.value;$("yrv").textContent=maxY;list();draw()};
 let timer=null;
 $("play").onclick=()=>{if(timer){clearInterval(timer);timer=null;$("play").textContent="播放年代";return}
-  let y=1800;$("play").textContent="停止";timer=setInterval(()=>{y+=5;if(y>=2025){y=2025;clearInterval(timer);timer=null;$("play").textContent="播放年代"}yr.value=y;yr.oninput()},120)};
+  let y=1800;$("play").textContent="停止";timer=setInterval(()=>{y+=5;if(y>=NOW){y=NOW;clearInterval(timer);timer=null;$("play").textContent="播放年代"}yr.value=y;yr.oninput()},120)};
 
 function list(){
   $("list").innerHTML=ORDER.map(g=>`<a class="row${pass(g)?"":" dim"}" href="#${esc(g.id)}"><span class="y">${esc(g.year)}</span><span class="n">${esc(g.name)}</span><span class="p">${esc(g.country)}・${esc(g.place.split("（")[0])}</span><span class="ds">${g.tags.map(t=>`<span class="dot d-${esc(t)}" title="${esc(TAGS[t]||t)}"></span>`).join("")}</span></a>`).join("");
@@ -1091,13 +1097,41 @@ function startSubs(url,cap){
   }).catch(()=>{cap.textContent="中文字幕載入失敗"})}
 function stopSubs(){clearInterval(subT);subT=null;if(subP){try{subP.destroy()}catch(e){}subP=null}}
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&closeLB()){e.preventDefault();e.stopImmediatePropagation()}},true);
-/* the 3-3-2 card: made with the browser's own sound generator, no audio files */
-const R3=(()=>{const box=$("r332"),btn=box.querySelector(".r3play"),c=[...box.querySelectorAll(".r3row i")],STEP=60/95/4;let ac=null,t=0,next=0,n=0,on=false;
-  const tone=(at,f0,f1,len,vol,type)=>{const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.setValueAtTime(f0,at);o.frequency.exponentialRampToValueAtTime(f1,at+len);g.gain.setValueAtTime(vol,at);g.gain.exponentialRampToValueAtTime(.001,at+len);o.connect(g).connect(ac.destination);o.start(at);o.stop(at+len)};
-  const tick=()=>{while(next<ac.currentTime+.12){const k=n%8;if(k===0||k===4)tone(next,130,45,.2,.8,"sine");if(k===0||k===3||k===6)tone(next,880,620,.07,.35,"triangle");
-      setTimeout(()=>{if(on)c.forEach((e,i)=>e.classList.toggle("now",i===k))},Math.max(0,(next-ac.currentTime)*1000));next+=STEP;n++}};
-  const stop=()=>{if(!on)return;on=false;clearInterval(t);c.forEach(e=>e.classList.remove("now"));btn.textContent="▶ 聽節奏";btn.classList.remove("on");btn.setAttribute("aria-pressed","false");if(ac)ac.suspend()};
-  btn.onclick=()=>{if(on)return stop();const A=window.AudioContext||window.webkitAudioContext;if(!A)return;ac=ac||new A();ac.resume();on=true;n=0;next=ac.currentTime+.08;btn.textContent="■ 停止";btn.classList.add("on");btn.setAttribute("aria-pressed","true");tick();t=setInterval(tick,30)};
+/* 3-3-2 視窗：換曲風、拆拍子。16 格；聲音由瀏覽器即時合成，沒有音檔。
+   每層 [名稱, 音色, 鼓點, 其中算 3-3-2 骨架的格子]；son 的 16 格是兩小節的八分音符，其他是一小節的十六分音符。 */
+const R3=(()=>{const box=$("r332"),q=x=>box.querySelector(x),btn=q(".r3play"),G332=[0,3,6,8,11,14],Q=[0,4,8,12],EV=[0,2,4,6,8,10,12,14],ALL=[...Array(16).keys()];
+  const DEM=[["大鼓","kick",Q,[0,8]],["小鼓","snare",[3,6,11,14],[3,6,11,14]],["鈸","hat",EV,[]]];
+  const GEN=[
+    {id:"son",n:"Son cubano",bpm:87,say:"<b>3-3-2 藏在 clave 的前三下。</b>後兩下換位置回應它。貝斯整圈都跟著 3-3-2，但跳過第一拍，聽起來一直往前傾。",L:[["貝斯","bass",[3,6,11,14],[3,6,11,14]],["Clave","clave",[0,3,6,10,12],[0,3,6]],["邦哥鼓","bongo",ALL,[]]]},
+    {id:"cumbia",n:"Cumbia",bpm:88,say:"<b>這裡帶路的不是 3-3-2。</b>大鼓踩穩每一拍，llamador 打在兩拍中間，güira 刷出「恰、恰恰」，身體就跟著左右搖。",L:[["大鼓","kick",Q,[]],["Llamador","llam",[2,6,10,14],[]],["Güira","guira",[0,2,3,4,6,7,8,10,11,12,14,15],[]]]},
+    {id:"dancehall",n:"Dancehall",bpm:95,say:"<b>大鼓和小鼓合打 3-3-2。</b>大鼓打前兩下，小鼓補上第三下。",L:[["大鼓","kick",[0,3,8,11],[0,3,8,11]],["小鼓","snare",[6,14],[6,14]],["鈸","hat",EV,[]]]},
+    {id:"reggaeton",n:"Reggaeton",bpm:92,say:"<b>3-3-2 很明顯。</b>大鼓每拍都踩，小鼓打在 3-3-2 的後兩下，就是「咚－恰－咚恰」的 dembow。",L:DEM},
+    {id:"dembow",n:"Dembow dominicano",bpm:120,say:"<b>跟 reggaeton 同一副骨架，速度快很多。</b>切回 reggaeton 比比看，身體的反應完全不同。",L:DEM},
+    {id:"guaracha",n:"Guaracha",bpm:130,say:"<b>這裡帶路的是大鼓。</b>大鼓每拍都踩，跟 house 一樣，康加鼓在縫隙裡跑。康加鼓每首歌不同，這裡用常見的 tumbao 打法示範。",L:[["大鼓","kick",Q,[]],["康加鼓","conga",[2,6,7,10,14,15],[]],["拍手＋鈸","claphat",[2,4,6,10,12,14],[]]]}];
+  let g=GEN[3],mute=[true,false,false,false],ac=null,out,nz,t=0,raf=0,next=0,n=0,on=false,cue=[];   /* mute[0] = 3-3-2 提示音 */
+  const env=(at,len,vol)=>{const e=ac.createGain();e.gain.setValueAtTime(vol,at);e.gain.exponentialRampToValueAtTime(.001,at+len);e.connect(out);return e};
+  const tone=(at,f0,f1,len,vol,type)=>{const o=ac.createOscillator();o.type=type;o.frequency.setValueAtTime(f0,at);o.frequency.exponentialRampToValueAtTime(f1,at+len);o.connect(env(at,len,vol));o.start(at);o.stop(at+len)};
+  const noise=(at,type,f,len,vol)=>{const b=ac.createBufferSource(),l=ac.createBiquadFilter();b.buffer=nz;l.type=type;l.frequency.value=f;b.connect(l).connect(env(at,len,vol));b.start(at,Math.random()*.5);b.stop(at+len)};
+  const S={kick:a=>tone(a,140,45,.2,.85,"sine"),snare:a=>{noise(a,"bandpass",2200,.13,.6);tone(a,240,170,.08,.3,"triangle")},hat:a=>noise(a,"highpass",8000,.04,.16),
+    clave:a=>tone(a,2300,2200,.06,.4,"sine"),bass:(a,k)=>{const f=k===6||k===14?110:82.4;tone(a,f,f*.98,.3,.75,"triangle")},bongo:(a,k)=>tone(a,k%8===6?330:480,k%8===6?290:430,.06,k%4===0?.24:.1,"sine"),
+    llam:a=>tone(a,330,250,.12,.5,"sine"),guira:(a,k)=>noise(a,"bandpass",5500,k%4===0?.11:.045,k%4===0?.3:.22),
+    conga:(a,k)=>k%8===2?noise(a,"bandpass",1500,.05,.5):tone(a,215,190,.16,.5,"sine"),claphat:(a,k)=>k%8===4?noise(a,"bandpass",1500,.12,.6):noise(a,"highpass",7500,.07,.2),guide:a=>tone(a,1250,1150,.05,.3,"square")};
+  const rows=()=>[["3-3-2","guide",G332,G332],...g.L];
+  function paint(){
+    q(".r3gen").innerHTML=GEN.map(x=>`<button type="button" data-g="${x.id}" aria-pressed="${x===g}">${x.n}</button>`).join("");
+    q(".r3gen").querySelectorAll("button").forEach(b=>b.onclick=()=>{g=GEN.find(x=>x.id===b.dataset.g);paint();q(`[data-g="${g.id}"]`).focus({preventScroll:true});if(!on)play()});
+    q(".r3bpm").textContent=`每分鐘約 ${g.bpm} 拍`;
+    q(".r3grid").innerHTML=rows().map(([nm,,hit,p],r)=>`<div class="r3ly${r?"":" guide"}${mute[r]?" off":""}"><button type="button" data-l="${r}" aria-pressed="${!mute[r]}" aria-label="${r?nm:"3-3-2 提示音"}">${nm}</button>${ALL.map(k=>`<i class="${hit.includes(k)?p.includes(k)?"hit":"x":""}${k===8?" half":""}">${r?"":"12312312"[k%8]}</i>`).join("")}</div>`).join("");
+    q(".r3grid").querySelectorAll("button").forEach(b=>b.onclick=()=>{const r=+b.dataset.l;mute[r]=!mute[r];b.setAttribute("aria-pressed",!mute[r]);b.parentNode.classList.toggle("off",mute[r])});
+    q(".r3say").innerHTML=g.say+` <a href="#${g.id}">看 ${g.n} 頁面 →</a>`}
+  const tick=()=>{while(next<ac.currentTime+.12){const k=n%16,at=Math.max(next,ac.currentTime);rows().forEach(([,snd,hit],r)=>{if(!mute[r]&&hit.includes(k))S[snd](at,k)});cue.push([next,k]);next+=60/g.bpm/4;n++}};
+  const draw=()=>{if(!on)return;const l=ac.outputLatency||0,now=ac.currentTime-(l<.5?l:0);let k=-1;while(cue.length&&cue[0][0]<=now)k=cue.shift()[1];
+    if(k>=0)q(".r3grid").querySelectorAll(".r3ly").forEach(r=>[...r.querySelectorAll("i")].forEach((e,i)=>e.classList.toggle("now",i===k)));raf=requestAnimationFrame(draw)};
+  const stop=()=>{if(!on)return;on=false;clearInterval(t);cancelAnimationFrame(raf);cue=[];box.querySelectorAll(".now").forEach(e=>e.classList.remove("now"));btn.textContent="▶ 播放";btn.classList.remove("on");btn.setAttribute("aria-pressed","false");if(ac)ac.suspend()};
+  const play=()=>{const A=window.AudioContext||window.webkitAudioContext;if(!A||on)return;
+    if(!ac){ac=new A();out=ac.createDynamicsCompressor();out.connect(ac.destination);nz=ac.createBuffer(1,ac.sampleRate,ac.sampleRate);const d=nz.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1}
+    ac.resume();on=true;n=0;next=ac.currentTime+.08;btn.textContent="■ 停止";btn.classList.add("on");btn.setAttribute("aria-pressed","true");tick();t=setInterval(tick,30);draw()};
+  btn.onclick=()=>on?stop():play();paint();
   box.querySelector(".r3game").onclick=()=>{stop();window.BEAT332&&BEAT332.open()};
   box.querySelector(".r3vid").onclick=()=>{close();const v=document.querySelector("#openVid .ovid");if(!v)return;if(!EMBED){window.open(v.dataset.url+"&t=490s","_blank","noopener");return}const w=v.cloneNode(false);w.dataset.start=490;openLB(w)};
   document.addEventListener("visibilitychange",()=>{if(document.hidden)stop()});
