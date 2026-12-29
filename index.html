@@ -453,13 +453,14 @@ details.more p{font-size:17px}
 .r3go{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;margin:8px 0 0;font-size:15px;color:var(--mute)}.r3go a{color:var(--w);font-weight:700;padding:6px 0}
 .pcnote{display:none}
 @media (max-width:767px) and (pointer:coarse),(max-width:950px) and (max-height:500px) and (pointer:coarse){.pcnote{display:block;margin:0 0 10px;font-size:14px;line-height:1.4;color:var(--ink)}.mnote.ph:not([hidden]){margin-bottom:2px}}
+.logo img{flex:none}.logo .towel{position:relative;z-index:2;flex:none;display:inline-flex;align-items:center;min-height:32px;padding:2px 10px;border:2px solid var(--ink);color:var(--ink);font-size:14px;font-weight:700;line-height:1.3;text-decoration:none;white-space:nowrap}.logo .towel:hover,.logo .towel:focus-visible{background:var(--ink);color:#1a1714}@media (pointer:coarse){.logo .towel{min-height:44px;padding:2px 12px}}
 </style>
 </head>
 <body>
-<script>if(document.documentElement.classList.contains("wel")){const f=document.createElement("iframe");f.id="welcomeLayer";f.title="歡迎";f.src="welcome.html?layer=1";f.setAttribute("allow","autoplay; fullscreen; encrypted-media; clipboard-write; picture-in-picture");f.onload=()=>{try{f.focus();f.contentWindow.focus()}catch(e){}};document.body.appendChild(f)}</script>
+<script>/* 歡迎頁疊在地圖上（同一頁，全螢幕不會斷）：第一次進來自動開，之後可從頁首「歡迎頁」再開 */window.__openWelcome=()=>{if(document.getElementById("welcomeLayer"))return;document.documentElement.classList.add("wel");const f=document.createElement("iframe");f.id="welcomeLayer";f.title="歡迎";f.src="welcome.html?layer=1";f.setAttribute("allow","autoplay; fullscreen; encrypted-media; clipboard-write; picture-in-picture");f.onload=()=>{try{f.focus();f.contentWindow.focus()}catch(e){}};document.body.appendChild(f)};if(document.documentElement.classList.contains("wel"))window.__openWelcome()</script>
 <div id="vMap">
 <header class="band top"><div class="wrap">
-  <div><div class="logo"><img src="nectar-logo.png" alt="nectar"><span>× 中南美洲與加勒比海・黑色大西洋舞曲</span></div>
+  <div><div class="logo"><img src="nectar-logo.png" alt="nectar"><span>× 中南美洲與加勒比海・黑色大西洋舞曲</span><a class="towel" href="welcome.html" onclick="if(window.top===window&&!event.metaKey&&!event.ctrlKey&&!event.shiftKey){event.preventDefault();window.__openWelcome()}">歡迎頁</a></div>
   <h1 id="openTitle">酷兒拉丁搖<span id="openSub">殖民的鼓，酷兒的舞</span></h1>
   <div class="opening" id="openBody">
     <p>攤開世界地圖，這次我們從 Land of a Thousand Rhythms - 哥倫比亞出發，沿著加勒比海往四周擴散。在殖民與反抗之間，音樂在戰火中蔓延。</p>
