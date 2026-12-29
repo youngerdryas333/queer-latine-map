@@ -3192,6 +3192,13 @@
      "note": "曾被稱為「Queen of Dancehall」。她的 slack 表演在牙買加部分地區被禁，同樣露骨的男性表演卻沒有，這個雙重標準促成她的〈Freedom of Speech〉。"
     },
     {
+     "name": "Spice",
+     "tag": "women",
+     "city": "波特摩爾",
+     "note": "牙買加歌手，入行超過 20 年。2018 年的〈Black Hypocrisy〉談黑人社群裡的膚色歧視。",
+     "dup": true
+    },
+    {
      "name": "Shenseea",
      "tag": "women",
      "city": "京斯敦",
@@ -3238,6 +3245,14 @@
     {
      "t": "MasterClass：Dancehall Music Guide（2022）",
      "u": "https://www.masterclass.com/articles/dancehall-music"
+    },
+    {
+     "t": "Wikipedia：Spice",
+     "u": "https://en.wikipedia.org/wiki/Spice_(musician)"
+    },
+    {
+     "t": "GRAMMY.com：Spice 專訪（2024）",
+     "u": "https://grammy.com/news/spice-dancehall-legend-new-album-mirror-25-interview"
     }
    ],
    "see": [
@@ -3276,6 +3291,12 @@
      "url": "https://www.youtube.com/watch?v=LzGCqIZco5M",
      "title": "Lateena X Bony Fly - DON (Official video)",
      "note": "Lateena 官方頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3yHmiixs3qI",
+     "title": "Spice - So Mi Like It (Raw)",
+     "note": "Spice 官方 VEVO"
     },
     {
      "type": "youtube",
@@ -8939,6 +8960,30 @@
     {
      "t": "Patta：Bubbling in the 90s",
      "u": "https://www.patta.nl/blogs/news/bubbling-in-the-90s"
+    }
+   ]
+  },
+  "spice": {
+   "name": "Spice",
+   "tagline": "牙買加 dancehall 歌手",
+   "from": "Spanish Town（牙買加）",
+   "base": "波特摩爾",
+   "countryEn": "Jamaica",
+   "lat": 17.95,
+   "lon": -76.88,
+   "points": [
+    "本名 Grace Hamilton，1982 年生，入行超過 20 年",
+    "2018 年的〈Black Hypocrisy〉談黑人社群裡的膚色歧視",
+    "2021 年首張專輯《10》入圍葛萊美最佳雷鬼專輯"
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia：Spice",
+     "u": "https://en.wikipedia.org/wiki/Spice_(musician)"
+    },
+    {
+     "t": "GRAMMY.com：Spice 專訪（2024）",
+     "u": "https://grammy.com/news/spice-dancehall-legend-new-album-mirror-25-interview"
     }
    ]
   }
