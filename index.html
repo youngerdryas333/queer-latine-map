@@ -392,7 +392,7 @@ details.more p{font-size:17px}
 .pc .gocap{font-size:15px}
 .pc.stk.nx{font-size:18px}
 .mlegend{position:absolute;left:14px;top:14px;display:flex;flex-direction:column;gap:6px;background:rgba(26,23,20,.82);padding:10px 12px;border:2px solid var(--ink);font-size:15px;font-weight:700;color:var(--ink);pointer-events:none;z-index:2}
-.mlegend span{display:flex;align-items:center;gap:8px}.mlegend i{display:inline-block;flex:none}
+.mlegend span{display:flex;align-items:center;gap:8px}.mlegend i{display:inline-block;flex:none}.mlegend [hidden]{display:none}.lg-s{width:10px;height:10px;margin:0 3px;border-radius:50%;background:#6f655b;border:1px solid #eee5d3}.pin.dim{cursor:default}.links .soon{border:2px dashed rgba(238,229,211,.35);padding:8px 12px;font-size:15px;color:var(--mute)}.links .soon small{display:block;font-size:12px;margin-top:2px}.ghead .rel .soon{font-size:17px}.links .soon small,.ghead .rel .soon small{font-size:14px}.soonpg{min-height:60vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:16px}.soonpg h2{margin:0;font-size:clamp(34px,6vw,72px)}.soonpg p{margin:0;font-size:20px}
 .lg-c{width:16px;height:12px;background:#e9b3c3;border:1px solid #2b2621}.lg-r{width:22px;height:4px;background:#d1497c}.lg-x{width:22px;height:0;border-top:2px dashed #f08ab0;opacity:.8}
 #globe text.rlab{paint-order:stroke;stroke:#140c17;stroke-width:3.5px;stroke-linejoin:round}
 #globe text.clab{stroke:none;font-weight:400}
@@ -482,7 +482,7 @@ details.more p{font-size:17px}
       <button class="btn" id="home">哥倫比亞</button>
       <button class="btn" id="africa">非洲</button>
     </div>
-    <div class="mlegend" aria-hidden="true"><span><i class="lg-c"></i>粉紅＝有收錄曲風的國家</span></div>
+    <div class="mlegend" aria-hidden="true"><span><i class="lg-c"></i>粉紅＝有收錄曲風的國家</span><span id="lgSoon" hidden><i class="lg-s"></i>暗點＝整理中</span></div>
     <div class="hint">點光點進入頁面・拖曳旋轉・<span class="kb">滾輪或</span>雙指縮放</div>
   </div>
   <div class="time">
@@ -495,8 +495,9 @@ details.more p{font-size:17px}
 <section class="band" id="namingSec" hidden><div class="wrap" id="namingBox"></div></section>
 <section class="band" id="queerSec" hidden><div class="wrap" id="queerBox"></div></section>
 <section class="band"><div class="wrap">
-  <h2 class="sec">依年代排序的所有風格</h2>
+  <h2 class="sec">依年代排序的風格</h2>
   <div class="list" id="list"></div>
+  <p class="note" id="soonN" hidden></p>
   <p class="note">年代為大致成形或首次錄音的時間，只用來排序；詳細說法和爭議寫在每一頁裡。</p>
 </div></section>
 </main>
@@ -514,7 +515,7 @@ details.more p{font-size:17px}
 
 <div id="r3dlg" role="dialog" aria-modal="true" aria-labelledby="r3h" hidden><section id="r332"><button type="button" class="r3x" aria-label="關閉">×</button>
     <h2 id="r3h">3-3-2：換個曲風聽聽看</h2>
-    <p class="r3lead">把 8 個小拍分成 3、3、2，重音落在每組的第一拍。切換曲風，聽聽看它躲在哪裡，再跟別的骨架比比看。</p>
+    <p class="r3lead">把 8 個小拍分成 3、3、2，重音落在每組的第一拍。切換曲風，聽聽看它躲在哪裡，再比較拍子是怎麼帶的。</p>
     <div class="r3gen" role="group" aria-label="選曲風"></div>
     <div class="r3btn r3main"><button type="button" class="r3play" aria-pressed="false">▶ 播放</button><span class="r3bpm"></span></div>
     <div class="r3grid"></div>
@@ -543,6 +544,10 @@ const $=id=>document.getElementById(id);
 const EMBED=(()=>{try{return window.self===window.top}catch(e){return false}})();
 
 const NOW=Math.max(2026,new Date().getFullYear());$("yr").max=NOW;$("yr").value=NOW;$("yrv").textContent=NOW;   /* 年代滑桿的終點跟著當年走 */
+/* 只開放部分曲風（genres.json 的 "open"）：沒開放的放在 SOON／SOONA，不進 byId，所以清單、數字、上下頁、年代、篩選都只看得到開放的 */
+let SOON={},SOONA={},FALL=[];
+const soonOf=h=>{h=String(h||"").replace(/^#/,"");return SOON[h]||(h.startsWith("artist-")?SOONA[h.slice(7)]:null)||null};
+const soonTag=(t,sub)=>`<span class="soon">${esc(t)}<small>${sub?esc(sub)+"・":""}整理中</small></span>`;
 let ROUTE=[],EXTRA=[],INTRO=null,QUEER=null,OPENM=[],SEQ=[],G=[],F=[],A=[],TALK=[],byId={},world,filt="all",maxY=NOW,rot=[...HOME],zoom=1.3,hover=null,ORDER=[];
 const proj=d3.geoOrthographic().clipAngle(90).precision(.6),path=d3.geoPath(proj),grat=d3.geoGraticule10();
 const pass=g=>g.year<=maxY&&(filt==="all"||g.tags.includes(filt));
@@ -599,18 +604,22 @@ function globeSVG(W,H,o){
   if(o.start&&vis(START)){const[x,y]=proj(START),r=Math.max(26,R*.075);s+=`<g class="start" pointer-events="none"><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#d1497c" stroke-width="2.5" stroke-dasharray="5 5"/><text x="${x-r-140<4?x:x-r-8}" y="${x-r-140<4?y+r+16:y+5}" text-anchor="${x-r-140<4?"middle":"end"}" font-size="15" font-weight="900" fill="#eee5d3">START・哥倫比亞</text><text x="${x-r-140<4?x:x-r-8}" y="${x-r-140<4?y+r+29:y+19}" text-anchor="${x-r-140<4?"middle":"end"}" font-size="10" font-weight="700" letter-spacing=".08em" fill="#eee5d3">Colombia</text></g>`}
   const pins=G.filter(g=>g.year<=maxY&&vis([g.lon,g.lat])&&(!o.only||g.id===o.sel||(o.ids||[]).includes(g.id)));
   /* ching 12/24: pins that sit on top of each other are pushed apart, with a thin line back to the real place */
-  const RTE=o.route?[...ROUTE,...EXTRA]:[],hubs=RTE.map(id=>byId[id]).filter(h=>h&&h.kind==="hub"&&vis([h.lon,h.lat]));
+  const RTE=o.route?[...new Set([...ROUTE,...EXTRA,...(FALL.length&&Object.keys(SOON).length?G.filter(g=>g.year<=maxY).map(g=>g.id):[])])]:[],hubs=RTE.map(id=>byId[id]).filter(h=>h&&h.kind==="hub"&&vis([h.lon,h.lat]));
   const P=[...pins.map(g=>({g,hub:false})),...hubs.map(g=>({g,hub:true}))].map(q=>{const[x,y]=proj([q.g.lon,q.g.lat]);return Object.assign(q,{x,y,ox:x,oy:y})});
   if(o.spread)spreadPts(P,o.spread);
   const at={};P.forEach(q=>at[q.g.id]=q);
   s+=P.filter(q=>Math.hypot(q.x-q.ox,q.y-q.oy)>3).map(q=>`<g pointer-events="none"><line x1="${q.ox}" y1="${q.oy}" x2="${q.x}" y2="${q.y}" stroke="#eee5d3" stroke-width="1.2" stroke-opacity=".85"/><circle cx="${q.ox}" cy="${q.oy}" r="2.2" fill="#eee5d3"/></g>`).join("");
+  const DP=[];if(o.route)Object.values(SOON).filter(g=>g.year&&g.year<=maxY&&vis([g.lon,g.lat])).forEach(g=>{const[ox,oy]=proj([g.lon,g.lat]);let x=ox,y=oy;
+    const free=(a,b)=>!P.some(q=>Math.hypot(q.x-a,q.y-b)<15)&&!DP.some(q=>Math.hypot(q.x-a,q.y-b)<11);
+    for(let i=0;!free(x,y)&&i<60;i++){const r=9+Math.floor(i/10)*6,t=i*.628+Math.floor(i/10)*.3;x=ox+Math.cos(t)*r;y=oy+Math.sin(t)*r}DP.push({g,x,y})});
   const hr=o.spread?Math.max(9,o.spread/2):22;
   s+=P.map(q=>{const{g,x,y}=q,on=g.id===o.sel||g.id===o.hover;if(q.hub)return `<g class="pin hubpin" data-id="${esc(g.id)}" data-x="${x}" data-y="${y}" style="cursor:pointer"><rect x="${x-6}" y="${y-6}" width="12" height="12" fill="#d1497c" stroke="#eee5d3" stroke-width="2" transform="rotate(45 ${x} ${y})"/><circle cx="${x}" cy="${y}" r="${hr}" fill="transparent"/></g>`;
     return `<g class="pin" data-id="${esc(g.id)}" data-x="${x}" data-y="${y}" style="cursor:pointer" opacity="${o.pass(g)?1:.25}">${on?drop(x,y):orb(x,y)}<circle cx="${x}" cy="${y}" r="${hr}" fill="transparent"/></g>`}).join("");
+  s+=DP.map(q=>`<g class="pin dim" data-id="${esc(q.g.id)}" data-x="${q.x}" data-y="${q.y}"><circle cx="${q.x}" cy="${q.y}" r="4" fill="#6f655b" stroke="#2b2621" stroke-width="1"/><circle cx="${q.x}" cy="${q.y}" r="8" fill="transparent"/></g>`).join("");
   if(o.route){const ob=A.filter(a=>vis([a.lon,a.lat])).map(a=>{const[x,y]=proj([a.lon,a.lat]);return{x:x-6,y:y-10,w:TW(a.zh,13)+16,h:16}});
     if(vis(START)){const[x,y]=proj(START),r=Math.max(26,R*.075),w=TW("START・哥倫比亞",15);ob.push(x-r-140<4?{x:x-w/2,y:y+r+2,w,h:30}:{x:x-r-8-w,y:y-10,w,h:18})}
-    s+=routeLabels(RTE.map(id=>at[id]).filter(Boolean),P,ob,W,H);
-    if(o.clabels)s=s.slice(0,CLI)+countryLabels(P,W,H,o.zoom,vis,ob)+s.slice(CLI)}
+    s+=routeLabels(RTE.map(id=>at[id]).filter(Boolean),[...P,...DP],ob,W,H);
+    if(o.clabels)s=s.slice(0,CLI)+countryLabels([...P,...DP],W,H,o.zoom,vis,ob)+s.slice(CLI)}
   s+=`<ellipse cx="${cx-R*.32}" cy="${cy-R*.52}" rx="${R*.34}" ry="${R*.12}" transform="rotate(-28 ${cx-R*.32} ${cy-R*.52})" fill="#fff" opacity=".18" pointer-events="none"/>`;
   return s;
 }
@@ -635,26 +644,26 @@ const svg=d3.select("#globe");
    So on touch screens the shapes ignore pointers, the svg itself gets the touch, and taps look for the nearest pins */
 const TOUCH=matchMedia("(pointer:coarse)").matches;if(TOUCH)svg.classed("touch",true);
 let moving=false,rafD=0;const drawSoon=()=>{if(!rafD)rafD=requestAnimationFrame(()=>{rafD=0;draw()})};
-function nearPins(x,y){const r=svg.node().getBoundingClientRect();return [...svg.node().querySelectorAll(".pin")].map(e=>({id:e.dataset.id,d:Math.hypot(+e.dataset.x+r.left-x,+e.dataset.y+r.top-y)})).filter(q=>q.d<30).sort((a,b)=>a.d-b.d)}
+function nearPins(x,y){const r=svg.node().getBoundingClientRect();return [...svg.node().querySelectorAll(".pin")].map(e=>({id:e.dataset.id,x:+e.dataset.x,y:+e.dataset.y,d:Math.hypot(+e.dataset.x+r.left-x,+e.dataset.y+r.top-y)})).filter(q=>q.d<30).sort((a,b)=>a.d-b.d)}
 function near(L){const n=$("near");n.hidden=!L;if(!L)return;n.style.pointerEvents="none";setTimeout(()=>n.style.pointerEvents="",300);/* the same tap must not press a name that appears under the finger */n.innerHTML=`<b>要去哪一頁？</b>`+L.slice(0,6).map(q=>`<a href="#${esc(q.id)}">${esc(byId[q.id].name.split(/[（：]/)[0])}</a>`).join("")+`<button type="button" aria-label="關閉">×</button>`;n.querySelector("button").onclick=()=>near(null)}
 function draw(){const el=svg.node(),W=el.clientWidth,H=el.clientHeight;if(!W||!world)return;el.innerHTML=globeSVG(W,H,{rot,zoom,pass,hover,start:true,route:true,spread:18,clabels:!moving})}
 const ro=new ResizeObserver(draw);ro.observe($("fig"));
 
-function tip(id,x,y){const t=$("tip");if(!id){t.hidden=true;return}const g=byId[id];t.innerHTML=`<b>${esc(g.name.split("（")[0])}</b>${esc(g.country||(g.kind==="hub"?"講座路線":""))}<br><small>點擊進入</small>`;t.style.left=x+"px";t.style.top=y+"px";t.hidden=false}
+function tip(id,x,y){const t=$("tip");if(!id){t.hidden=true;return}const so=SOON[id],g=byId[id]||so;t.innerHTML=so?`<b>${esc(gname(g))}</b>整理中`:`<b>${esc(g.name.split("（")[0])}</b>${esc(g.country||(g.kind==="hub"?"講座路線":""))}<br><small>點擊進入</small>`;t.style.left=x+"px";t.style.top=y+"px";t.hidden=false}
 let down=null;
 const pinAt=(x,y)=>{const el=document.elementFromPoint(x,y);return el&&el.closest?el.closest(".pin"):null};
 svg.node().addEventListener("pointerdown",e=>{down={x:e.clientX,y:e.clientY,pin:pinAt(e.clientX,e.clientY)}},true);
 addEventListener("pointerup",e=>{if(!down)return;const m=Math.hypot(e.clientX-down.x,e.clientY-down.y),p=down.pin;down=null;
-  if(TOUCH){if(m>=10||e.type!=="pointerup"||fingers>1)return;const L=nearPins(e.clientX,e.clientY);/* one pin under the finger: go; several close together: ask which */
+  if(TOUCH){if(m>=10||e.type!=="pointerup"||fingers>1)return;const N=nearPins(e.clientX,e.clientY),L=N.filter(q=>!SOON[q.id]);tip(null);if(N.length&&SOON[N[0].id]&&(!L.length||L[0].d-N[0].d>8)){near(null);tip(N[0].id,N[0].x,N[0].y);clearTimeout(tipT);tipT=setTimeout(()=>tip(null),2500);return}/* one pin under the finger: go; several close together: ask which */
     if(L.length===1||(L.length&&L[1].d-L[0].d>14))setTimeout(()=>{location.hash=L[0].id},60);else setTimeout(()=>near(L.length?L:null),60);return}
-  if(p&&m<10)location.hash=p.dataset.id},true);
-let fingers=0;if(TOUCH)svg.node().addEventListener("touchstart",e=>{fingers=e.touches.length===1?1:Math.max(fingers,e.touches.length)},{capture:true,passive:true});
-svg.on("mousemove",e=>{const p=e.target.closest(".pin"),id=p?p.dataset.id:null;if(id){tip(id,+p.dataset.x,+p.dataset.y)}else tip(null);if(id!==hover){hover=id;draw()}});
-svg.on("mouseleave",()=>{tip(null);if(hover){hover=null;draw()}});
+  if(p&&m<10&&!SOON[p.dataset.id])location.hash=p.dataset.id},true);
+let fingers=0,tipT=0;if(TOUCH)svg.node().addEventListener("touchstart",e=>{fingers=e.touches.length===1?1:Math.max(fingers,e.touches.length)},{capture:true,passive:true});
+svg.on("mousemove",e=>{if(TOUCH)return;const p=e.target.closest(".pin"),id=p?p.dataset.id:null;if(id){tip(id,+p.dataset.x,+p.dataset.y)}else tip(null);if(id!==hover){hover=id;draw()}});
+svg.on("mouseleave",()=>{if(TOUCH)return;tip(null);if(hover){hover=null;draw()}});
 let last=null;
 const zb=d3.zoom().scaleExtent([.9,7]).clickDistance(10).tapDistance(10).on("start",()=>last=null).on("end",()=>{if(moving){moving=false;drawSoon()}}).on("zoom",e=>{
   const t=e.transform;if(last&&t.k===last.k){const s=TOUCH?62/(Math.min(svg.node().clientWidth,svg.node().clientHeight)*.46*zoom):.32/zoom;rot=[rot[0]+(t.x-last.x)*s,Math.max(-80,Math.min(80,rot[1]-(t.y-last.y)*s))]}
-  zoom=t.k;last={k:t.k,x:t.x,y:t.y};if(TOUCH&&e.sourceEvent){if(!moving)near(null);moving=true;drawSoon()}else draw()});
+  zoom=t.k;last={k:t.k,x:t.x,y:t.y};if(TOUCH&&e.sourceEvent){if(!moving){near(null);tip(null)}moving=true;drawSoon()}else draw()});
 svg.call(zb).on("dblclick.zoom",null);svg.call(zb.scaleTo,zoom);
 const spin=(to,k)=>{svg.transition().duration(300).call(zb.scaleTo,k);const it=d3.interpolate(rot,to);d3.transition().duration(800).tween("h",()=>t=>{rot=it(t);draw()})};
 $("zin").onclick=()=>svg.transition().duration(300).call(zb.scaleBy,1.5);
@@ -667,6 +676,7 @@ $("play").onclick=()=>{if(timer){clearInterval(timer);timer=null;$("play").textC
 
 function list(){
   $("list").innerHTML=ORDER.map(g=>`<a class="row${pass(g)?"":" dim"}" href="#${esc(g.id)}"><span class="y">${esc(g.year)}</span><span class="n">${esc(g.name)}</span><span class="p">${esc(g.country)}・${esc(g.place.split("（")[0])}</span><span class="ds">${g.tags.map(t=>`<span class="dot d-${esc(t)}" title="${esc(TAGS[t]||t)}"></span>`).join("")}</span></a>`).join("");
+  const n=Object.values(SOON).filter(g=>g.year).length;$("soonN").hidden=!n;$("soonN").textContent=`另外 ${n} 種曲風還在整理，之後陸續開放。`;$("lgSoon").hidden=!n;
 }
 function filters(){
   const opts=[["all","全部",""],...Object.entries(TAGS).map(([k,v])=>[k,v,k])];
@@ -713,8 +723,8 @@ const zhSec=list=>{const v=(list||[]).filter(m=>(m.zh||[]).length);return v.leng
 const albumSec=A=>A&&A.length?`<section class="band" style="padding-top:0"><div class="wrap"><div class="albums" aria-label="推薦專輯">${A.map(x=>`<a class="alb" href="${esc(/^https?:/.test(x.link)?x.link:"#")}" target="_blank" rel="noopener"><img src="${esc(x.src)}" alt="" loading="lazy"><b>${esc(x.title)}</b><small>${esc(x.artist)}${x.year?"・"+esc(String(x.year)):""}</small></a>`).join("")}</div></div></section>`:"";
 const linkSec=l=>l?`<section class="band" style="padding-top:0"><div class="wrap"><h2 class="sec">聆聽與閱讀</h2><div class="links">${l}</div></div></section>`:"";
 function relLinks(id){
-  const into=F.filter(f=>f.to===id).map(f=>{const O=byId[f.from];return `<a href="#${O.year?esc(f.from):"map"}">← 源自 ${esc(gname(O))}<small>${esc(f.label)}</small></a>`});
-  const out=F.filter(f=>f.from===id).map(f=>{const O=byId[f.to];return `<a href="#${O.year?esc(f.to):"map"}">發展出 ${esc(gname(O))} →<small>${esc(f.label)}</small></a>`});
+  const into=FALL.filter(f=>f.to===id).map(f=>{const O=byId[f.from];if(!O)return soonTag("源自 "+gname(SOON[f.from]),f.label);return `<a href="#${O.year?esc(f.from):"map"}">← 源自 ${esc(gname(O))}<small>${esc(f.label)}</small></a>`});
+  const out=FALL.filter(f=>f.from===id).map(f=>{const O=byId[f.to];if(!O)return soonTag("發展出 "+gname(SOON[f.to]),f.label);return `<a href="#${O.year?esc(f.to):"map"}">發展出 ${esc(gname(O))} →<small>${esc(f.label)}</small></a>`});
   return into.concat(out).join("")}
 /* 跳舞的 tía 圖：genres.json 曲風的 "tia":[名稱,…]，放在第一個畫面、取代小地圖 */
 let TIAS=[];
@@ -740,11 +750,11 @@ function page(id){
     <div class="tags">${g.tags.map(t=>`<span class="tag t-${esc(t)}">${esc(TAGS[t]||t)}</span>`).join("")}</div>
     <div class="era">${esc(g.era)}</div>
     ${rel?`<div class="rel"><h3>相關曲風</h3><div class="links">${rel}</div></div>`:""}
-    ${g.see&&g.see.length?`<div class="rel"><h3>${esc(g.seeTitle||"延伸")}</h3><div class="links">${g.see.map(x=>`<a href="${esc(/^#[\w-]+$/.test(x.href)?x.href:"#map")}">${esc(x.name)}</a>`).join("")}</div></div>`:""}
+    ${g.see&&g.see.length?`<div class="rel"><h3>${esc(g.seeTitle||"延伸")}</h3><div class="links">${g.see.map(x=>soonOf(x.href)?soonTag(x.name.replace(/^[←\s]+|[→\s]+$/g,"")):`<a href="${esc(/^#[\w-]+$/.test(x.href)?x.href:"#map")}">${esc(x.name)}</a>`).join("")}</div></div>`:""}
   </div>${miniMap(hub?Object.assign({lon:g.lon,lat:g.lat,aria:g.name+" 的城市"},g.globe):{lon:g.lon,lat:g.lat,sel:g.id,ids:near,label:short(g.place),sub:(short(g.country)!==short(g.place)?short(g.country):""),subEn:g.placeEn||CEN[g.countryEn]||g.countryEn||"",aria:g.name+" 的發源地"})}</div></section>
   <section class="band" style="padding-top:0"><div class="wrap cols">
     <div class="stackg">
-      ${(g.cards||[]).map(c=>c.href&&/^#[\w-]+$/.test(c.href)?`<a class="glass cardlink" href="${esc(c.href)}"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}<span class="cgo">點入 →</span></a>`:`<div class="glass"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}</div>`).join("")}
+      ${(g.cards||[]).map(c=>c.href&&/^#[\w-]+$/.test(c.href)&&!soonOf(c.href)?`<a class="glass cardlink" href="${esc(c.href)}"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}<span class="cgo">點入 →</span></a>`:`<div class="glass"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}</div>`).join("")}
       <div class="glass"><h3>${esc((g.heads||[])[0]||"歷史與文化根源")}</h3>${cardP(g,g.roots,"roots")}</div>
       ${(g.cards1||[]).map(c=>`<div class="glass"><h3>${esc(c.h)}</h3>${cardP(g,c.p,null,c.lead)}</div>`).join("")}
       <div class="glass"><h3>${esc((g.heads||[])[1]||"與全球 club scene 的連結")}</h3>${cardP(g,g.club,"club")}</div>
@@ -1101,11 +1111,11 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&closeLB()){e.preven
    每層 [名稱, 音色, 鼓點, 其中負責打出 3-3-2 的格子（剛好同位置但不是在打 3-3-2 的不算）]；16 格是一小節的十六分音符。 */
 const R3=(()=>{const box=$("r332"),q=x=>box.querySelector(x),btn=q(".r3play"),G332=[0,3,6,8,11,14],Q=[0,4,8,12],EV=[0,2,4,6,8,10,12,14],ALL=[...Array(16).keys()];
   const GEN=[
-    {id:"cumbia",n:"Cumbia",alt:"反拍",bpm:88,say:"<b>主要的骨架是反拍，3-3-2 可以疊上去。</b>每一拍都是一組「恰－恰恰」，由 güira 刷出來。大鼓踩正拍，llamador 和 güira 的重音一起落在兩拍中間的反拍，身體就跟著左右搖。混進 reggaeton 的 dembow，3-3-2 就疊上來了，cumbiatón 就是這樣混的。",L:[["大鼓","kick",Q,[]],["Llamador","llam",[2,6,10,14],[]],["Güira","guira",[0,2,3,4,6,7,8,10,11,12,14,15],[]]]},
+    {id:"cumbia",n:"Cumbia",alt:"2/4 & 4/4",bpm:88,say:"<b>主要的骨架是反拍，3-3-2 可以疊上去。</b>拍號常記成 2/4，也有人記成 4/4，差別在怎麼數。每一拍都是一組「恰－恰恰」，由 güira 刷出來。大鼓踩正拍，llamador 和 güira 的重音一起落在兩拍中間的反拍，身體就跟著左右搖。混進 reggaeton 的 dembow，3-3-2 就疊上來了，cumbiatón 就是這樣混的。",L:[["大鼓","kick",Q,[]],["Llamador","llam",[2,6,10,14],[]],["Güira","guira",[0,2,3,4,6,7,8,10,11,12,14,15],[]]]},
     {id:"dancehall",n:"Dancehall",bpm:95,say:"<b>大鼓和小鼓合打 3-3-2。</b>大鼓打前兩下，小鼓補上第三下。",L:[["大鼓","kick",[0,3,8,11],[0,3,8,11]],["小鼓","snare",[6,14],[6,14]],["鈸","hat",EV,[]]]},
     {id:"reggaeton",n:"Reggaeton",bpm:95,sw:.15,say:"<b>3-3-2 很明顯，而且很沉。</b>大鼓每拍都踩，小鼓打在 3-3-2 的後兩下，就是「咚－恰－咚恰」的 dembow。低沉的貝斯整圈跟著 3-3-2 走，鈸每兩格一下。鼓邊在每組最後一格補一下，把人推進下一個大鼓。小拍帶一點搖擺，不會太死板。",L:[["大鼓","kick",Q,[0,8]],["小鼓","snap",[3,6,11,14],[3,6,11,14]],["貝斯","sub",G332,G332],["鈸","hat2",EV,[]],["鼓邊","side",[7,15],[]]]},
     {id:"dembow",n:"Dembow dominicano",bpm:130,ig:"reel/DfkhfasTTZB",igt:"另一種做法：808 長音大鼓（Instagram）",say:"<b>骨架和 reggaeton 同源，但更快、更硬。</b>大鼓又短又脆，每拍都踩；小鼓又高又乾，疊上短促的拍手，打在 3-3-2 的後兩下；這裡的打法是前一下輕、後一下重。",L:[["大鼓","kick2",Q,[0,8]],["小鼓","rim",[3,6,11,14],[3,6,11,14]],["拍手","dclap",[3,6,11,14],[3,6,11,14]],["鈸","hat",EV,[]]]},
-    {id:"guaracha",n:"Guaracha",bpm:134,say:"<b>大鼓是 4 on the floor，3-3-2 由貝斯補上。</b>大鼓每拍都踩，跟 house 一樣。貝斯短短一聲，塞進大鼓之間的空隙，位置跟 reggaeton 的小鼓一樣，和大鼓合起來就是 3-3-2。大鼓和貝斯都收得很乾脆，中間留一點安靜，聽起來就一彈一彈的。鼓點量自 Linapary、Don Amor〈LATINA〉，別首歌會有變化。",L:[["大鼓","kick3",Q,[0,8]],["貝斯","gbass",[3,6,11,14],[3,6,11,14]],["拍手","gclap",Q,[]],["鈸","ghat",[2,3,6,7,10,11,14,15],[]]]}];
+    {id:"guaracha",n:"Guaracha",alt:"4 on the floor",bpm:134,say:"<b>大鼓是 4 on the floor，3-3-2 由貝斯補上。</b>大鼓每拍都踩，跟 house 一樣。貝斯短短一聲，塞進大鼓之間的空隙，位置跟 reggaeton 的小鼓一樣，和大鼓合起來就是 3-3-2。大鼓和貝斯都收得很乾脆，中間留一點安靜，聽起來就一彈一彈的。鼓點量自 Linapary、Don Amor〈LATINA〉，別首歌會有變化。",L:[["大鼓","kick3",Q,[0,8]],["貝斯","gbass",[3,6,11,14],[3,6,11,14]],["拍手","gclap",Q,[]],["鈸","ghat",[2,3,6,7,10,11,14,15],[]]]}];
   let g=GEN.find(x=>x.id==="reggaeton"),mute=[true,false,false,false,false,false,false],ac=null,out,nz,t=0,raf=0,next=0,n=0,on=false,cue=[];   /* mute[0] = 3-3-2 提示音 */
   const env=(at,len,vol)=>{const e=ac.createGain();e.gain.setValueAtTime(vol,at);e.gain.exponentialRampToValueAtTime(.001,at+len);e.connect(out);return e};
   const tone=(at,f0,f1,len,vol,type)=>{const o=ac.createOscillator();o.type=type;o.frequency.setValueAtTime(f0,at);o.frequency.exponentialRampToValueAtTime(f1,at+len);o.connect(env(at,len,vol));o.start(at);o.stop(at+len)};
@@ -1120,7 +1130,7 @@ const R3=(()=>{const box=$("r332"),q=x=>box.querySelector(x),btn=q(".r3play"),G3
     gclap:a=>{noise(a,"bandpass",1900,.03,.7);noise(a+.03,"bandpass",1900,.24,1.1);noise(a,"highpass",7000,.24,.4)},ghat:(a,k)=>noise(a-.02,"highpass",8500,.06,k%4===3?.75:.42),guide:a=>tone(a,1250,1150,.05,.3,"square")};
   const rows=()=>[["3-3-2","guide",G332,G332],...g.L];
   function paint(){
-    q(".r3gen").innerHTML=[["3-3-2",x=>!x.alt],["對照：別的骨架",x=>x.alt]].map(([t,f])=>`<div role="group" aria-label="${t}"><b>${t}</b>${GEN.filter(f).map(x=>`<button type="button" data-g="${x.id}" aria-pressed="${x===g}">${x.n}${x.alt?`<small>${x.alt}</small>`:""}</button>`).join("")}</div>`).join("");
+    q(".r3gen").innerHTML=[["3-3-2",x=>!x.alt],["對照：拍子的帶法",x=>x.alt]].map(([t,f])=>`<div role="group" aria-label="${t}"><b>${t}</b>${GEN.filter(f).map(x=>`<button type="button" data-g="${x.id}" aria-pressed="${x===g}">${x.n}${x.alt?`<small>${esc(x.alt)}</small>`:""}</button>`).join("")}</div>`).join("");
     q(".r3gen").querySelectorAll("button").forEach(b=>b.onclick=()=>{g=GEN.find(x=>x.id===b.dataset.g);paint();q(`[data-g="${g.id}"]`).focus({preventScroll:true});if(!on)play()});
     q(".r3bpm").textContent=`每分鐘約 ${g.bpm} 拍`;
     q(".r3grid").innerHTML=rows().map(([nm,,hit,p],r)=>`<div class="r3ly${r?"":" guide"}${mute[r]?" off":""}"><button type="button" data-l="${r}" aria-pressed="${!mute[r]}" aria-label="${r?nm:"3-3-2 提示音"}">${nm.replace("＋","＋<wbr>").replace("（","<wbr>（")}</button>${ALL.map(k=>`<i class="${hit.includes(k)?p.includes(k)?"hit":"x":""}${k===8?" half":""}">${r?"":"12312312"[k%8]}</i>`).join("")}</div>`).join("");
@@ -1151,6 +1161,8 @@ function route(){
   const h=location.hash.slice(1);let id=null;
   if(/^talk-\d+$/.test(h)){talkIdx=Math.min(TALK.length,Math.max(1,+h.slice(5)))-1;id=TALK[talkIdx]}else{talkIdx=-1;if((byId[h]&&(byId[h].year||byId[h].kind==="hub"))||(h==="naming"&&INTRO)||(h==="queer"&&QUEER)||h==="open")id=h}
   if(!id&&h.startsWith("artist-")&&ART[h.slice(7)]){window.Y2K&&Y2K(null);window.QPARTY&&QPARTY(null);document.body.classList.remove("talk");$("vMap").hidden=true;$("vPage").hidden=false;tip(null);artistPage(h.slice(7));scrollTo(0,0);return}
+  {const so=soonOf(h);if(!id&&so){window.Y2K&&Y2K(null);window.QPARTY&&QPARTY(null);document.body.classList.remove("talk");$("vMap").hidden=true;$("vPage").hidden=false;tip(null);$("prev").style.visibility=$("next").style.visibility="hidden";$("pmid").textContent="整理中";
+    $("page").innerHTML=`<section class="band"><div class="wrap soonpg"><h2>${esc(String(so.name).split("（")[0])}</h2><p>這一頁還在整理，之後會開放。</p><a class="btn" href="#map">← 回到地圖</a></div></section>`;scrollTo(0,0);return}}
   document.body.classList.toggle("talk",talkIdx>=0);
   if(id){$("vMap").hidden=true;$("vPage").hidden=false;tip(null);page(id);scrollTo(0,0);window.Y2K&&Y2K(id,byId[id]);window.QPARTY&&QPARTY(id,byId[id])}
   else{window.Y2K&&Y2K(null);window.QPARTY&&QPARTY(null);$("vPage").hidden=true;$("vPage").querySelectorAll("iframe").forEach(f=>f.remove());/* or a video with sound keeps playing over the map */$("vMap").hidden=false;requestAnimationFrame(draw)}
@@ -1163,11 +1175,15 @@ document.addEventListener("keydown",e=>{if($("vPage").hidden||e.target.matches("
   if(e.key==="Escape")location.hash="map"});
 
 Promise.all([fetch("genres.json",{cache:"no-cache"}).then(r=>r.json()),fetch("countries-110m.json").then(r=>r.json())]).then(([d,topo])=>{
-  G=d.genres||[];F=d.flows||[];A=d.anchors||[];{const t=G.map(g=>g.name).join("  ✦  ")+"  ✦  ";const e=document.getElementById("tk");if(e)e.textContent=t+t;}
-  G.forEach(g=>byId[g.id]=g);A.forEach(a=>byId[a.id]=a);(d.hubs||[]).forEach(h=>{h.kind="hub";byId[h.id]=h});F=F.filter(f=>byId[f.from]&&byId[f.to]);
+  const OP=d.open&&d.open.length?new Set(d.open):null,isO=g=>!OP||OP.has(g.id),HALL=d.hubs||[];
+  [...(d.genres||[]),...HALL].forEach(g=>{if(!isO(g))SOON[g.id]=g});HALL.forEach(h=>h.kind="hub");
+  G=(d.genres||[]).filter(isO);d.hubs=HALL.filter(isO);F=d.flows||[];A=d.anchors||[];{const t=G.map(g=>g.name).join("  ✦  ")+"  ✦  ";const e=document.getElementById("tk");if(e)e.textContent=t+t;}
+  G.forEach(g=>byId[g.id]=g);A.forEach(a=>byId[a.id]=a);(d.hubs||[]).forEach(h=>{h.kind="hub";byId[h.id]=h});FALL=F.filter(f=>(byId[f.from]||SOON[f.from])&&(byId[f.to]||SOON[f.to]));F=F.filter(f=>byId[f.from]&&byId[f.to]);if(OP)A=A.filter(a=>F.some(f=>f.from===a.id||f.to===a.id));
   ORDER=G.slice().sort((a,b)=>a.year-b.year);
   [...G,...(d.hubs||[])].forEach(g=>(g.voices||[]).forEach(v=>{const k=slug(v.name);(ART[k]=ART[k]||{name:v.name,apps:[]}).apps.push({g,note:v.note,tag:v.tag})}));
-  Object.entries(d.artists||{}).forEach(([k,a])=>{if(ART[k])ART[k]=Object.assign({},a,{apps:ART[k].apps,name:a.name||ART[k].name});else if(a.name&&a.kind)ART[k]=Object.assign({},a,{apps:[]})});
+  {const linked=new Set([...G,...d.hubs].flatMap(g=>[...(g.see||[]),...(g.cards||[])].map(x=>x.href)));   /* 只出現在未開放曲風的人：也先顯示「整理中」 */
+   Object.values(SOON).forEach(g=>(g.voices||[]).forEach(v=>{const k=slug(v.name);if(!ART[k]&&!linked.has("#artist-"+k))SOONA[k]={name:v.name}}))}
+  Object.entries(d.artists||{}).forEach(([k,a])=>{if(SOONA[k])return;if(ART[k])ART[k]=Object.assign({},a,{apps:ART[k].apps,name:a.name||ART[k].name});else if(a.name&&a.kind)ART[k]=Object.assign({},a,{apps:[]})});
   INTRO=d.intro&&d.intro.cards?d.intro:null;OPENM=d.openMedia||[];$("openVid").innerHTML=openVids();wireOvid($("openVid"));QUEER=d.queer&&d.queer.cards?d.queer:null;
   ROUTE=(d.route||[]).filter(id=>byId[id]);EXTRA=(d.routeExtra||[]).filter(id=>byId[id]);
   TALK=(d.talk||[]).filter(id=>byId[id]&&byId[id].year);if(!TALK.length)TALK=ORDER.map(g=>g.id);
