@@ -95,6 +95,9 @@ body{cursor:pointer;user-select:none}
 /* 手機：畫面矮的時候縮小中間那張圖，按鈕不會被播放器蓋住；橫拿時改成可以往下捲 */
 @media (max-width:900px){:root{--S:max(130px,min(38vh,74vw,calc(100svh - 485px)))}}
 @media (max-width:950px) and (max-height:500px){:root{--S:150px}html,body{overflow:auto!important;height:auto!important}.side,.pop,.burst,.kao,.foot,#fsBtn{display:none}.stage{position:relative!important;height:auto!important;min-height:100svh;padding:24px 0 20px!important}.player{position:relative;left:auto;bottom:auto;transform:none;width:260px;margin:0 auto 20px}}
+.pcnote{display:none}
+@media (max-width:767px) and (pointer:coarse),(max-width:950px) and (max-height:500px) and (pointer:coarse){.pcnote{display:block;position:relative;z-index:3;margin:8px 0 0;font-size:14px;line-height:1.4;text-align:center;color:#fff}}
+@media (max-width:767px) and (min-height:501px) and (pointer:coarse){:root{--S:max(124px,min(38vh,74vw,calc(100svh - 566px)))}:root:has(.player.sp){--S:max(104px,min(38vh,74vw,calc(100svh - 604px)))}.stage{padding-bottom:86px}body:has(.player.sp) .stage{padding-bottom:126px}}
 </style>
 </head>
 <body>
@@ -115,6 +118,7 @@ body{cursor:pointer;user-select:none}
   <p class="zh"><span class="en">Happy lesbianism &amp; a prosperous year full of love between women</span>
     <small>女同志快樂！新的一年，女女相愛，好運滿滿<br>「Feliz lesbiandad」改自「Feliz Navidad」｜圖：<a href="https://www.instagram.com/laconstelaciondelallama/" target="_blank" rel="noopener" data-stay>@laconstelaciondelallama</a></small></p>
   <div class="go">點一下，進入地圖 →</div>
+  <p class="pcnote">建議用電腦觀看，體驗更順暢</p>
 </main>
 
 <div class="burst" style="left:calc(50% + var(--S)*.62);top:13vh;width:clamp(80px,12vh,120px);height:clamp(80px,12vh,120px)">¡2027!</div>

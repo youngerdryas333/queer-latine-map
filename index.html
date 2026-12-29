@@ -451,6 +451,8 @@ details.more p{font-size:17px}
 .r3lead{margin:0 0 8px;font-size:18px;line-height:1.6;color:var(--ink)}#r332 .more p{font-size:16px;line-height:1.75;margin:10px 0 0}#r332 .r3src{font-size:14px!important;color:var(--mute)}#r332 .r3src a{color:var(--w)}
 .r3btn{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.r3btn button{min-height:44px;padding:0 14px;border:2px solid var(--ink);background:transparent;color:var(--ink);font-family:inherit;font-size:15px;font-weight:700;cursor:pointer}.r3btn .r3play{background:var(--ink);color:#1a1714}.r3btn .r3play.on{background:var(--q);color:#fff}
 .r3go{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;margin:8px 0 0;font-size:15px;color:var(--mute)}.r3go a{color:var(--w);font-weight:700;padding:6px 0}
+.pcnote{display:none}
+@media (max-width:767px) and (pointer:coarse),(max-width:950px) and (max-height:500px) and (pointer:coarse){.pcnote{display:block;margin:0 0 10px;font-size:14px;line-height:1.4;color:var(--ink)}.mnote.ph:not([hidden]){margin-bottom:2px}}
 </style>
 </head>
 <body>
@@ -472,6 +474,7 @@ details.more p{font-size:17px}
     <div class="ctrl" id="filters" role="group" aria-label="主題篩選"></div>
   </div>
   <p class="mnote ph" hidden>世界音樂地圖整理中，之後陸續開放</p>
+  <p class="pcnote">建議用電腦觀看，體驗更順暢</p>
   <div class="fig" id="fig">
     <div class="load" id="load">地圖載入中…</div>
     <svg id="globe" role="img" aria-label="可拖曳旋轉的地球，標示音樂風格發源地"></svg>
