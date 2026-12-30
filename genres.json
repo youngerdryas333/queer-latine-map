@@ -3199,6 +3199,13 @@
      "dup": true
     },
     {
+     "name": "Macka Diamond",
+     "tag": "women",
+     "city": "波特摩爾",
+     "note": "牙買加歌手，2003 年用〈Tekk Con〉回嗆 Vybz Kartel 的〈Tekk Buddy〉。",
+     "dup": true
+    },
+    {
      "name": "Spice",
      "tag": "women",
      "city": "波特摩爾",
@@ -3323,6 +3330,14 @@
     {
      "t": "Jamaica Observer：Patra（2023）",
      "u": "https://jamaicaobserver.com/2023/07/05/patra-led-the-pack-29-years-ago"
+    },
+    {
+     "t": "Wikipedia：Macka Diamond",
+     "u": "https://en.wikipedia.org/wiki/Macka_Diamond"
+    },
+    {
+     "t": "XLR8R：Macka Diamond（2005）",
+     "u": "https://xlr8r.com/?p=115742"
     }
    ],
    "see": [
@@ -3420,6 +3435,13 @@
      "year": 1993,
      "src": "https://i.scdn.co/image/ab67616d0000b2738cd4bf39ac1dc9c1144ec3d4",
      "link": "https://open.spotify.com/album/61BvVLOS7G7F2rNtt4wYYy"
+    },
+    {
+     "title": "Don't Disturb Mi",
+     "artist": "Macka Diamond",
+     "year": 2011,
+     "src": "https://i.scdn.co/image/ab67616d0000b273d8366b2a4cc58e2c952e757d",
+     "link": "https://open.spotify.com/album/6nZZxv1MjWFbc6nbYNv1Zq"
     }
    ]
   },
@@ -9226,6 +9248,37 @@
      "src": "https://i.scdn.co/image/ab67616d0000b2738cd4bf39ac1dc9c1144ec3d4",
      "caption": "Patra《Queen Of The Pack》（1993）",
      "link": "https://open.spotify.com/album/61BvVLOS7G7F2rNtt4wYYy"
+    }
+   ]
+  },
+  "macka-diamond": {
+   "name": "Macka Diamond",
+   "tagline": "牙買加 dancehall 歌手",
+   "from": "京斯敦（牙買加）",
+   "base": "波特摩爾",
+   "countryEn": "Jamaica",
+   "lat": 17.95,
+   "lon": -76.88,
+   "points": [
+    "本名 Charmaine Munroe，1971 年生，在波特摩爾長大",
+    "2003 年用〈Tekk Con〉回嗆 Vybz Kartel 的〈Tekk Buddy〉，Kartel 還請 Macka Diamond 到專輯發表會上唱",
+    "Macka Diamond 說這首歌受歡迎，是因為女生想聽到有人替她們把話講出來"
+   ],
+   "images": [
+    {
+     "src": "https://i.scdn.co/image/ab67616d0000b273d8366b2a4cc58e2c952e757d",
+     "caption": "Macka Diamond《Don't Disturb Mi》（2011）",
+     "link": "https://open.spotify.com/album/6nZZxv1MjWFbc6nbYNv1Zq"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia：Macka Diamond",
+     "u": "https://en.wikipedia.org/wiki/Macka_Diamond"
+    },
+    {
+     "t": "XLR8R：Macka Diamond（2005）",
+     "u": "https://xlr8r.com/?p=115742"
     }
    ]
   }
