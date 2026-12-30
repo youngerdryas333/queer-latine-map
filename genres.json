@@ -3192,6 +3192,13 @@
      "note": "曾被稱為「Queen of Dancehall」。她的 slack 表演在牙買加部分地區被禁，同樣露骨的男性表演卻沒有，這個雙重標準促成她的〈Freedom of Speech〉。"
     },
     {
+     "name": "Patra",
+     "tag": "women",
+     "city": "京斯敦",
+     "note": "牙買加歌手，1993 年專輯《Queen Of The Pack》登上 Billboard 雷鬼專輯榜冠軍。",
+     "dup": true
+    },
+    {
      "name": "Spice",
      "tag": "women",
      "city": "波特摩爾",
@@ -3308,6 +3315,14 @@
     {
      "t": "Wikipedia：Konshens",
      "u": "https://en.wikipedia.org/wiki/Konshens"
+    },
+    {
+     "t": "Wikipedia：Patra",
+     "u": "https://en.wikipedia.org/wiki/Patra_(singer)"
+    },
+    {
+     "t": "Jamaica Observer：Patra（2023）",
+     "u": "https://jamaicaobserver.com/2023/07/05/patra-led-the-pack-29-years-ago"
     }
    ],
    "see": [
@@ -3390,6 +3405,15 @@
     {
      "h": "從京斯敦到全球排行榜",
      "p": "2003 年，Sean Paul〈Get Busy〉拿下美國 Billboard Hot 100 冠軍。更早的 1990 年代，Shabba Ranks 就靠《As Raw As Ever》和《X-Tra Naked》連兩年拿到葛萊美獎。"
+    }
+   ],
+   "albums": [
+    {
+     "title": "Queen Of The Pack",
+     "artist": "Patra",
+     "year": 1993,
+     "src": "https://i.scdn.co/image/ab67616d0000b2738cd4bf39ac1dc9c1144ec3d4",
+     "link": "https://open.spotify.com/album/61BvVLOS7G7F2rNtt4wYYy"
     }
    ]
   },
@@ -9165,6 +9189,37 @@
     {
      "t": "Wikipedia：Konshens",
      "u": "https://en.wikipedia.org/wiki/Konshens"
+    }
+   ]
+  },
+  "patra": {
+   "name": "Patra",
+   "tagline": "牙買加 dancehall 歌手",
+   "from": "京斯敦（牙買加）",
+   "base": "京斯敦",
+   "countryEn": "Jamaica",
+   "lat": 18.0,
+   "lon": -76.8,
+   "points": [
+    "本名 Dorothy Smith，1980 年代末以 Lady Patra 的名字出道",
+    "1993 年專輯《Queen Of The Pack》拿下 Billboard 雷鬼專輯榜冠軍，在美國賣出超過 50 萬張",
+    "〈Worker Man〉1994 年登上 Billboard 舞曲榜冠軍"
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia：Patra",
+     "u": "https://en.wikipedia.org/wiki/Patra_(singer)"
+    },
+    {
+     "t": "Jamaica Observer：Patra（2023）",
+     "u": "https://jamaicaobserver.com/2023/07/05/patra-led-the-pack-29-years-ago"
+    }
+   ],
+   "images": [
+    {
+     "src": "https://i.scdn.co/image/ab67616d0000b2738cd4bf39ac1dc9c1144ec3d4",
+     "caption": "Patra《Queen Of The Pack》（1993）",
+     "link": "https://open.spotify.com/album/61BvVLOS7G7F2rNtt4wYYy"
     }
    ]
   }
