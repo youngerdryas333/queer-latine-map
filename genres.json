@@ -3242,6 +3242,13 @@
      "tag": "club",
      "note": "牙買加歌手，〈Gyal You a Party Animal〉在墨西哥、南美洲和西班牙都很紅。",
      "dup": true
+    },
+    {
+     "name": "Konshens",
+     "tag": "club",
+     "city": "京斯敦",
+     "note": "牙買加歌手，2013 年和 J Capri 合唱〈Pull Up To Mi Bumper〉。",
+     "dup": true
     }
    ],
    "resistance": "女性 DJ 在男性主導的場景裡，爭取談性和身體的權利。但也得誠實面對：1990 年代起，Buju Banton〈Boom Bye Bye〉等恐同歌詞受到批評，英國 OutRage! 等團體發起 Stop Murder Music 運動，部分歌手因此簽署 Reggae Compassionate Act。",
@@ -3297,6 +3304,10 @@
     {
      "t": "The Gleaner：Khalia（2018）",
      "u": "http://past.jamaica-gleaner.com/article/entertainment/20180831/khalia-rise"
+    },
+    {
+     "t": "Wikipedia：Konshens",
+     "u": "https://en.wikipedia.org/wiki/Konshens"
     }
    ],
    "see": [
@@ -3359,6 +3370,12 @@
      "url": "https://www.youtube.com/watch?v=NKJIIHgy1E0",
      "title": "Charly Black & J Capri - Whine & Kotch (Prod by Rvssian)",
      "note": "製作人 Rvssian 官方頻道"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3RFUEiqUhY4",
+     "title": "Konshens - Pull Up To Mi Bumper ft. J Capri",
+     "note": "Konshens 官方 VEVO"
     },
     {
      "type": "youtube",
@@ -9052,7 +9069,7 @@
    "lon": -76.8,
    "points": [
     "本名 Jordan Phillips，2012 年開始受到注意",
-    "和 Charly Black 合唱〈Whine & Kotch〉，和 Konshens 合唱〈Pull Up To Mi Bumper〉",
+    "2012 年和 Charly Black 合唱〈Whine & Kotch〉，2013 年和 Konshens 合唱〈Pull Up To Mi Bumper〉",
     "2015 年車禍後過世，得年 23 歲"
    ],
    "sources": [
@@ -9128,6 +9145,26 @@
     {
      "t": "Wikipedia：Charly Black",
      "u": "https://en.wikipedia.org/wiki/Charly_Black"
+    }
+   ]
+  },
+  "konshens": {
+   "name": "Konshens",
+   "tagline": "牙買加 dancehall 歌手",
+   "from": "京斯敦（牙買加）",
+   "base": "京斯敦",
+   "countryEn": "Jamaica",
+   "lat": 18.0,
+   "lon": -76.8,
+   "points": [
+    "本名 Garfield Delano Spence，早期和兄弟 Delus 組雙人團體 SoJah",
+    "2013 年和 J Capri 合唱〈Pull Up To Mi Bumper〉",
+    "2016 年的〈Bruk Off Yuh Back〉，隔年和 Chris Brown 出了 remix"
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia：Konshens",
+     "u": "https://en.wikipedia.org/wiki/Konshens"
     }
    ]
   }
