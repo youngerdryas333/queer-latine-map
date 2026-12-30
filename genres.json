@@ -3263,6 +3263,12 @@
      "city": "京斯敦",
      "note": "牙買加歌手，2013 年和 J Capri 合唱〈Pull Up To Mi Bumper〉。",
      "dup": true
+    },
+    {
+     "name": "Red Rat",
+     "tag": "club",
+     "note": "牙買加歌手，風格搞笑，口頭禪是「Oh, no!」。",
+     "dup": true
     }
    ],
    "resistance": "女性 DJ 在男性主導的場景裡，爭取談性和身體的權利。但也得誠實面對：1990 年代起，Buju Banton〈Boom Bye Bye〉等恐同歌詞受到批評，英國 OutRage! 等團體發起 Stop Murder Music 運動，部分歌手因此簽署 Reggae Compassionate Act。",
@@ -3338,6 +3344,10 @@
     {
      "t": "XLR8R：Macka Diamond（2005）",
      "u": "https://xlr8r.com/?p=115742"
+    },
+    {
+     "t": "Wikipedia：Red Rat",
+     "u": "https://en.wikipedia.org/wiki/Red_Rat"
     }
    ],
    "see": [
@@ -3442,6 +3452,13 @@
      "year": 2011,
      "src": "https://i.scdn.co/image/ab67616d0000b273d8366b2a4cc58e2c952e757d",
      "link": "https://open.spotify.com/album/6nZZxv1MjWFbc6nbYNv1Zq"
+    },
+    {
+     "title": "Oh No It's Red Rat",
+     "artist": "Red Rat",
+     "year": 1997,
+     "src": "https://i.scdn.co/image/ab67616d0000b273c57fb03a0d0be9660d179989",
+     "link": "https://open.spotify.com/album/7ET4yhpl6CoZQmHJmmfWZi"
     }
    ]
   },
@@ -9279,6 +9296,32 @@
     {
      "t": "XLR8R：Macka Diamond（2005）",
      "u": "https://xlr8r.com/?p=115742"
+    }
+   ]
+  },
+  "red-rat": {
+   "name": "Red Rat",
+   "tagline": "牙買加 dancehall 歌手",
+   "from": "Saint Ann's Bay（牙買加）",
+   "countryEn": "Jamaica",
+   "lat": 18.43,
+   "lon": -77.2,
+   "points": [
+    "本名 Wallace Wilson，1978 年生",
+    "風格搞笑，口頭禪是「Oh, no!」，1997 年首張專輯就用這句當名字",
+    "爸爸是 Byron Lee & the Dragonaires 的吉他手"
+   ],
+   "images": [
+    {
+     "src": "https://i.scdn.co/image/ab67616d0000b273c57fb03a0d0be9660d179989",
+     "caption": "Red Rat《Oh No It's Red Rat》（1997）",
+     "link": "https://open.spotify.com/album/7ET4yhpl6CoZQmHJmmfWZi"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia：Red Rat",
+     "u": "https://en.wikipedia.org/wiki/Red_Rat"
     }
    ]
   }
