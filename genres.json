@@ -3578,6 +3578,13 @@
      "dup": true
     },
     {
+     "name": "Bamby",
+     "tag": "women",
+     "city": "法屬圭亞那",
+     "note": "在法屬圭亞那的卡宴長大，唱 dancehall 和 shatta，和 Maureen 合唱〈CHIC〉。",
+     "dup": true
+    },
+    {
      "name": "PSK",
      "tag": "club",
      "city": "馬丁尼克",
@@ -3633,6 +3640,14 @@
     {
      "t": "InfoConcert：Shannon",
      "u": "https://www.infoconcert.com/artiste/shannon-211527/concerts/presentation"
+    },
+    {
+     "t": "Numéro：Bamby 專訪（2026）",
+     "u": "https://numero.com/culture/musique/bamby-portrait-interview/"
+    },
+    {
+     "t": "BroadwayWorld：Bamby《Muse》（2025）",
+     "u": "https://www.broadwayworld.com/bwwmusic/article/Bamby-Unveils-Brand-New-Album-Muse-20250324"
     }
    ],
    "media": [
@@ -3712,6 +3727,16 @@
      "link": "https://open.spotify.com/album/6tFR7Oob6kt98NLhTpfZ90",
      "by": [
       "maureen"
+     ]
+    },
+    {
+     "title": "MUSE",
+     "artist": "Bamby",
+     "year": 2025,
+     "src": "https://i.scdn.co/image/ab67616d0000b273b64dcd37906ee55480b5e444",
+     "link": "https://open.spotify.com/album/3nVSaBvT8Z8c68YAjNZn6h",
+     "by": [
+      "bamby"
      ]
     }
    ]
@@ -9490,6 +9515,37 @@
     {
      "t": "Mixmag：Grove（2021）",
      "u": "https://mixmag.net/feature/grove-impact-interview-dj-mix"
+    }
+   ]
+  },
+  "bamby": {
+   "name": "Bamby",
+   "tagline": "法屬圭亞那的 dancehall／shatta 歌手",
+   "from": "卡宴（法屬圭亞那）",
+   "countryEn": "France",
+   "lat": 4.93,
+   "lon": -52.33,
+   "points": [
+    "本名 Ambre Zamor，在卡宴長大，2016 年出道",
+    "藝名是家人取的，說 Bamby 的眼睛大得像小鹿",
+    "2025 年首張專輯《MUSE》向家鄉致敬，裡面有和 Maureen 合唱的〈CHIC〉"
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=DIDiOzWS8GA",
+     "title": "Bamby x Maureen - CHIC",
+     "note": "Bamby 官方頻道"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Numéro：Bamby 專訪（2026）",
+     "u": "https://numero.com/culture/musique/bamby-portrait-interview/"
+    },
+    {
+     "t": "BroadwayWorld：Bamby《Muse》（2025）",
+     "u": "https://www.broadwayworld.com/bwwmusic/article/Bamby-Unveils-Brand-New-Album-Muse-20250324"
     }
    ]
   }
