@@ -3585,6 +3585,13 @@
      "dup": true
     },
     {
+     "name": "Meryl",
+     "tag": "queer",
+     "city": "馬丁尼克",
+     "note": "馬丁尼克的饒舌歌手，不隱藏自己喜歡女生。和 N'Ken 合唱的〈Shatta Confessions〉是最紅的一首歌。",
+     "dup": true
+    },
+    {
      "name": "PSK",
      "tag": "club",
      "city": "馬丁尼克",
@@ -3648,6 +3655,14 @@
     {
      "t": "BroadwayWorld：Bamby《Muse》（2025）",
      "u": "https://www.broadwayworld.com/bwwmusic/article/Bamby-Unveils-Brand-New-Album-Muse-20250324"
+    },
+    {
+     "t": "têtu·：Meryl 訪談（2024）",
+     "u": "https://tetu.com/2024/05/31/meryl-artiste-chanteuse-rappeuse-lesbienne-martiniquaise-musique/"
+    },
+    {
+     "t": "Booska-P：Meryl",
+     "u": "https://www.booska-p.com/musique/meryl-anatomie-dune-percee-caribeenne/"
     }
    ],
    "media": [
@@ -9546,6 +9561,37 @@
     {
      "t": "BroadwayWorld：Bamby《Muse》（2025）",
      "u": "https://www.broadwayworld.com/bwwmusic/article/Bamby-Unveils-Brand-New-Album-Muse-20250324"
+    }
+   ]
+  },
+  "meryl": {
+   "name": "Meryl",
+   "tagline": "馬丁尼克的饒舌歌手",
+   "from": "Le Lamentin（馬丁尼克）",
+   "countryEn": "France",
+   "lat": 14.61,
+   "lon": -61.0,
+   "points": [
+    "本名 Cindy Elismar，先幫 Soprano、SCH、Niska 等人寫歌，後來才自己出道",
+    "不隱藏自己喜歡女生，在 têtu· 的訪談裡說，歌詞寫得很露骨，一聽就知道不是要討好男生",
+    "把 shatta、zouk、dancehall、bouyon 混進饒舌，和 N'Ken 合唱的〈Shatta Confessions〉是最紅的一首歌"
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=qRyBpbJvO8Y",
+     "title": "Meryl - Shatta Confessions (feat. N'Ken)",
+     "note": "Meryl 官方頻道"
+    }
+   ],
+   "sources": [
+    {
+     "t": "têtu·：Meryl 訪談（2024）",
+     "u": "https://tetu.com/2024/05/31/meryl-artiste-chanteuse-rappeuse-lesbienne-martiniquaise-musique/"
+    },
+    {
+     "t": "Booska-P：Meryl",
+     "u": "https://www.booska-p.com/musique/meryl-anatomie-dune-percee-caribeenne/"
     }
    ]
   }
