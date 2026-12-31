@@ -3124,6 +3124,13 @@
      "name": "Marcia Griffiths（1949–）",
      "tag": "women",
      "note": "被稱為「Queen of Reggae」。1974–1981 年是 Bob Marley & the Wailers 合音團 I Threes 的成員；〈Electric Boogie〉是女性雷鬼歌手史上最暢銷的單曲。"
+    },
+    {
+     "name": "Lady G",
+     "tag": "women",
+     "city": "Spanish Town",
+     "note": "1988 年的〈Nuff Respect〉要大家尊重女性，很多人把它當成女性的代表歌。",
+     "dup": true
     }
    ],
    "resistance": "歌詞常談反殖民、反種族主義、反資本主義，批判「Babylon」。2018 年列入 UNESCO 人類非物質文化遺產，理由之一是它讓全世界一起談不公、反抗、愛與人性。",
@@ -3135,6 +3142,18 @@
     {
      "t": "Wikipedia：Marcia Griffiths",
      "u": "https://en.wikipedia.org/wiki/Marcia_Griffiths"
+    },
+    {
+     "t": "Wikipedia：Lady G",
+     "u": "https://en.wikipedia.org/wiki/Lady_G"
+    },
+    {
+     "t": "DancehallMag：Lady G 談〈Nuff Respect〉",
+     "u": "https://dancehallmag.com/?p=30048"
+    },
+    {
+     "t": "The Gleaner：〈Nuff Respect〉（2020）",
+     "u": "https://past.jamaica-gleaner.com/article/entertainment/20200308/lady-g-gains-nuff-respect-female-anthem"
     }
    ],
    "see": [
@@ -9322,6 +9341,34 @@
     {
      "t": "Wikipedia：Red Rat",
      "u": "https://en.wikipedia.org/wiki/Red_Rat"
+    }
+   ]
+  },
+  "lady-g": {
+   "name": "Lady G",
+   "tagline": "牙買加 reggae／dancehall 歌手",
+   "from": "Spanish Town（牙買加）",
+   "countryEn": "Jamaica",
+   "lat": 17.99,
+   "lon": -76.95,
+   "points": [
+    "本名 Janice Fyffe，1968 年生，1984 年開始唱",
+    "1988 年的〈Nuff Respect〉是第一首走紅的歌。當時很多歌在貶低女性，Lady G 寫這首要大家尊重女性",
+    "〈Nuff Respect〉現在還是很多人心中的女性代表歌",
+    "1988 年也和 Papa San 合唱〈Round Table Talk〉"
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia：Lady G",
+     "u": "https://en.wikipedia.org/wiki/Lady_G"
+    },
+    {
+     "t": "DancehallMag：Lady G 談〈Nuff Respect〉",
+     "u": "https://dancehallmag.com/?p=30048"
+    },
+    {
+     "t": "The Gleaner：〈Nuff Respect〉（2020）",
+     "u": "https://past.jamaica-gleaner.com/article/entertainment/20200308/lady-g-gains-nuff-respect-female-anthem"
     }
    ]
   }
