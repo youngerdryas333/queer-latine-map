@@ -3702,7 +3702,19 @@
    "leads": {
     "resistance": "2020 年代起，女歌手反過來用 shatta 唱自己的慾望和憤怒。"
    },
-   "placeEn": "Martinique"
+   "placeEn": "Martinique",
+   "albums": [
+    {
+     "title": "BAD QUEEN",
+     "artist": "Maureen",
+     "year": 2024,
+     "src": "https://i.scdn.co/image/ab67616d0000b273ef998b6b56628197f74e6c9e",
+     "link": "https://open.spotify.com/album/6tFR7Oob6kt98NLhTpfZ90",
+     "by": [
+      "maureen"
+     ]
+    }
+   ]
   },
   {
    "id": "bubbling",
