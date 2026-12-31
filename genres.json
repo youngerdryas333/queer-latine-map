@@ -3264,6 +3264,20 @@
      "dup": true
     },
     {
+     "name": "Lexxicon",
+     "tag": "queer",
+     "city": "多倫多",
+     "note": "牙買加出生的酷兒歌手。2024 年的〈Batty Man Party〉把罵男同志的「batty man」拿回來自己用。",
+     "dup": true
+    },
+    {
+     "name": "Grove",
+     "tag": "queer",
+     "city": "布里斯托",
+     "note": "黑人酷兒 MC、製作人、DJ，用 dancehall 做給酷兒跳的歌，回應這個曲風裡的恐同。",
+     "dup": true
+    },
+    {
      "name": "Bony Fly",
      "tag": "club",
      "city": "日內瓦",
@@ -3367,6 +3381,22 @@
     {
      "t": "Wikipedia：Red Rat",
      "u": "https://en.wikipedia.org/wiki/Red_Rat"
+    },
+    {
+     "t": "76 Crimes：Lexxicon（2024）",
+     "u": "https://76crimes.com/2024/06/03/lexxicon-and-the-gay-friendly-transformation-of-caribbean-dancehall-music/"
+    },
+    {
+     "t": "NOW Toronto：Lexxicon（2024）",
+     "u": "https://nowtoronto.com/culture/lexxicon-queer-and-now/"
+    },
+    {
+     "t": "Loud and Quiet：Grove 訪談",
+     "u": "https://www.loudandquiet.com/interview/grove-bristols-radical-new-voice-in-queer-dancehall/"
+    },
+    {
+     "t": "Mixmag：Grove（2021）",
+     "u": "https://mixmag.net/feature/grove-impact-interview-dj-mix"
     }
    ],
    "see": [
@@ -3478,6 +3508,17 @@
      "year": 1997,
      "src": "https://i.scdn.co/image/ab67616d0000b273c57fb03a0d0be9660d179989",
      "link": "https://open.spotify.com/album/7ET4yhpl6CoZQmHJmmfWZi"
+    },
+    {
+     "title": "Wicked Girl Era",
+     "artist": "Lateena & Bony Fly",
+     "year": 2025,
+     "src": "https://i.scdn.co/image/ab67616d0000b273eb51bab784e3849fd4295487",
+     "link": "https://open.spotify.com/album/26h5DHNxQH1YpgdjwBiU5q",
+     "by": [
+      "lateena",
+      "bony-fly"
+     ]
     }
    ]
   },
@@ -9369,6 +9410,74 @@
     {
      "t": "The Gleaner：〈Nuff Respect〉（2020）",
      "u": "https://past.jamaica-gleaner.com/article/entertainment/20200308/lady-g-gains-nuff-respect-female-anthem"
+    }
+   ]
+  },
+  "lexxicon": {
+   "name": "Lexxicon",
+   "tagline": "在多倫多的牙買加酷兒 dancehall 歌手",
+   "from": "牙買加",
+   "base": "多倫多",
+   "countryEn": "Canada",
+   "lat": 43.65,
+   "lon": -79.38,
+   "points": [
+    "牙買加出生，在英國長大，住過紐約，後來搬到多倫多",
+    "「batty man」是牙買加罵男同志的話，Lexxicon 在〈Batty Man Party〉裡拿回來自己用，獻給全世界的加勒比海酷兒",
+    "2024 年專輯《Pink Fraternity》以酷兒 dancehall 為主題"
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=-jH0CqFHGMc",
+     "title": "Lexxicon - Batty Man Party (Official Music Video)",
+     "note": "Lexxicon 官方頻道"
+    }
+   ],
+   "sources": [
+    {
+     "t": "76 Crimes：Lexxicon（2024）",
+     "u": "https://76crimes.com/2024/06/03/lexxicon-and-the-gay-friendly-transformation-of-caribbean-dancehall-music/"
+    },
+    {
+     "t": "NOW Toronto：Lexxicon（2024）",
+     "u": "https://nowtoronto.com/culture/lexxicon-queer-and-now/"
+    },
+    {
+     "t": "Billboard Canada：Lexxicon（2020）",
+     "u": "https://ca.billboard.com/fyi/lexxicon-lonely"
+    }
+   ]
+  },
+  "grove": {
+   "name": "Grove",
+   "tagline": "在布里斯托的酷兒 MC、製作人、DJ",
+   "from": "切爾滕納姆（英國）",
+   "base": "布里斯托",
+   "countryEn": "United Kingdom",
+   "lat": 51.45,
+   "lon": -2.59,
+   "points": [
+    "2021 年 EP《Queer + Black》混了 dancehall、hyperpop 和 jungle",
+    "〈Sticky〉是寫給有色人種酷兒 femme 的 dancehall 舞曲",
+    "dancehall 長年有恐同的歌，Grove 就做很 gay 的 dancehall 來回應"
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=yxNm7s2oAWk",
+     "title": "Grove - Sticky",
+     "note": "Grove 官方頻道"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Loud and Quiet：Grove 訪談",
+     "u": "https://www.loudandquiet.com/interview/grove-bristols-radical-new-voice-in-queer-dancehall/"
+    },
+    {
+     "t": "Mixmag：Grove（2021）",
+     "u": "https://mixmag.net/feature/grove-impact-interview-dj-mix"
     }
    ]
   }
