@@ -3622,6 +3622,13 @@
      "city": "法蘭西堡",
      "note": "1998 年生於法蘭西堡的製作人，〈Cvni〉和〈Pa Taw〉都有參與。",
      "dup": true
+    },
+    {
+     "name": "Blaiz Fayah",
+     "tag": "club",
+     "city": "巴黎",
+     "note": "法國的 dancehall／shatta 歌手，和 Maureen 合唱的〈Money Pull Up〉在 TikTok 爆紅。",
+     "dup": true
     }
    ],
    "resistance": "場景長期由男性主導，歌詞常把女性當成身體來唱；2020 年代起，女歌手反過來用 shatta 唱自己的慾望和憤怒。也有歌手拿它談奴隸制、失業，還有香蕉園農藥 chlordecone 留下的污染。",
@@ -3669,6 +3676,14 @@
     {
      "t": "Booska-P：Meryl",
      "u": "https://www.booska-p.com/musique/meryl-anatomie-dune-percee-caribeenne/"
+    },
+    {
+     "t": "Alter K：Blaiz Fayah《Shatta Ting》",
+     "u": "https://alter-k.com/?p=358"
+    },
+    {
+     "t": "Montreux Jazz Festival：Blaiz Fayah",
+     "u": "https://www.montreuxjazzfestival.com/en/?p=95591"
     }
    ],
    "media": [
@@ -3758,6 +3773,16 @@
      "link": "https://open.spotify.com/album/3nVSaBvT8Z8c68YAjNZn6h",
      "by": [
       "bamby"
+     ]
+    },
+    {
+     "title": "Shatta Ting",
+     "artist": "Blaiz Fayah",
+     "year": 2025,
+     "src": "https://i.scdn.co/image/ab67616d0000b2737250feceaf809bd9d17c0b17",
+     "link": "https://open.spotify.com/album/2sCKN7Wd93TNYF5y1LgZ7E",
+     "by": [
+      "blaiz-fayah"
      ]
     }
    ]
@@ -9598,6 +9623,42 @@
     {
      "t": "Booska-P：Meryl",
      "u": "https://www.booska-p.com/musique/meryl-anatomie-dune-percee-caribeenne/"
+    }
+   ]
+  },
+  "blaiz-fayah": {
+   "name": "Blaiz Fayah",
+   "tagline": "法國的 dancehall／shatta 歌手",
+   "from": "法國",
+   "base": "巴黎",
+   "countryEn": "France",
+   "lat": 48.86,
+   "lon": 2.35,
+   "points": [
+    "2018 年以〈Best Gyal〉走紅，後來出了《Mad Ting》系列三張專輯",
+    "2024 年和 Maureen 合唱的〈Money Pull Up〉在 TikTok 爆紅，很多人跟著跳",
+    "2025 年專輯《Shatta Ting》由 DJ Glad、Kybba、Natoxie 等人製作"
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=napM9rZUzmU",
+     "title": "Blaiz Fayah x Maureen - Money Pull Up (Official Video)",
+     "note": "Blaiz Fayah 官方頻道"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Alter K：Blaiz Fayah《Shatta Ting》",
+     "u": "https://alter-k.com/?p=358"
+    },
+    {
+     "t": "Montreux Jazz Festival：Blaiz Fayah",
+     "u": "https://www.montreuxjazzfestival.com/en/?p=95591"
+    },
+    {
+     "t": "Reggaeville：Blaiz Fayah",
+     "u": "https://reggaeville.com/artist-details/blaiz-fayah/about"
     }
    ]
   }
