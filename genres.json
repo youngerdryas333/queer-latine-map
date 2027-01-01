@@ -3308,6 +3308,13 @@
      "tag": "club",
      "note": "牙買加歌手，風格搞笑，口頭禪是「Oh, no!」。",
      "dup": true
+    },
+    {
+     "name": "The Bug",
+     "tag": "club",
+     "city": "英國",
+     "note": "英國製作人 Kevin Martin，把 dancehall 和 dubstep、噪音混在一起，2008 年專輯《London Zoo》是代表作。",
+     "dup": true
     }
    ],
    "resistance": "女性 DJ 在男性主導的場景裡，爭取談性和身體的權利。但也得誠實面對：1990 年代起，Buju Banton〈Boom Bye Bye〉等恐同歌詞受到批評，英國 OutRage! 等團體發起 Stop Murder Music 運動，部分歌手因此簽署 Reggae Compassionate Act。",
@@ -3407,6 +3414,14 @@
     {
      "t": "Bandcamp Daily：Grove（2021）",
      "u": "https://daily.bandcamp.com/features/grove-interview"
+    },
+    {
+     "t": "Wikipedia：The Bug（Kevin Martin）",
+     "u": "https://en.wikipedia.org/wiki/Kevin_Martin_(British_musician)"
+    },
+    {
+     "t": "Wikipedia：London Zoo",
+     "u": "https://en.wikipedia.org/wiki/London_Zoo_(album)"
     }
    ],
    "see": [
@@ -3539,6 +3554,17 @@
      "link": "https://open.spotify.com/album/09iZz0j50pLeCit5bgc5cm",
      "by": [
       "grove"
+     ]
+    },
+    {
+     "title": "London Zoo",
+     "artist": "The Bug",
+     "year": 2008,
+     "note": "混合曲風：dancehall × dubstep × industrial hip-hop",
+     "src": "https://i.scdn.co/image/ab67616d0000b2738dd11fdf635ff83429fe30e7",
+     "link": "https://open.spotify.com/album/0Au4HNwGtEi5iOFprP0027",
+     "by": [
+      "the-bug"
      ]
     }
    ]
@@ -9678,6 +9704,37 @@
     {
      "t": "Reggaeville：Blaiz Fayah",
      "u": "https://reggaeville.com/artist-details/blaiz-fayah/about"
+    }
+   ]
+  },
+  "the-bug": {
+   "name": "The Bug",
+   "tagline": "把 dancehall 做得又重又吵的英國製作人",
+   "from": "威茅斯（英國）",
+   "countryEn": "United Kingdom",
+   "lat": 50.61,
+   "lon": -2.45,
+   "points": [
+    "本名 Kevin Martin，1990 年前後搬到倫敦",
+    "2006 年在倫敦辦每月一次的 reggae 派對 BASH",
+    "2008 年專輯《London Zoo》由 Ninja Tune 發行，找來 Flowdan、Killa P 等多位 MC，被《The Wire》雜誌選為年度專輯"
+   ],
+   "media": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=zwmUOJR-GwA",
+     "title": "The Bug - Skeng (Official Video)",
+     "note": "Ninja Tune 官方頻道，和 Killa P、Flowdan 合作"
+    }
+   ],
+   "sources": [
+    {
+     "t": "Wikipedia：The Bug（Kevin Martin）",
+     "u": "https://en.wikipedia.org/wiki/Kevin_Martin_(British_musician)"
+    },
+    {
+     "t": "Wikipedia：London Zoo",
+     "u": "https://en.wikipedia.org/wiki/London_Zoo_(album)"
     }
    ]
   }
